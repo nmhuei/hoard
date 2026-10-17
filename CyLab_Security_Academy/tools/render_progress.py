@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Render PROGRESS_150.md dashboard from run_state.json (queue + backfill)."""
+import json
+from collections import Counter
+from datetime import datetime, timezone
+from pathlib import Path
+
+WS = Path(__file__).resolve().parent.parent
+
+ORDER = {"running": 0, "queued": 1, "failed": 2, "solved": 3}
+
+
+def sort_key(c: dict):
+    return (ORDER.get(c["status"], 4), c["difficulty"], c["points"], c["id"])
+
+
+def section(lines: list, title: str, items: list, extra_cols: bool = False) -> Counter:
+    cnt = Counter(c["status"] for c in items)
+    lines += [
+        f"## {title}",
+        "",
+        f"- Tổng: **{len(items)}** | queued: {cnt.get('queued', 0)}"
+        f" | running: {cnt.get('running', 0)} | solved: {cnt.get('solved', 0)}"
+        f" | failed: {cnt.get('failed', 0)}",
+        "",
+        "| ID | Bài | Cat | Diff | Pts | Status | Flag | Session | Ghi chú |",
+        "| --: | :--- | :--- | :--- | --: | :--- | :--- | :--- | :--- |",
+    ]
+    for c in sorted(items, key=sort_key):
+        note = c.get("blocker") or ""
+        if not note and c.get("missing"):
+            note = "thiếu: " + ",".join(m.split("/")[-1] for m in c["missing"])
+        lines.append(
+            f"| {c['id']} | {c['name'][:30]} | {c['category'][:10]} | {c['difficulty']}"
+            f" | {c['points']} | {c['status']} | {(c.get('flag') or '')[:26]}"
+            f" | {c.get('session') or '-'} | {note[:44]} |")
+    lines.append("")
+    return cnt
+
+
+def main() -> None:
+    state = json.loads((WS / "run_state.json").read_text())
+    queue = state["queue"]
+    backfill = state.get("backfill", [])
+    qcnt = Counter(c["status"] for c in queue)
+    diff_cnt = Counter(c["difficulty"] for c in queue if c["status"] == "solved")
+
+    lines = [
+        "# PROGRESS 150 — CyLab Phase 1 (no-instance)",
+        "",
+        f"- Cập nhật: `{datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%SZ')}`",
+        f"- **Queue giải mới**: {len(queue)} bài — solved mới: **{qcnt.get('solved', 0)}**"
+        f" (running {qcnt.get('running', 0)} · queued {qcnt.get('queued', 0)}"
+        f" · failed {qcnt.get('failed', 0)})",
+        f"- **Backfill (làm lại hoàn thiện artifacts)**: {len(backfill)} bài",
+        "",
+        "## Quota 50/50/50 (chỉ tính solve MỚI xác nhận platform)",
+        "",
+        "| Difficulty | Solved | Quota | Còn thiếu |",
+        "| :--- | :-: | :-: | :-: |",
+    ]
+    for d in ("easy", "medium", "hard"):
+        quota = state["quota"][d]
+        lines.append(f"| {d} | {diff_cnt.get(d, 0)} | {quota} | {max(0, quota - diff_cnt.get(d, 0))} |")
+    lines.append("")
+    section(lines, "Queue giải mới (163 bài no-instance)", queue)
+    section(lines, f"Backfill — làm lại hoàn thiện artifacts ({len(backfill)} bài solved cũ)", backfill)
+    (WS / "PROGRESS_150.md").write_text("\n".join(lines) + "\n")
+    print(f"wrote PROGRESS_150.md: queue {len(queue)} (solved {qcnt.get('solved', 0)}), "
+          f"backfill {len(backfill)}")
+
+
+if __name__ == "__main__":
+    main()
