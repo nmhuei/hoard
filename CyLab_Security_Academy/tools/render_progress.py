@@ -42,17 +42,22 @@ def main() -> None:
     state = json.loads((WS / "run_state.json").read_text())
     queue = state["queue"]
     backfill = state.get("backfill", [])
+    instances = state.get("instances", [])
     qcnt = Counter(c["status"] for c in queue)
-    diff_cnt = Counter(c["difficulty"] for c in queue if c["status"] == "solved")
+    icnt = Counter(c["status"] for c in instances)
+    diff_cnt = Counter(c["difficulty"] for c in queue + instances if c["status"] == "solved")
 
     lines = [
-        "# PROGRESS 150 — CyLab Phase 1 (no-instance)",
+        "# PROGRESS 150 — CyLab Phase 1",
         "",
         f"- Cập nhật: `{datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%SZ')}`",
-        f"- **Queue giải mới**: {len(queue)} bài — solved mới: **{qcnt.get('solved', 0)}**"
+        f"- **Queue giải mới (no-instance)**: {len(queue)} bài — solved mới: **{qcnt.get('solved', 0)}**"
         f" (running {qcnt.get('running', 0)} · queued {qcnt.get('queued', 0)}"
         f" · failed {qcnt.get('failed', 0)})",
-        f"- **Backfill (làm lại hoàn thiện artifacts)**: {len(backfill)} bài",
+        f"- **Lane instance (1 agent tuần tự)**: {len(instances)} bài — solved mới: **{icnt.get('solved', 0)}**"
+        f" (running {icnt.get('running', 0)} · queued {icnt.get('queued', 0)}"
+        f" · failed {icnt.get('failed', 0)})",
+        f"- **Backfill (làm lại hoàn thiện artifacts)**: {len(backfill)} bài no-instance",
         "",
         "## Quota 50/50/50 (chỉ tính solve MỚI xác nhận platform)",
         "",
@@ -63,10 +68,12 @@ def main() -> None:
         quota = state["quota"][d]
         lines.append(f"| {d} | {diff_cnt.get(d, 0)} | {quota} | {max(0, quota - diff_cnt.get(d, 0))} |")
     lines.append("")
-    section(lines, "Queue giải mới (163 bài no-instance)", queue)
-    section(lines, f"Backfill — làm lại hoàn thiện artifacts ({len(backfill)} bài solved cũ)", backfill)
+    section(lines, f"Queue giải mới — no-instance ({len(queue)} bài)", queue)
+    section(lines, f"Lane instance — tuần tự, 1 instance/lúc ({len(instances)} bài)", instances)
+    section(lines, f"Backfill — làm lại hoàn thiện artifacts ({len(backfill)} bài)", backfill)
     (WS / "PROGRESS_150.md").write_text("\n".join(lines) + "\n")
     print(f"wrote PROGRESS_150.md: queue {len(queue)} (solved {qcnt.get('solved', 0)}), "
+          f"instances {len(instances)} (solved {icnt.get('solved', 0)}), "
           f"backfill {len(backfill)}")
 
 

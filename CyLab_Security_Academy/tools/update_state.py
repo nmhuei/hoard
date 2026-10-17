@@ -13,7 +13,7 @@ STATE = Path(__file__).resolve().parent.parent / "run_state.json"
 
 
 def find_entry(state: dict, cid: int):
-    for arr in ("queue", "backfill"):
+    for arr in ("queue", "backfill", "instances"):
         for c in state.get(arr, []):
             if c["id"] == cid:
                 return c

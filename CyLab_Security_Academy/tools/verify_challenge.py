@@ -82,6 +82,7 @@ def main() -> int:
         rs = json.loads((WS / "run_state.json").read_text())
         targets = [Path(c["path"]) for c in rs["queue"] if c.get("status") == "solved"]
         targets += [Path(c["path"]) for c in rs.get("backfill", []) if c.get("status") == "solved"]
+        targets += [Path(c["path"]) for c in rs.get("instances", []) if c.get("status") == "solved"]
     elif args.path:
         targets = [Path(args.path).resolve()]
     else:
