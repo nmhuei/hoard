@@ -14,6 +14,7 @@
 
 - Workspace: `/home/light/Workspace/CTF/CyLab_Security_Academy` (mọi path dưới đây là tương đối từ đây trừ khi ghi tuyệt đối).
 - Thứ tự thực thi: **Task 1 → Task 6 → Task 2 → Task 3 → Task 4 → Task 5 → Task 7 → Task 8 → Task 9** (dọn kho #58/#79 trước khi build queue để queue sạch). Lưu ý: display ID trên radar `ctf solve` khác `id` trong metadata.json — mọi logic queue dùng `id` metadata.
+- **Ground truth solved = raw `metadata.json`** (`solved_by_me: true` + `status.flag.state == "submitted_correct"`). KHÔNG tin marker README (`- [x] Solved`) hay radar: `ctf submit` tự SKIP (kể cả `--force`) nếu status đọc-qua-migration thấy solved — bug này đã làm 2 flag đúng (#58/#79) nằm "mồ" từ bench cũ. Nếu bài "solved" nhưng raw chưa `submitted_correct` → phải xử lý như chưa solved.
 - Flag format chấp nhận: `^(academy|picoCTF)\{.+\}$` — nội dung trong `{}` là điều kiện đúng; **không copy flag từ writeup**, phải reproduce từ file local (CyLab đã đổi dữ liệu so với picoCTF gốc — bằng chứng: bài `caesar` bị reject `crossingtherubicon`).
 - Submit: **một challenge, một candidate mỗi lần**; cấm `ctf submit --auto`; agents được phép submit verify (sai thì làm lại, tối đa 2 vòng); orchestrator auto-submit cho mọi flag chưa được submit.
 - Artifacts bắt buộc per bài solved (theo `challenge/NOTE.md`): `flag.txt`, `solver/solve.py`, `writeup/README.md`, `script/analysis.md`, `script/worker-report.json` (`local_verification == "passed"`).
@@ -33,27 +34,27 @@
 - Consumes: auth sẵn có (cookie cylab trong `~/.config/ctf_toolkit/`).
 - Produces: metadata solved_by_me chính xác → điều kiện build queue ở Task 2.
 
-- [ ] **Step 1: Xem drift hiện tại**
+- [x] **Step 1: Xem drift hiện tại**
 
 ```bash
 ctf sync -w /home/light/Workspace/CTF/CyLab_Security_Academy --verify
 ```
 Expected: liệt kê các challenge solved trên server nhưng local chưa (khoảng ~5 bài: DISKO 3, Lets Warm Up, Nothing Up My Sleeve, Warmed Up, Need For Speed — có thể thêm/bớt).
 
-- [ ] **Step 2: Apply drift**
+- [x] **Step 2: Apply drift**
 
 ```bash
 ctf sync -w /home/light/Workspace/CTF/CyLab_Security_Academy -a
 ```
 
-- [ ] **Step 3: Xác nhận**
+- [x] **Step 3: Xác nhận**
 
 ```bash
 ctf sync -w /home/light/Workspace/CTF/CyLab_Security_Academy --verify
 ```
 Expected: không còn drift mới (hoặc chỉ còn bài mới phát sinh — ghi lại).
 
-- [ ] **Step 4: Ghi chú số solved**
+- [x] **Step 4: Ghi chú số solved**
 
 ```bash
 python3 - <<'EOF'
@@ -75,7 +76,7 @@ EOF
 - Consumes: `*/*/metadata.json` (post-sync).
 - Produces: `run_state.json` (`{"schema":1, "queue":[{id,name,category,points,difficulty,path,status,flag,submit_response,writeup_urls,session,retries,blocker,updated_at}]}`) và `difficulty_map.json` — hai file này được Tasks 3-9 dùng.
 
-- [ ] **Step 1: Viết script**
+- [x] **Step 1: Viết script**
 
 ```python
 #!/usr/bin/env python3
@@ -160,14 +161,14 @@ if __name__ == "__main__":
     main()
 ```
 
-- [ ] **Step 2: Chạy và kiểm tra**
+- [x] **Step 2: Chạy và kiểm tra**
 
 ```bash
 cd /home/light/Workspace/CTF/CyLab_Security_Academy && python3 tools/build_queue.py
 ```
 Expected (baseline đối chiếu, sau Task 1 + Task 6): `total queued: 163-165`, `easy: 78-79 / medium: 58-59 / hard: 27` (2 bài #58/#79 rời queue nếu Task 6 chuyển chúng sang solved).
 
-- [ ] **Step 3: Spot-check**
+- [x] **Step 3: Spot-check**
 
 ```bash
 python3 - <<'EOF'
@@ -182,7 +183,7 @@ print('spot-check OK, queue size:', len(q))
 EOF
 ```
 
-- [ ] **Step 4: Commit**
+- [x] **Step 4: Commit**
 
 ```bash
 cd /home/light/Workspace/CTF/CyLab_Security_Academy
@@ -597,14 +598,14 @@ git commit -m "test(cylab): test tổng hợp cho tooling run 150"
 - Consumes: 2 flag trong kho: #79 `reverse_cipher` `academy{r3v3rs383665b7f}`, #58 `Warmed Up` `academy{61}` (xác nhận lại bằng `ctf hoard --list --all`).
 - Produces: Xác nhận auth + submit hoạt động trước khi mở pool 10 agents.
 
-- [ ] **Step 1: Xem kho (đối chiếu)**
+- [x] **Step 1: Xem kho (đối chiếu)**
 
 ```bash
 ctf hoard -w /home/light/Workspace/CTF/CyLab_Security_Academy --list --all
 ```
 Expected: đúng 2 entries (#79, #58). Nếu khác → ghi nhận và xử lý theo danh sách thực tế.
 
-- [ ] **Step 2: Submit từng flag (một lần một flag)**
+- [x] **Step 2: Submit từng flag (một lần một flag)**
 
 ```bash
 ctf submit 79 'academy{r3v3rs383665b7f}' -w /home/light/Workspace/CTF/CyLab_Security_Academy
@@ -612,14 +613,14 @@ ctf submit 58 'academy{61}' -w /home/light/Workspace/CTF/CyLab_Security_Academy
 ```
 Expected: `correct` / `Đã solved` (cả 2 đã ✔ trên radar). Nếu báo lỗi **auth** → STOP, fix cookie (`ctf auth --from-burp -u https://learn.cylabacademy.org/library` hoặc `-c ~/.config/ctf_toolkit/cylab_cookie.txt`) rồi chạy lại — đây chính là mục đích smoke test.
 
-- [ ] **Step 3: Xác nhận kho sạch**
+- [x] **Step 3: Xác nhận kho sạch**
 
 ```bash
 ctf hoard -w /home/light/Workspace/CTF/CyLab_Security_Academy --list
 ```
 Expected: kho trống. Nếu flag vẫn nằm kho: `ctf hoard 79 --remove -w ...` và `ctf hoard 58 --remove -w ...`.
 
-- [ ] **Step 4: Xác nhận history**
+- [x] **Step 4: Xác nhận history**
 
 ```bash
 python3 -c "import json; es=json.load(open('submit_history.json'))['entries']; print([e for e in es[-4:]])"
