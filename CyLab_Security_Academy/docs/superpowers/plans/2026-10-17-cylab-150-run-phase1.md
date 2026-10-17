@@ -362,7 +362,7 @@ git commit -m "feat(cylab): verifier artifacts + flag cho run 150"
 - Consumes: `run_state.json`.
 - Produces: cập nhật entry theo id; `PROGRESS_150.md` (dashboard realtime: tổng trạng thái, quota 50/50/50, bảng queue chi tiết).
 
-- [ ] **Step 1: Viết `tools/update_state.py`**
+- [x] **Step 1: Viết `tools/update_state.py`**
 
 ```python
 #!/usr/bin/env python3
@@ -417,7 +417,7 @@ if __name__ == "__main__":
     sys.exit(main())
 ```
 
-- [ ] **Step 2: Viết `tools/render_progress.py`**
+- [x] **Step 2: Viết `tools/render_progress.py`**
 
 ```python
 #!/usr/bin/env python3
@@ -470,7 +470,7 @@ if __name__ == "__main__":
     main()
 ```
 
-- [ ] **Step 3: Test cả hai**
+- [x] **Step 3: Test cả hai**
 
 ```bash
 cd /home/light/Workspace/CTF/CyLab_Security_Academy
@@ -482,7 +482,7 @@ grep -q "## Quota 50/50/50" PROGRESS_150.md && echo "dashboard OK"
 ```
 Expected: `update OK` · `dashboard OK` · dashboard chứa dòng `| easy | 0 | 50 | 50 |`.
 
-- [ ] **Step 4: Commit**
+- [x] **Step 4: Commit**
 
 ```bash
 git add --sparse tools/update_state.py tools/render_progress.py
@@ -500,7 +500,7 @@ git commit -m "feat(cylab): tracker + dashboard cho run 150"
 - Consumes: 4 script ở Tasks 2-4.
 - Produces: 1 lệnh chạy test toàn bộ tooling trước pilot.
 
-- [ ] **Step 1: Viết test**
+- [x] **Step 1: Viết test**
 
 ```python
 #!/usr/bin/env python3
@@ -574,14 +574,14 @@ if __name__ == "__main__":
     print("ALL TESTS OK")
 ```
 
-- [ ] **Step 2: Chạy test**
+- [x] **Step 2: Chạy test**
 
 ```bash
 cd /home/light/Workspace/CTF/CyLab_Security_Academy && python3 tools/tests/test_tools.py
 ```
 Expected: `test_build_queue OK:` · `test_update_and_render OK` · `test_verify_fixture OK` · `ALL TESTS OK`.
 
-- [ ] **Step 3: Commit**
+- [x] **Step 3: Commit**
 
 ```bash
 git add --sparse tools/tests/test_tools.py
@@ -639,16 +639,22 @@ Expected: có entry mới cho 58/79 (result correct/solved).
 - Consumes: toàn bộ tooling Tasks 2-5 + submit path Task 6.
 - Produces: xác nhận chuỗi E2E (launch → writeup → reproduce → submit → artifacts → verify → tracker) trước khi scale 10x.
 
-- [ ] **Step 1: Launch pilot (background, 1 agent)**
+- [x] **Step 1: Launch pilot (background, 1 agent)** — ✅ 2026-10-17 (pilot chạy với prompt v1; PASS cả 2)
 
-Gọi `subagent` với:
+Prompt template **v2 — CHUẨN, dùng nguyên văn cho mọi bài ở Task 8** (`<ID>`/`<Category>/<Folder>` của bài):
 
 ```text
 agent: general, background: true,
-description: "solve #44 Glory of the Garden",
+description: "solve #<ID> <Name>",
 prompt:
-solve /home/light/Workspace/CTF/CyLab_Security_Academy/Forensics/Glory_of_the_Garden
+solve /home/light/Workspace/CTF/CyLab_Security_Academy/<Category>/<Folder>
 note: tra writeup, làm lại lấy flag thật; được submit verify qua ctf tool (sai thì làm lại); cập nhật các file như writeup, flag.txt, solve.py, ... theo NOTE.md
+note2 (BẮT BUỘC — làm đúng thứ tự, không bỏ bước nào):
+1. Websearch writeup TRƯỚC khi giải: query "picoCTF <tên bài> writeup" và "<tên bài> CTF writeup". Ghi URL tìm được vào mục Research Trail của writeup/README.md, và vào dòng cuối câu trả lời: "WRITEUP_URLS: <url1> <url2>". Không tìm thấy writeup phù hợp thì ghi rõ "no public writeup".
+2. Reproduce flag từ artifact local trong workspace — KHÔNG copy flag từ writeup (CyLab đổi data, flag khác bản picoCTF gốc).
+3. SUBMIT NGAY khi có flag — TRƯỚC khi viết dòng "Flag:" hay bất kỳ marker solved nào vào writeup/README (ctf submit đọc marker này và sẽ bỏ qua oan). Submit tới khi thấy "Correct flag!"; nếu bị skip mà bạn CHƯA từng submit thật: tạm ẩn README → submit lại → khôi phục README.
+4. Đủ 5 artifact theo challenge/NOTE.md, thay HẾT placeholder template: flag.txt (flag thật) · solver/solve.py chạy được, không còn "TODO: Solution script"/"TODO: Exploit logic here" · writeup/README.md ≥1000B, không còn "(Document reverse engineering, source code review...)", có flag + Research Trail kèm URL · script/analysis.md · script/worker-report.json (local_verification = "passed"). File probe/log tạm để trong script/, không để file rời ở root challenge.
+5. Câu trả lời cuối: flag + submit response + WRITEUP_URLS + 1-2 câu tóm tắt cách giải.
 ```
 
 Lưu `sessionID` trả về, chạy `tools.opencode.session_rename` → `cylab-44-glory-of-the-garden`, và:
@@ -657,7 +663,7 @@ Lưu `sessionID` trả về, chạy `tools.opencode.session_rename` → `cylab-4
 python3 tools/update_state.py --id 44 --status running --session <sessionID>
 ```
 
-- [ ] **Step 2: Khi agent xong — kiểm chứng ground truth (không tin lời agent)**
+- [x] **Step 2: Khi agent xong — kiểm chứng ground truth (không tin lời agent)** — ✅ metadata raw + history + verifier cho #44/#88
 
 ```bash
 cd /home/light/Workspace/CTF/CyLab_Security_Academy
@@ -667,25 +673,29 @@ python3 tools/verify_challenge.py Forensics/Glory_of_the_Garden
 ```
 Expected: `True` + flag value; ≥1 entry submit history; verifier `[PASS]`.
 
-- [ ] **Step 3: Cập nhật tracker + dashboard**
+- [x] **Step 3: Cập nhật tracker + dashboard** — ✅ (giờ tự ghi `started_at`/`finished_at`/`duration_sec`; backfill tay qua `--started-at/--finished-at/--attempts` khi cần)
 
 ```bash
 python3 tools/update_state.py --id 44 --status solved --flag '<flag_thật>' --submit '<response ngắn>' --session <sessionID>
 python3 tools/render_progress.py
 ```
 
-- [ ] **Step 4: Quyết định scale**
+- [x] **Step 4: Quyết định scale** — ✅ PASS cả 2 pilot → mở Task 8
 
 - Nếu Step 2 PASS toàn bộ → sang Task 8.
 - Nếu metadata chưa solved nhưng agent báo có flag: orchestrator tự submit (`ctf submit 44 '<flag>' -w ...`), ghi response, rồi chạy lại verifier.
 - Nếu fail (không có flag / submit sai / thiếu artifacts): tiếp tục session pilot bằng `subagent(sessionID=...)` để agent sửa theo đúng NOTE.md; nếu vẫn fail → soi `challenge/NOTE.md` + prompt template, chỉnh template, chạy lại pilot 1 lần nữa. **Không mở pool 10 trước khi pilot PASS.**
 
-- [ ] **Step 5: Pilot lane instance — 1 agent, bài #88 Web Gauntlet (1pt, có instance)**
+- [x] **Step 5: Pilot lane instance — 1 agent, bài #88 Web Gauntlet (1pt, có instance)** — ✅
 
-Prompt = template Task 7 + dòng note instance:
-`note2: bài này CẦN INSTANCE — start bằng "ctf instance start --id 88 -w /home/light/Workspace/CTF/CyLab_Security_Academy" rồi đọc connection_info trong metadata.json; khi xong BẮT BUỘC "ctf instance stop --id 88 -w ..."; instance sống ~15 phút/lần start, restart có thể ĐỔI FLAG nên ưu tiên xong gọn trong 1 cửa sổ; không dùng quá 1 instance đồng thời.`
+Prompt = template v2 + dòng note instance (dòng thứ 3):
 
-Check ground truth: metadata #88 `submitted_correct`; `ctf instance list` không còn container running; verifier PASS; `update_state --id 88 --status solved --flag ...`. Fail → fix rồi pilot lại. **Không mở cả 3 lane trước khi cả 2 pilot PASS.**
+`note3: bài này CẦN INSTANCE — start bằng "ctf instance start --id <ID> -w /home/light/Workspace/CTF/CyLab_Security_Academy" rồi đọc endpoint trong metadata.json (instance_info); khi xong BẮT BUỘC "ctf instance stop --id <ID> -w ..." và xác nhận status=stopped; instance sống ~15 phút/lần start, restart có thể ĐỔI FLAG nên ưu tiên xong gọn trong 1 cửa sổ; chỉ dùng 1 instance đồng thời.`
+
+Check ground truth: metadata #88 `submitted_correct`; instance `stopped`; verifier PASS; `update_state --id 88 --status solved --flag ...`. Fail → fix rồi pilot lại. **Không mở cả 3 lane trước khi cả 2 pilot PASS.**
+
+**Kết quả pilot (2026-10-17):** ✅ #44 `academy{more_than_m33ts_the_3y3ee53c6bc}` — correct 16:45:22Z · 2m14s · queue lane. ✅ #88 `academy{y0u_m4d3_1t_66b742d8}` — correct 16:51:27Z · 9m57s · instance lane, instance `stopped`. Cả 2 verifier PASS (writeup ≥1000B + Research Trail có URL ngoài + solver hết TODO).
+**Bài học v1 → v2:** agent v1 KHÔNG websearch writeup (chỉ "recall") → v2 bắt buộc websearch + dòng `WRITEUP_URLS`; orchestrator ghi `writeup_urls` + timing vào run_state; verifier chặn template/thiếu dẫn chứng.
 
 ---
 
@@ -702,21 +712,21 @@ Check ground truth: metadata #88 `submitted_correct`; `ctf instance list` không
 
 **Lane A — pool 10 (no-instance):** lấy 10 bài `queued` đầu của `queue` (khi `queue` cạn thì chuyển sang `backfill`, tối đa 3/10 slot là backfill khi còn item); gọi song song trong 1 lượt **10 lần** `subagent` (background, mỗi bài 1 session, đúng prompt template Task 7 với path của bài); rename từng session `cylab-<id>-<slug>`; cập nhật `--status running --session <id>` cho từng bài.
 
-**Lane B — 1 agent instance (tuần tự):** lấy bài `queued` đầu của `instances` (easy trước); launch **1 session duy nhất** với prompt template + dòng `note2` instance (start/stop, 1 instance/lúc, cửa sổ ~15 phút, restart đổi flag); rename `cylab-inst-<id>-<slug>`; cập nhật trạng thái. **Chỉ launch bài instance kế tiếp sau khi** agent trước kết thúc + `ctf instance stop --id <ID>` đã xác nhận.
+**Lane B — 1 agent instance (tuần tự):** lấy bài `queued` đầu của `instances` (easy trước); launch **1 session duy nhất** với prompt template v2 + dòng `note3` instance (start/stop, 1 instance/lúc, cửa sổ ~15 phút, restart đổi flag); rename `cylab-inst-<id>-<slug>`; cập nhật trạng thái. **Chỉ launch bài instance kế tiếp sau khi** agent trước kết thúc + `ctf instance stop --id <ID>` đã xác nhận.
 
 `render_progress.py` sau khi khởi động cả 2 lane.
 
 - [ ] **Step 2: Vòng lặp rolling (lặp tới khi hết queue)**
 
 Mỗi khi có thông báo 1 agent xong (không polling, không sleep):
-1. Kiểm chứng ground truth: đọc `metadata.json` của bài (solved? flag?) + `grep '"challenge_id": <id>' submit_history.json` + `python3 tools/verify_challenge.py <path>`.
+1. Kiểm chứng ground truth: đọc `metadata.json` của bài (solved? flag?) + `grep '"challenge_id": <id>' submit_history.json` + `python3 tools/verify_challenge.py <path>`. Sau đó `update_state` (tự ghi started/finished/duration/attempts; backfill tay `--started-at/--finished-at/--attempts` nếu cần) và ghi `--writeup <url>` từ dòng `WRITEUP_URLS` của agent.
 2. Phân loại:
    - solved + verifier PASS → `update_state --status solved --flag ... --submit ...`.
    - có flag nhưng chưa submit / submit lỗi kỹ thuật → **orchestrator auto-submit** `ctf submit <id> '<flag>' -w ...` (một flag một lần), ghi response, chạy lại verifier.
    - fail + retries < 1 → relaunch cùng bài với prompt = template + dòng thêm `lần trước fail vì: <blocker ngắn>; thử hướng khác`, `--retries 1 --status running`.
    - fail + retries ≥ 1 → `--status failed --blocker '<lý do>'`.
 3. Refill: mọi slot trống → nạp bài `queued` kế tiếp (đúng Step 1).
-4. Cứ ~10 event: `render_progress.py` + kiểm tra pause condition.
+4. Cứ ~10 event: `render_progress.py` + `report_times.py` (TIME_STATS.md) + kiểm tra pause condition.
 5. **Lane instance (Lane B)**: khi agent instance xong → kiểm chứng ground truth như trên + xác nhận instance đã stop (`ctf instance list` không còn container running) → launch bài `instances` kế tiếp (đúng 1 instance/lúc); cập nhật tracker + dashboard sau mỗi bài instance.
 
 **Pause conditions (dừng nạp bài mới, báo user ngay):**
@@ -733,7 +743,7 @@ Queue hết `queued` + không còn agent chạy → sang Task 9.
 ### Task 9: Wrap-up — verify toàn bộ + báo cáo cuối
 
 **Files:**
-- Create: `RUN_REPORT.md`; Update: `PROGRESS_150.md`, `verification_report.json`.
+- Create: `RUN_REPORT.md`; Update: `PROGRESS_150.md`, `TIME_STATS.md`, `verification_report.json`.
 
 **Interfaces:**
 - Consumes: `run_state.json` (trạng thái cuối).
@@ -751,20 +761,21 @@ Expected: `fail=0`. Bất kỳ bài FAIL → liệt kê và bổ sung artifact (
 
 ```bash
 python3 tools/render_progress.py
+python3 tools/report_times.py
 ```
 
 - [ ] **Step 3: Viết `RUN_REPORT.md`**
 
-Nội dung bắt buộc: tổng solved/failed của run; bảng quota 50/50/50 (solved/thiếu); danh sách `failed` + blocker cụ thể; ghi chú các bài retry; đề xuất phase tiếp theo (2 = instance — 213 bài; 1.5 = backfill artifacts cho ~90 bài solved cũ đang thiếu).
+Nội dung bắt buộc: tổng solved/failed của run; bảng quota 50/50/50 (solved/thiếu); bảng thời gian theo lane + per-challenge (`TIME_STATS.md`); danh sách `failed` + blocker cụ thể; ghi chú các bài retry; đề xuất phase tiếp theo (2 = instance — 213 bài; 1.5 = backfill artifacts cho ~90 bài solved cũ đang thiếu).
 
 - [ ] **Step 4: Báo user trong chat**
 
-Tóm tắt: số solved mới (platform-confirmed), quota, danh sách fail, bước tiếp theo; nhắc user cách tự kiểm chứng: `ctf status -w ...` · `python3 tools/verify_challenge.py --all` · `PROGRESS_150.md` · `RUN_REPORT.md`.
+Tóm tắt: số solved mới (platform-confirmed), quota, danh sách fail, bước tiếp theo; nhắc user cách tự kiểm chứng: `ctf status -w ...` · `python3 tools/verify_challenge.py --all` · `PROGRESS_150.md` · `TIME_STATS.md` · `RUN_REPORT.md`.
 
 ---
 
 ## Self-Review Notes
 
-- Spec coverage: queue/difficulty (Task 1-2) · prompt template + subagent duties (Task 7) · orchestrator duties + auto-submit (Task 8) · verification (Tasks 3, 7, 9) · fail policy + pause (Task 8) · out-of-scope phase 2/1.5 (Task 9 report) — đủ.
+- Spec coverage: queue/difficulty (Task 1-2) · prompt template + subagent duties (Task 7) · orchestrator duties + auto-submit (Task 8) · verification (Tasks 3, 7, 9) · timing stats + dashboard (Tasks 5, 7, 9) · fail policy + pause (Task 8) · out-of-scope phase 2/1.5 (Task 9 report) — đủ.
 - Placeholder scan: không có TBD; mọi step có lệnh/code cụ thể.
 - Type consistency: `queue`/`status`/`flag`/`submit_response`/`blocker` thống nhất giữa build/update/render/verify.

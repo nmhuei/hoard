@@ -10,6 +10,20 @@ WS = Path(__file__).resolve().parent.parent
 ORDER = {"running": 0, "queued": 1, "failed": 2, "solved": 3}
 
 
+def fmt_dur(c: dict) -> str:
+    dur = c.get("duration_sec")
+    if dur is not None:
+        return f"{dur // 60}m{dur % 60:02d}s" if dur >= 60 else f"{dur}s"
+    if c.get("status") == "running" and c.get("started_at"):
+        try:
+            st = datetime.fromisoformat(c["started_at"].replace("Z", "+00:00"))
+            el = int((datetime.now(timezone.utc) - st).total_seconds())
+            return f"đang {el // 60}m"
+        except ValueError:
+            pass
+    return "-"
+
+
 def sort_key(c: dict):
     return (ORDER.get(c["status"], 4), c["difficulty"], c["points"], c["id"])
 
@@ -23,7 +37,7 @@ def section(lines: list, title: str, items: list, extra_cols: bool = False) -> C
         f" | running: {cnt.get('running', 0)} | solved: {cnt.get('solved', 0)}"
         f" | failed: {cnt.get('failed', 0)}",
         "",
-        "| ID | Bài | Cat | Diff | Pts | Status | Flag | Session | Ghi chú |",
+        "| ID | Bài | Cat | Diff | Pts | Status | Flag | Thời gian | Ghi chú |",
         "| --: | :--- | :--- | :--- | --: | :--- | :--- | :--- | :--- |",
     ]
     for c in sorted(items, key=sort_key):
@@ -33,7 +47,7 @@ def section(lines: list, title: str, items: list, extra_cols: bool = False) -> C
         lines.append(
             f"| {c['id']} | {c['name'][:30]} | {c['category'][:10]} | {c['difficulty']}"
             f" | {c['points']} | {c['status']} | {(c.get('flag') or '')[:26]}"
-            f" | {c.get('session') or '-'} | {note[:44]} |")
+            f" | {fmt_dur(c)} | {note[:44]} |")
     lines.append("")
     return cnt
 

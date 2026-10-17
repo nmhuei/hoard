@@ -1,17 +1,26 @@
 #!/usr/bin/env python3
 """Verify a solved CyLab challenge folder against NOTE.md artifact rules.
 
-Checks: metadata solved · flag.txt đúng flag · solver/solve.py · writeup/README.md
-(có flag) · script/analysis.md · script/worker-report.json (local_verification=passed).
+Checks: metadata solved · flag.txt đúng flag · solver/solve.py (không còn TODO
+template, ≥400B) · writeup/README.md (≥1000B, có flag, không còn placeholder,
+Research Trail có dẫn chứng URL ngoài hoặc tuyên bố không có writeup) ·
+script/analysis.md (≥200B) · script/worker-report.json (local_verification=passed).
 Optional --replay chạy lại solver/solve.py và đối chiếu flag.
 """
 import argparse
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
 
 WS = Path(__file__).resolve().parent.parent
+
+# Placeholder của template workspace — bài nộp phải KHÔNG còn các chuỗi này
+SOLVER_TEMPLATE_MARKERS = ("TODO: Solution script", "TODO: Exploit logic here")
+WRITEUP_TEMPLATE_MARKERS = ("Document reverse engineering, source code review",)
+NO_WRITEUP_MARKERS = ("no public writeup", "no writeup found", "không tìm thấy writeup")
+EXT_URL_RE = re.compile(r"https?://[\w.-]+\.[A-Za-z]{2,}")
 
 
 def expected_flag(meta: dict | None) -> str | None:
@@ -38,16 +47,29 @@ def check(root: Path, replay: bool = False, timeout: int = 120) -> dict:
     checks["flag_txt"] = bool(exp) and ft.exists() and exp in ft.read_text(errors="ignore")
 
     sp = root / "solver" / "solve.py"
-    checks["solver_solve_py"] = sp.exists() and sp.stat().st_size > 0
+    sp_ok = sp.exists() and sp.stat().st_size >= 400
+    if sp_ok:
+        t = sp.read_text(errors="ignore")
+        if any(m in t for m in SOLVER_TEMPLATE_MARKERS):
+            sp_ok = False
+    checks["solver_solve_py"] = sp_ok
 
     wu = root / "writeup" / "README.md"
-    wu_ok = wu.exists() and wu.stat().st_size >= 200
-    if wu_ok and exp:
-        wu_ok = exp in wu.read_text(errors="ignore")
+    wu_ok = wu.exists() and wu.stat().st_size >= 1000
+    if wu_ok:
+        t = wu.read_text(errors="ignore")
+        low = t.lower()
+        if any(m in t for m in WRITEUP_TEMPLATE_MARKERS):
+            wu_ok = False
+        if exp and exp not in t:
+            wu_ok = False
+        ext_urls = [u for u in EXT_URL_RE.findall(t) if "cylabacademy" not in u]
+        if not ext_urls and not any(m in low for m in NO_WRITEUP_MARKERS):
+            wu_ok = False  # Research Trail phải có URL ngoài hoặc tuyên bố không có writeup
     checks["writeup_readme"] = wu_ok
 
     an = root / "script" / "analysis.md"
-    checks["script_analysis_md"] = an.exists() and an.stat().st_size > 0
+    checks["script_analysis_md"] = an.exists() and an.stat().st_size >= 200
 
     wr = root / "script" / "worker-report.json"
     wr_ok = False
