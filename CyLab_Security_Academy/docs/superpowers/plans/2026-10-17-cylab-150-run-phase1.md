@@ -13,6 +13,7 @@
 ## Global Constraints
 
 - Workspace: `/home/light/Workspace/CTF/CyLab_Security_Academy` (mọi path dưới đây là tương đối từ đây trừ khi ghi tuyệt đối).
+- Thứ tự thực thi: **Task 1 → Task 6 → Task 2 → Task 3 → Task 4 → Task 5 → Task 7 → Task 8 → Task 9** (dọn kho #58/#79 trước khi build queue để queue sạch). Lưu ý: display ID trên radar `ctf solve` khác `id` trong metadata.json — mọi logic queue dùng `id` metadata.
 - Flag format chấp nhận: `^(academy|picoCTF)\{.+\}$` — nội dung trong `{}` là điều kiện đúng; **không copy flag từ writeup**, phải reproduce từ file local (CyLab đã đổi dữ liệu so với picoCTF gốc — bằng chứng: bài `caesar` bị reject `crossingtherubicon`).
 - Submit: **một challenge, một candidate mỗi lần**; cấm `ctf submit --auto`; agents được phép submit verify (sai thì làm lại, tối đa 2 vòng); orchestrator auto-submit cho mọi flag chưa được submit.
 - Artifacts bắt buộc per bài solved (theo `challenge/NOTE.md`): `flag.txt`, `solver/solve.py`, `writeup/README.md`, `script/analysis.md`, `script/worker-report.json` (`local_verification == "passed"`).
@@ -164,7 +165,7 @@ if __name__ == "__main__":
 ```bash
 cd /home/light/Workspace/CTF/CyLab_Security_Academy && python3 tools/build_queue.py
 ```
-Expected (baseline đối chiếu): `total queued: 138` ± vài bài, `easy: 66 / medium: 51 / hard: 21` (dao động nhỏ nếu Task 1 sync thêm bài).
+Expected (baseline đối chiếu, sau Task 1 + Task 6): `total queued: 163-165`, `easy: 78-79 / medium: 58-59 / hard: 27` (2 bài #58/#79 rời queue nếu Task 6 chuyển chúng sang solved).
 
 - [ ] **Step 3: Spot-check**
 
@@ -520,7 +521,7 @@ def test_build_queue() -> None:
     r = run(str(TOOLS / "build_queue.py"))
     assert r.returncode == 0, r.stderr
     q = json.loads((WS / "run_state.json").read_text())["queue"]
-    assert 120 <= len(q) <= 160, f"queue size bất thường: {len(q)}"
+    assert 150 <= len(q) <= 180, f"queue size bất thường: {len(q)}"
     ids = {c["id"] for c in q}
     assert 14 not in ids and 2 not in ids and 44 in ids and 58 not in ids and 79 not in ids
     assert all(c["status"] == "queued" for c in q)
