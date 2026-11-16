@@ -1,0 +1,4 @@
+{
+  "local_verification": "not_applicable",
+  "summary": "No local service is provided. Recovered the Godot scripts, reproduced the signed ticker protocol, and received a format-valid flag marker from the challenge completion endpoint."
+}

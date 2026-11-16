@@ -1,0 +1,78 @@
+{
+  "id": "575b2b18-95f3-43f1-8719-17ce950a753b",
+  "name": "Rip & Tear",
+  "category": "misc",
+  "points": 172,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 43,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/1678b2162fc83c8df274428d73f823ec50c4552bfc992fdb17bc9c7a6c2c9114/chocolate-doom.patch",
+      "name": "chocolate-doom.patch",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/misc/Rip_&_Tear/challenge/chocolate-doom.patch",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/1678b2162fc83c8df274428d73f823ec50c4552bfc992fdb17bc9c7a6c2c9114/chocolate-doom.patch",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 2028,
+        "url": "https://platform.ctf.fortid.com/uploads/1678b2162fc83c8df274428d73f823ec50c4552bfc992fdb17bc9c7a6c2c9114/chocolate-doom.patch",
+        "verified_at": "2026-10-10T05:38:52Z"
+      }
+    },
+    {
+      "url": "https://drive.google.com/file/d/1-K3kIjbortT9sA0ZNQYnI2abkasKvm00/view?usp=sharing",
+      "name": "how I rip and\ntear",
+      "saved_path": null,
+      "success": false,
+      "source": "description_gdrive",
+      "message": "Google Drive quota exceeded / cần quyền truy cập: file đã vượt hạn mức tải hoặc không chia sẻ công khai.",
+      "verification": {}
+    }
+  ],
+  "raw": {
+    "id": "575b2b18-95f3-43f1-8719-17ce950a753b",
+    "name": "Rip & Tear",
+    "description": "I cloned the best [source\nport](https://github.com/chocolate-doom/chocolate-doom) of my favorite\nchildhood game, and played around with the source code a bit.\n\nTake a look at what I did, and watch [how I rip and\ntear](https://drive.google.com/file/d/1-K3kIjbortT9sA0ZNQYnI2abkasKvm00/view?usp=sharing)\nthrough E1M1.",
+    "category": "misc",
+    "author": "ipaljak",
+    "files": [
+      {
+        "name": "chocolate-doom.patch",
+        "url": "/uploads/1678b2162fc83c8df274428d73f823ec50c4552bfc992fdb17bc9c7a6c2c9114/chocolate-doom.patch"
+      }
+    ],
+    "points": 191,
+    "solves": 34
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T05:49:22Z",
+    "updated_at": "2026-10-10T05:49:22Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

@@ -1,0 +1,20 @@
+TFL3
+serving_default
+decision_3ba30d527d
+sample_3ba30d527d
+CONVERSION_METADATA
+min_runtime_version
+2.15.0
+1.5.0
+n?:-
+|R?l
+?x]W?
+MLIR Converted.
+main
+StatefulPartitionedCall:0
+lattice_3ba30d527d/projection_3ba30d527d/MatMul;lattice_3ba30d527d/projection_3ba30d527d/Relu;lattice_3ba30d527d/projection_3ba30d527d/BiasAdd
+lattice_3ba30d527d/decision_3ba30d527d/MatMul
+lattice_3ba30d527d/projection_3ba30d527d/MatMul
+lattice_3ba30d527d/projection_3ba30d527d/BiasAdd/ReadVariableOp
+lattice_3ba30d527d/decision_3ba30d527d/BiasAdd/ReadVariableOp
+serving_default_sample_3ba30d527d:0

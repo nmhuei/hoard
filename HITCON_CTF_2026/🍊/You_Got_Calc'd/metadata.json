@@ -1,0 +1,34 @@
+{
+  "id": "5",
+  "name": "You Got Calc'd?",
+  "category": "🍊",
+  "points": 500,
+  "author": "🍊",
+  "tags": [],
+  "hints": [],
+  "connection_info": "http://calc.chal.hitconctf.com",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 1,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [],
+  "raw": {},
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-23T16:02:13Z",
+    "updated_at": "2026-10-23T16:02:13Z"
+  }
+}

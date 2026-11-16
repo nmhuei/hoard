@@ -1,0 +1,69 @@
+{
+  "id": "fd17ec7a-834b-4342-bd51-a3329b8f2025",
+  "name": "Hic Sunt Dracones",
+  "category": "Cryptography",
+  "points": 109,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": true,
+  "solves_count": 279,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/384b4b3ade8e0a008e54af7c4820efe0c4f2e907b5d0f35cddc413daa7a036a0/handout.zip",
+      "name": "handout.zip",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/Cryptography/Hic_Sunt_Dracones/challenge/handout.zip",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/384b4b3ade8e0a008e54af7c4820efe0c4f2e907b5d0f35cddc413daa7a036a0/handout.zip",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 3895,
+        "url": "https://platform.ctf.fortid.com/uploads/384b4b3ade8e0a008e54af7c4820efe0c4f2e907b5d0f35cddc413daa7a036a0/handout.zip",
+        "verified_at": "2026-10-10T05:38:44Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "fd17ec7a-834b-4342-bd51-a3329b8f2025",
+    "name": "Hic Sunt Dracones",
+    "description": "You have been warned... 🐉",
+    "category": "Cryptography",
+    "author": "ipaljak",
+    "files": [
+      {
+        "name": "handout.zip",
+        "url": "/uploads/384b4b3ade8e0a008e54af7c4820efe0c4f2e907b5d0f35cddc413daa7a036a0/handout.zip"
+      }
+    ],
+    "points": 111,
+    "solves": 227
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": "FortID{1f_D0n_Knu7h_H4s_1t_0n_th3_W4ll_Th3n_17_Mu57_B3_G00d_F0r_Crypt0_r1ght?}",
+      "state": "hoarded"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T10:30:45Z",
+    "updated_at": "2026-10-10T10:30:45Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

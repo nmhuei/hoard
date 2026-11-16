@@ -1,0 +1,69 @@
+{
+  "id": "crypto-wallet",
+  "name": "Crypto Wallet",
+  "category": "rev",
+  "points": 436,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 4,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/77806c2604613ee435a5d77841d5f2968da638f8ccb87d329fd9d0642f685236/crypto_wallet.apk",
+      "name": "crypto_wallet.apk",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/rev/Crypto_Wallet/challenge/crypto_wallet.apk",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/77806c2604613ee435a5d77841d5f2968da638f8ccb87d329fd9d0642f685236/crypto_wallet.apk",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 2932368,
+        "url": "https://platform.ctf.fortid.com/uploads/77806c2604613ee435a5d77841d5f2968da638f8ccb87d329fd9d0642f685236/crypto_wallet.apk",
+        "verified_at": "2026-10-10T05:38:46Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "crypto-wallet",
+    "name": "Crypto Wallet",
+    "description": "Lost access to my wallet and can't find the recovery seed phrase 😿\n\nCan you help me recover the wallet somehow?",
+    "category": "rev",
+    "author": "ipaljak",
+    "files": [
+      {
+        "name": "crypto_wallet.apk",
+        "url": "/uploads/77806c2604613ee435a5d77841d5f2968da638f8ccb87d329fd9d0642f685236/crypto_wallet.apk"
+      }
+    ],
+    "points": 481,
+    "solves": 2
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T05:49:22Z",
+    "updated_at": "2026-10-10T05:49:22Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

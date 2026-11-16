@@ -1,0 +1,10 @@
+Testing 4096 weak seeds; 3 geospatial PRNG models; 12 attempts per seed; arbitrary what3words words permitted
+Progress 1536 / 12288 trials 18432 checksum valid 1120 elapsed 0.83
+Progress 3072 / 12288 trials 36864 checksum valid 2280 elapsed 1.23
+Progress 4608 / 12288 trials 55296 checksum valid 3420 elapsed 1.61
+Progress 6144 / 12288 trials 73728 checksum valid 4547 elapsed 1.99
+Progress 7680 / 12288 trials 92160 checksum valid 5696 elapsed 2.4
+Progress 9216 / 12288 trials 110592 checksum valid 6848 elapsed 2.79
+Progress 10752 / 12288 trials 129024 checksum valid 8013 elapsed 3.17
+Progress 12288 / 12288 trials 147456 checksum valid 9154 elapsed 3.56
+No match after 147456 geographic 12-word phrases; 9154 APK-checksum accepted; time 3.58 s

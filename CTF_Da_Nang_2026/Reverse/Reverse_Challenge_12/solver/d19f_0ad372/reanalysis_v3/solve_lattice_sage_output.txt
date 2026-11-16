@@ -1,0 +1,150 @@
+============================================================
+validator_0f33 solver/validator.tflite
+Tensor 1: lattice_57a369699c/decision_57a369699c/BiasAdd/ReadVariableOp shape=[2]
+  b2: [-50.20258   53.371513]
+Tensor 2: lattice_57a369699c/projection_57a369699c/BiasAdd/ReadVariableOp shape=[8]
+  b1: [0.6866377  0.5130713  0.4188925  0.6149393  0.89109313 0.5268601
+ 0.5721741  0.67963153]
+Tensor 3: lattice_57a369699c/projection_57a369699c/MatMul shape=[8, 16]
+  W1:
+    row 0: col 3: 9.11788464, col 14: 0.03561674
+    row 1: col 2: 10.12661362, col 7: 0.03955708
+    row 2: col 5: 8.73677444, col 8: 0.03412803
+    row 3: col 1: 0.04059340, col 9: 10.39191055
+    row 4: col 13: 5.23845053, col 15: 0.02046270
+    row 5: col 0: 0.03803101, col 10: 9.73593807
+    row 6: col 6: 0.03383096, col 11: 8.66072655
+    row 7: col 4: 5.80380964, col 12: 0.02267113
+Tensor 4: lattice_57a369699c/decision_57a369699c/MatMul shape=[2, 8]
+  W2:
+    row 0 (reject?): [2.0488 1.9008 1.004  1.9528 2.1215 2.0562 2.1383 0.9385]
+    row 1 (accept?): [-2.7617 -1.7227 -1.2036 -0.789  -0.8283 -2.9101 -1.2937 -2.3428]
+============================================================
+validator_e035 solver/validator_e035f798.tflite
+Tensor 1: lattice_6b9d77da93/decision_6b9d77da93/BiasAdd/ReadVariableOp shape=[2]
+  b2: [-64.091965  53.945225]
+Tensor 2: lattice_6b9d77da93/projection_6b9d77da93/BiasAdd/ReadVariableOp shape=[8]
+  b1: [0.46449172 0.8750653  0.6657741  0.47068712 0.3288341  0.73555756
+ 0.78096324 0.7983445 ]
+Tensor 3: lattice_6b9d77da93/projection_6b9d77da93/MatMul shape=[8, 16]
+  W1:
+    row 0: col 6: 0.03550272, col 14: 9.08869553
+    row 1: col 7: 0.04148779, col 9: 10.62087536
+    row 2: col 4: 0.04169542, col 10: 10.67402744
+    row 3: col 2: 10.49646091, col 13: 0.04100180
+    row 4: col 8: 4.82926273, col 11: 0.01886431
+    row 5: col 1: 9.64546490, col 3: 0.03767760
+    row 6: col 12: 0.02632433, col 15: 6.73902750
+    row 7: col 0: 0.02807123, col 5: 7.18623590
+Tensor 4: lattice_6b9d77da93/decision_6b9d77da93/MatMul shape=[2, 8]
+  W2:
+    row 0 (reject?): [2.0714 2.447  2.7927 1.2242 1.8338 1.6753 2.2211 2.5261]
+    row 1 (accept?): [-2.2189 -1.1493 -2.6221 -2.1062 -0.3928 -2.1024 -1.4741 -1.2689]
+============================================================
+validator_d19f solver/d19f_0ad372/validator_d19f.tflite
+Tensor 1: lattice_3ba30d527d/decision_3ba30d527d/BiasAdd/ReadVariableOp shape=[2]
+  b2: [-36.842754  39.605396]
+Tensor 2: lattice_3ba30d527d/projection_3ba30d527d/BiasAdd/ReadVariableOp shape=[8]
+  b1: [0.721487   0.64854765 0.8222196  0.61722445 0.84126997 0.5608505
+ 0.3490997  0.5169961 ]
+Tensor 3: lattice_3ba30d527d/projection_3ba30d527d/MatMul shape=[8, 16]
+  W1:
+    row 0: col 7: 8.94470501, col 12: 0.03494025
+    row 1: col 0: 0.03370038, col 5: 8.62729836
+    row 2: col 3: 6.71902895, col 8: 0.02624621
+    row 3: col 10: 0.02226848, col 14: 5.70073175
+    row 4: col 9: 5.56314039, col 15: 0.02173102
+    row 5: col 6: 7.00341415, col 11: 0.02735709
+    row 6: col 2: 0.03015523, col 4: 7.71973991
+    row 7: col 1: 0.02270060, col 13: 5.81135368
+Tensor 4: lattice_3ba30d527d/decision_3ba30d527d/MatMul shape=[2, 8]
+  W2:
+    row 0 (reject?): [2.7964 1.3431 0.9316 1.3998 1.0154 1.4386 1.8886 1.0484]
+    row 1 (accept?): [-1.551  -0.941  -2.1612 -0.8785 -2.1878 -2.457  -0.8936 -1.2749]
+============================================================
+Solving for 0f33: solver/validator.tflite
+u = b / wh:
+  r0: hi=3 lo=14 u=0.07530669
+  r1: hi=2 lo=7 u=0.05066563
+  r2: hi=5 lo=8 u=0.04794590
+  r3: hi=9 lo=1 u=0.05917480
+  r4: hi=13 lo=15 u=0.17010624
+  r5: hi=10 lo=0 u=0.05411498
+  r6: hi=11 lo=6 u=0.06606537
+  r7: hi=4 lo=12 u=0.11710093
+
+LLL rows (last coordinate is A, others are A*delta - integer):
+Candidate A = 14387444731
+  max delta err: 1.67e-02
+Candidate A = 4106391675
+  max delta err: 2.24e-02
+Candidate A = 1089504581
+  max delta err: 2.56e-02
+Candidate A = 1289252726
+  max delta err: 2.22e-02
+Candidate A = 28537759759
+  max delta err: 2.03e-02
+Candidate A = 1619692235
+  max delta err: 3.40e-02
+Candidate A = 4382860118
+  max delta err: 2.68e-02
+Candidate A = 19420701276
+  max delta err: 2.87e-02
+============================================================
+Solving for e035: solver/validator_e035f798.tflite
+u = b / wh:
+  r0: hi=14 lo=6 u=0.05110653
+  r1: hi=9 lo=7 u=0.08239107
+  r2: hi=10 lo=4 u=0.06237328
+  r3: hi=2 lo=13 u=0.04484246
+  r4: hi=8 lo=11 u=0.06809199
+  r5: hi=1 lo=3 u=0.07625942
+  r6: hi=15 lo=12 u=0.11588664
+  r7: hi=5 lo=0 u=0.11109355
+
+LLL rows (last coordinate is A, others are A*delta - integer):
+Candidate A = 2785244490
+  max delta err: 1.72e-02
+Candidate A = 4386675637
+  max delta err: 1.93e-02
+Candidate A = 15460398332
+  max delta err: 2.18e-02
+Candidate A = 7610908520
+  max delta err: 2.07e-02
+Candidate A = 23760928911
+  max delta err: 1.45e-02
+Candidate A = 9903245237
+  max delta err: 2.44e-02
+Candidate A = 8506352368
+  max delta err: 2.60e-02
+Candidate A = 27927773828
+  max delta err: 3.75e-02
+============================================================
+Solving for d19f: solver/d19f_0ad372/validator_d19f.tflite
+u = b / wh:
+  r0: hi=7 lo=12 u=0.08066079
+  r1: hi=5 lo=0 u=0.07517390
+  r2: hi=3 lo=8 u=0.12237179
+  r3: hi=14 lo=10 u=0.10827109
+  r4: hi=9 lo=15 u=0.15122214
+  r5: hi=6 lo=11 u=0.08008244
+  r6: hi=4 lo=2 u=0.04522169
+  r7: hi=13 lo=1 u=0.08896311
+
+LLL rows (last coordinate is A, others are A*delta - integer):
+Candidate A = 22134660811
+  max delta err: 1.43e-02
+Candidate A = 8181036281
+  max delta err: 2.28e-02
+Candidate A = 15401201833
+  max delta err: 2.21e-02
+Candidate A = 3480009439
+  max delta err: 2.37e-02
+Candidate A = 12634241086
+  max delta err: 2.85e-02
+Candidate A = 14131001409
+  max delta err: 2.20e-02
+Candidate A = 10496136034
+  max delta err: 2.56e-02
+Candidate A = 1371170312
+  max delta err: 3.48e-02

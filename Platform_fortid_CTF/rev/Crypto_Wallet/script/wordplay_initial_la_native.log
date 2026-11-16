@@ -1,0 +1,8 @@
+LAX interpretation: initial_la BIP39-only triplets: False
+Pool sizes: [17, 776, 122, 1] permutations: 1 candidates: 1609424
+jobs 3 / 17 tested 284016 checksum passing 16154 elapsed 23.1
+jobs 6 / 17 tested 568032 checksum passing 32491 elapsed 27.6
+jobs 9 / 17 tested 852048 checksum passing 49335 elapsed 44.7
+jobs 12 / 17 tested 1136064 checksum passing 65900 elapsed 49.9
+jobs 15 / 17 tested 1420080 checksum passing 81573 elapsed 53.3
+No target. Tested 1609424 checksum passing 92832 seconds 60.9

@@ -1,0 +1,22 @@
+Starting 480 jobs for 24 orderings, top 20, workers 8
+Progress 24/480 jobs, elapsed 4.2s
+Progress 48/480 jobs, elapsed 7.3s
+Progress 72/480 jobs, elapsed 10.7s
+Progress 96/480 jobs, elapsed 13.8s
+Progress 120/480 jobs, elapsed 17.2s
+Progress 144/480 jobs, elapsed 20.5s
+Progress 168/480 jobs, elapsed 24.0s
+Progress 192/480 jobs, elapsed 27.6s
+Progress 216/480 jobs, elapsed 31.5s
+Progress 240/480 jobs, elapsed 34.9s
+Progress 264/480 jobs, elapsed 39.0s
+Progress 288/480 jobs, elapsed 42.8s
+Progress 312/480 jobs, elapsed 46.9s
+Progress 336/480 jobs, elapsed 51.8s
+Progress 360/480 jobs, elapsed 55.6s
+Progress 384/480 jobs, elapsed 59.2s
+Progress 408/480 jobs, elapsed 63.2s
+Progress 432/480 jobs, elapsed 66.9s
+Progress 456/480 jobs, elapsed 70.8s
+Progress 480/480 jobs, elapsed 74.3s
+No matching wallet after 3,840,000 mnemonic combinations (74.3s).

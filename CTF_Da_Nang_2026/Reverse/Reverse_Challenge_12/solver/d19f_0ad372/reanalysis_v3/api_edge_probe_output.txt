@@ -1,0 +1,25 @@
+json_str_candidate 200 application/json {"ok":false}
+json_int_list_candidate 200 application/json {"ok":false}
+altkey_candidate 400 application/json {"ok":false}
+altkey_input 400 application/json {"ok":false}
+altkey_passwd 400 application/json {"ok":false}
+altkey_pass 400 application/json {"ok":false}
+altkey_submission 400 application/json {"ok":false}
+altkey_flag 400 application/json {"ok":false}
+altkey_data 400 application/json {"ok":false}
+password_plus_candidate 200 application/json {"ok":false}
+candidate_plus_password 200 application/json {"ok":false}
+dup_password_last_candidate 200 application/json {"ok":false}
+dup_password_first_candidate 200 application/json {"ok":false}
+nested_list 400 application/json {"ok":false}
+tuple_like_liststr 400 application/json {"ok":false}
+dict_len16 400 application/json {"ok":false}
+bool_list 400 application/json {"ok":false}
+nulls 400 application/json {"ok":false}
+unicode_8chars_16bytes 400 application/json {"ok":false}
+unicode_16chars_32bytes 400 application/json {"ok":false}
+spaces_then_candidate_field 200 application/json {"ok":false}
+form_candidate 200  <!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Verify — LatticeAuth</title>
+<link rel="sty

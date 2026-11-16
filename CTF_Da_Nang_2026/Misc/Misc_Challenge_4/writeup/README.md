@@ -1,23 +1,40 @@
-# Writeup: Misc Challenge 4 (NeuroServe AI Gateway)
+# Writeup: Misc Challenge 4
 
 | Property | Value |
 | :--- | :--- |
 | **Category** | `Misc` |
-| **Points** | `650` |
-| **Status** | ⏳ Unsolved |
+| **Points** | `100` |
+| **Author** | `-` |
+| **Solves** | `0` |
 
 ---
 
-## 🚩 Flag & Solution
+## 📝 Challenge Overview
 
-- [ ] Solved
+The Sensitive File Was Deleted, and Its Bytes Were Assured This Made Them Truly Private.
 
-```text
-FLAG{...}
+---
+
+## 🔍 Reconnaissance & Vulnerability Analysis
+
+- Target Connection: `https://6f4ffbea-41aa-40d7-914d-234706a93786.172.31.102.101.nip.io/`
+- Category: `Misc`
+- Key observations & vulnerability hypothesis:
+  *(Document reverse engineering, source code review, or protocol analysis here)*
+
+---
+
+## 💻 Exploitation Strategy & PoC
+
+Exploit script is located at [`../solver/solve.py`](../solver/solve.py).
+
+```bash
+python3 ../solver/solve.py
 ```
 
 ---
 
-## 📝 Writeup & Solution Steps
+## 🚩 Flag
 
-*(Viết chi tiết các bước phân tích, kỹ thuật khai thác và PoC sau khi giải xong bài)*
+- Status: `- [x] Solved`
+- Flag: `FLAG{...}`

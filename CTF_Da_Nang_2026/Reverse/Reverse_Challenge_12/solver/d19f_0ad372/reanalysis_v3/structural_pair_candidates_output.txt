@@ -1,0 +1,100 @@
+
+== old0f33 arrays_from_validator_old_0f33d01d.npz
+pairs [(3, 14), (2, 7), (5, 8), (9, 1), (13, 15), (10, 0), (11, 6), (4, 12)]
+row/hilo       3e275891dfa0b64c
+row/lohi       e3728519fd0a6bc4
+row/sort       3e275819df0a6b4c
+row/rsort      e3728591fda0b6c4
+revrow/hilo    4cb6a0df9158273e
+revrow/lohi    c46b0afd198572e3
+revrow/sort    4c6b0adf1958273e
+revrow/rsort   c4b6a0fd918572e3
+flat           3e275891dfa0b64c
+invflat        b720e4d356acf819
+bycol0         273e4c5891a0b6df
+bycol1         a091b627584c3edf
+bycol2         a091273e4c58b6df
+bycol3         275891a0b64c3edf
+bycol4         df27914ca03e58b6
+bycol5         4c3eb62791a0df58
+
+== new_e035 arrays_from_validator_new_e035f798.npz
+pairs [(14, 6), (9, 7), (10, 4), (2, 13), (8, 11), (1, 3), (15, 12), (5, 0)]
+row/hilo       e697a42d8b13fc50
+row/lohi       6e794ad2b831cf05
+row/sort       6e794a2d8b13cf05
+row/rsort      e697a4d2b831fc50
+revrow/hilo    50fc138b2da497e6
+revrow/lohi    05cf31b8d24a796e
+revrow/sort    05cf138b2d4a796e
+revrow/rsort   50fc31b8d2a497e6
+flat           e697a42d8b13fc50
+invflat        fa6b5e138249d70c
+bycol0         132d508b97a4e6fc
+bycol1         5013a4e6978bfc2d
+bycol2         50132da4e6978bfc
+bycol3         135097a48b2de6fc
+bycol4         138bfc50e697a42d
+bycol5         978be61350fca42d
+
+== d19f model_arrays_d19f_0ad372.npz
+pairs [(7, 12), (5, 0), (3, 8), (14, 10), (9, 15), (6, 11), (4, 2), (13, 1)]
+row/hilo       7c5038ea9f6b42d1
+row/lohi       c70583aef9b6241d
+row/sort       7c0538ae9f6b241d
+row/rsort      c75083eaf9b642d1
+revrow/hilo    d1426b9fea38507c
+revrow/lohi    1d24b6f9ae8305c7
+revrow/sort    1d246b9fae38057c
+revrow/rsort   d142b6f9ea8350c7
+flat           7c5038ea9f6b42d1
+invflat        3fd4c2a0587b1e69
+bycol0         3842506b7c9fd1ea
+bycol1         50d14238ea6b7c9f
+bycol2         50d142386b7c9fea
+bycol3         4250386b7cd1ea9f
+bycol4         ea509f427c38d16b
+bycol5         6b7c5042ea9f38d1
+
+written /home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/d19f_0ad372/reanalysis_v3/structural_pair_candidates_d19f.txt count 292
+top d19f:
+105 row/hilo       f4d8b06217e3ca59
+105 row/hilo       e3c7af5106d2b948
+105 row/hilo       d2b69e40f5c1a837
+105 row/hilo       c1a58d3fe4b09726
+105 row/hilo       b0947c2ed3af8615
+105 row/hilo       af836b1dc29e7504
+105 row/hilo       9e725a0cb18d64f3
+105 row/hilo       8d6149fba07c53e2
+105 row/hilo       83afc7156094bd2e
+105 row/hilo       7c5038ea9f6b42d1
+105 row/hilo       6d4129fb8e7a53c0
+105 row/hilo       6b4f27d98e5a31c0
+105 row/hilo       5e721ac8bd4960f3
+105 row/hilo       4f630bd9ac5871e2
+105 row/hilo       38147caedb2f0695
+105 row/hilo       29056dbfca3e1784
+105 row/hilo       1d24b6f9ae8305c7
+105 row/hilo       1a365e8cf90d24b7
+105 row/hilo       0b274f9de81c35a6
+100 row/hilo       7C5038EA9F6B42D1
+095 row/lohi       fa38b6d12ce95740
+095 row/lohi       f436b09dca85172e
+095 row/lohi       e927a5c01bd8463f
+095 row/lohi       e527a18cdb94063f
+095 row/lohi       d81694bf0ac7352e
+095 row/lohi       d61492bfe8a7350c
+095 row/lohi       d1426b9fea38507c
+095 row/lohi       c70583aef9b6241d
+095 row/lohi       b6f4729de8a5130c
+095 row/lohi       b072f4d98ec1536a
+095 row/lohi       a163e5c89fd0427b
+095 row/lohi       9250d6fbace37148
+095 row/lohi       8341c7eabdf26059
+095 row/lohi       4f8d0b26713eac95
+095 row/lohi       3e7cfa15602d9b84
+095 row/lohi       38fa7c510649dbe2
+095 row/lohi       2d6be9045f1c8a73
+095 row/lohi       1c5ad8f34e0b7962
+095 row/lohi       0b49c7e23dfa6851
+090 row/lohi       C70583AEF9B6241D

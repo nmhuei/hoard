@@ -1,0 +1,430 @@
+{
+  "id": 99,
+  "name": "Silent Carrier",
+  "category": "Hardware",
+  "points": 112,
+  "author": null,
+  "tags": [
+    "Hardware"
+  ],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "solved_by_me": false,
+  "solves_count": 40,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://asisctf.com/tasks/Silent_Carrier_90e22b763b55c21688be352fdd0e92144e5d7196.txz",
+      "name": "Silent_Carrier_90e22b763b55c21688be352fdd0e92144e5d7196.txz",
+      "saved_path": "/home/light/Workspace/CTF/ASIS_CTF_Quals_2026/Hardware/Silent_Carrier/challenge/Silent_Carrier_90e22b763b55c21688be352fdd0e92144e5d7196.txz",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": "\"6a92de8b-488c550\"",
+        "final_url": "https://asisctf.com/tasks/Silent_Carrier_90e22b763b55c21688be352fdd0e92144e5d7196.txz",
+        "last_modified": "Sat, 29 Aug 2026 13:28:43 GMT",
+        "schema_version": 1,
+        "sha256": null,
+        "size": 76072272,
+        "url": "https://asisctf.com/tasks/Silent_Carrier_90e22b763b55c21688be352fdd0e92144e5d7196.txz",
+        "verified_at": "2026-09-18T23:28:43Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": 99,
+    "name": "Silent Carrier",
+    "description": "<p>We caught a <a href=\"/tasks/Silent_Carrier_90e22b763b55c21688be352fdd0e92144e5d7196.txz\"><strong>transmission</strong></a> that sounds like absolutely nothing useful.</p>\n<p>Naturally, it is almost certainly hiding something useful.</p>\n",
+    "points": 500,
+    "published_at": "2026-08-29 16:00:00",
+    "fixedPoints": 19,
+    "solves_count": 40,
+    "first_n_solves": [
+      {
+        "team_id": 2456,
+        "team_name": "sch",
+        "challenge_name": "Silent Carrier",
+        "challenge_id": 99,
+        "solved_at": "2026-08-29 16:52:21",
+        "time_to_solve": "0d 00h 52m 21s"
+      },
+      {
+        "team_id": 1511,
+        "team_name": "H-T8",
+        "challenge_name": "Silent Carrier",
+        "challenge_id": 99,
+        "solved_at": "2026-08-29 17:08:40",
+        "time_to_solve": "0d 01h 8m 40s"
+      },
+      {
+        "team_id": 2457,
+        "team_name": "세상에 이란일이",
+        "challenge_name": "Silent Carrier",
+        "challenge_id": 99,
+        "solved_at": "2026-08-29 17:17:36",
+        "time_to_solve": "0d 01h 17m 36s"
+      }
+    ],
+    "SolvedByCurrentTeam": false,
+    "dynamic_points": 112,
+    "rewardable_dynamic_points": 110,
+    "chartData": [
+      0,
+      1,
+      5,
+      7,
+      4,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      3,
+      3,
+      2
+    ],
+    "categories": [
+      {
+        "id": 7,
+        "name": "Hardware",
+        "created_at": "2025-09-09T05:37:59.000000Z",
+        "updated_at": "2025-09-09T05:37:59.000000Z",
+        "pivot": {
+          "challenge_id": 99,
+          "category_id": 7
+        }
+      }
+    ],
+    "solves": [
+      {
+        "id": 3529,
+        "user_id": 4009,
+        "team_id": 2456,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T16:52:21.000000Z",
+        "updated_at": "2026-08-29T16:52:21.000000Z"
+      },
+      {
+        "id": 3602,
+        "user_id": 2320,
+        "team_id": 1511,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T17:08:40.000000Z",
+        "updated_at": "2026-08-29T17:08:40.000000Z"
+      },
+      {
+        "id": 3669,
+        "user_id": 4015,
+        "team_id": 2457,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T17:17:36.000000Z",
+        "updated_at": "2026-08-29T17:17:36.000000Z"
+      },
+      {
+        "id": 3756,
+        "user_id": 3005,
+        "team_id": 1917,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T17:30:56.000000Z",
+        "updated_at": "2026-08-29T17:30:56.000000Z"
+      },
+      {
+        "id": 3775,
+        "user_id": 2683,
+        "team_id": 1723,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T17:33:36.000000Z",
+        "updated_at": "2026-08-29T17:33:36.000000Z"
+      },
+      {
+        "id": 3779,
+        "user_id": 4023,
+        "team_id": 1922,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T17:34:24.000000Z",
+        "updated_at": "2026-08-29T17:34:24.000000Z"
+      },
+      {
+        "id": 3947,
+        "user_id": 2972,
+        "team_id": 1896,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T18:05:31.000000Z",
+        "updated_at": "2026-08-29T18:05:31.000000Z"
+      },
+      {
+        "id": 4012,
+        "user_id": 4188,
+        "team_id": 2543,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T18:11:25.000000Z",
+        "updated_at": "2026-08-29T18:11:25.000000Z"
+      },
+      {
+        "id": 4084,
+        "user_id": 4385,
+        "team_id": 2643,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T18:18:38.000000Z",
+        "updated_at": "2026-08-29T18:18:38.000000Z"
+      },
+      {
+        "id": 4105,
+        "user_id": 2459,
+        "team_id": 1596,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T18:21:29.000000Z",
+        "updated_at": "2026-08-29T18:21:29.000000Z"
+      },
+      {
+        "id": 4208,
+        "user_id": 3731,
+        "team_id": 2317,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T18:32:05.000000Z",
+        "updated_at": "2026-08-29T18:32:05.000000Z"
+      },
+      {
+        "id": 4234,
+        "user_id": 3570,
+        "team_id": 2238,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T18:36:24.000000Z",
+        "updated_at": "2026-08-29T18:36:24.000000Z"
+      },
+      {
+        "id": 4269,
+        "user_id": 4347,
+        "team_id": 2621,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T18:43:02.000000Z",
+        "updated_at": "2026-08-29T18:43:02.000000Z"
+      },
+      {
+        "id": 4462,
+        "user_id": 3842,
+        "team_id": 2379,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T19:07:34.000000Z",
+        "updated_at": "2026-08-29T19:07:34.000000Z"
+      },
+      {
+        "id": 4483,
+        "user_id": 3726,
+        "team_id": 1706,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T19:10:27.000000Z",
+        "updated_at": "2026-08-29T19:10:27.000000Z"
+      },
+      {
+        "id": 4632,
+        "user_id": 4275,
+        "team_id": 2296,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T19:34:33.000000Z",
+        "updated_at": "2026-08-29T19:34:33.000000Z"
+      },
+      {
+        "id": 4634,
+        "user_id": 2970,
+        "team_id": 1895,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T19:34:37.000000Z",
+        "updated_at": "2026-08-29T19:34:37.000000Z"
+      },
+      {
+        "id": 4779,
+        "user_id": 3968,
+        "team_id": 2434,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T20:06:16.000000Z",
+        "updated_at": "2026-08-29T20:06:16.000000Z"
+      },
+      {
+        "id": 4951,
+        "user_id": 4185,
+        "team_id": 2541,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T20:48:25.000000Z",
+        "updated_at": "2026-08-29T20:48:25.000000Z"
+      },
+      {
+        "id": 4959,
+        "user_id": 4540,
+        "team_id": 1873,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T20:50:09.000000Z",
+        "updated_at": "2026-08-29T20:50:09.000000Z"
+      },
+      {
+        "id": 5318,
+        "user_id": 3117,
+        "team_id": 1989,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T22:00:32.000000Z",
+        "updated_at": "2026-08-29T22:00:32.000000Z"
+      },
+      {
+        "id": 5379,
+        "user_id": 4616,
+        "team_id": 1891,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T22:17:17.000000Z",
+        "updated_at": "2026-08-29T22:17:17.000000Z"
+      },
+      {
+        "id": 5430,
+        "user_id": 4518,
+        "team_id": 2465,
+        "challenge_id": 99,
+        "created_at": "2026-08-29T22:38:13.000000Z",
+        "updated_at": "2026-08-29T22:38:13.000000Z"
+      },
+      {
+        "id": 5679,
+        "user_id": 3933,
+        "team_id": 2421,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T00:15:12.000000Z",
+        "updated_at": "2026-08-30T00:15:12.000000Z"
+      },
+      {
+        "id": 5897,
+        "user_id": 2578,
+        "team_id": 1669,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T01:57:20.000000Z",
+        "updated_at": "2026-08-30T01:57:20.000000Z"
+      },
+      {
+        "id": 6018,
+        "user_id": 4694,
+        "team_id": 2822,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T02:38:45.000000Z",
+        "updated_at": "2026-08-30T02:38:45.000000Z"
+      },
+      {
+        "id": 6273,
+        "user_id": 3440,
+        "team_id": 2172,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T04:15:54.000000Z",
+        "updated_at": "2026-08-30T04:15:54.000000Z"
+      },
+      {
+        "id": 6373,
+        "user_id": 4423,
+        "team_id": 2025,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T05:06:39.000000Z",
+        "updated_at": "2026-08-30T05:06:39.000000Z"
+      },
+      {
+        "id": 6380,
+        "user_id": 3879,
+        "team_id": 2397,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T05:10:44.000000Z",
+        "updated_at": "2026-08-30T05:10:44.000000Z"
+      },
+      {
+        "id": 6604,
+        "user_id": 4503,
+        "team_id": 2475,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T06:55:30.000000Z",
+        "updated_at": "2026-08-30T06:55:30.000000Z"
+      },
+      {
+        "id": 6623,
+        "user_id": 3388,
+        "team_id": 2142,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T07:03:49.000000Z",
+        "updated_at": "2026-08-30T07:03:49.000000Z"
+      },
+      {
+        "id": 6668,
+        "user_id": 3435,
+        "team_id": 2164,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T07:25:32.000000Z",
+        "updated_at": "2026-08-30T07:25:32.000000Z"
+      },
+      {
+        "id": 6773,
+        "user_id": 3705,
+        "team_id": 2306,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T08:07:40.000000Z",
+        "updated_at": "2026-08-30T08:07:40.000000Z"
+      },
+      {
+        "id": 6824,
+        "user_id": 3168,
+        "team_id": 2021,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T08:28:38.000000Z",
+        "updated_at": "2026-08-30T08:28:38.000000Z"
+      },
+      {
+        "id": 6883,
+        "user_id": 3439,
+        "team_id": 2171,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T08:56:05.000000Z",
+        "updated_at": "2026-08-30T08:56:05.000000Z"
+      },
+      {
+        "id": 7381,
+        "user_id": 4025,
+        "team_id": 2323,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T12:33:16.000000Z",
+        "updated_at": "2026-08-30T12:33:16.000000Z"
+      },
+      {
+        "id": 7411,
+        "user_id": 3471,
+        "team_id": 2184,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T12:46:17.000000Z",
+        "updated_at": "2026-08-30T12:46:17.000000Z"
+      },
+      {
+        "id": 7417,
+        "user_id": 3539,
+        "team_id": 2221,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T12:47:34.000000Z",
+        "updated_at": "2026-08-30T12:47:34.000000Z"
+      },
+      {
+        "id": 7500,
+        "user_id": 2513,
+        "team_id": 1625,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T13:27:16.000000Z",
+        "updated_at": "2026-08-30T13:27:16.000000Z"
+      },
+      {
+        "id": 7519,
+        "user_id": 3469,
+        "team_id": 2183,
+        "challenge_id": 99,
+        "created_at": "2026-08-30T13:34:10.000000Z",
+        "updated_at": "2026-08-30T13:34:10.000000Z"
+      }
+    ]
+  },
+  "instance_status": "none",
+  "instance_note": "Local attachment challenge (no remote container required)."
+}

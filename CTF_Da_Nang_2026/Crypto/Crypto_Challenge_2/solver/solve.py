@@ -1,135 +1,87 @@
 #!/usr/bin/env python3
-import socket
-import re
+# Solution for: Crypto Challenge 2 (NeuroPay Gateway PRNG Seed Recovery)
+import argparse
+import json
+import os
+import random
+import ssl
+import string
 import sys
-import numpy as np
-from fpylll import IntegerMatrix, LLL
+import urllib.request
 
-HOST = "222.255.138.122"
-PORT = 10173
-N = 50
-Q = 10007
-M = 90
+DEFAULT_URL = "https://1f560b40-32f2-4cb1-936e-6e5e7f359ace.172.31.102.101.nip.io/"
 
-def centered(x):
-    x = int(x) % Q
-    if x > Q // 2:
-        x -= Q
-    return x
+def parse_args():
+    parser = argparse.ArgumentParser(description="Solver for Crypto Challenge 2 (NeuroPay)")
+    parser.add_argument('--url', help='Remote instance URL', default=None)
+    parser.add_argument('--remote', metavar='HOST:PORT', help='Unused TCP adapter')
+    return parser.parse_args()
 
-def decode_bits(bits):
-    flag_bytes = []
-    for i in range(0, len(bits), 8):
-        byte = 0
-        for j in range(8):
-            byte |= (bits[i + j] << j)
-        flag_bytes.append(byte)
-    return bytes(flag_bytes).decode("utf-8", errors="ignore")
+def generate_token_for_seed(seed_time: int) -> str:
+    alph = string.ascii_letters + string.digits
+    random.seed(seed_time)
+    return "".join(random.choices(alph, k=16))
 
-def solve(host=HOST, port=PORT):
-    s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-    s.connect((host, port))
+def http_get_json(url: str):
+    ctx = ssl.create_default_context()
+    ctx.check_hostname = False
+    ctx.verify_mode = ssl.CERT_NONE
+    req = urllib.request.Request(url, headers={"User-Agent": "NeuroPay-Auditor/2.7"})
+    with urllib.request.urlopen(req, context=ctx) as resp:
+        return json.loads(resp.read().decode("utf-8"))
 
-    def recv_until(prompt=b"> "):
-        data = b""
-        while prompt not in data:
-            chunk = s.recv(4096)
-            if not chunk:
-                break
-            data += chunk
-        return data.decode(errors="ignore")
+def http_post_json(url: str, payload: dict):
+    ctx = ssl.create_default_context()
+    ctx.check_hostname = False
+    ctx.verify_mode = ssl.CERT_NONE
+    data = json.dumps(payload).encode("utf-8")
+    req = urllib.request.Request(
+        url,
+        data=data,
+        headers={
+            "User-Agent": "NeuroPay-Auditor/2.7",
+            "Content-Type": "application/json"
+        }
+    )
+    with urllib.request.urlopen(req, context=ctx) as resp:
+        return resp.status, json.loads(resp.read().decode("utf-8"))
 
-    recv_until(b"> ")
+def solve(options):
+    base_url = options.url
+    if not base_url:
+        meta_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "metadata.json")
+        if os.path.exists(meta_path):
+            with open(meta_path) as f:
+                meta = json.load(f)
+                base_url = meta.get("instance") or meta.get("connection_info")
+    if not base_url:
+        base_url = DEFAULT_URL
+    base_url = base_url.rstrip("/")
 
-    # Check samples left
-    s.sendall(b"params\n")
-    params_resp = recv_until(b"> ")
-    m_left = int(re.search(r"samples_left=([0-9]+)", params_resp).group(1))
-    print(f"[*] Samples left on server: {m_left}")
+    print(f"[*] Connecting to target instance: {base_url}")
+    stats_url = f"{base_url}/api/stats"
+    stats = http_get_json(stats_url)
+    started_at = stats.get("started_at")
+    print(f"[+] Server started_at: {started_at}")
 
-    num_samples = min(M, m_left)
-    A_list = []
-    b_list = []
+    # Search around started_at for admin token
+    flag_url = f"{base_url}/api/admin/flag"
+    for delta in range(0, 10):
+        for sign in ([0] if delta == 0 else [1, -1]):
+            t = started_at + delta * sign
+            cand_token = generate_token_for_seed(t)
+            try:
+                status, res = http_post_json(flag_url, {"token": cand_token})
+                if res.get("authorized") and res.get("flag"):
+                    flag = res["flag"]
+                    print(f"[+] Admin token accepted: {cand_token} (seed: {t})")
+                    print(f"[+] Recovered Flag: {flag}")
+                    return flag
+            except urllib.error.HTTPError as err:
+                continue
 
-    print(f"[*] Collecting {num_samples} LWE samples...")
-    for _ in range(num_samples):
-        s.sendall(b"sample\n")
-        resp = recv_until(b"> ")
-        m = re.search(r"A=([0-9,]+);\s*b=([0-9]+)", resp)
-        if m:
-            a_vals = [int(x) for x in m.group(1).split(",")]
-            b_val = int(m.group(2))
-            A_list.append(a_vals)
-            b_list.append(b_val)
+    print("[-] Failed to recover flag.")
+    sys.exit(1)
 
-    A = np.array(A_list)
-    b = np.array(b_list)
-
-    print(f"[*] Constructing Kannan embedding lattice ({len(A_list) + N + 1}x{len(A_list) + N + 1})...")
-    dim = len(A_list) + N + 1
-    mat = IntegerMatrix(dim, dim)
-
-    for i in range(len(A_list)):
-        mat[i, i] = int(Q)
-
-    for j in range(N):
-        for i in range(len(A_list)):
-            mat[len(A_list) + j, i] = int(A[i, j])
-        mat[len(A_list) + j, len(A_list) + j] = 1
-
-    for i in range(len(A_list)):
-        mat[len(A_list) + N, i] = int(b[i])
-    mat[len(A_list) + N, len(A_list) + N] = 1
-
-    print("[*] Running LLL reduction...")
-    LLL.reduction(mat)
-
-    recovered_s = None
-    for r in range(dim):
-        row = [mat[r, c] for c in range(dim)]
-        if abs(row[-1]) == 1:
-            sign = 1 if row[-1] == -1 else -1
-            cand_s = [sign * row[len(A_list) + j] for j in range(N)]
-            cand_e = [-sign * row[i] for i in range(len(A_list))]
-            if all(abs(x) <= 3 for x in cand_s) and all(abs(x) <= 1 for x in cand_e):
-                diff = (np.dot(A, cand_s) + cand_e) % Q
-                if np.array_equal(diff, b):
-                    print(f"[+] Secret vector recovered successfully from row {r}!")
-                    recovered_s = np.array(cand_s)
-                    break
-
-    if recovered_s is None:
-        print("[-] Failed to identify secret vector.")
-        return None
-
-    # Request encrypted flag
-    print("[*] Requesting encrypted flag ciphertext...")
-    s.sendall(b"encrypt\n")
-    enc_resp = recv_until(b"> ")
-
-    ciphertexts = []
-    for line in enc_resp.splitlines():
-        m = re.search(r"A=([0-9,]+);\s*b=([0-9]+)", line)
-        if m:
-            a_vals = [int(x) for x in m.group(1).split(",")]
-            b_val = int(m.group(2))
-            ciphertexts.append((np.array(a_vals), b_val))
-
-    print(f"[*] Decrypting {len(ciphertexts)} ciphertext bits...")
-    decrypted_bits = []
-    for a_vec, b_val in ciphertexts:
-        val = centered(b_val - np.dot(a_vec, recovered_s))
-        if abs(val) < Q // 4:
-            decrypted_bits.append(0)
-        else:
-            decrypted_bits.append(1)
-
-    flag = decode_bits(decrypted_bits)
-    print(f"\n[+] Extracted Flag: {flag}")
-    return flag
-
-if __name__ == "__main__":
-    if len(sys.argv) > 2:
-        solve(sys.argv[1], int(sys.argv[2]))
-    else:
-        solve()
+if __name__ == '__main__':
+    solve(parse_args())

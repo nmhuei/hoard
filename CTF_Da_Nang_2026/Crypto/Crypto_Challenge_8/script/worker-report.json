@@ -1,0 +1,4 @@
+{
+  "local_verification": "passed",
+  "summary": "Verified pure Python SHA-256 length extension attack against simulated secret prefix MAC (SHA-256(secret || message)). Recovered flag from remote instance with key length 16."
+}

@@ -1,18 +1,33 @@
-import base64
+#!/usr/bin/env python3
+# Solution for: Reverse Challenge 1 (Reverse)
+import argparse
+from pwn import *
 
-_CRED_FRAGMENT_X = "ZmxhZ3tmMTg3NjA="
-_CRED_FRAGMENT_Y = "MTM1OTYxYTVkfQ=="
-_CRED_FRAGMENT_Z = "NS04MTcwLTdiYQ=="
-_CRED_FRAGMENT_W = "NDMtZTc3MS00NjI="
-_CRED_REASSEMBLY_ORDER = ["X", "W", "Z", "Y"]
+DEFAULT_HOST = 'localhost'
+DEFAULT_PORT = 1337
 
-fragments_by_label = {
-    "X": _CRED_FRAGMENT_X,
-    "Y": _CRED_FRAGMENT_Y,
-    "Z": _CRED_FRAGMENT_Z,
-    "W": _CRED_FRAGMENT_W
-}
+context.log_level = 'debug'
+# context.arch = 'amd64'
+# context.terminal = ['tmux', 'splitw', '-h']
 
-decoded = b"".join([base64.b64decode(fragments_by_label[label]) for label in _CRED_REASSEMBLY_ORDER])
-flag = decoded.decode("utf-8")
-print("Flag:", flag)
+def parse_args():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--remote', metavar='HOST:PORT', help='Connect to a remote service')
+    parser.add_argument('--url', help='Optional URL adapter for HTTP-based variants')
+    return parser.parse_args()
+
+def solve(options):
+    if options.remote:
+        host, port = options.remote.rsplit(':', 1)
+        r = remote(host, int(port))
+    else:
+        # Local-first: replace with the local binary or harness command.
+        r = process('./vuln')
+
+    # TODO: Exploit logic here
+    # r.sendlineafter(b'> ', b'payload')
+
+    r.interactive()
+
+if __name__ == '__main__':
+    solve(parse_args())

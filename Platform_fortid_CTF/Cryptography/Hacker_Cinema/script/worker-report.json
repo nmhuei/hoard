@@ -1,0 +1,5 @@
+{
+  "local_verification": "passed",
+  "summary": "Recovered secp256k1 private key via ECDSA nonce collision triggered by Year 0000 calendar parsing discrepancy; signed winning ticket to claim flag.",
+  "flag": "FortID{F0rg3_7h3_T1ck37_4nd_H4CK_TH3_PL4N3T!_4160e13a69}"
+}

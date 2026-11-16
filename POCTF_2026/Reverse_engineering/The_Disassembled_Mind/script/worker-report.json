@@ -1,0 +1,4 @@
+{
+  "local_verification": "passed",
+  "summary": "Parsed the .pyc marshal code object without executing it, enumerated all 3-of-5 XOR combinations, and reproduced exactly one flag."
+}

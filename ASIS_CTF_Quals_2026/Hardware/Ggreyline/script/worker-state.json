@@ -1,0 +1,17 @@
+{
+  "state": "cancelled",
+  "phase": "cancelled",
+  "error_code": null,
+  "message": "Cancelled before starting due to user interrupt.",
+  "pid": null,
+  "exit_code": null,
+  "ended_at": "2026-09-19T00:04:33Z",
+  "filter_detected": false,
+  "agy_timeout_detected": false,
+  "was_filtered": false,
+  "conversation_id": null,
+  "last_output": null,
+  "display_id": 12,
+  "challenge_id": 103,
+  "updated_at": "2026-09-19T00:04:33Z"
+}

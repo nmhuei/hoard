@@ -1,0 +1,27 @@
+ord: 43 candidate triples, 0-3 BIP39 per triple
+lax: 49 candidate triples, 0-3 BIP39 per triple
+msp: 46 candidate triples, 0-3 BIP39 per triple
+jfk: 40 candidate triples, 0-3 BIP39 per triple
+Starting 43 jobs (1 orders), 8 workers
+Progress 2/43 jobs; 180,320 tested, 11,202 pass APK checksum; elapsed 9.2s
+Progress 4/43 jobs; 360,640 tested, 22,445 pass APK checksum; elapsed 9.4s
+Progress 6/43 jobs; 540,960 tested, 33,650 pass APK checksum; elapsed 15.6s
+Progress 8/43 jobs; 721,280 tested, 45,156 pass APK checksum; elapsed 16.0s
+Progress 10/43 jobs; 901,600 tested, 56,455 pass APK checksum; elapsed 18.4s
+Progress 12/43 jobs; 1,081,920 tested, 67,677 pass APK checksum; elapsed 18.6s
+Progress 14/43 jobs; 1,262,240 tested, 78,943 pass APK checksum; elapsed 27.9s
+Progress 16/43 jobs; 1,442,560 tested, 90,340 pass APK checksum; elapsed 28.5s
+Progress 18/43 jobs; 1,622,880 tested, 101,576 pass APK checksum; elapsed 31.1s
+Progress 20/43 jobs; 1,803,200 tested, 112,848 pass APK checksum; elapsed 31.6s
+Progress 22/43 jobs; 1,983,520 tested, 124,085 pass APK checksum; elapsed 37.0s
+Progress 24/43 jobs; 2,163,840 tested, 135,289 pass APK checksum; elapsed 37.5s
+Progress 26/43 jobs; 2,344,160 tested, 146,339 pass APK checksum; elapsed 46.1s
+Progress 28/43 jobs; 2,524,480 tested, 157,727 pass APK checksum; elapsed 46.6s
+Progress 30/43 jobs; 2,704,800 tested, 169,117 pass APK checksum; elapsed 46.8s
+Progress 32/43 jobs; 2,885,120 tested, 180,382 pass APK checksum; elapsed 47.0s
+Progress 34/43 jobs; 3,065,440 tested, 191,833 pass APK checksum; elapsed 55.5s
+Progress 36/43 jobs; 3,245,760 tested, 203,038 pass APK checksum; elapsed 55.6s
+Progress 38/43 jobs; 3,426,080 tested, 214,363 pass APK checksum; elapsed 59.8s
+Progress 40/43 jobs; 3,606,400 tested, 225,703 pass APK checksum; elapsed 62.1s
+Progress 42/43 jobs; 3,786,720 tested, 237,140 pass APK checksum; elapsed 64.8s
+No match: 3,876,880 total phrases, 242,740 APK-checksum passing phrases, elapsed 65.8s

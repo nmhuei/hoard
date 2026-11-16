@@ -1,0 +1,345 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components]
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\<{12d0ed0d-0ee0-4f90-8827-78cefb8f4988}]
+@="Internet Explorer Version Update"
+"ComponentID"="IEUDINIT"
+"DontAsk"=dword:00000002
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"StubPath"="C:\\WINDOWS\\system32\\ieudinit.exe"
+"Version"="8,0,6001,0"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\>{22d6f312-b0f6-11d0-94ab-0080c74c7e95}]
+"DontAsk"=dword:00000002
+"Version"="11,0,5721,5262"
+"IsInstalled"=dword:00000000
+"Stubpath"="C:\\WINDOWS\\inf\\unregmp2.exe /ShowWMP"
+"Locale"="*"
+"ComponentID"="WMPACCESS"
+@="Windows Media Player"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\>{26923b43-4d38-484f-9b9e-de460746276c}]
+@="Internet Explorer"
+"ComponentID"="IEACCESS"
+"Dontask"=dword:00000002
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"StubPath"=hex(2):25,00,73,00,79,00,73,00,74,00,65,00,6d,00,72,00,6f,00,6f,00,\
+  74,00,25,00,5c,00,73,00,79,00,73,00,74,00,65,00,6d,00,33,00,32,00,5c,00,73,\
+  00,68,00,6d,00,67,00,72,00,61,00,74,00,65,00,2e,00,65,00,78,00,65,00,20,00,\
+  4f,00,43,00,49,00,6e,00,73,00,74,00,61,00,6c,00,6c,00,55,00,73,00,65,00,72,\
+  00,43,00,6f,00,6e,00,66,00,69,00,67,00,49,00,45,00,00,00
+"Version"="2,0,0,0"
+"LocalizedName"="@C:\\WINDOWS\\system32\\ie4uinit.exe.mui,-21"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\>{60B49E34-C7CC-11D0-8953-00A0C90347FF}]
+@="Browser Customizations"
+"ComponentID"="BRANDING.CAB"
+"LocalizedName"="@C:\\WINDOWS\\system32\\iedkcs32.dll.mui,-3052"
+"StubPath"="RunDLL32 IEDKCS32.DLL,BrandIEActiveSetup SIGNUP"
+"Version"="8,0,6001,18702"
+"Locale"="*"
+"IsInstalled"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\>{881dd1c5-3dcf-431b-b061-f3f88e8be88a}]
+@="Outlook Express"
+"ComponentID"="OEACCESS"
+"Dontask"=dword:00000002
+"Locale"="*"
+"StubPath"=hex(2):25,00,73,00,79,00,73,00,74,00,65,00,6d,00,72,00,6f,00,6f,00,\
+  74,00,25,00,5c,00,73,00,79,00,73,00,74,00,65,00,6d,00,33,00,32,00,5c,00,73,\
+  00,68,00,6d,00,67,00,72,00,61,00,74,00,65,00,2e,00,65,00,78,00,65,00,20,00,\
+  4f,00,43,00,49,00,6e,00,73,00,74,00,61,00,6c,00,6c,00,55,00,73,00,65,00,72,\
+  00,43,00,6f,00,6e,00,66,00,69,00,67,00,4f,00,45,00,00,00
+"Version"="2,0,0,0"
+"IsInstalled"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\>{99820200-ECBD-11cf-8B85-00AA005B4340}]
+@="Windows Desktop Update"
+"ComponentID"="IE8Shell_NT"
+"IsInstalled"=dword:00000001
+"Locale"="en"
+"StubPath"=hex(2):72,00,65,00,67,00,73,00,76,00,72,00,33,00,32,00,2e,00,65,00,\
+  78,00,65,00,20,00,2f,00,73,00,20,00,2f,00,6e,00,20,00,2f,00,69,00,3a,00,55,\
+  00,20,00,73,00,68,00,65,00,6c,00,6c,00,33,00,32,00,2e,00,64,00,6c,00,6c,00,\
+  00,00
+"Version"="8,0,6001,18702"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\Microsoft Base Smart Card Crypto Provider Package]
+"IsInstalled"=dword:00000001
+"Version"="1,0,0,0"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{10072CEC-8CC1-11D1-986E-00A0C955B42F}]
+@="Vector Graphics Rendering (VML)"
+"ComponentID"="MSVML"
+"Version"="6,0,2462,0001"
+"IsInstalled"=hex:01,00,00,00
+"Locale"="EN"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{2179C5D3-EBFF-11CF-B6FD-00AA00B4E220}]
+@=""
+"ComponentID"="NetShow"
+"IsInstalled"=dword:00000001
+"DontAsk"=dword:00000002
+"Locale"="EN"
+"StubPath"=""
+"Version"="11,0,5721,5262"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{22d6f312-b0f6-11d0-94ab-0080c74c7e95}]
+"ComponentID"="Microsoft Windows Media Player"
+"DontAsk"=dword:00000002
+"Locale"="EN"
+"StubPath"=""
+"IsInstalled"=dword:00000001
+@="Microsoft Windows Media Player 6.4"
+"Version"="11,0,5721,5262"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{26923b43-4d38-484f-9b9e-de460746276c}]
+"ComponentID"="IEACCESS"
+"Dontask"=dword:00000002
+@="Internet Explorer"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"LocalizedName"="@C:\\WINDOWS\\system32\\ie4uinit.exe.mui,-21"
+"StubPath"="C:\\WINDOWS\\system32\\ie4uinit.exe -UserIconConfig"
+"Version"="8,0,6001,18702"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{283807B5-2C60-11D0-A31D-00AA00B92C03}]
+@="DirectAnimation"
+"IsInstalled"=dword:00000001
+"Version"="6,0,3,531"
+"Locale"="EN"
+"ComponentID"="DirectAnimation"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{2C7339CF-2B09-4501-B3F3-F3508C9228ED}]
+@="Themes Setup"
+"ComponentID"="Theme Component"
+"IsInstalled"=dword:00000001
+"Locale"="EN"
+"StubPath"=hex(2):25,00,53,00,79,00,73,00,74,00,65,00,6d,00,52,00,6f,00,6f,00,\
+  74,00,25,00,5c,00,73,00,79,00,73,00,74,00,65,00,6d,00,33,00,32,00,5c,00,72,\
+  00,65,00,67,00,73,00,76,00,72,00,33,00,32,00,2e,00,65,00,78,00,65,00,20,00,\
+  2f,00,73,00,20,00,2f,00,6e,00,20,00,2f,00,69,00,3a,00,2f,00,55,00,73,00,65,\
+  00,72,00,49,00,6e,00,73,00,74,00,61,00,6c,00,6c,00,20,00,25,00,53,00,79,00,\
+  73,00,74,00,65,00,6d,00,52,00,6f,00,6f,00,74,00,25,00,5c,00,73,00,79,00,73,\
+  00,74,00,65,00,6d,00,33,00,32,00,5c,00,74,00,68,00,65,00,6d,00,65,00,75,00,\
+  69,00,2e,00,64,00,6c,00,6c,00,00,00
+"Version"="1,1,1,7"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{36f8ec70-c29a-11d1-b5c7-0000f8051515}]
+@="Dynamic HTML Data Binding for Java"
+"ComponentID"="TridataJava"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"Version"="4,7,0,0320"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{3af36230-a269-11d1-b5bf-0000f8051515}]
+"Version"="8,0,6001,18702"
+@="Offline Browsing Pack"
+"ComponentID"="MobilePk"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{3bf42070-b3b1-11d1-b5c5-0000f8051515}]
+@="Uniscribe"
+"ComponentID"="USP10"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"Version"="1,397,2406,1"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{3C3901C5-3455-3E0A-A214-0B093A5070A6}]
+"Locale"=""
+"Version"="4,0,30319,0"
+"ComponentID"=".NETFramework"
+@=".NET Framework"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{4278c270-a269-11d1-b5bf-0000f8051515}]
+@="Advanced Authoring"
+"ComponentID"="AdvAuth"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"Version"="6,0,2900,5512"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{44BBA840-CC51-11CF-AAFA-00AA00B6015C}]
+"Version"="6,0,2900,5512"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{44BBA848-CC51-11CF-AAFA-00AA00B6015C}]
+@="DirectShow"
+"ComponentID"="activemovie"
+"IsInstalled"=dword:00000001
+"DontAsk"=dword:00000002
+"Locale"="EN"
+"Version"="11,0,5721,5262"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{44BBA855-CC51-11CF-AAFA-00AA00B6015F}]
+@="DirectDrawEx"
+"ComponentID"="DirectDrawEx"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"Version"="4,71,1113,0"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{45ea75a0-a269-11d1-b5bf-0000f8051515}]
+@="Internet Explorer Help"
+"ComponentID"="HelpCont"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"Version"="8,0,6001,18702"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{4f216970-c90c-11d1-b5c7-0000f8051515}]
+@="DirectAnimation Java Classes"
+"ComponentID"="DAJava"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"Version"="6,00,01,0223"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{4f645220-306d-11d2-995d-00c04f98bbc9}]
+@="Microsoft Windows Script 5.8"
+"IsInstalled"=dword:00000001
+"Version"="5,8,6001,24137"
+"Locale"="EN"
+"ComponentID"="MSVBScript"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{5945c046-1e7d-11d1-bc44-00c04fd912be}]
+"StubPath"="rundll32.exe advpack.dll,LaunchINFSection C:\\WINDOWS\\INF\\msmsgs.inf,BLC.QuietInstall.PerUser"
+"Version"="4,7,0,3000"
+"IsInstalled"=dword:00000001
+"KeyFileName"="C:\\Program Files\\Messenger\\msmsgs.exe"
+@="Windows Messenger 4.7"
+"ComponentID"="Messenger"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{5A8D6EE0-3E18-11D0-821E-444553540000}]
+"(Default)"="Internet Connection Wizard"
+"ComponentID"="ICW"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"Version"="5,00,2918,1900"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{5fd399c0-a70a-11d1-9948-00c04f98bbc9}]
+@="Internet Explorer Setup Tools"
+"ComponentID"="GenSetup"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"Version"="8,0,6001,18702"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{630b1da0-b465-11d1-9948-00c04f98bbc9}]
+"Version"="8,0,6001,18702"
+@="Browsing Enhancements"
+"ComponentID"="ExtraPack"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"KeyFileName"="C:\\WINDOWS\\system32\\msieftp.dll"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{6BF52A52-394A-11d3-B153-00C04F79FAA6}]
+@="Microsoft Windows Media Player"
+"ComponentID"="Microsoft Windows Media Player"
+"DontAsk"=dword:00000002
+"Locale"="EN"
+"StubPath"="rundll32.exe advpack.dll,LaunchINFSection C:\\WINDOWS\\INF\\wmp.inf,PerUserStub"
+"IsInstalled"=dword:00000001
+"Version"="11,0,5721,5262"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{6fab99d0-bab8-11d1-994a-00c04f98bbc9}]
+@="MSN Site Access"
+"ComponentID"="MSN_Auth"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"Version"="4,9,9,2"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{73fa19d0-2d75-11d2-995d-00c04f98bbc9}]
+@="Web Folders"
+"ComponentID"="WebFolders"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"Version"="1,0,1,7"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{7790769C-0471-11d2-AF11-00C04FA35D02}]
+"Version"="6,0,2900,5512"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{89820200-ECBD-11cf-8B85-00AA005B4340}]
+"Version"="6,0,2900,5512"
+@="Windows Desktop Update"
+"ComponentID"="IE4Shell_NT"
+"IsInstalled"=dword:00000001
+"Locale"="en"
+"StubPath"=hex(2):72,00,65,00,67,00,73,00,76,00,72,00,33,00,32,00,2e,00,65,00,\
+  78,00,65,00,20,00,2f,00,73,00,20,00,2f,00,6e,00,20,00,2f,00,69,00,3a,00,55,\
+  00,20,00,73,00,68,00,65,00,6c,00,6c,00,33,00,32,00,2e,00,64,00,6c,00,6c,00,\
+  00,00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{89820200-ECBD-11cf-8B85-00AA005B4383}]
+"Version"="8,0,6001,18702"
+@="Internet Explorer"
+"ComponentID"="BASEIE40_W2K"
+"IsInstalled"=dword:00000001
+"Locale"="en"
+"LocalizedName"="@C:\\WINDOWS\\system32\\ie4uinit.exe.mui,-20"
+"StubPath"="C:\\WINDOWS\\system32\\ie4uinit.exe -BaseSettings"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{89B4C1CD-B018-4511-B0A1-5476DBF70820}]
+"DontAsk"=dword:00000002
+"IsInstalled"=dword:00000001
+"ComponentID"="DOTNETFRAMEWORKS"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{8A69D345-D564-463c-AFF1-A69D9E530F96}]
+@="Google Chrome"
+"StubPath"="\"C:\\Program Files\\Google\\Chrome\\Application\\49.0.2623.112\\Installer\\chrmstp.exe\" --configure-user-settings --verbose-logging --system-level"
+"Localized Name"="Google Chrome"
+"IsInstalled"=dword:00000001
+"Version"="43,0,0,0"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{9381D8F2-0288-11D0-9501-00AA00B911A5}]
+@="Dynamic HTML Data Binding"
+"ComponentID"="Tridata"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"Version"="8,0,6001,18702"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{C3C986D6-06B1-43BF-90DD-BE30756C00DE}]
+@="RevokedRootsUpdate"
+"IsInstalled"=dword:00000001
+"Version"="8,0,2195,0"
+"Locale"="*"
+"ComponentID"="Windows Revoked Roots Update"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{C9E9A340-D1F1-11D0-821E-444553540600}]
+@="Internet Explorer Core Fonts"
+"ComponentID"="Fontcore"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"Version"="8,0,6001,18702"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{CC2A9BA0-3BDD-11D0-821E-444553540000}]
+@="Task Scheduler"
+"ComponentID"="MSTASK"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"Version"="4,71,1968,1"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{CDD7975E-60F8-41d5-8149-19E51D6F71D0}]
+"ComponentID"="Windows Movie Maker v2.1"
+"IsInstalled"=hex:01,00,00,00
+"Version"="2,1,4026,0"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{de5aed00-a4bf-11d1-9948-00c04f98bbc9}]
+@="HTML Help"
+"ComponentID"="HTMLHelp"
+"IsInstalled"=dword:00000001
+"Locale"="*"
+"Version"="6,0,6001,18702"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{E92B03AB-B707-11d2-9CBD-0000F87A369E}]
+@="Active Directory Service Interface"
+"ComponentID"="ADSI"
+"IsInstalled"=hex:01,00,00,00
+"Locale"="EN"
+"Version"="5,0,00,0"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Active Setup\Installed Components\{EF289A85-8E57-408d-BE47-73B55609861A}]
+@="RootsUpdate"
+"IsInstalled"=dword:00000001
+"Version"="41,0,2195,0"
+"Locale"="*"
+"ComponentID"="Windows Roots Update"
+

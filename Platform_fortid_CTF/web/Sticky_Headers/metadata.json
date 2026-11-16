@@ -1,0 +1,49 @@
+{
+  "id": "2b845f14-77f9-4c66-87f5-3a303ab7bda6",
+  "name": "Sticky Headers",
+  "category": "web",
+  "points": 136,
+  "author": "dsantl",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "off",
+  "instance_status": "off",
+  "instance_note": "Instance is currently off. Use 'ctf instance start --id 2b845f14-77f9-4c66-87f5-3a303ab7bda6' or /ctf-toolkit instance to spawn.",
+  "solved_by_me": false,
+  "solves_count": 82,
+  "submit_endpoint": null,
+  "instance_info": {
+    "is_container": true,
+    "status": "stopped",
+    "last_updated": "2026-10-10 12:50:36"
+  },
+  "downloaded_files": [],
+  "raw": {
+    "id": "2b845f14-77f9-4c66-87f5-3a303ab7bda6",
+    "name": "Sticky Headers",
+    "description": "The Sticky Sweets ordering service is protected by a delivery gateway. The\npublic shop is available to everyone, but the staff template preview is meant\nto remain private. 🍬\n\nThe gateway supports an older courier protocol for compatibility. Somewhere in\nthe staff workflow, a secret recipe is waiting to be recovered.\n\nLegend says that whoever steals the recipe will become famous, rich, and the\nunofficial ruler of every candy shop in town. The current owner claims this is\n“completely ridiculous” while nervously guarding the staff portal.\n\nCan you find the recipe before the next delivery leaves?\n\nThe recipe is stored in a file named `recipe.txt` somewhere on the staff system.",
+    "category": "web",
+    "author": "dsantl",
+    "files": [],
+    "points": 153,
+    "solves": 58
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "stopped",
+    "synced_at": "2026-10-10T06:00:11Z",
+    "updated_at": "2026-10-10T06:00:11Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

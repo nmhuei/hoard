@@ -1,0 +1,25 @@
+{
+  "flag_ct": "aa7196795d99f723b2fb8639cd90fef83177a477c20795e45901d9a6ea40197a506c45e099f53362c30df14e94353bad",
+  "samples": [
+    {
+      "pt": "00000000000000000000000000000000",
+      "ct_nominal": "9e7ff98c397a1479cf03de1e6ece90d2",
+      "ct_fault": "978ab4b9a5f665eddae90a2de946d965"
+    },
+    {
+      "pt": "01010101010101010101010101010101",
+      "ct_nominal": "2d933bd4780c4c08d1ba632daed653b6",
+      "ct_fault": "71d0bf24e783b87061eaa0fa2cea089a"
+    },
+    {
+      "pt": "ffffffffffffffffffffffffffffffff",
+      "ct_nominal": "37b92af2cea941856b48a6779c9bd858",
+      "ct_fault": "40551e919ecb705f9526eaee9b938837"
+    },
+    {
+      "pt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ct_nominal": "39d1be329bdf0f6e7b9fc3caa11220fa",
+      "ct_fault": "daa7b9dc9068aa121404f5095556cd26"
+    }
+  ]
+}

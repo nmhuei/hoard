@@ -1,0 +1,17 @@
+ROUND 0 prefix FortID{R3al_L1f3_H4 nresults 855 common '5' time 2.64 cutoffs [180, 190, 200]
+CONFIRMED FortID{R3al_L1f3_H45
+ROUND 1 prefix FortID{R3al_L1f3_H45 nresults 1 common '_N0' time 5.2 cutoffs [190, 200, 209]
+CONFIRMED FortID{R3al_L1f3_H45_N0
+ROUND 2 prefix FortID{R3al_L1f3_H45_N0 nresults 56 common '_R' time 8.79 cutoffs [219, 229, 238]
+CONFIRMED FortID{R3al_L1f3_H45_N0_R
+ROUND 3 prefix FortID{R3al_L1f3_H45_N0_R nresults 37 common '3w' time 2.91 cutoffs [238, 248, 257]
+CONFIRMED FortID{R3al_L1f3_H45_N0_R3w
+ROUND 4 prefix FortID{R3al_L1f3_H45_N0_R3w nresults 35 common '1n' time 5.08 cutoffs [257, 267, 277]
+CONFIRMED FortID{R3al_L1f3_H45_N0_R3w1n
+ROUND 5 prefix FortID{R3al_L1f3_H45_N0_R3w1n nresults 62 common 'd_' time 3.07 cutoffs [277, 286, 296]
+CONFIRMED FortID{R3al_L1f3_H45_N0_R3w1nd_
+ROUND 6 prefix FortID{R3al_L1f3_H45_N0_R3w1nd_ nresults 928 common 'B' time 3.43 cutoffs [296, 306, 315]
+CONFIRMED FortID{R3al_L1f3_H45_N0_R3w1nd_B
+ROUND 7 prefix FortID{R3al_L1f3_H45_N0_R3w1nd_B nresults 12241 common '' time 6.45 cutoffs [306, 315, 325]
+BRANCH STOP candidates ['u7- first=344 errors130=0 errors140=12', 'u78 first=344 errors130=0 errors140=12', 'u7T first=344 errors130=0 errors140=12', 'u7s first=344 errors130=0 errors140=12', 'u7v first=344 errors130=0 errors140=12', 'u7x first=344 errors130=0 errors140=12', 'u7y first=344 errors130=0 errors140=12', 'u7X first=342 errors130=3 errors140=15', 'u7t first=341 errors130=4 errors140=16', 'u7a first=339 errors130=8 errors140=32', 'u7z first=338 errors130=12 errors140=27', 'u7} first=338 errors130=22 errors140=44', 'u7f first=336 errors130=15 errors140=27', 'u7Z first=335 errors130=16 errors140=30', 'u7r first=335 errors130=16 errors140=42', 'u7_ first=335 errors130=36 errors140=52', 'u7o first=334 errors130=3 errors140=16', 'u7e first=334 errors130=17 errors140=40', 'u7c first=334 errors130=19 errors140=31', 'u7C first=334 errors130=20 errors140=32', 'u77 first=333 errors130=23 errors140=37', 'u7A first=332 errors130=10 errors140=22', 'u7I first=332 errors130=40 errors140=62', 'u7g first=331 errors130=22 errors140=52', 'u74 first=331 errors130=23 errors140=43']
+END FortID{R3al_L1f3_H45_N0_R3w1nd_B

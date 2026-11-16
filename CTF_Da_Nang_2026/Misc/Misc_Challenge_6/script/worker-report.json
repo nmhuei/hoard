@@ -1,0 +1,4 @@
+{
+  "local_verification": "passed",
+  "summary": "Manipulated OLS price oracle via unauthenticated data ingestion with p=9000.0, forced projected price past ceiling (9815.41 > 250), triggered payout on /api/vault/claim and recovered flag{df2fcb4a-9334-4596-b956-2d2757d51b51}."
+}

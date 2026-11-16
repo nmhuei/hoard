@@ -1,0 +1,4 @@
+{
+  "local_verification": "passed",
+  "summary": "Recovered DSA private key from nonce reuse between two whitelisted canary messages. Verified g^x == y mod p, forged signature for release_flag.pkg, verified with /api/verify and released flag flag{b35d9b94-7c37-4e7d-8f86-1a06834908cc} from /api/release."
+}

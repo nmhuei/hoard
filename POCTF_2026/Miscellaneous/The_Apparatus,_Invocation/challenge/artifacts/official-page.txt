@@ -1,0 +1,20 @@
+The Apparatus, Invocation
+https://pointeroverflowctf.com/challenges/the-apparatus-invocation/
+
+The Apparatus, Invocation — POCTF 2026
+MISC 100 · Wave 1 · September 27, 2026
+The Apparatus, Invocation
+I see something... It's... Some kind of machine. A séance apparatus. Forty-nine candles arranged in a seven-by-seven grid.
+I remeber this, somehow. To invoke, the operator must snuff them all.
+Reset
+Presses:
+0
+The apparatus is stirring.
+The apparatus speaks
+This flag has been recorded as your team's solve. You can also copy it for your records.
+Inscription
+Press, to
+quiet
+. Each press stirs the four cardinal neighbors equally. When every candle is dark, the apparatus will speak its name.
+Notes
+The apparatus permits any sequence of presses. The order does not matter, only the set. A reset returns the board to its initial state — your team's pattern is your own.

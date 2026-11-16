@@ -1,0 +1,69 @@
+{
+  "id": "beb3813b-782e-4ce5-81e9-145f4403208f",
+  "name": "Flag from the Future",
+  "category": "misc",
+  "points": 140,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": true,
+  "solves_count": 74,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/29c628168b619ab69f40080dce7c96dfce69cdf907acba516d066b984a6b024b/screenshot.png",
+      "name": "screenshot.png",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/misc/Flag_from_the_Future/challenge/screenshot.png",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/29c628168b619ab69f40080dce7c96dfce69cdf907acba516d066b984a6b024b/screenshot.png",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 4823,
+        "url": "https://platform.ctf.fortid.com/uploads/29c628168b619ab69f40080dce7c96dfce69cdf907acba516d066b984a6b024b/screenshot.png",
+        "verified_at": "2026-10-10T05:38:48Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "beb3813b-782e-4ce5-81e9-145f4403208f",
+    "name": "Flag from the Future",
+    "description": "I found this neat drawing program online and wrote the flag using one of\n[my favorite fonts](https://dejavu-fonts.github.io/). 🎨\n\nI pressed the play button, and before I could react, the flag transformed itself into these weird shapes.\n\nWhy is there no rewind button!?\n\nCan you help me recover the flag?\n\nHere is the screenshot...\n\n**Note:** The flag was rendered from one of\nthe [DejaVu 2.37 TTF\nfiles](https://sourceforge.net/projects/dejavu/files/dejavu/2.37/dejavu-fonts-ttf-2.37.zip/download)\nat an integer pixel size. Every rasterized\npixel with an intensity of at least 50%\nbecame a live cell.",
+    "category": "misc",
+    "author": "ipaljak",
+    "files": [
+      {
+        "name": "screenshot.png",
+        "url": "/uploads/29c628168b619ab69f40080dce7c96dfce69cdf907acba516d066b984a6b024b/screenshot.png"
+      }
+    ],
+    "points": 158,
+    "solves": 53
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T10:30:45Z",
+    "updated_at": "2026-10-10T10:30:45Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

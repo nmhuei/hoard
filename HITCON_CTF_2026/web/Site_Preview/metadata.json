@@ -1,0 +1,34 @@
+{
+  "id": "2",
+  "name": "Site Preview",
+  "category": "web",
+  "points": 450,
+  "author": "maple3142",
+  "tags": [],
+  "hints": [],
+  "connection_info": "https://sitepreview.chal.hitconctf.com/",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 2,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [],
+  "raw": {},
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-23T16:02:13Z",
+    "updated_at": "2026-10-23T16:02:13Z"
+  }
+}

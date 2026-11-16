@@ -1,28 +1,40 @@
-# Reverse Challenge 1
+# Writeup: Reverse Challenge 1
 
 | Property | Value |
 | :--- | :--- |
 | **Category** | `Reverse` |
-| **Points** | `100` |
-| **Solves** | 0 |
+| **Points** | `92` |
+| **Author** | `-` |
+| **Solves** | `8` |
 
-## 📝 Description
+---
 
-Not Everything Was Removed Before Release. Sometime dev forget it.
+## 📝 Challenge Overview
 
+The Assistant Ships With Its Own Little Secret, Packed Between Two Curiously Named Markers.
 
-## 📦 Files & Resources
+---
 
-*No file attachments associated with this challenge.*
+## 🔍 Reconnaissance & Vulnerability Analysis
 
-## 🚩 Flag & Solution
+- Target Connection: `https://7ca1fc83-bacc-4cd3-89a9-1d2f8ce1b980.172.31.102.101.nip.io/`
+- Category: `Reverse`
+- Key observations & vulnerability hypothesis:
+  *(Document reverse engineering, source code review, or protocol analysis here)*
 
-- [x] Solved
+---
 
+## 💻 Exploitation Strategy & PoC
+
+Exploit script is located at [`../solver/solve.py`](../solver/solve.py).
+
+```bash
+python3 ../solver/solve.py
 ```
-flag{f1876043-e771-4625-8170-7ba135961a5d}
-```
 
-### Writeup / Notes
+---
 
-*(Write your solution steps and notes here)*
+## 🚩 Flag
+
+- Status: `- [ ] Solved`
+- Flag: `FLAG{...}`

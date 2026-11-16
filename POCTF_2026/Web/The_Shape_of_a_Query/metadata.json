@@ -1,0 +1,52 @@
+{
+  "id": 81,
+  "name": "The Shape of a Query",
+  "category": "Web",
+  "points": 97,
+  "author": null,
+  "tags": [],
+  "hints": [],
+  "connection_info": "/challenges/shape-of-query/",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": true,
+  "solves_count": 414,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [],
+  "raw": {
+    "category": "Web",
+    "id": 81,
+    "is_active": true,
+    "is_locked": false,
+    "name": "The Shape of a Query",
+    "points": 97,
+    "points_finalized": true,
+    "prompt_html": "<p>Progress relies on having the right infrastructure to foster collaboration. A frictionless system for the exchange of ideas, integrity-preserving measures, and plenty of backup. There are many platforms on the market for this. Well, I'm developing my own. It's not the best. It's not the fastest. It's not the most resilient. But it is the one that I own the IP rights for, so I'm pushing it hard. Since I have a bevy of CTF player's attention, seems like a good chance to score some free pen testing. Head over to my Collaborative Research Portal and poke around a little. I am most concerned about user security. Last thing we need is for researchers to start meddling with each others' stuff.</p>",
+    "prompt_text": "Progress relies on having the right infrastructure to foster collaboration. A frictionless system for the exchange of ideas, integrity-preserving measures, and plenty of backup. There are many platforms on the market for this. Well, I'm developing my own. It's not the best. It's not the fastest. It's not the most resilient. But it is the one that I own the IP rights for, so I'm pushing it hard. Since I have a bevy of CTF player's attention, seems like a good chance to score some free pen testing. Head over to my Collaborative Research Portal and poke around a little. I am most concerned about user security. Last thing we need is for researchers to start meddling with each others' stuff.",
+    "released_at": "2026-09-27 14:00:00",
+    "slug": "web1",
+    "solved": true,
+    "solves": 383,
+    "target_url": "/challenges/shape-of-query/",
+    "wave": 1
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved",
+    "flag": {
+      "value": "POCTF{81.930.VPSOBBC3TVDN2EXZ.GNBKEASQKRFIQDI67CM77XJELM}",
+      "state": "officially_accepted"
+    },
+    "writeup": "complete",
+    "writeup_auto": true,
+    "verification_source": "official_submission",
+    "verified_at": "2026-10-03T20:30:40Z",
+    "notes": "Official challenge portal returned Correct (HTTP 200). Reproducible GraphQL exploit and local solver are documented.",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-04T04:02:01Z",
+    "updated_at": "2026-10-04T04:02:01Z"
+  }
+}

@@ -1,0 +1,17 @@
+version 3
+subgraphs 1 opcodes 1 buffers 10
+opcode 0 builtin 9 custom None
+inputs [0] outputs [6]
+tensors
+0 serving_default_sample_3ba30d527d:0 type 0 shape [1, 16] buffer 1
+1 lattice_3ba30d527d/decision_3ba30d527d/BiasAdd/ReadVariableOp type 0 shape [2] buffer 2
+2 lattice_3ba30d527d/projection_3ba30d527d/BiasAdd/ReadVariableOp type 0 shape [8] buffer 3
+3 lattice_3ba30d527d/projection_3ba30d527d/MatMul type 0 shape [8, 16] buffer 4
+4 lattice_3ba30d527d/decision_3ba30d527d/MatMul type 0 shape [2, 8] buffer 5
+5 lattice_3ba30d527d/projection_3ba30d527d/MatMul;lattice_3ba30d527d/projection_3ba30d527d/Relu;lattice_3ba30d527d/projection_3ba30d527d/BiasAdd type 0 shape [1, 8] buffer 6
+6 StatefulPartitionedCall:0 type 0 shape [1, 2] buffer 7
+operators
+op 0 opcode_index 0 inputs [0, 3, 2] outputs [5] builtin_options_type 8
+  FC fused 1 weights_format 0 keep_num_dims False asymmetric_quantize_inputs False
+op 1 opcode_index 0 inputs [5, 4, 1] outputs [6] builtin_options_type 8
+  FC fused 0 weights_format 0 keep_num_dims False asymmetric_quantize_inputs False

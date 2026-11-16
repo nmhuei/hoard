@@ -1,0 +1,10 @@
+Base XYxy [(2210, 3167, 740, 1239), (1478, 2974, 250, 924), (2082, 3237, 728, 361), (2549, 3135, 380, 605)]
+ord valid geographic offsets: 13816
+lax valid geographic offsets: 13463
+msp valid geographic offsets: 13984
+jfk valid geographic offsets: 13920
+Exact common cell-index offsets: 1
+All-four valid offset 97 233 triples ['tilt.crop.gown', 'target.switch.truly', 'silly.dose.trick', 'trick.firm.gather']
+Checksum-valid (2, 0, 1, 3) silly dose trick tilt crop gown target switch truly trick firm gather Address: 1af003ecaac535845c359108e80cdd21ed57b504
+Checksum-valid (2, 1, 3, 0) silly dose trick target switch truly trick firm gather tilt crop gown Address: 46e75e35a73f4ede3a55f9db3323085fb2cd23c2
+NO MATCH, checked 24 phrases, 2 checksum-valid.

@@ -1,0 +1,72 @@
+{
+  "id": 102,
+  "name": "Invisible Ink",
+  "category": "Steganography",
+  "points": 113,
+  "author": null,
+  "tags": [],
+  "hints": [],
+  "connection_info": "/challenges/invisible-text/",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": true,
+  "solves_count": 321,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://pointeroverflowctf.com/challenges/invisible-text/download",
+      "name": "invisible_text.py",
+      "saved_path": "/home/light/Workspace/CTF/POCTF_2026/Steganography/Invisible_Ink/challenge/invisible_text.py",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://pointeroverflowctf.com/challenges/invisible-text/download",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 4245,
+        "url": "https://pointeroverflowctf.com/challenges/invisible-text/download",
+        "verified_at": "2026-10-04T15:28:45Z"
+      }
+    }
+  ],
+  "raw": {
+    "category": "Steganography",
+    "id": 102,
+    "is_active": true,
+    "is_locked": false,
+    "name": "Invisible Ink",
+    "points": 113,
+    "points_finalized": true,
+    "prompt_html": "<p>Humans are the dominant species on the planet. No question. How did we get that way? Because we're smarter? Because we can run longer? Those things might be true - but not for a long time after we're born. We'd never survive to adulthood if those were our main gifts. </p>\n<p>No, our main survival trait is exactly what babies are best known for: Crying. Communicating. And we have found millions of ways to do it. Languages, written words, radio, TV, walkie talkies, morse code, ASL... There's just no shutting us up. We communicate, we band together, and we survive. We don't, we die.</p>\n<p>But not all messages are broadcast for the world to see. Some secrets need to be kept, and keeping them is an art. In this challenge I have a hidden message. It's not difficult to work out, but I'm confident you'll see what I'm communicating if you look in the right place.</p>",
+    "prompt_text": "Humans are the dominant species on the planet. No question. How did we get that way? Because we're smarter? Because we can run longer? Those things might be true - but not for a long time after we're born. We'd never survive to adulthood if those were our main gifts. \r\n\r\nNo, our main survival trait is exactly what babies are best known for: Crying. Communicating. And we have found millions of ways to do it. Languages, written words, radio, TV, walkie talkies, morse code, ASL... There's just no shutting us up. We communicate, we band together, and we survive. We don't, we die.\r\n\r\nBut not all messages are broadcast for the world to see. Some secrets need to be kept, and keeping them is an art. In this challenge I have a hidden message. It's not difficult to work out, but I'm confident you'll see what I'm communicating if you look in the right place.",
+    "released_at": "2026-09-27 14:00:00",
+    "slug": "stego1",
+    "solved": true,
+    "solves": 317,
+    "target_url": "/challenges/invisible-text/",
+    "wave": 1
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved",
+    "flag": {
+      "value": "POCTF{CPIWZGWOQTDKQUAC}",
+      "state": "officially_accepted",
+      "verification_source": "official_submission"
+    },
+    "writeup": "complete",
+    "writeup_auto": true,
+    "notes": "Solved and flag-verified by official HTTP 200 Correct submission. Solver is known-answer check only, not reproducible.",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-04T04:02:01Z",
+    "updated_at": "2026-10-04T04:02:01Z",
+    "verification_source": "official_submission",
+    "verified_at": "2026-10-04T04:02:01Z"
+  }
+}

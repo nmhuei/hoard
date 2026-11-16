@@ -1,0 +1,52 @@
+{
+  "id": 2,
+  "name": "Letters Never Sent",
+  "category": "Cryptography",
+  "points": 95,
+  "author": null,
+  "tags": [],
+  "hints": [],
+  "connection_info": "/challenges/letters-never-sent/",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": true,
+  "solves_count": 451,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [],
+  "raw": {
+    "category": "Cryptography",
+    "id": 2,
+    "is_active": true,
+    "is_locked": false,
+    "name": "Letters Never Sent",
+    "points": 95,
+    "points_finalized": true,
+    "prompt_html": "<p>Here we have a letter that was recovered from the estate of Dr. H. Aldous Whitmore. It was never posted. </p>\n<p>Along with the letter, a strange message was discovered. We have no doubt that Dr. Whitmore meant to keep it secret, given his... Association with occult societies that was discovered after his death. Despite this, the relationship to the letter remains unclear, but a connection cannot be discounted. </p>\n<p>Find the key the letter hides, and read what Whitmore could not bring himself to send.</p>",
+    "prompt_text": "Here we have a letter that was recovered from the estate of Dr. H. Aldous Whitmore. It was never posted. \r\n\r\nAlong with the letter, a strange message was discovered. We have no doubt that Dr. Whitmore meant to keep it secret, given his... Association with occult societies that was discovered after his death. Despite this, the relationship to the letter remains unclear, but a connection cannot be discounted. \r\n\r\nFind the key the letter hides, and read what Whitmore could not bring himself to send.",
+    "released_at": "2026-09-27 14:00:00",
+    "slug": "crypto1",
+    "solved": true,
+    "solves": 422,
+    "target_url": "/challenges/letters-never-sent/",
+    "wave": 1
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved",
+    "flag": {
+      "value": "POCTF{2.930.LPHH6TCZKLR4THVO.MLSHCBBC4D45ZK7EEW56DMCD7U}",
+      "state": "officially_accepted"
+    },
+    "writeup": "complete",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-04T04:02:01Z",
+    "updated_at": "2026-10-04T04:02:01Z",
+    "verification_source": "official_submission",
+    "verified_at": "2026-10-04T04:02:01Z"
+  }
+}

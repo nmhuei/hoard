@@ -1,0 +1,9 @@
+Cached QR geometry: matched
+{
+  "cached_geometry_discrepancies": [],
+  "frame_feature_max_error": 0.0,
+  "repeated_frame_transitions": 293,
+  "longest_same_frame_run": 34,
+  "first_frame": 190,
+  "last_frame": 5024
+}

@@ -1,0 +1,105 @@
+{
+  "id": 47,
+  "name": "Leap of Faith",
+  "category": "Game hacking",
+  "points": 150,
+  "author": null,
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 193,
+  "submit_endpoint": "https://ctf.deadface.io/api/v1/challenges/attempt",
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://pointeroverflowctf.com/challenges/leap-of-faith/binary/windows",
+      "name": "POCTF2026-GH001.exe",
+      "saved_path": "/home/light/Workspace/CTF/POCTF_2026/Game_hacking/Leap_of_Faith/challenge/POCTF2026-GH001.exe",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": "\"1789914585.3900127-120819608-4014282877\"",
+        "final_url": "https://pointeroverflowctf.com/challenges/leap-of-faith/binary/windows",
+        "last_modified": "Sun, 20 Sep 2026 14:29:45 GMT",
+        "schema_version": 1,
+        "sha256": null,
+        "size": 120819608,
+        "url": "https://pointeroverflowctf.com/challenges/leap-of-faith/binary/windows",
+        "verified_at": "2026-10-04T15:28:55Z"
+      }
+    },
+    {
+      "url": "https://pointeroverflowctf.com/challenges/leap-of-faith/binary/linux",
+      "name": "POCTF2026-GH001.x86",
+      "saved_path": "/home/light/Workspace/CTF/POCTF_2026/Game_hacking/Leap_of_Faith/challenge/POCTF2026-GH001.x86",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": "\"1789914537.1698449-85061832-956176618\"",
+        "final_url": "https://pointeroverflowctf.com/challenges/leap-of-faith/binary/linux",
+        "last_modified": "Sun, 20 Sep 2026 14:28:57 GMT",
+        "schema_version": 1,
+        "sha256": null,
+        "size": 85061832,
+        "url": "https://pointeroverflowctf.com/challenges/leap-of-faith/binary/linux",
+        "verified_at": "2026-10-04T15:28:59Z"
+      }
+    },
+    {
+      "url": "https://pointeroverflowctf.com/challenges/leap-of-faith/credentials.zip",
+      "name": "credentials.zip",
+      "saved_path": "/home/light/Workspace/CTF/POCTF_2026/Game_hacking/Leap_of_Faith/challenge/credentials.zip",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://pointeroverflowctf.com/challenges/leap-of-faith/credentials.zip",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 881,
+        "url": "https://pointeroverflowctf.com/challenges/leap-of-faith/credentials.zip",
+        "verified_at": "2026-10-04T15:28:59Z"
+      }
+    }
+  ],
+  "raw": {
+    "category": "Game Hacking",
+    "id": 47,
+    "is_active": true,
+    "is_locked": false,
+    "name": "Leap of Faith",
+    "points": 100,
+    "points_finalized": false,
+    "prompt_html": "<p>Games are just numbers pretending to be physics. One of those numbers is the height of your jump. In this case, that number is not quite high enough to reach the last platform. That is the point.</p>\n<p>Download the game for your OS and the tiny credentials bundle, put them in the same folder, and launch. Your team's credentials auth you in and mint the flag if you can make it through the hoop!</p>",
+    "prompt_text": "Games are just numbers pretending to be physics. One of those numbers is the height of your jump. In this case, that number is not quite high enough to reach the last platform. That is the point.\r\n\r\nDownload the game for your OS and the tiny credentials bundle, put them in the same folder, and launch. Your team's credentials auth you in and mint the flag if you can make it through the hoop!",
+    "released_at": "2026-10-04 14:00:00",
+    "slug": "game1",
+    "solved": false,
+    "solves": 60,
+    "target_url": "/challenges/leap-of-faith/",
+    "wave": 2
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "working",
+    "flag": {
+      "value": "POCTF{47.930.21cfa30a7f25d79debedb828b9f5d335.7QXBCBC4QK3WYRHMOMIEQEX7KK}",
+      "state": "hoarded"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-04T14:26:10Z",
+    "updated_at": "2026-10-04T17:28:37Z"
+  }
+}

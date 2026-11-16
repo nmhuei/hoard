@@ -1,0 +1,2425 @@
+{
+  "id": 105,
+  "name": "2048",
+  "category": "Web",
+  "points": 29,
+  "author": null,
+  "tags": [
+    "Web"
+  ],
+  "hints": [],
+  "connection_info": "nc 91.107.164.78 8080",
+  "instance": "nc 91.107.164.78 8080",
+  "solved_by_me": true,
+  "solves_count": 289,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [],
+  "raw": {
+    "id": 105,
+    "name": "2048",
+    "description": "<p>Are you good @ 2048?</p>\n<p><code>91.107.164.78:8080</code></p>\n",
+    "points": 500,
+    "published_at": "2026-08-29 14:00:00",
+    "fixedPoints": 19,
+    "solves_count": 289,
+    "first_n_solves": [
+      {
+        "team_id": 2523,
+        "team_name": "Bananna",
+        "challenge_name": "2048",
+        "challenge_id": 105,
+        "solved_at": "2026-08-29 14:04:08",
+        "time_to_solve": "0d 00h 4m 8s"
+      },
+      {
+        "team_id": 1989,
+        "team_name": "UIT-Wanna.W1n",
+        "challenge_name": "2048",
+        "challenge_id": 105,
+        "solved_at": "2026-08-29 14:05:03",
+        "time_to_solve": "0d 00h 5m 3s"
+      },
+      {
+        "team_id": 2238,
+        "team_name": "SHASHASHAK",
+        "challenge_name": "2048",
+        "challenge_id": 105,
+        "solved_at": "2026-08-29 14:06:29",
+        "time_to_solve": "0d 00h 6m 29s"
+      }
+    ],
+    "SolvedByCurrentTeam": true,
+    "dynamic_points": 29,
+    "rewardable_dynamic_points": 29,
+    "chartData": [
+      0,
+      114,
+      53,
+      24,
+      10,
+      13,
+      12,
+      4,
+      7,
+      3,
+      4,
+      2,
+      3,
+      6,
+      2,
+      4,
+      4,
+      3,
+      2,
+      2,
+      5,
+      1,
+      7,
+      4
+    ],
+    "categories": [
+      {
+        "id": 2,
+        "name": "Web",
+        "created_at": "2025-09-09T05:37:16.000000Z",
+        "updated_at": "2025-09-09T05:37:16.000000Z",
+        "pivot": {
+          "challenge_id": 105,
+          "category_id": 2
+        }
+      }
+    ],
+    "solves": [
+      {
+        "id": 2345,
+        "user_id": 4259,
+        "team_id": 2523,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:04:08.000000Z",
+        "updated_at": "2026-08-29T14:04:08.000000Z"
+      },
+      {
+        "id": 2354,
+        "user_id": 3117,
+        "team_id": 1989,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:05:03.000000Z",
+        "updated_at": "2026-08-29T14:05:03.000000Z"
+      },
+      {
+        "id": 2372,
+        "user_id": 3719,
+        "team_id": 2238,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:06:29.000000Z",
+        "updated_at": "2026-08-29T14:06:29.000000Z"
+      },
+      {
+        "id": 2378,
+        "user_id": 4023,
+        "team_id": 1922,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:07:15.000000Z",
+        "updated_at": "2026-08-29T14:07:15.000000Z"
+      },
+      {
+        "id": 2384,
+        "user_id": 4088,
+        "team_id": 1511,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:07:39.000000Z",
+        "updated_at": "2026-08-29T14:07:39.000000Z"
+      },
+      {
+        "id": 2403,
+        "user_id": 2576,
+        "team_id": 1669,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:09:05.000000Z",
+        "updated_at": "2026-08-29T14:09:05.000000Z"
+      },
+      {
+        "id": 2414,
+        "user_id": 4238,
+        "team_id": 2575,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:10:04.000000Z",
+        "updated_at": "2026-08-29T14:10:04.000000Z"
+      },
+      {
+        "id": 2416,
+        "user_id": 3051,
+        "team_id": 1867,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:10:14.000000Z",
+        "updated_at": "2026-08-29T14:10:14.000000Z"
+      },
+      {
+        "id": 2419,
+        "user_id": 2513,
+        "team_id": 1625,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:10:19.000000Z",
+        "updated_at": "2026-08-29T14:10:19.000000Z"
+      },
+      {
+        "id": 2421,
+        "user_id": 4010,
+        "team_id": 2457,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:10:26.000000Z",
+        "updated_at": "2026-08-29T14:10:26.000000Z"
+      },
+      {
+        "id": 2425,
+        "user_id": 3441,
+        "team_id": 2172,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:10:37.000000Z",
+        "updated_at": "2026-08-29T14:10:37.000000Z"
+      },
+      {
+        "id": 2432,
+        "user_id": 3236,
+        "team_id": 1994,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:10:52.000000Z",
+        "updated_at": "2026-08-29T14:10:52.000000Z"
+      },
+      {
+        "id": 2445,
+        "user_id": 2985,
+        "team_id": 1904,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:12:15.000000Z",
+        "updated_at": "2026-08-29T14:12:15.000000Z"
+      },
+      {
+        "id": 2450,
+        "user_id": 3843,
+        "team_id": 2380,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:12:36.000000Z",
+        "updated_at": "2026-08-29T14:12:36.000000Z"
+      },
+      {
+        "id": 2451,
+        "user_id": 2950,
+        "team_id": 1876,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:12:45.000000Z",
+        "updated_at": "2026-08-29T14:12:45.000000Z"
+      },
+      {
+        "id": 2455,
+        "user_id": 3879,
+        "team_id": 2397,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:12:59.000000Z",
+        "updated_at": "2026-08-29T14:12:59.000000Z"
+      },
+      {
+        "id": 2457,
+        "user_id": 3691,
+        "team_id": 2079,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:13:04.000000Z",
+        "updated_at": "2026-08-29T14:13:04.000000Z"
+      },
+      {
+        "id": 2467,
+        "user_id": 4225,
+        "team_id": 2564,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:13:38.000000Z",
+        "updated_at": "2026-08-29T14:13:38.000000Z"
+      },
+      {
+        "id": 2472,
+        "user_id": 3799,
+        "team_id": 2348,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:13:55.000000Z",
+        "updated_at": "2026-08-29T14:13:55.000000Z"
+      },
+      {
+        "id": 2473,
+        "user_id": 3005,
+        "team_id": 1917,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:13:56.000000Z",
+        "updated_at": "2026-08-29T14:13:56.000000Z"
+      },
+      {
+        "id": 2475,
+        "user_id": 4127,
+        "team_id": 1961,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:14:08.000000Z",
+        "updated_at": "2026-08-29T14:14:08.000000Z"
+      },
+      {
+        "id": 2481,
+        "user_id": 3041,
+        "team_id": 1942,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:15:14.000000Z",
+        "updated_at": "2026-08-29T14:15:14.000000Z"
+      },
+      {
+        "id": 2488,
+        "user_id": 2787,
+        "team_id": 1784,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:15:41.000000Z",
+        "updated_at": "2026-08-29T14:15:41.000000Z"
+      },
+      {
+        "id": 2508,
+        "user_id": 4212,
+        "team_id": 2558,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:17:15.000000Z",
+        "updated_at": "2026-08-29T14:17:15.000000Z"
+      },
+      {
+        "id": 2514,
+        "user_id": 3731,
+        "team_id": 2317,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:17:31.000000Z",
+        "updated_at": "2026-08-29T14:17:31.000000Z"
+      },
+      {
+        "id": 2516,
+        "user_id": 4145,
+        "team_id": 2467,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:17:38.000000Z",
+        "updated_at": "2026-08-29T14:17:38.000000Z"
+      },
+      {
+        "id": 2519,
+        "user_id": 3642,
+        "team_id": 2269,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:17:49.000000Z",
+        "updated_at": "2026-08-29T14:17:49.000000Z"
+      },
+      {
+        "id": 2523,
+        "user_id": 3933,
+        "team_id": 2421,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:18:29.000000Z",
+        "updated_at": "2026-08-29T14:18:29.000000Z"
+      },
+      {
+        "id": 2528,
+        "user_id": 2459,
+        "team_id": 1596,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:18:44.000000Z",
+        "updated_at": "2026-08-29T14:18:44.000000Z"
+      },
+      {
+        "id": 2540,
+        "user_id": 3439,
+        "team_id": 2171,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:19:58.000000Z",
+        "updated_at": "2026-08-29T14:19:58.000000Z"
+      },
+      {
+        "id": 2541,
+        "user_id": 2483,
+        "team_id": 1612,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:20:01.000000Z",
+        "updated_at": "2026-08-29T14:20:01.000000Z"
+      },
+      {
+        "id": 2542,
+        "user_id": 4299,
+        "team_id": 2603,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:20:04.000000Z",
+        "updated_at": "2026-08-29T14:20:04.000000Z"
+      },
+      {
+        "id": 2545,
+        "user_id": 2118,
+        "team_id": 1363,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:20:16.000000Z",
+        "updated_at": "2026-08-29T14:20:16.000000Z"
+      },
+      {
+        "id": 2557,
+        "user_id": 3646,
+        "team_id": 2271,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:21:26.000000Z",
+        "updated_at": "2026-08-29T14:21:26.000000Z"
+      },
+      {
+        "id": 2562,
+        "user_id": 3296,
+        "team_id": 2100,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:21:57.000000Z",
+        "updated_at": "2026-08-29T14:21:57.000000Z"
+      },
+      {
+        "id": 2564,
+        "user_id": 2972,
+        "team_id": 1896,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:22:06.000000Z",
+        "updated_at": "2026-08-29T14:22:06.000000Z"
+      },
+      {
+        "id": 2570,
+        "user_id": 3884,
+        "team_id": 2318,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:22:25.000000Z",
+        "updated_at": "2026-08-29T14:22:25.000000Z"
+      },
+      {
+        "id": 2580,
+        "user_id": 4275,
+        "team_id": 2296,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:23:16.000000Z",
+        "updated_at": "2026-08-29T14:23:16.000000Z"
+      },
+      {
+        "id": 2582,
+        "user_id": 4174,
+        "team_id": 2537,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:23:19.000000Z",
+        "updated_at": "2026-08-29T14:23:19.000000Z"
+      },
+      {
+        "id": 2583,
+        "user_id": 3139,
+        "team_id": 2002,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:23:20.000000Z",
+        "updated_at": "2026-08-29T14:23:20.000000Z"
+      },
+      {
+        "id": 2585,
+        "user_id": 4027,
+        "team_id": 2465,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:23:24.000000Z",
+        "updated_at": "2026-08-29T14:23:24.000000Z"
+      },
+      {
+        "id": 2587,
+        "user_id": 3321,
+        "team_id": 2114,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:23:50.000000Z",
+        "updated_at": "2026-08-29T14:23:50.000000Z"
+      },
+      {
+        "id": 2590,
+        "user_id": 3435,
+        "team_id": 2164,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:24:13.000000Z",
+        "updated_at": "2026-08-29T14:24:13.000000Z"
+      },
+      {
+        "id": 2592,
+        "user_id": 3614,
+        "team_id": 1871,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:24:25.000000Z",
+        "updated_at": "2026-08-29T14:24:25.000000Z"
+      },
+      {
+        "id": 2594,
+        "user_id": 3710,
+        "team_id": 2233,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:24:37.000000Z",
+        "updated_at": "2026-08-29T14:24:37.000000Z"
+      },
+      {
+        "id": 2604,
+        "user_id": 2707,
+        "team_id": 1686,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:25:40.000000Z",
+        "updated_at": "2026-08-29T14:25:40.000000Z"
+      },
+      {
+        "id": 2606,
+        "user_id": 3521,
+        "team_id": 2213,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:25:49.000000Z",
+        "updated_at": "2026-08-29T14:25:49.000000Z"
+      },
+      {
+        "id": 2614,
+        "user_id": 2683,
+        "team_id": 1723,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:26:37.000000Z",
+        "updated_at": "2026-08-29T14:26:37.000000Z"
+      },
+      {
+        "id": 2623,
+        "user_id": 3963,
+        "team_id": 2432,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:27:18.000000Z",
+        "updated_at": "2026-08-29T14:27:18.000000Z"
+      },
+      {
+        "id": 2626,
+        "user_id": 4179,
+        "team_id": 2538,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:27:29.000000Z",
+        "updated_at": "2026-08-29T14:27:29.000000Z"
+      },
+      {
+        "id": 2629,
+        "user_id": 3103,
+        "team_id": 1981,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:27:33.000000Z",
+        "updated_at": "2026-08-29T14:27:33.000000Z"
+      },
+      {
+        "id": 2633,
+        "user_id": 3267,
+        "team_id": 2081,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:27:48.000000Z",
+        "updated_at": "2026-08-29T14:27:48.000000Z"
+      },
+      {
+        "id": 2638,
+        "user_id": 3450,
+        "team_id": 2176,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:28:01.000000Z",
+        "updated_at": "2026-08-29T14:28:01.000000Z"
+      },
+      {
+        "id": 2641,
+        "user_id": 4158,
+        "team_id": 2532,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:28:19.000000Z",
+        "updated_at": "2026-08-29T14:28:19.000000Z"
+      },
+      {
+        "id": 2645,
+        "user_id": 3862,
+        "team_id": 2279,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:28:50.000000Z",
+        "updated_at": "2026-08-29T14:28:50.000000Z"
+      },
+      {
+        "id": 2650,
+        "user_id": 2523,
+        "team_id": 1634,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:29:18.000000Z",
+        "updated_at": "2026-08-29T14:29:18.000000Z"
+      },
+      {
+        "id": 2654,
+        "user_id": 2970,
+        "team_id": 1895,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:29:37.000000Z",
+        "updated_at": "2026-08-29T14:29:37.000000Z"
+      },
+      {
+        "id": 2656,
+        "user_id": 3965,
+        "team_id": 2429,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:29:38.000000Z",
+        "updated_at": "2026-08-29T14:29:38.000000Z"
+      },
+      {
+        "id": 2669,
+        "user_id": 3620,
+        "team_id": 2251,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:31:09.000000Z",
+        "updated_at": "2026-08-29T14:31:09.000000Z"
+      },
+      {
+        "id": 2673,
+        "user_id": 2421,
+        "team_id": 1574,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:31:33.000000Z",
+        "updated_at": "2026-08-29T14:31:33.000000Z"
+      },
+      {
+        "id": 2674,
+        "user_id": 4198,
+        "team_id": 2550,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:31:34.000000Z",
+        "updated_at": "2026-08-29T14:31:34.000000Z"
+      },
+      {
+        "id": 2679,
+        "user_id": 2871,
+        "team_id": 1834,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:31:59.000000Z",
+        "updated_at": "2026-08-29T14:31:59.000000Z"
+      },
+      {
+        "id": 2681,
+        "user_id": 2174,
+        "team_id": 1410,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:32:06.000000Z",
+        "updated_at": "2026-08-29T14:32:06.000000Z"
+      },
+      {
+        "id": 2683,
+        "user_id": 4149,
+        "team_id": 2527,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:32:13.000000Z",
+        "updated_at": "2026-08-29T14:32:13.000000Z"
+      },
+      {
+        "id": 2684,
+        "user_id": 4006,
+        "team_id": 2454,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:32:24.000000Z",
+        "updated_at": "2026-08-29T14:32:24.000000Z"
+      },
+      {
+        "id": 2685,
+        "user_id": 2644,
+        "team_id": 1705,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:32:28.000000Z",
+        "updated_at": "2026-08-29T14:32:28.000000Z"
+      },
+      {
+        "id": 2689,
+        "user_id": 2847,
+        "team_id": 1820,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:32:55.000000Z",
+        "updated_at": "2026-08-29T14:32:55.000000Z"
+      },
+      {
+        "id": 2692,
+        "user_id": 3280,
+        "team_id": 2086,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:33:02.000000Z",
+        "updated_at": "2026-08-29T14:33:02.000000Z"
+      },
+      {
+        "id": 2695,
+        "user_id": 2448,
+        "team_id": 1381,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:33:30.000000Z",
+        "updated_at": "2026-08-29T14:33:30.000000Z"
+      },
+      {
+        "id": 2696,
+        "user_id": 3202,
+        "team_id": 2038,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:33:33.000000Z",
+        "updated_at": "2026-08-29T14:33:33.000000Z"
+      },
+      {
+        "id": 2697,
+        "user_id": 2599,
+        "team_id": 1683,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:33:33.000000Z",
+        "updated_at": "2026-08-29T14:33:33.000000Z"
+      },
+      {
+        "id": 2701,
+        "user_id": 3469,
+        "team_id": 2183,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:33:55.000000Z",
+        "updated_at": "2026-08-29T14:33:55.000000Z"
+      },
+      {
+        "id": 2706,
+        "user_id": 4302,
+        "team_id": 2543,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:34:34.000000Z",
+        "updated_at": "2026-08-29T14:34:34.000000Z"
+      },
+      {
+        "id": 2713,
+        "user_id": 3388,
+        "team_id": 2142,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:35:10.000000Z",
+        "updated_at": "2026-08-29T14:35:10.000000Z"
+      },
+      {
+        "id": 2714,
+        "user_id": 4354,
+        "team_id": 2625,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:35:11.000000Z",
+        "updated_at": "2026-08-29T14:35:11.000000Z"
+      },
+      {
+        "id": 2715,
+        "user_id": 3379,
+        "team_id": 2139,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:35:17.000000Z",
+        "updated_at": "2026-08-29T14:35:17.000000Z"
+      },
+      {
+        "id": 2721,
+        "user_id": 3222,
+        "team_id": 2053,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:35:28.000000Z",
+        "updated_at": "2026-08-29T14:35:28.000000Z"
+      },
+      {
+        "id": 2722,
+        "user_id": 3909,
+        "team_id": 2415,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:35:33.000000Z",
+        "updated_at": "2026-08-29T14:35:33.000000Z"
+      },
+      {
+        "id": 2728,
+        "user_id": 3542,
+        "team_id": 2225,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:35:53.000000Z",
+        "updated_at": "2026-08-29T14:35:53.000000Z"
+      },
+      {
+        "id": 2733,
+        "user_id": 3131,
+        "team_id": 1997,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:36:28.000000Z",
+        "updated_at": "2026-08-29T14:36:28.000000Z"
+      },
+      {
+        "id": 2736,
+        "user_id": 3911,
+        "team_id": 2417,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:36:56.000000Z",
+        "updated_at": "2026-08-29T14:36:56.000000Z"
+      },
+      {
+        "id": 2742,
+        "user_id": 4069,
+        "team_id": 2485,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:37:33.000000Z",
+        "updated_at": "2026-08-29T14:37:33.000000Z"
+      },
+      {
+        "id": 2745,
+        "user_id": 3053,
+        "team_id": 1950,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:38:06.000000Z",
+        "updated_at": "2026-08-29T14:38:06.000000Z"
+      },
+      {
+        "id": 2749,
+        "user_id": 2701,
+        "team_id": 1737,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:38:34.000000Z",
+        "updated_at": "2026-08-29T14:38:34.000000Z"
+      },
+      {
+        "id": 2750,
+        "user_id": 2602,
+        "team_id": 1684,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:38:35.000000Z",
+        "updated_at": "2026-08-29T14:38:35.000000Z"
+      },
+      {
+        "id": 2752,
+        "user_id": 3810,
+        "team_id": 2357,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:39:02.000000Z",
+        "updated_at": "2026-08-29T14:39:02.000000Z"
+      },
+      {
+        "id": 2754,
+        "user_id": 3371,
+        "team_id": 2031,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:39:28.000000Z",
+        "updated_at": "2026-08-29T14:39:28.000000Z"
+      },
+      {
+        "id": 2755,
+        "user_id": 2279,
+        "team_id": 1479,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:39:44.000000Z",
+        "updated_at": "2026-08-29T14:39:44.000000Z"
+      },
+      {
+        "id": 2757,
+        "user_id": 3539,
+        "team_id": 2221,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:39:51.000000Z",
+        "updated_at": "2026-08-29T14:39:51.000000Z"
+      },
+      {
+        "id": 2760,
+        "user_id": 4007,
+        "team_id": 2449,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:39:53.000000Z",
+        "updated_at": "2026-08-29T14:39:53.000000Z"
+      },
+      {
+        "id": 2763,
+        "user_id": 4154,
+        "team_id": 2254,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:40:42.000000Z",
+        "updated_at": "2026-08-29T14:40:42.000000Z"
+      },
+      {
+        "id": 2765,
+        "user_id": 2834,
+        "team_id": 1811,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:40:51.000000Z",
+        "updated_at": "2026-08-29T14:40:51.000000Z"
+      },
+      {
+        "id": 2776,
+        "user_id": 4214,
+        "team_id": 1882,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:42:15.000000Z",
+        "updated_at": "2026-08-29T14:42:15.000000Z"
+      },
+      {
+        "id": 2782,
+        "user_id": 3472,
+        "team_id": 2185,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:42:50.000000Z",
+        "updated_at": "2026-08-29T14:42:50.000000Z"
+      },
+      {
+        "id": 2788,
+        "user_id": 2278,
+        "team_id": 1478,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:43:12.000000Z",
+        "updated_at": "2026-08-29T14:43:12.000000Z"
+      },
+      {
+        "id": 2789,
+        "user_id": 3715,
+        "team_id": 2256,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:43:19.000000Z",
+        "updated_at": "2026-08-29T14:43:19.000000Z"
+      },
+      {
+        "id": 2790,
+        "user_id": 4333,
+        "team_id": 2609,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:43:34.000000Z",
+        "updated_at": "2026-08-29T14:43:34.000000Z"
+      },
+      {
+        "id": 2797,
+        "user_id": 4261,
+        "team_id": 2586,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:44:13.000000Z",
+        "updated_at": "2026-08-29T14:44:13.000000Z"
+      },
+      {
+        "id": 2798,
+        "user_id": 3020,
+        "team_id": 1924,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:45:02.000000Z",
+        "updated_at": "2026-08-29T14:45:02.000000Z"
+      },
+      {
+        "id": 2802,
+        "user_id": 2904,
+        "team_id": 1423,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:46:01.000000Z",
+        "updated_at": "2026-08-29T14:46:01.000000Z"
+      },
+      {
+        "id": 2808,
+        "user_id": 3580,
+        "team_id": 2242,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:46:41.000000Z",
+        "updated_at": "2026-08-29T14:46:41.000000Z"
+      },
+      {
+        "id": 2823,
+        "user_id": 4352,
+        "team_id": 2624,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:49:08.000000Z",
+        "updated_at": "2026-08-29T14:49:08.000000Z"
+      },
+      {
+        "id": 2826,
+        "user_id": 3623,
+        "team_id": 2257,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:49:48.000000Z",
+        "updated_at": "2026-08-29T14:49:48.000000Z"
+      },
+      {
+        "id": 2828,
+        "user_id": 3842,
+        "team_id": 2379,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:50:06.000000Z",
+        "updated_at": "2026-08-29T14:50:06.000000Z"
+      },
+      {
+        "id": 2832,
+        "user_id": 4041,
+        "team_id": 2473,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:50:34.000000Z",
+        "updated_at": "2026-08-29T14:50:34.000000Z"
+      },
+      {
+        "id": 2837,
+        "user_id": 3986,
+        "team_id": 2440,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:51:14.000000Z",
+        "updated_at": "2026-08-29T14:51:14.000000Z"
+      },
+      {
+        "id": 2848,
+        "user_id": 3897,
+        "team_id": 2405,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:52:55.000000Z",
+        "updated_at": "2026-08-29T14:52:55.000000Z"
+      },
+      {
+        "id": 2853,
+        "user_id": 3867,
+        "team_id": 2391,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:53:45.000000Z",
+        "updated_at": "2026-08-29T14:53:45.000000Z"
+      },
+      {
+        "id": 2863,
+        "user_id": 4246,
+        "team_id": 2579,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:54:38.000000Z",
+        "updated_at": "2026-08-29T14:54:38.000000Z"
+      },
+      {
+        "id": 2868,
+        "user_id": 2903,
+        "team_id": 1760,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:55:01.000000Z",
+        "updated_at": "2026-08-29T14:55:01.000000Z"
+      },
+      {
+        "id": 2882,
+        "user_id": 3653,
+        "team_id": 2272,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:57:35.000000Z",
+        "updated_at": "2026-08-29T14:57:35.000000Z"
+      },
+      {
+        "id": 2883,
+        "user_id": 4012,
+        "team_id": 2306,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:57:41.000000Z",
+        "updated_at": "2026-08-29T14:57:41.000000Z"
+      },
+      {
+        "id": 2891,
+        "user_id": 4197,
+        "team_id": 2549,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:58:37.000000Z",
+        "updated_at": "2026-08-29T14:58:37.000000Z"
+      },
+      {
+        "id": 2892,
+        "user_id": 3110,
+        "team_id": 1810,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T14:58:44.000000Z",
+        "updated_at": "2026-08-29T14:58:44.000000Z"
+      },
+      {
+        "id": 2908,
+        "user_id": 2867,
+        "team_id": 1831,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:00:47.000000Z",
+        "updated_at": "2026-08-29T15:00:47.000000Z"
+      },
+      {
+        "id": 2911,
+        "user_id": 3893,
+        "team_id": 2402,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:01:37.000000Z",
+        "updated_at": "2026-08-29T15:01:37.000000Z"
+      },
+      {
+        "id": 2919,
+        "user_id": 3610,
+        "team_id": 1849,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:02:19.000000Z",
+        "updated_at": "2026-08-29T15:02:19.000000Z"
+      },
+      {
+        "id": 2924,
+        "user_id": 4373,
+        "team_id": 2635,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:02:46.000000Z",
+        "updated_at": "2026-08-29T15:02:46.000000Z"
+      },
+      {
+        "id": 2925,
+        "user_id": 3742,
+        "team_id": 2322,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:02:50.000000Z",
+        "updated_at": "2026-08-29T15:02:50.000000Z"
+      },
+      {
+        "id": 2928,
+        "user_id": 3718,
+        "team_id": 2313,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:03:26.000000Z",
+        "updated_at": "2026-08-29T15:03:26.000000Z"
+      },
+      {
+        "id": 2930,
+        "user_id": 3554,
+        "team_id": 2229,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:03:35.000000Z",
+        "updated_at": "2026-08-29T15:03:35.000000Z"
+      },
+      {
+        "id": 2936,
+        "user_id": 2647,
+        "team_id": 1706,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:04:31.000000Z",
+        "updated_at": "2026-08-29T15:04:31.000000Z"
+      },
+      {
+        "id": 2939,
+        "user_id": 3839,
+        "team_id": 2376,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:04:39.000000Z",
+        "updated_at": "2026-08-29T15:04:39.000000Z"
+      },
+      {
+        "id": 2944,
+        "user_id": 4185,
+        "team_id": 2541,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:05:25.000000Z",
+        "updated_at": "2026-08-29T15:05:25.000000Z"
+      },
+      {
+        "id": 2956,
+        "user_id": 2872,
+        "team_id": 1835,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:07:14.000000Z",
+        "updated_at": "2026-08-29T15:07:14.000000Z"
+      },
+      {
+        "id": 2961,
+        "user_id": 3669,
+        "team_id": 2055,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:07:57.000000Z",
+        "updated_at": "2026-08-29T15:07:57.000000Z"
+      },
+      {
+        "id": 2962,
+        "user_id": 4304,
+        "team_id": 2338,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:08:03.000000Z",
+        "updated_at": "2026-08-29T15:08:03.000000Z"
+      },
+      {
+        "id": 2970,
+        "user_id": 4345,
+        "team_id": 2620,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:09:20.000000Z",
+        "updated_at": "2026-08-29T15:09:20.000000Z"
+      },
+      {
+        "id": 2977,
+        "user_id": 2270,
+        "team_id": 1472,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:09:55.000000Z",
+        "updated_at": "2026-08-29T15:09:55.000000Z"
+      },
+      {
+        "id": 2981,
+        "user_id": 4130,
+        "team_id": 2455,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:10:30.000000Z",
+        "updated_at": "2026-08-29T15:10:30.000000Z"
+      },
+      {
+        "id": 2990,
+        "user_id": 3712,
+        "team_id": 2310,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:11:21.000000Z",
+        "updated_at": "2026-08-29T15:11:21.000000Z"
+      },
+      {
+        "id": 2996,
+        "user_id": 2385,
+        "team_id": 1550,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:11:42.000000Z",
+        "updated_at": "2026-08-29T15:11:42.000000Z"
+      },
+      {
+        "id": 2999,
+        "user_id": 2631,
+        "team_id": 1689,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:12:57.000000Z",
+        "updated_at": "2026-08-29T15:12:57.000000Z"
+      },
+      {
+        "id": 3000,
+        "user_id": 3316,
+        "team_id": 2110,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:13:09.000000Z",
+        "updated_at": "2026-08-29T15:13:09.000000Z"
+      },
+      {
+        "id": 3004,
+        "user_id": 3288,
+        "team_id": 2091,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:14:08.000000Z",
+        "updated_at": "2026-08-29T15:14:08.000000Z"
+      },
+      {
+        "id": 3011,
+        "user_id": 3044,
+        "team_id": 1943,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:15:03.000000Z",
+        "updated_at": "2026-08-29T15:15:03.000000Z"
+      },
+      {
+        "id": 3021,
+        "user_id": 4389,
+        "team_id": 2547,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:16:23.000000Z",
+        "updated_at": "2026-08-29T15:16:23.000000Z"
+      },
+      {
+        "id": 3035,
+        "user_id": 4219,
+        "team_id": 2561,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:18:10.000000Z",
+        "updated_at": "2026-08-29T15:18:10.000000Z"
+      },
+      {
+        "id": 3044,
+        "user_id": 2756,
+        "team_id": 1769,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:20:02.000000Z",
+        "updated_at": "2026-08-29T15:20:02.000000Z"
+      },
+      {
+        "id": 3046,
+        "user_id": 3382,
+        "team_id": 2135,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:20:26.000000Z",
+        "updated_at": "2026-08-29T15:20:26.000000Z"
+      },
+      {
+        "id": 3049,
+        "user_id": 4144,
+        "team_id": 2524,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:21:04.000000Z",
+        "updated_at": "2026-08-29T15:21:04.000000Z"
+      },
+      {
+        "id": 3050,
+        "user_id": 3109,
+        "team_id": 1985,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:21:04.000000Z",
+        "updated_at": "2026-08-29T15:21:04.000000Z"
+      },
+      {
+        "id": 3056,
+        "user_id": 4055,
+        "team_id": 2479,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:21:20.000000Z",
+        "updated_at": "2026-08-29T15:21:20.000000Z"
+      },
+      {
+        "id": 3057,
+        "user_id": 3784,
+        "team_id": 2341,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:21:21.000000Z",
+        "updated_at": "2026-08-29T15:21:21.000000Z"
+      },
+      {
+        "id": 3065,
+        "user_id": 3287,
+        "team_id": 2090,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:23:10.000000Z",
+        "updated_at": "2026-08-29T15:23:10.000000Z"
+      },
+      {
+        "id": 3073,
+        "user_id": 3306,
+        "team_id": 2105,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:24:51.000000Z",
+        "updated_at": "2026-08-29T15:24:51.000000Z"
+      },
+      {
+        "id": 3091,
+        "user_id": 4009,
+        "team_id": 2456,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:27:04.000000Z",
+        "updated_at": "2026-08-29T15:27:04.000000Z"
+      },
+      {
+        "id": 3092,
+        "user_id": 4340,
+        "team_id": 2598,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:27:14.000000Z",
+        "updated_at": "2026-08-29T15:27:14.000000Z"
+      },
+      {
+        "id": 3098,
+        "user_id": 4411,
+        "team_id": 2655,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:27:47.000000Z",
+        "updated_at": "2026-08-29T15:27:47.000000Z"
+      },
+      {
+        "id": 3100,
+        "user_id": 2489,
+        "team_id": 1615,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:28:29.000000Z",
+        "updated_at": "2026-08-29T15:28:29.000000Z"
+      },
+      {
+        "id": 3111,
+        "user_id": 2486,
+        "team_id": 1393,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:30:08.000000Z",
+        "updated_at": "2026-08-29T15:30:08.000000Z"
+      },
+      {
+        "id": 3130,
+        "user_id": 4381,
+        "team_id": 2640,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:34:46.000000Z",
+        "updated_at": "2026-08-29T15:34:46.000000Z"
+      },
+      {
+        "id": 3142,
+        "user_id": 4453,
+        "team_id": 2673,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:38:11.000000Z",
+        "updated_at": "2026-08-29T15:38:11.000000Z"
+      },
+      {
+        "id": 3160,
+        "user_id": 3407,
+        "team_id": 2148,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:42:38.000000Z",
+        "updated_at": "2026-08-29T15:42:38.000000Z"
+      },
+      {
+        "id": 3161,
+        "user_id": 2721,
+        "team_id": 1748,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:43:01.000000Z",
+        "updated_at": "2026-08-29T15:43:01.000000Z"
+      },
+      {
+        "id": 3173,
+        "user_id": 4106,
+        "team_id": 2502,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:44:42.000000Z",
+        "updated_at": "2026-08-29T15:44:42.000000Z"
+      },
+      {
+        "id": 3177,
+        "user_id": 3604,
+        "team_id": 2249,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:45:24.000000Z",
+        "updated_at": "2026-08-29T15:45:24.000000Z"
+      },
+      {
+        "id": 3182,
+        "user_id": 4171,
+        "team_id": 2535,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:46:37.000000Z",
+        "updated_at": "2026-08-29T15:46:37.000000Z"
+      },
+      {
+        "id": 3189,
+        "user_id": 4428,
+        "team_id": 2103,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:47:59.000000Z",
+        "updated_at": "2026-08-29T15:47:59.000000Z"
+      },
+      {
+        "id": 3190,
+        "user_id": 3475,
+        "team_id": 2187,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:48:20.000000Z",
+        "updated_at": "2026-08-29T15:48:20.000000Z"
+      },
+      {
+        "id": 3193,
+        "user_id": 4102,
+        "team_id": 2424,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:48:31.000000Z",
+        "updated_at": "2026-08-29T15:48:31.000000Z"
+      },
+      {
+        "id": 3210,
+        "user_id": 4423,
+        "team_id": 2025,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:52:36.000000Z",
+        "updated_at": "2026-08-29T15:52:36.000000Z"
+      },
+      {
+        "id": 3216,
+        "user_id": 2360,
+        "team_id": 1505,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:54:37.000000Z",
+        "updated_at": "2026-08-29T15:54:37.000000Z"
+      },
+      {
+        "id": 3218,
+        "user_id": 2888,
+        "team_id": 1847,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:54:41.000000Z",
+        "updated_at": "2026-08-29T15:54:41.000000Z"
+      },
+      {
+        "id": 3219,
+        "user_id": 4276,
+        "team_id": 2593,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:55:02.000000Z",
+        "updated_at": "2026-08-29T15:55:02.000000Z"
+      },
+      {
+        "id": 3224,
+        "user_id": 4401,
+        "team_id": 2649,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:55:47.000000Z",
+        "updated_at": "2026-08-29T15:55:47.000000Z"
+      },
+      {
+        "id": 3233,
+        "user_id": 2370,
+        "team_id": 1542,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T15:57:55.000000Z",
+        "updated_at": "2026-08-29T15:57:55.000000Z"
+      },
+      {
+        "id": 3249,
+        "user_id": 3968,
+        "team_id": 2434,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:01:54.000000Z",
+        "updated_at": "2026-08-29T16:01:54.000000Z"
+      },
+      {
+        "id": 3252,
+        "user_id": 2460,
+        "team_id": 1597,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:02:28.000000Z",
+        "updated_at": "2026-08-29T16:02:28.000000Z"
+      },
+      {
+        "id": 3267,
+        "user_id": 4265,
+        "team_id": 2355,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:05:51.000000Z",
+        "updated_at": "2026-08-29T16:05:51.000000Z"
+      },
+      {
+        "id": 3269,
+        "user_id": 3032,
+        "team_id": 1932,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:06:05.000000Z",
+        "updated_at": "2026-08-29T16:06:05.000000Z"
+      },
+      {
+        "id": 3282,
+        "user_id": 4310,
+        "team_id": 2607,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:08:52.000000Z",
+        "updated_at": "2026-08-29T16:08:52.000000Z"
+      },
+      {
+        "id": 3296,
+        "user_id": 4476,
+        "team_id": 2329,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:11:06.000000Z",
+        "updated_at": "2026-08-29T16:11:06.000000Z"
+      },
+      {
+        "id": 3327,
+        "user_id": 3094,
+        "team_id": 1923,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:16:27.000000Z",
+        "updated_at": "2026-08-29T16:16:27.000000Z"
+      },
+      {
+        "id": 3329,
+        "user_id": 4463,
+        "team_id": 2567,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:16:54.000000Z",
+        "updated_at": "2026-08-29T16:16:54.000000Z"
+      },
+      {
+        "id": 3336,
+        "user_id": 3095,
+        "team_id": 1977,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:17:23.000000Z",
+        "updated_at": "2026-08-29T16:17:23.000000Z"
+      },
+      {
+        "id": 3339,
+        "user_id": 3315,
+        "team_id": 2107,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:18:14.000000Z",
+        "updated_at": "2026-08-29T16:18:14.000000Z"
+      },
+      {
+        "id": 3358,
+        "user_id": 3259,
+        "team_id": 2077,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:20:41.000000Z",
+        "updated_at": "2026-08-29T16:20:41.000000Z"
+      },
+      {
+        "id": 3393,
+        "user_id": 2519,
+        "team_id": 1630,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:25:52.000000Z",
+        "updated_at": "2026-08-29T16:25:52.000000Z"
+      },
+      {
+        "id": 3396,
+        "user_id": 3327,
+        "team_id": 2118,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:26:24.000000Z",
+        "updated_at": "2026-08-29T16:26:24.000000Z"
+      },
+      {
+        "id": 3408,
+        "user_id": 4461,
+        "team_id": 2323,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:27:45.000000Z",
+        "updated_at": "2026-08-29T16:27:45.000000Z"
+      },
+      {
+        "id": 3430,
+        "user_id": 4084,
+        "team_id": 2493,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:31:22.000000Z",
+        "updated_at": "2026-08-29T16:31:22.000000Z"
+      },
+      {
+        "id": 3431,
+        "user_id": 4347,
+        "team_id": 2621,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:31:36.000000Z",
+        "updated_at": "2026-08-29T16:31:36.000000Z"
+      },
+      {
+        "id": 3464,
+        "user_id": 4503,
+        "team_id": 2475,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:39:22.000000Z",
+        "updated_at": "2026-08-29T16:39:22.000000Z"
+      },
+      {
+        "id": 3472,
+        "user_id": 4133,
+        "team_id": 2137,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:41:13.000000Z",
+        "updated_at": "2026-08-29T16:41:13.000000Z"
+      },
+      {
+        "id": 3473,
+        "user_id": 3576,
+        "team_id": 1733,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:41:22.000000Z",
+        "updated_at": "2026-08-29T16:41:22.000000Z"
+      },
+      {
+        "id": 3479,
+        "user_id": 2829,
+        "team_id": 1809,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:42:54.000000Z",
+        "updated_at": "2026-08-29T16:42:54.000000Z"
+      },
+      {
+        "id": 3518,
+        "user_id": 4475,
+        "team_id": 2662,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:50:35.000000Z",
+        "updated_at": "2026-08-29T16:50:35.000000Z"
+      },
+      {
+        "id": 3523,
+        "user_id": 2853,
+        "team_id": 1823,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:51:50.000000Z",
+        "updated_at": "2026-08-29T16:51:50.000000Z"
+      },
+      {
+        "id": 3540,
+        "user_id": 3902,
+        "team_id": 2410,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:55:21.000000Z",
+        "updated_at": "2026-08-29T16:55:21.000000Z"
+      },
+      {
+        "id": 3551,
+        "user_id": 4510,
+        "team_id": 2615,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T16:57:31.000000Z",
+        "updated_at": "2026-08-29T16:57:31.000000Z"
+      },
+      {
+        "id": 3565,
+        "user_id": 3662,
+        "team_id": 2282,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T17:00:06.000000Z",
+        "updated_at": "2026-08-29T17:00:06.000000Z"
+      },
+      {
+        "id": 3634,
+        "user_id": 4485,
+        "team_id": 2693,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T17:12:39.000000Z",
+        "updated_at": "2026-08-29T17:12:39.000000Z"
+      },
+      {
+        "id": 3653,
+        "user_id": 2966,
+        "team_id": 1891,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T17:15:19.000000Z",
+        "updated_at": "2026-08-29T17:15:19.000000Z"
+      },
+      {
+        "id": 3754,
+        "user_id": 3989,
+        "team_id": 2443,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T17:30:41.000000Z",
+        "updated_at": "2026-08-29T17:30:41.000000Z"
+      },
+      {
+        "id": 3783,
+        "user_id": 4460,
+        "team_id": 2679,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T17:35:15.000000Z",
+        "updated_at": "2026-08-29T17:35:15.000000Z"
+      },
+      {
+        "id": 3797,
+        "user_id": 3866,
+        "team_id": 2276,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T17:36:34.000000Z",
+        "updated_at": "2026-08-29T17:36:34.000000Z"
+      },
+      {
+        "id": 3803,
+        "user_id": 3427,
+        "team_id": 2159,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T17:37:13.000000Z",
+        "updated_at": "2026-08-29T17:37:13.000000Z"
+      },
+      {
+        "id": 3870,
+        "user_id": 3775,
+        "team_id": 2337,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T17:49:08.000000Z",
+        "updated_at": "2026-08-29T17:49:08.000000Z"
+      },
+      {
+        "id": 3918,
+        "user_id": 4534,
+        "team_id": 2715,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T17:57:59.000000Z",
+        "updated_at": "2026-08-29T17:57:59.000000Z"
+      },
+      {
+        "id": 3921,
+        "user_id": 4588,
+        "team_id": 2744,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T17:58:44.000000Z",
+        "updated_at": "2026-08-29T17:58:44.000000Z"
+      },
+      {
+        "id": 3925,
+        "user_id": 2819,
+        "team_id": 1742,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T18:00:22.000000Z",
+        "updated_at": "2026-08-29T18:00:22.000000Z"
+      },
+      {
+        "id": 3932,
+        "user_id": 4562,
+        "team_id": 2723,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T18:03:45.000000Z",
+        "updated_at": "2026-08-29T18:03:45.000000Z"
+      },
+      {
+        "id": 3971,
+        "user_id": 4525,
+        "team_id": 2704,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T18:07:59.000000Z",
+        "updated_at": "2026-08-29T18:07:59.000000Z"
+      },
+      {
+        "id": 3979,
+        "user_id": 3480,
+        "team_id": 2192,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T18:08:42.000000Z",
+        "updated_at": "2026-08-29T18:08:42.000000Z"
+      },
+      {
+        "id": 4048,
+        "user_id": 4540,
+        "team_id": 1873,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T18:14:25.000000Z",
+        "updated_at": "2026-08-29T18:14:25.000000Z"
+      },
+      {
+        "id": 4096,
+        "user_id": 2236,
+        "team_id": 1451,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T18:20:07.000000Z",
+        "updated_at": "2026-08-29T18:20:07.000000Z"
+      },
+      {
+        "id": 4266,
+        "user_id": 2352,
+        "team_id": 1534,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T18:42:41.000000Z",
+        "updated_at": "2026-08-29T18:42:41.000000Z"
+      },
+      {
+        "id": 4303,
+        "user_id": 3591,
+        "team_id": 2198,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T18:48:11.000000Z",
+        "updated_at": "2026-08-29T18:48:11.000000Z"
+      },
+      {
+        "id": 4310,
+        "user_id": 3171,
+        "team_id": 2024,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T18:48:52.000000Z",
+        "updated_at": "2026-08-29T18:48:52.000000Z"
+      },
+      {
+        "id": 4321,
+        "user_id": 4140,
+        "team_id": 1803,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T18:49:45.000000Z",
+        "updated_at": "2026-08-29T18:49:45.000000Z"
+      },
+      {
+        "id": 4348,
+        "user_id": 3192,
+        "team_id": 1933,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T18:54:45.000000Z",
+        "updated_at": "2026-08-29T18:54:45.000000Z"
+      },
+      {
+        "id": 4368,
+        "user_id": 4049,
+        "team_id": 2367,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T18:57:03.000000Z",
+        "updated_at": "2026-08-29T18:57:03.000000Z"
+      },
+      {
+        "id": 4372,
+        "user_id": 2492,
+        "team_id": 1616,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T18:57:18.000000Z",
+        "updated_at": "2026-08-29T18:57:18.000000Z"
+      },
+      {
+        "id": 4522,
+        "user_id": 4610,
+        "team_id": 2759,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T19:14:26.000000Z",
+        "updated_at": "2026-08-29T19:14:26.000000Z"
+      },
+      {
+        "id": 4543,
+        "user_id": 4601,
+        "team_id": 1956,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T19:18:23.000000Z",
+        "updated_at": "2026-08-29T19:18:23.000000Z"
+      },
+      {
+        "id": 4584,
+        "user_id": 4034,
+        "team_id": 2468,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T19:24:19.000000Z",
+        "updated_at": "2026-08-29T19:24:19.000000Z"
+      },
+      {
+        "id": 4585,
+        "user_id": 3752,
+        "team_id": 2293,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T19:24:52.000000Z",
+        "updated_at": "2026-08-29T19:24:52.000000Z"
+      },
+      {
+        "id": 4663,
+        "user_id": 3408,
+        "team_id": 2149,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T19:39:25.000000Z",
+        "updated_at": "2026-08-29T19:39:25.000000Z"
+      },
+      {
+        "id": 4678,
+        "user_id": 4641,
+        "team_id": 2784,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T19:41:45.000000Z",
+        "updated_at": "2026-08-29T19:41:45.000000Z"
+      },
+      {
+        "id": 4691,
+        "user_id": 3735,
+        "team_id": 2319,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T19:43:54.000000Z",
+        "updated_at": "2026-08-29T19:43:54.000000Z"
+      },
+      {
+        "id": 4700,
+        "user_id": 2417,
+        "team_id": 1605,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T19:44:58.000000Z",
+        "updated_at": "2026-08-29T19:44:58.000000Z"
+      },
+      {
+        "id": 4714,
+        "user_id": 4447,
+        "team_id": 2167,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T19:48:03.000000Z",
+        "updated_at": "2026-08-29T19:48:03.000000Z"
+      },
+      {
+        "id": 4727,
+        "user_id": 3133,
+        "team_id": 1999,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T19:51:50.000000Z",
+        "updated_at": "2026-08-29T19:51:50.000000Z"
+      },
+      {
+        "id": 4737,
+        "user_id": 4078,
+        "team_id": 1749,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T19:55:03.000000Z",
+        "updated_at": "2026-08-29T19:55:03.000000Z"
+      },
+      {
+        "id": 4738,
+        "user_id": 4586,
+        "team_id": 2743,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T19:55:10.000000Z",
+        "updated_at": "2026-08-29T19:55:10.000000Z"
+      },
+      {
+        "id": 4784,
+        "user_id": 4572,
+        "team_id": 2731,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T20:07:45.000000Z",
+        "updated_at": "2026-08-29T20:07:45.000000Z"
+      },
+      {
+        "id": 4830,
+        "user_id": 2702,
+        "team_id": 1738,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T20:20:37.000000Z",
+        "updated_at": "2026-08-29T20:20:37.000000Z"
+      },
+      {
+        "id": 4932,
+        "user_id": 3387,
+        "team_id": 2141,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T20:43:12.000000Z",
+        "updated_at": "2026-08-29T20:43:12.000000Z"
+      },
+      {
+        "id": 4940,
+        "user_id": 2159,
+        "team_id": 1399,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T20:44:56.000000Z",
+        "updated_at": "2026-08-29T20:44:56.000000Z"
+      },
+      {
+        "id": 5014,
+        "user_id": 4653,
+        "team_id": 2792,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T21:05:01.000000Z",
+        "updated_at": "2026-08-29T21:05:01.000000Z"
+      },
+      {
+        "id": 5024,
+        "user_id": 2499,
+        "team_id": 1621,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T21:06:12.000000Z",
+        "updated_at": "2026-08-29T21:06:12.000000Z"
+      },
+      {
+        "id": 5158,
+        "user_id": 4606,
+        "team_id": 2757,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T21:26:53.000000Z",
+        "updated_at": "2026-08-29T21:26:53.000000Z"
+      },
+      {
+        "id": 5167,
+        "user_id": 4257,
+        "team_id": 2584,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T21:28:57.000000Z",
+        "updated_at": "2026-08-29T21:28:57.000000Z"
+      },
+      {
+        "id": 5169,
+        "user_id": 2674,
+        "team_id": 1719,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T21:29:08.000000Z",
+        "updated_at": "2026-08-29T21:29:08.000000Z"
+      },
+      {
+        "id": 5255,
+        "user_id": 4663,
+        "team_id": 2799,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T21:43:20.000000Z",
+        "updated_at": "2026-08-29T21:43:20.000000Z"
+      },
+      {
+        "id": 5268,
+        "user_id": 2823,
+        "team_id": 1778,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T21:45:58.000000Z",
+        "updated_at": "2026-08-29T21:45:58.000000Z"
+      },
+      {
+        "id": 5416,
+        "user_id": 2093,
+        "team_id": 1356,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T22:31:59.000000Z",
+        "updated_at": "2026-08-29T22:31:59.000000Z"
+      },
+      {
+        "id": 5474,
+        "user_id": 3337,
+        "team_id": 2122,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T22:52:41.000000Z",
+        "updated_at": "2026-08-29T22:52:41.000000Z"
+      },
+      {
+        "id": 5491,
+        "user_id": 2382,
+        "team_id": 1545,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T22:56:52.000000Z",
+        "updated_at": "2026-08-29T22:56:52.000000Z"
+      },
+      {
+        "id": 5574,
+        "user_id": 3514,
+        "team_id": 2058,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T23:22:02.000000Z",
+        "updated_at": "2026-08-29T23:22:02.000000Z"
+      },
+      {
+        "id": 5609,
+        "user_id": 2539,
+        "team_id": 1645,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T23:34:18.000000Z",
+        "updated_at": "2026-08-29T23:34:18.000000Z"
+      },
+      {
+        "id": 5610,
+        "user_id": 2894,
+        "team_id": 1850,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T23:34:40.000000Z",
+        "updated_at": "2026-08-29T23:34:40.000000Z"
+      },
+      {
+        "id": 5628,
+        "user_id": 4665,
+        "team_id": 2800,
+        "challenge_id": 105,
+        "created_at": "2026-08-29T23:41:59.000000Z",
+        "updated_at": "2026-08-29T23:41:59.000000Z"
+      },
+      {
+        "id": 5670,
+        "user_id": 4209,
+        "team_id": 2556,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T00:12:04.000000Z",
+        "updated_at": "2026-08-30T00:12:04.000000Z"
+      },
+      {
+        "id": 5742,
+        "user_id": 4694,
+        "team_id": 2822,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T00:49:52.000000Z",
+        "updated_at": "2026-08-30T00:49:52.000000Z"
+      },
+      {
+        "id": 5776,
+        "user_id": 3920,
+        "team_id": 2406,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T01:02:13.000000Z",
+        "updated_at": "2026-08-30T01:02:13.000000Z"
+      },
+      {
+        "id": 5789,
+        "user_id": 2410,
+        "team_id": 1569,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T01:10:08.000000Z",
+        "updated_at": "2026-08-30T01:10:08.000000Z"
+      },
+      {
+        "id": 5845,
+        "user_id": 4636,
+        "team_id": 2779,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T01:36:56.000000Z",
+        "updated_at": "2026-08-30T01:36:56.000000Z"
+      },
+      {
+        "id": 5920,
+        "user_id": 3802,
+        "team_id": 2351,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T02:05:59.000000Z",
+        "updated_at": "2026-08-30T02:05:59.000000Z"
+      },
+      {
+        "id": 5935,
+        "user_id": 4409,
+        "team_id": 2530,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T02:11:07.000000Z",
+        "updated_at": "2026-08-30T02:11:07.000000Z"
+      },
+      {
+        "id": 5940,
+        "user_id": 4332,
+        "team_id": 2616,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T02:12:34.000000Z",
+        "updated_at": "2026-08-30T02:12:34.000000Z"
+      },
+      {
+        "id": 5987,
+        "user_id": 4712,
+        "team_id": 2835,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T02:28:01.000000Z",
+        "updated_at": "2026-08-30T02:28:01.000000Z"
+      },
+      {
+        "id": 5994,
+        "user_id": 4701,
+        "team_id": 2827,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T02:30:14.000000Z",
+        "updated_at": "2026-08-30T02:30:14.000000Z"
+      },
+      {
+        "id": 6010,
+        "user_id": 2974,
+        "team_id": 1898,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T02:36:56.000000Z",
+        "updated_at": "2026-08-30T02:36:56.000000Z"
+      },
+      {
+        "id": 6102,
+        "user_id": 4717,
+        "team_id": 2838,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T03:06:20.000000Z",
+        "updated_at": "2026-08-30T03:06:20.000000Z"
+      },
+      {
+        "id": 6155,
+        "user_id": 3168,
+        "team_id": 2021,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T03:25:55.000000Z",
+        "updated_at": "2026-08-30T03:25:55.000000Z"
+      },
+      {
+        "id": 6364,
+        "user_id": 4739,
+        "team_id": 2858,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T05:02:13.000000Z",
+        "updated_at": "2026-08-30T05:02:13.000000Z"
+      },
+      {
+        "id": 6368,
+        "user_id": 3225,
+        "team_id": 2056,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T05:04:38.000000Z",
+        "updated_at": "2026-08-30T05:04:38.000000Z"
+      },
+      {
+        "id": 6374,
+        "user_id": 4685,
+        "team_id": 2814,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T05:07:18.000000Z",
+        "updated_at": "2026-08-30T05:07:18.000000Z"
+      },
+      {
+        "id": 6484,
+        "user_id": 3283,
+        "team_id": 2087,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T05:58:44.000000Z",
+        "updated_at": "2026-08-30T05:58:44.000000Z"
+      },
+      {
+        "id": 6493,
+        "user_id": 3721,
+        "team_id": 2314,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T06:05:28.000000Z",
+        "updated_at": "2026-08-30T06:05:28.000000Z"
+      },
+      {
+        "id": 6529,
+        "user_id": 4748,
+        "team_id": 2865,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T06:25:18.000000Z",
+        "updated_at": "2026-08-30T06:25:18.000000Z"
+      },
+      {
+        "id": 6596,
+        "user_id": 4751,
+        "team_id": 2867,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T06:51:38.000000Z",
+        "updated_at": "2026-08-30T06:51:38.000000Z"
+      },
+      {
+        "id": 6599,
+        "user_id": 4516,
+        "team_id": 2707,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T06:52:47.000000Z",
+        "updated_at": "2026-08-30T06:52:47.000000Z"
+      },
+      {
+        "id": 6631,
+        "user_id": 3631,
+        "team_id": 2263,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T07:08:47.000000Z",
+        "updated_at": "2026-08-30T07:08:47.000000Z"
+      },
+      {
+        "id": 6634,
+        "user_id": 4649,
+        "team_id": 2789,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T07:11:22.000000Z",
+        "updated_at": "2026-08-30T07:11:22.000000Z"
+      },
+      {
+        "id": 6655,
+        "user_id": 4756,
+        "team_id": 2871,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T07:19:39.000000Z",
+        "updated_at": "2026-08-30T07:19:39.000000Z"
+      },
+      {
+        "id": 6764,
+        "user_id": 3025,
+        "team_id": 1929,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T08:05:05.000000Z",
+        "updated_at": "2026-08-30T08:05:05.000000Z"
+      },
+      {
+        "id": 6786,
+        "user_id": 4777,
+        "team_id": 2886,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T08:11:27.000000Z",
+        "updated_at": "2026-08-30T08:11:27.000000Z"
+      },
+      {
+        "id": 6917,
+        "user_id": 4220,
+        "team_id": 2562,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T09:15:33.000000Z",
+        "updated_at": "2026-08-30T09:15:33.000000Z"
+      },
+      {
+        "id": 6925,
+        "user_id": 2827,
+        "team_id": 1807,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T09:19:48.000000Z",
+        "updated_at": "2026-08-30T09:19:48.000000Z"
+      },
+      {
+        "id": 7017,
+        "user_id": 3373,
+        "team_id": 2136,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T10:01:41.000000Z",
+        "updated_at": "2026-08-30T10:01:41.000000Z"
+      },
+      {
+        "id": 7029,
+        "user_id": 3389,
+        "team_id": 1606,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T10:06:46.000000Z",
+        "updated_at": "2026-08-30T10:06:46.000000Z"
+      },
+      {
+        "id": 7145,
+        "user_id": 4651,
+        "team_id": 2790,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T10:47:36.000000Z",
+        "updated_at": "2026-08-30T10:47:36.000000Z"
+      },
+      {
+        "id": 7156,
+        "user_id": 2779,
+        "team_id": 1780,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T10:51:23.000000Z",
+        "updated_at": "2026-08-30T10:51:23.000000Z"
+      },
+      {
+        "id": 7159,
+        "user_id": 4734,
+        "team_id": 2853,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T10:52:18.000000Z",
+        "updated_at": "2026-08-30T10:52:18.000000Z"
+      },
+      {
+        "id": 7238,
+        "user_id": 4800,
+        "team_id": 2902,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T11:37:30.000000Z",
+        "updated_at": "2026-08-30T11:37:30.000000Z"
+      },
+      {
+        "id": 7315,
+        "user_id": 3011,
+        "team_id": 1921,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T12:11:27.000000Z",
+        "updated_at": "2026-08-30T12:11:27.000000Z"
+      },
+      {
+        "id": 7322,
+        "user_id": 4839,
+        "team_id": 2926,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T12:13:42.000000Z",
+        "updated_at": "2026-08-30T12:13:42.000000Z"
+      },
+      {
+        "id": 7326,
+        "user_id": 2694,
+        "team_id": 1728,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T12:15:12.000000Z",
+        "updated_at": "2026-08-30T12:15:12.000000Z"
+      },
+      {
+        "id": 7387,
+        "user_id": 4767,
+        "team_id": 2274,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T12:35:34.000000Z",
+        "updated_at": "2026-08-30T12:35:34.000000Z"
+      },
+      {
+        "id": 7403,
+        "user_id": 3794,
+        "team_id": 2346,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T12:44:22.000000Z",
+        "updated_at": "2026-08-30T12:44:22.000000Z"
+      },
+      {
+        "id": 7408,
+        "user_id": 3667,
+        "team_id": 2286,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T12:45:13.000000Z",
+        "updated_at": "2026-08-30T12:45:13.000000Z"
+      },
+      {
+        "id": 7440,
+        "user_id": 2427,
+        "team_id": 1578,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T12:57:10.000000Z",
+        "updated_at": "2026-08-30T12:57:10.000000Z"
+      },
+      {
+        "id": 7462,
+        "user_id": 4864,
+        "team_id": 2065,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T13:08:54.000000Z",
+        "updated_at": "2026-08-30T13:08:54.000000Z"
+      },
+      {
+        "id": 7468,
+        "user_id": 3322,
+        "team_id": 2115,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T13:14:45.000000Z",
+        "updated_at": "2026-08-30T13:14:45.000000Z"
+      },
+      {
+        "id": 7494,
+        "user_id": 3355,
+        "team_id": 2128,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T13:24:21.000000Z",
+        "updated_at": "2026-08-30T13:24:21.000000Z"
+      },
+      {
+        "id": 7508,
+        "user_id": 3247,
+        "team_id": 2071,
+        "challenge_id": 105,
+        "created_at": "2026-08-30T13:30:10.000000Z",
+        "updated_at": "2026-08-30T13:30:10.000000Z"
+      }
+    ]
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-09-23T12:12:16Z",
+    "updated_at": "2026-09-23T12:12:16Z"
+  },
+  "instance_status": "on",
+  "instance_note": "Target URL / endpoint active at nc 91.107.164.78 8080."
+}

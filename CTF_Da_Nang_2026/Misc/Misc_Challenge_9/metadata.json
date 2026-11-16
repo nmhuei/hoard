@@ -1,0 +1,88 @@
+{
+  "id": 131,
+  "name": "Misc Challenge 9",
+  "category": "Misc",
+  "points": 500,
+  "author": null,
+  "tags": [
+    "difficulty:hard"
+  ],
+  "hints": [],
+  "connection_info": null,
+  "instance": "off",
+  "solved_by_me": false,
+  "solves_count": null,
+  "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+  "instance_info": {
+    "is_container": true,
+    "type": "ctfd_container",
+    "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+    "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+    "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+    "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+  },
+  "downloaded_files": [],
+  "raw": {
+    "id": 131,
+    "name": "Misc Challenge 9",
+    "value": 500,
+    "initial": 500,
+    "decay": 20,
+    "minimum": 140,
+    "description": "KaleidoMod Reads Every Word You Hide Inside an Image and Trusts It Like an Operator Typed It Himself.",
+    "category": "Misc",
+    "state": "visible",
+    "max_attempts": 0,
+    "type": "dynamic_docker",
+    "type_data": {
+      "id": "dynamic_docker",
+      "name": "dynamic_docker",
+      "templates": {
+        "create": "/plugins/ctfd-whale/assets/create.html",
+        "update": "/plugins/ctfd-whale/assets/update.html",
+        "view": "/plugins/ctfd-whale/assets/view.html"
+      },
+      "scripts": {
+        "create": "/plugins/ctfd-whale/assets/create.js",
+        "update": "/plugins/ctfd-whale/assets/update.js",
+        "view": "/plugins/ctfd-whale/assets/view.js"
+      }
+    },
+    "solves": 0,
+    "solved_by_me": false,
+    "attempts": 0,
+    "files": [],
+    "tags": [
+      "difficulty:hard"
+    ],
+    "hints": [],
+    "rating": null,
+    "ratings": {
+      "up": 0,
+      "down": 0,
+      "count": 0
+    },
+    "solution_id": null,
+    "solution_state": "hidden",
+    "view": "<div :class=\"getStyles()\" role=\"document\" x-data=\"Challenge\" x-init='id = 131; max_attempts = 0; attempts = 0; ratingValue = null; ratingReview = null;'>\n  <div class=\"modal-content\">\n    <div class=\"modal-body py-4 px-4 px-sm-5\">\n\n      <div>\n        <button type=\"button\" class=\"btn-close float-end\" data-bs-dismiss=\"modal\" aria-label=\"Close\"></button>\n\n        <ul class=\"nav nav-tabs\">\n          <li class=\"nav-item\">\n            <button class=\"nav-link active\" data-bs-target=\"#challenge\" @click=\"showChallenge()\">\n              Challenge\n            </button>\n          </li>\n\n          \n            \n          \n\n          \n            <li class=\"nav-item\" x-show=\"getSolutionId()\">\n              <button class=\"nav-link challenge-solution\" data-bs-target=\"#solution\" @click=\"showSolution()\">\n                Solution\n              </button>\n            </li>\n          \n\n          \n            \n            <li class=\"nav-item\">\n              <button class=\"nav-link challenge-solves\" data-bs-target=\"#solves\" @click=\"showSolves()\">\n                  0 Solves\n              </button>\n            </li>\n            \n          \n        </ul>\n      </div>\n\n      <div>\n        <div class=\"tab-content\">\n          <div role=\"tabpanel\" class=\"tab-pane fade show active\" id=\"challenge\">\n            <h2 class=\"challenge-name text-center pt-3\">\n              Misc Challenge 9\n            </h2>\n            <h3 class=\"challenge-value text-center\">\n              500\n            </h3>\n\n\n            \n              <div class=\"challenge-tags text-center pt-2 pb-3\">\n                \n                  \n                    <span class=\"challenge-tag badge bg-info\">difficulty:hard</span>\n                  \n                \n              </div>\n            \n\n            <small class=\"challenge-attribution text-center text-muted\">\n              \n            </small>\n\n            \n            <small class=\"challenge-ratings text-center text-muted d-block\">\n              \n                \n                  <span><i class=\"fa-solid fa-thumbs-up\"></i> 0</span>\n                  <span class=\"text-center px-2\">\n                    \n                  </span>\n                  <span><i class=\"fa-solid fa-thumbs-down\"></i> 0</span>\n                \n              \n            </small>\n            \n\n            <span class=\"challenge-desc\">\n<p>KaleidoMod Reads Every Word You Hide Inside an Image and Trusts It Like an Operator Typed It Himself.</p>\n\n    <div class=\"row text-center pb-3\">\n        <div id=\"whale-panel\" style=\"width: 100%;\">\n            <div id=\"whale-panel-stopped\" class=\"whale-status whale-status-stopped\">\n                <div style=\"display:flex; align-items:center; justify-content:space-between;\">\n                    <span><span class=\"whale-status-dot stopped\"></span>CONTAINER: STOPPED</span>\n                    <button class=\"whale-btn whale-btn-boot\" id=\"whale-button-boot\" type=\"button\"\n                        onclick=\"CTFd._internal.challenge.boot()\">[ BOOT INSTANCE ]</button>\n                </div>\n            </div>\n            <div id=\"whale-panel-started\" type=\"hidden\" class=\"whale-status whale-status-running\">\n                <div style=\"display:flex; align-items:center; justify-content:space-between; margin-bottom: 0.75rem;\">\n                    <span><span class=\"whale-status-dot running\"></span>CONTAINER: RUNNING</span>\n                    <div>\n                        <button type=\"button\" class=\"whale-btn whale-btn-renew\" id=\"whale-button-renew\"\n                                onclick=\"CTFd._internal.challenge.renew()\">[ RENEW ]</button>\n                        <button type=\"button\" class=\"whale-btn whale-btn-destroy\" id=\"whale-button-destroy\"\n                                onclick=\"CTFd._internal.challenge.destroy()\">[ DESTROY ]</button>\n                    </div>\n                </div>\n                <div style=\"border-top: 1px solid #2A2A2A; padding-top: 0.75rem;\">\n                    <div>TIME: <span class=\"whale-countdown\" id=\"whale-challenge-count-down\">--:--:--</span>s</div>\n                    <div>DOMAIN: <span id=\"whale-challenge-lan-domain\">---</span></div>\n                    <p id=\"whale-challenge-user-access\" style=\"margin-top: 0.5rem;\"></p>\n                </div>\n            </div>\n        </div>\n    </div>\n    <link rel=\"stylesheet\" href=\"/plugins/ctfd-whale/assets/whale.css\">\n</span>\n\n            \n\n            \n\n            \n\n            <template x-if=\"max_attempts > 0\">\n              <p class=\"text-center\">\n                <span x-text=\"attempts\"></span>/<span x-text=\"max_attempts\"></span> attempts\n              </p>\n            </template>\n\n            <div class=\"row submit-row\">\n              <div class=\"col-12 col-sm-8\">\n                \n                  <input\n                      id=\"challenge-id\" class=\"challenge-id\" type=\"hidden\"\n                      value=\"131\"\n                  >\n                  <input\n                      id=\"challenge-input\" class=\"challenge-input form-control\"\n                      type=\"text\" name=\"submission\"\n                      @keyup.enter=\"submitChallenge()\"\n                      placeholder=\"Flag\" x-model=\"submission\"\n                  >\n                \n              </div>\n\n              <div class=\"col-12 col-sm-4 mt-3 mt-sm-0 key-submit\">\n                \n                  <button\n                      id=\"challenge-submit\"\n                      class=\"challenge-submit btn btn-outline-secondary w-100 h-100\" type=\"submit\"\n                      @click.debounce.500ms=\"submitChallenge()\"\n                  >\n                    Submit\n                  </button>\n                \n              </div>\n            </div>\n\n            <div class=\"row notification-row\">\n              <div class=\"col-12\">\n                <template x-if=\"response\">\n                  \n                  <div class=\"alert text-center w-100 mt-3\"\n                      :class=\"{\n                        'alert-success': response.data.status == 'correct',\n                        'alert-info': response.data.status == 'already_solved',\n                        'alert-danger': response.data.status == 'incorrect',\n                        'alert-warning': response.data.status == 'paused',\n                      }\" role=\"alert\"\n                  >\n                    <strong x-text=\"response.data.message\"></strong>\n                    <div x-show=\"(response.data.status == 'correct' || response.data.status == 'already_solved')\">\n                      <div x-show=\"getNextId()\">\n                        <button @click=\"nextChallenge()\" class=\"btn btn-info mt-3\">\n                          Next Challenge\n                        </button>\n                      </div>\n\n                      \n                      <div>\n                        <button x-show=\"!share_url\" @click=\"getShareUrl()\" class=\"btn btn-sm btn-outline-info mt-3\">\n                          Share\n                        </button>\n                        <div class=\"btn-group mt-3\" role=\"group\" x-show=\"share_url\">\n                          <button type=\"button\" class=\"btn btn-sm btn-outline-secondary\" @click=\"copyShareUrl()\" data-bs-toggle=\"tooltip\" data-bs-title=\"Copied!\">\n                            <i class=\"fa-solid fa-copy\"></i>\n                          </button>\n                          <a :href=\"'https://twitter.com/intent/tweet?url=' + encodeURIComponent(share_url)\" role=\"button\" class=\"btn btn-sm btn-outline-secondary\" target=\"_blank\">\n                            <i class=\"fa-brands fa-twitter\"></i>\n                          </a>\n                          <a :href=\"'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(share_url)\" role=\"button\" class=\"btn btn-sm btn-outline-secondary\" target=\"_blank\">\n                            <i class=\"fa-brands fa-facebook-f\"></i>\n                          </a>\n                          <a :href=\"'http://www.linkedin.com/shareArticle?url=' + encodeURIComponent(share_url)\" role=\"button\" class=\"btn btn-sm btn-outline-secondary\" target=\"_blank\">\n                            <i class=\"fa-brands fa-linkedin-in\"></i>\n                          </a>\n                        </div>\n                      </div>\n                      \n\n                      \n                      <div class=\"mt-3\">\n                        <hr>\n                        <div class=\"text-center\">\n                          <p class=\"mb-2\">Rate this challenge:</p>\n                          <div class=\"rating-buttons mb-2\" x-init=\"selectedRating = ratingValue || 0;\">\n                            <button \n                              class=\"btn btn-outline-success me-2\" \n                              :class=\"{ 'active': selectedRating === 1 }\"\n                              @click=\"selectedRating = 1\"\n                            >\n                              <i class=\"fa-solid fa-thumbs-up\"></i>\n                            </button>\n                            <button \n                              class=\"btn btn-outline-danger\" \n                              :class=\"{ 'active': selectedRating === -1 }\"\n                              @click=\"selectedRating = -1\"\n                            >\n                              <i class=\"fa-solid fa-thumbs-down\"></i>\n                            </button>\n                          </div>\n                          <div class=\"mt-3\">\n                            <textarea \n                              class=\"form-control\" \n                              rows=\"2\" \n                              x-model=\"ratingReview\"\n                              placeholder=\"Write a review (optional)\"\n                              maxlength=\"2000\"\n                            ></textarea>\n                          </div>\n                          <div class=\"mt-3\">\n                            <button \n                              @click=\"submitRating()\"\n                              class=\"btn btn-primary\"\n                              :disabled=\"!selectedRating\"\n                            >\n                              Submit\n                            </button>\n                          </div>\n                          <div x-show=\"ratingSubmitted\" class=\"text-success mt-2\">\n                            <small>Thank you for your rating!</small>\n                          </div>\n                        </div>\n                      </div>\n                      \n                    </div>\n                  </div>\n                </template>\n              </div>\n            </div>\n          </div>\n\n          <div role=\"tabpanel\" class=\"tab-pane fade\" id=\"submissions\">\n            <div class=\"row\">\n              <div class=\"col-md-12\">\n                <table class=\"table table-striped align-middle text-center\">\n                  <thead>\n                  <tr>\n                    <th>Submission</th>\n                    <th>Type</th>\n                    <th>Date</th>\n                  </tr>\n                  </thead>\n                  <tbody id=\"challenge-submission-names\">\n                  <template x-for=\"submission in submissions\">\n                    <tr>\n                      <td x-data=\"{ truncate: true }\">\n                        <code x-text=\"truncate ? '*'.repeat(submission.provided.length) : submission.provided\"></code>\n                        <button class=\"btn btn-link p-0 pl-1\" @click=\"truncate = !truncate\">\n                          <i :class=\"truncate ? 'fas fa-eye' : 'fas fa-eye-slash'\"></i>\n                        </button>\n                      </td>\n                      <td x-text=\"submission.type\"></td>\n                      <td x-text=\"submission.date\"></td>\n                    </tr>\n                  </template>\n                  </tbody>\n                </table>\n              </div>\n            </div>\n          </div>\n\n          <div role=\"tabpanel\" class=\"tab-pane fade\" id=\"solves\">\n            <div class=\"row\">\n              <div class=\"col-md-12\">\n                <table class=\"table table-striped align-middle text-center\">\n                  <thead>\n                  <tr>\n                    <th>Name</th>\n                    <th>Date</th>\n                  </tr>\n                  </thead>\n                  <tbody id=\"challenge-solves-names\">\n                  <template x-for=\"solve in solves\">\n                    <tr>\n                      <td>\n                        <a :href=\"solve.account_url\" x-text=\"solve.name\"></a>\n                      </td>\n                      <td x-text=\"solve.date\"></td>\n                    </tr>\n                  </template>\n                  </tbody>\n                </table>\n              </div>\n            </div>\n          </div>\n\n          <div role=\"tabpanel\" class=\"tab-pane fade\" id=\"solution\">\n            <div class=\"row\">\n              <div class=\"col-md-12\">\n                <div class=\"challenge-solution-content pt-3\">\n                  <template x-if=\"solution\">\n                    <div x-html=\"solution\" style=\"white-space: pre-wrap;\">\n                    </div>\n                  </template>\n                </div>\n              </div>\n            </div>\n          </div>\n\n        </div>\n      </div>\n    </div>\n  </div>\n</div>"
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "stopped",
+    "synced_at": "2026-09-19T10:04:10Z",
+    "updated_at": "2026-09-19T10:04:10Z",
+    "removed_from_server": true
+  },
+  "instance_status": "off",
+  "instance_note": "Instance is currently off. Use \"ctf instance start --id 131\" or ctf-toolkit to spawn instance.",
+  "removed_from_server": true
+}

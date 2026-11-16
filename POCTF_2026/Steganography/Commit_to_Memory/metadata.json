@@ -1,0 +1,87 @@
+{
+  "id": 100,
+  "name": "Commit to Memory",
+  "category": "Steganography",
+  "points": 128,
+  "author": null,
+  "tags": [],
+  "hints": [],
+  "connection_info": "/challenges/commit-to-memory/",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 77,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://pointeroverflowctf.com/challenges/commit-to-memory/commits.bundle",
+      "name": "commits.bundle",
+      "saved_path": "/home/light/Workspace/CTF/POCTF_2026/Steganography/Commit_to_Memory/challenge/commits.bundle",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://pointeroverflowctf.com/challenges/commit-to-memory/commits.bundle",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 14511,
+        "url": "https://pointeroverflowctf.com/challenges/commit-to-memory/commits.bundle",
+        "verified_at": "2026-10-04T15:28:45Z"
+      }
+    },
+    {
+      "url": "https://pointeroverflowctf.com/challenges/commit-to-memory/README.txt",
+      "name": "README.txt",
+      "saved_path": "/home/light/Workspace/CTF/POCTF_2026/Steganography/Commit_to_Memory/challenge/README.txt",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://pointeroverflowctf.com/challenges/commit-to-memory/README.txt",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 244,
+        "url": "https://pointeroverflowctf.com/challenges/commit-to-memory/README.txt",
+        "verified_at": "2026-10-04T15:28:45Z"
+      }
+    }
+  ],
+  "raw": {
+    "category": "Steganography",
+    "id": 100,
+    "is_active": true,
+    "is_locked": false,
+    "name": "Commit to Memory",
+    "points": 100,
+    "points_finalized": false,
+    "prompt_html": "<p>I had an idea for a complex Reverse challenge using live GitHubs that didn't quite work out. What we have here is sort-of based on that idea. </p>\n<p>The conciet: A researcher exported a side project as a git bundle. Two files, roughly 55 commits, all of it aggressively unremarkable. The README is a stub. The CHANGELOG grows one line per commit. The commit messages are the boring vocabulary of routine housekeeping: \"fix typo,\" \"bump patch,\" \"reformat with black.\"</p>\n<p>grep -r POCTF returns nothing. strings on every blob returns nothing. And yet the flag is there.</p>",
+    "prompt_text": "I had an idea for a complex Reverse challenge using live GitHubs that didn't quite work out. What we have here is sort-of based on that idea. \r\n\r\nThe conciet: A researcher exported a side project as a git bundle. Two files, roughly 55 commits, all of it aggressively unremarkable. The README is a stub. The CHANGELOG grows one line per commit. The commit messages are the boring vocabulary of routine housekeeping: \"fix typo,\" \"bump patch,\" \"reformat with black.\"\r\n\r\ngrep -r POCTF returns nothing. strings on every blob returns nothing. And yet the flag is there.",
+    "released_at": "2026-10-04 14:00:00",
+    "slug": "stego2",
+    "solved": false,
+    "solves": 59,
+    "target_url": "/challenges/commit-to-memory/",
+    "wave": 2
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "working",
+    "flag": {
+      "value": "POCTF{100.930.HS7DBV6B3TVTXWYU.OQZW552UYULD7P5WGL34DUDR6V}",
+      "state": "hoarded"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-03T17:18:33Z",
+    "updated_at": "2026-10-04T16:45:53Z"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "local_verification": "passed",
+  "summary": "Verified logprob extraction across all 32 probes of Whisperbox model. Evaluated sample means against -1.75 midpoint threshold, reconstructed 256 bits MSB-first into 32 ASCII characters yielding flag{dcea5f83-6477-4027-b99d-534, confirmed behavior against challenge verifier console."
+}

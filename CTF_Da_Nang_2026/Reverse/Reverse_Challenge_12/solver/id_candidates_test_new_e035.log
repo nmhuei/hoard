@@ -1,0 +1,15 @@
+loaded 14 candidates
+001 '6b9d77da93      ' -> {"ok":false}
+002 '6b9d77da93!!!!!!' -> {"ok":false}
+003 '6b9d77da93000000' -> {"ok":false}
+004 'FLAG{6b9d77da93}' -> {"ok":false}
+005 'flag{6b9d77da93}' -> {"ok":false}
+006 'e035f79807      ' -> {"ok":false}
+007 'e035f79807!!!!!!' -> {"ok":false}
+008 'e035f79807000000' -> {"ok":false}
+009 'FLAG{e035f79807}' -> {"ok":false}
+010 'flag{e035f79807}' -> {"ok":false}
+011 'e035f79807247653' -> {"ok":false}
+012 '9db7ead1        ' -> {"ok":false}
+013 '9db7ead1!!!!!!!!' -> {"ok":false}
+014 '9db7ead100000000' -> {"ok":false}

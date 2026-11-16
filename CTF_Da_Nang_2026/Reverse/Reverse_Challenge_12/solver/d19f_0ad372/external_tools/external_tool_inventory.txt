@@ -1,0 +1,16 @@
+# External tool CLI inventory
+netron -> .venv_ext/bin/netron
+tflite2onnx -> .venv_ext/bin/tflite2onnx
+python -> .venv_ext/bin/python
+
+# tflite2onnx help/head
+usage: tflite2onnx [-h] tflite_path onnx_path
+
+tflite2onnx 0.4.1, Convert TensorFlow Lite models to ONNX
+
+positional arguments:
+  tflite_path  Path to the input TFLite mode
+  onnx_path    Path to save the converted ONNX mode
+
+options:
+  -h, --help   show this help message and exit

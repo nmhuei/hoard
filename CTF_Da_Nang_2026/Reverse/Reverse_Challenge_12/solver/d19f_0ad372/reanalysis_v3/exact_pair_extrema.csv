@@ -1,0 +1,81 @@
+perm,mode,maxdiff,mindiff,maxdiff_s,mindiff_s,maxdiff_active,mindiff_active
+id,raw,-5478.884783,-21751.794019,'                ','~~~~~~~~~~~~~~~~',8,8
+id,div255,39.104632,-24.710698,'                ','~~~~~~~~~~~~~~~~',8,8
+id,div127,17.209207,-110.923937,'                ','~~~~~~~~~~~~~~~~',8,8
+id,printable01,60.829000,-112.287056,'                ','~~~~~~~~~~~~~~~~',8,8
+id,center255,76.448151,62.865660,'PPPPPPPPPPPPPPPP','~~~~~~~~~~~~~~~~',0,8
+id,neg_center255,58.792341,-68.838320,'~~~~~~~~~~~~~~~~','                ',8,8
+id,minus95,76.448151,-5305.768727,'PPPPPPPPPPPPPPPP','~~~~~~~~~~~~~~~~',0,8
+id,neg_minus95,76.448151,-10845.482510,'PPPaaaaaPaPPPaaP','                ',0,8
+id,minus64,76.448151,-10672.366454,'PPP99999P9PPP99P','~~~~~~~~~~~~~~~~',0,8
+id,neg_minus64,76.448151,-5478.884783,'PPPPPPPPPPPPPPPP','                ',0,8
+rev,raw,-5478.884783,-21751.794019,'                ','~~~~~~~~~~~~~~~~',8,8
+rev,div255,39.104632,-24.710698,'                ','~~~~~~~~~~~~~~~~',8,8
+rev,div127,17.209207,-110.923937,'                ','~~~~~~~~~~~~~~~~',8,8
+rev,printable01,60.829000,-112.287056,'                ','~~~~~~~~~~~~~~~~',8,8
+rev,center255,76.448151,62.865660,'PPPPPPPPPPPPPPPP','~~~~~~~~~~~~~~~~',0,8
+rev,neg_center255,58.792341,-68.838320,'~~~~~~~~~~~~~~~~','                ',8,8
+rev,minus95,76.448151,-5305.768727,'PPPPPPPPPPPPPPPP','~~~~~~~~~~~~~~~~',0,8
+rev,neg_minus95,76.448151,-10845.482510,'PaaPPPaPaaaaaPPP','                ',0,8
+rev,minus64,76.448151,-10672.366454,'P99PPP9P99999PPP','~~~~~~~~~~~~~~~~',0,8
+rev,neg_minus64,76.448151,-5478.884783,'PPPPPPPPPPPPPPPP','                ',0,8
+pair_hilo_fill,raw,-5478.884783,-21751.794019,'                ','~~~~~~~~~~~~~~~~',8,8
+pair_hilo_fill,div255,39.104632,-24.710698,'                ','~~~~~~~~~~~~~~~~',8,8
+pair_hilo_fill,div127,17.209207,-110.923937,'                ','~~~~~~~~~~~~~~~~',8,8
+pair_hilo_fill,printable01,60.829000,-112.287056,'                ','~~~~~~~~~~~~~~~~',8,8
+pair_hilo_fill,center255,76.448151,62.865660,'PPPPPPPPPPPPPPPP','~~~~~~~~~~~~~~~~',0,8
+pair_hilo_fill,neg_center255,58.792341,-68.838320,'~~~~~~~~~~~~~~~~','                ',8,8
+pair_hilo_fill,minus95,76.448151,-5305.768727,'PPPPPPPPPPPPPPPP','~~~~~~~~~~~~~~~~',0,8
+pair_hilo_fill,neg_minus95,76.448151,-10845.482510,'aPaaPPPPaPaPPaaa','                ',0,8
+pair_hilo_fill,minus64,76.448151,-10672.366454,'9P99PPPP9P9PP999','~~~~~~~~~~~~~~~~',0,8
+pair_hilo_fill,neg_minus64,76.448151,-5478.884783,'PPPPPPPPPPPPPPPP','                ',0,8
+pair_lohi_fill,raw,-5478.884783,-21751.794019,'                ','~~~~~~~~~~~~~~~~',8,8
+pair_lohi_fill,div255,39.104632,-24.710698,'                ','~~~~~~~~~~~~~~~~',8,8
+pair_lohi_fill,div127,17.209207,-110.923937,'                ','~~~~~~~~~~~~~~~~',8,8
+pair_lohi_fill,printable01,60.829000,-112.287056,'                ','~~~~~~~~~~~~~~~~',8,8
+pair_lohi_fill,center255,76.448151,62.865660,'PPPPPPPPPPPPPPPP','~~~~~~~~~~~~~~~~',0,8
+pair_lohi_fill,neg_center255,58.792341,-68.838320,'~~~~~~~~~~~~~~~~','                ',8,8
+pair_lohi_fill,minus95,76.448151,-5305.768727,'PPPPPPPPPPPPPPPP','~~~~~~~~~~~~~~~~',0,8
+pair_lohi_fill,neg_minus95,76.448151,-10845.482510,'PaPaaaPPaaaPPPaP','                ',0,8
+pair_lohi_fill,minus64,76.448151,-10672.366454,'P9P999PP999PPP9P','~~~~~~~~~~~~~~~~',0,8
+pair_lohi_fill,neg_minus64,76.448151,-5478.884783,'PPPPPPPPPPPPPPPP','                ',0,8
+inv_id,raw,-5478.884783,-21751.794019,'                ','~~~~~~~~~~~~~~~~',8,8
+inv_id,div255,39.104632,-24.710698,'                ','~~~~~~~~~~~~~~~~',8,8
+inv_id,div127,17.209207,-110.923937,'                ','~~~~~~~~~~~~~~~~',8,8
+inv_id,printable01,60.829000,-112.287056,'                ','~~~~~~~~~~~~~~~~',8,8
+inv_id,center255,76.448151,62.865660,'PPPPPPPPPPPPPPPP','~~~~~~~~~~~~~~~~',0,8
+inv_id,neg_center255,58.792341,-68.838320,'~~~~~~~~~~~~~~~~','                ',8,8
+inv_id,minus95,76.448151,-5305.768727,'PPPPPPPPPPPPPPPP','~~~~~~~~~~~~~~~~',0,8
+inv_id,neg_minus95,76.448151,-10845.482510,'PPPaaaaaPaPPPaaP','                ',0,8
+inv_id,minus64,76.448151,-10672.366454,'PPP99999P9PPP99P','~~~~~~~~~~~~~~~~',0,8
+inv_id,neg_minus64,76.448151,-5478.884783,'PPPPPPPPPPPPPPPP','                ',0,8
+inv_rev,raw,-5478.884783,-21751.794019,'                ','~~~~~~~~~~~~~~~~',8,8
+inv_rev,div255,39.104632,-24.710698,'                ','~~~~~~~~~~~~~~~~',8,8
+inv_rev,div127,17.209207,-110.923937,'                ','~~~~~~~~~~~~~~~~',8,8
+inv_rev,printable01,60.829000,-112.287056,'                ','~~~~~~~~~~~~~~~~',8,8
+inv_rev,center255,76.448151,62.865660,'PPPPPPPPPPPPPPPP','~~~~~~~~~~~~~~~~',0,8
+inv_rev,neg_center255,58.792341,-68.838320,'~~~~~~~~~~~~~~~~','                ',8,8
+inv_rev,minus95,76.448151,-5305.768727,'PPPPPPPPPPPPPPPP','~~~~~~~~~~~~~~~~',0,8
+inv_rev,neg_minus95,76.448151,-10845.482510,'PaaPPPaPaaaaaPPP','                ',0,8
+inv_rev,minus64,76.448151,-10672.366454,'P99PPP9P99999PPP','~~~~~~~~~~~~~~~~',0,8
+inv_rev,neg_minus64,76.448151,-5478.884783,'PPPPPPPPPPPPPPPP','                ',0,8
+inv_pair_hilo_fill,raw,-5478.884783,-21751.794019,'                ','~~~~~~~~~~~~~~~~',8,8
+inv_pair_hilo_fill,div255,39.104632,-24.710698,'                ','~~~~~~~~~~~~~~~~',8,8
+inv_pair_hilo_fill,div127,17.209207,-110.923937,'                ','~~~~~~~~~~~~~~~~',8,8
+inv_pair_hilo_fill,printable01,60.829000,-112.287056,'                ','~~~~~~~~~~~~~~~~',8,8
+inv_pair_hilo_fill,center255,76.448151,62.865660,'PPPPPPPPPPPPPPPP','~~~~~~~~~~~~~~~~',0,8
+inv_pair_hilo_fill,neg_center255,58.792341,-68.838320,'~~~~~~~~~~~~~~~~','                ',8,8
+inv_pair_hilo_fill,minus95,76.448151,-5305.768727,'PPPPPPPPPPPPPPPP','~~~~~~~~~~~~~~~~',0,8
+inv_pair_hilo_fill,neg_minus95,76.448151,-10845.482510,'aPaPaPaPaPaPaPaP','                ',0,8
+inv_pair_hilo_fill,minus64,76.448151,-10672.366454,'9P9P9P9P9P9P9P9P','~~~~~~~~~~~~~~~~',0,8
+inv_pair_hilo_fill,neg_minus64,76.448151,-5478.884783,'PPPPPPPPPPPPPPPP','                ',0,8
+inv_pair_lohi_fill,raw,-5478.884783,-21751.794019,'                ','~~~~~~~~~~~~~~~~',8,8
+inv_pair_lohi_fill,div255,39.104632,-24.710698,'                ','~~~~~~~~~~~~~~~~',8,8
+inv_pair_lohi_fill,div127,17.209207,-110.923937,'                ','~~~~~~~~~~~~~~~~',8,8
+inv_pair_lohi_fill,printable01,60.829000,-112.287056,'                ','~~~~~~~~~~~~~~~~',8,8
+inv_pair_lohi_fill,center255,76.448151,62.865660,'PPPPPPPPPPPPPPPP','~~~~~~~~~~~~~~~~',0,8
+inv_pair_lohi_fill,neg_center255,58.792341,-68.838320,'~~~~~~~~~~~~~~~~','                ',8,8
+inv_pair_lohi_fill,minus95,76.448151,-5305.768727,'PPPPPPPPPPPPPPPP','~~~~~~~~~~~~~~~~',0,8
+inv_pair_lohi_fill,neg_minus95,76.448151,-10845.482510,'PaPaPaPaPaPaPaPa','                ',0,8
+inv_pair_lohi_fill,minus64,76.448151,-10672.366454,'P9P9P9P9P9P9P9P9','~~~~~~~~~~~~~~~~',0,8
+inv_pair_lohi_fill,neg_minus64,76.448151,-5478.884783,'PPPPPPPPPPPPPPPP','                ',0,8

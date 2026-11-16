@@ -1,0 +1,3 @@
+Radius 40.0 pool sizes [28, 27, 30, 22] permutations 24 combinations 11975040
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-fuaf_j6g', '/mp-qyh_l3fw', '/mp-cv000i95', '/mp-3b0qvoj1', '/m/usr/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-3j9voe5q', '/mp-cdoy7qah', '/mp-ks4jf69a', '/mp-r95bpa10', '/mp-co_46tpp', '/mp-h0w0rs6b'}
+  warnings.warn(

@@ -1,0 +1,10 @@
+Radius 30.0 pool sizes [14, 11, 16, 11] permutations 24 combinations 650496
+Progress 39 / 312 checked 75504 checksum 4642 s 2.7
+Progress 78 / 312 checked 151008 checksum 9327 s 5.0
+Progress 117 / 312 checked 243936 checksum 15193 s 8.4
+Progress 156 / 312 checked 335412 checksum 20908 s 11.3
+Progress 195 / 312 checked 401478 checksum 24999 s 13.2
+Progress 234 / 312 checked 467544 checksum 29123 s 15.8
+Progress 273 / 312 checked 554400 checksum 34552 s 20.2
+Progress 312 / 312 checked 650496 checksum 40639 s 24.8
+Exhausted; no target after 650496 combinations; 40639 BIP39 checksum passes; 24.8 s

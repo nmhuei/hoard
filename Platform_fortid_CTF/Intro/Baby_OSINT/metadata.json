@@ -1,0 +1,69 @@
+{
+  "id": "90b48aac-8c30-40a9-b922-0c9f45534de9",
+  "name": "Baby OSINT",
+  "category": "Intro",
+  "points": 212,
+  "author": "laragrr, ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 27,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/9abcd942c51540a4564a96a3e8122bcbf68fb813630a306d4b128e2566e47978/handout.jpeg",
+      "name": "handout.jpeg",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/Intro/Baby_OSINT/challenge/handout.jpeg",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/9abcd942c51540a4564a96a3e8122bcbf68fb813630a306d4b128e2566e47978/handout.jpeg",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 6122964,
+        "url": "https://platform.ctf.fortid.com/uploads/9abcd942c51540a4564a96a3e8122bcbf68fb813630a306d4b128e2566e47978/handout.jpeg",
+        "verified_at": "2026-10-10T05:38:55Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "90b48aac-8c30-40a9-b922-0c9f45534de9",
+    "name": "Baby OSINT",
+    "description": "Answer these questions to become an honorary Purger:\n\n1. What is the exact official name of the event in the image?\n2. Which food festival was taking place in Zagreb on the same date?\n3. [This video](https://www.tiktok.com/@anci26.7_/video/7542843600665644290) shows our mayor attempting to ride one of the newly introduced public bikes. Which day of the week has the largest average number of rides?\n4. What was the highest number of those bikes recorded at one location at the same time?\n\nFlag format:\n\n`FortID{q1:q2:q3:q4}`\n\nFor each answer:\n\n- use lowercase English letters\n- replace spaces with underscores\n- omit punctuation and special characters\n\nExample:\n\n`FortID{barrakud_croatia:inmusic_festival:day:8856}`",
+    "category": "Intro",
+    "author": "laragrr, ipaljak",
+    "files": [
+      {
+        "name": "handout.jpeg",
+        "url": "/uploads/9abcd942c51540a4564a96a3e8122bcbf68fb813630a306d4b128e2566e47978/handout.jpeg"
+      }
+    ],
+    "points": 290,
+    "solves": 14
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T06:00:11Z",
+    "updated_at": "2026-10-10T06:00:11Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

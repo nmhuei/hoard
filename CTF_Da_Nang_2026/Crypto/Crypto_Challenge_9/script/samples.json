@@ -1,0 +1,22 @@
+[
+  {
+    "pt": "00000000000000000000000000000000",
+    "ct": "977bffc755cde1a3420d4ad2be6ec69e",
+    "ct_fault": "d38ad2c595298221c8a1722f9b35755d"
+  },
+  {
+    "pt": "0123456789abcdef0123456789abcdef",
+    "ct": "30fcd11858a9e583dd1c3a189d5ba091",
+    "ct_fault": "36a33eba4eb5ccf8a3d55701912d0cb0"
+  },
+  {
+    "pt": "ffffffffffffffffffffffffffffffff",
+    "ct": "53deb53db9d9ca27f3d265f0b2c5c0e7",
+    "ct_fault": "79ae73a3440fc8f3068462640b7bb630"
+  },
+  {
+    "pt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "ct": "68085508b8af80f90609a4cb67eaab67",
+    "ct_fault": "722805ceeaa1eeafca1142409d030e98"
+  }
+]

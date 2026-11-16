@@ -1,0 +1,16 @@
+{
+  "challenge": "Invisible Ink",
+  "result": "verified_by_official_submission",
+  "verification": {
+    "source": "official submission result",
+    "http_status": 200,
+    "status": "Correct",
+    "local_derivation": false
+  },
+  "flag": "POCTF{CPIWZGWOQTDKQUAC}",
+  "solver_status": "known_answer_check_only",
+  "reproducible_solver": false,
+  "notes": "Official submission is authoritative. Solver does not derive the flag from download.dat; it only validates a known accepted answer until extraction is solved.",
+  "verification_source": "official_submission",
+  "accepted": false
+}

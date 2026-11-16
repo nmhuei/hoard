@@ -1,0 +1,69 @@
+{
+  "id": "checksum",
+  "name": "Checksum",
+  "category": "rev",
+  "points": 158,
+  "author": "tljubej",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 53,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/7d82b7f9f285bc43bc2027fdcc0f35ecd5cbca2fd80db4d16a645768e380278b/checksum_v3.tar.gz",
+      "name": "checksum_v3.tar.gz",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/rev/Checksum/challenge/checksum_v3.tar.gz",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/7d82b7f9f285bc43bc2027fdcc0f35ecd5cbca2fd80db4d16a645768e380278b/checksum_v3.tar.gz",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 507171,
+        "url": "https://platform.ctf.fortid.com/uploads/7d82b7f9f285bc43bc2027fdcc0f35ecd5cbca2fd80db4d16a645768e380278b/checksum_v3.tar.gz",
+        "verified_at": "2026-10-10T05:38:47Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "checksum",
+    "name": "Checksum",
+    "description": "Surely you can't recover anything based on a one-byte checksum...",
+    "category": "rev",
+    "author": "tljubej",
+    "files": [
+      {
+        "name": "checksum_v3.tar.gz",
+        "url": "/uploads/7d82b7f9f285bc43bc2027fdcc0f35ecd5cbca2fd80db4d16a645768e380278b/checksum_v3.tar.gz"
+      }
+    ],
+    "points": 174,
+    "solves": 42
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T05:49:22Z",
+    "updated_at": "2026-10-10T05:49:22Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

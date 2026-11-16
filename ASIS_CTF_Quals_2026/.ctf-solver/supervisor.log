@@ -1,0 +1,30 @@
+[2026-09-18T23:38:37.046419+00:00] Daemon received signal 15. Stopping active workers.
+[2026-09-18T23:38:37.072616+00:00] Daemon error/signal: Daemon stop requested via signal.
+[2026-09-19T00:04:33.514362+00:00] Daemon received signal 15. Stopping active workers.
+[2026-09-19T00:04:33.585881+00:00] Daemon error/signal: Daemon stop requested via signal.
+[2026-09-19T00:05:12.150412+00:00] Daemon received signal 15. Stopping active workers.
+[2026-09-19T00:05:12.187397+00:00] Daemon error/signal: Daemon stop requested via signal.
+[2026-09-20T10:38:28.318023+00:00] Daemon received signal 15. Stopping active workers.
+[2026-09-20T10:38:28.336239+00:00] Daemon error/signal: Daemon stop requested via signal.
+usage: python3 -m ctf_downloader.services.solver_daemon [-h]
+                                                        --workspace WORKSPACE
+                                                        --ids IDS
+                                                        [--workers WORKERS]
+                                                        [--timeout TIMEOUT]
+                                                        [--stale-timeout STALE_TIMEOUT]
+                                                        [--new-session]
+                                                        [--per-category]
+                                                        [--engine ENGINE]
+python3 -m ctf_downloader.services.solver_daemon: error: argument --stale-timeout: invalid int value: '600.0'
+[2026-09-24T15:34:39.514745+00:00] Daemon completed work for ids '24,13,36'. Total results: 3
+[2026-09-24T15:43:18.351049+00:00] Daemon completed work for ids '24,13,36'. Total results: 3
+[2026-09-24T16:01:58.628093+00:00] Daemon completed work for ids '24,13,36'. Total results: 3
+[2026-09-24T16:18:31.104591+00:00] Daemon received signal 15. Stopping active workers.
+[2026-09-24T16:18:31.221684+00:00] Daemon error/signal: Daemon stop requested via signal.
+[2026-09-24T16:23:26.069930+00:00] Daemon received signal 15. Stopping active workers.
+[2026-09-24T16:23:26.120889+00:00] Daemon error/signal: Daemon stop requested via signal.
+[2026-09-24T16:26:49.250134+00:00] Daemon completed work for ids '24,13,36'. Total results: 3
+[2026-09-24T16:34:00.913793+00:00] Daemon completed work for ids '24,13'. Total results: 2
+[2026-09-24T16:48:17.994652+00:00] Daemon received signal 15. Stopping active workers.
+[2026-09-24T16:48:18.047503+00:00] Daemon error/signal: Daemon stop requested via signal.
+[2026-09-24T16:54:39.677055+00:00] Daemon completed work for ids '24,13'. Total results: 2

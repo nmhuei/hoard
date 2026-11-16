@@ -1,0 +1,52 @@
+{
+  "id": 91,
+  "name": "Frequency and Consequence",
+  "category": "Miscellaneous",
+  "points": 100,
+  "author": null,
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 0,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [],
+  "raw": {
+    "category": "Miscellaneous",
+    "id": 91,
+    "is_active": true,
+    "is_locked": true,
+    "name": "Frequency and Consequence",
+    "points": 100,
+    "points_finalized": false,
+    "released_at": null,
+    "slug": "misc2",
+    "solved": false,
+    "solves": 0,
+    "team_solved": false,
+    "team_solved_at": null,
+    "team_solved_by": null,
+    "wave": 2
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-03T17:18:33Z",
+    "updated_at": "2026-10-03T17:18:33Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

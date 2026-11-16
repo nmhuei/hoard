@@ -1,0 +1,6 @@
+Testing 12 chart-percentile selector heuristics, seven rank offsets per location; jobs 84
+Progress 21 / 84 checked 172872 checksum 11065
+Progress 42 / 84 checked 345744 checksum 21937
+Progress 63 / 84 checked 518616 checksum 32599
+Progress 84 / 84 checked 691488 checksum 43480
+No target after 691488 chart-percentile candidates; 43480 BIP39-valid addresses; 12.6 s

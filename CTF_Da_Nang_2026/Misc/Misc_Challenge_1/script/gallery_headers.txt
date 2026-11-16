@@ -1,0 +1,12 @@
+HTTP/1.1 200 OK
+Server: nginx/1.30.4
+Date: Sat, 19 Sep 2026 02:43:39 GMT
+Content-Type: image/png
+Content-Length: 198118
+Connection: keep-alive
+Accept-Ranges: bytes
+Cache-Control: no-cache
+Content-Disposition: attachment; filename=han_river_bridge.png
+Etag: "1789784482.0340912-198118-1056179910"
+Last-Modified: Sat, 19 Sep 2026 02:21:22 GMT
+

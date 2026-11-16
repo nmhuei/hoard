@@ -1,0 +1,73 @@
+{
+  "id": "osint-exam-ii",
+  "name": "OSINT Exam II",
+  "category": "Osint",
+  "points": 299,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "off",
+  "instance_status": "off",
+  "instance_note": "Instance is currently off. Use 'ctf instance start --id osint-exam-ii' or /ctf-toolkit instance to spawn.",
+  "solved_by_me": false,
+  "solves_count": 13,
+  "submit_endpoint": null,
+  "instance_info": {
+    "is_container": true,
+    "status": "stopped",
+    "last_updated": "2026-10-10 12:50:30"
+  },
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/53e413135c3717149499948da974552c7a4e760f3dc1149b072208fa66f627fe/data.zip",
+      "name": "data.zip",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/Osint/OSINT_Exam_II/challenge/data.zip",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/53e413135c3717149499948da974552c7a4e760f3dc1149b072208fa66f627fe/data.zip",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 7503579,
+        "url": "https://platform.ctf.fortid.com/uploads/53e413135c3717149499948da974552c7a4e760f3dc1149b072208fa66f627fe/data.zip",
+        "verified_at": "2026-10-10T05:38:56Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "osint-exam-ii",
+    "name": "OSINT Exam II",
+    "description": "We regret to inform you that the OSINT certification you've received [last year](https://github.com/blockhousetech/TBTL-CTF/tree/master/2025/Misc/osint_exam/) has expired.\n\nYou can renew your certification by passing our new OSINT exam.",
+    "category": "Osint",
+    "author": "ipaljak",
+    "files": [
+      {
+        "name": "data.zip",
+        "url": "/uploads/53e413135c3717149499948da974552c7a4e760f3dc1149b072208fa66f627fe/data.zip"
+      }
+    ],
+    "points": 334,
+    "solves": 10
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "stopped",
+    "synced_at": "2026-10-10T05:49:22Z",
+    "updated_at": "2026-10-10T05:49:22Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

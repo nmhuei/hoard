@@ -1,0 +1,2 @@
+[2026-10-04T04:33:56.180289+00:00] Daemon received signal 15. Stopping active workers.
+[2026-10-04T04:33:56.237725+00:00] Daemon error/signal: Daemon stop requested via signal.

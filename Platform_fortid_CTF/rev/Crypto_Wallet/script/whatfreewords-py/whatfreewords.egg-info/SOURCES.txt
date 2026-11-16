@@ -1,0 +1,11 @@
+MANIFEST.in
+README
+setup.py
+whatfreewords/__init__.py
+whatfreewords/region_data.bin
+whatfreewords/whatfreewords.py
+whatfreewords/word_data.txt
+whatfreewords.egg-info/PKG-INFO
+whatfreewords.egg-info/SOURCES.txt
+whatfreewords.egg-info/dependency_links.txt
+whatfreewords.egg-info/top_level.txt

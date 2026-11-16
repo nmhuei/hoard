@@ -1,0 +1,53 @@
+{
+  "id": "16",
+  "name": "SPI TPM",
+  "category": "pwn",
+  "points": 371,
+  "author": "giver",
+  "tags": [],
+  "hints": [],
+  "connection_info": "ncat spi-tpm-pwn.chal.hitconctf.com 1337",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 6,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://ctf2026attach.hitconctf.com/d72ad1da709d0aca3b881f11a651420a/spi-tpm-pwn-db1d27f883a2e5e8.tar.gz",
+      "name": "spi-tpm-pwn-db1d27f883a2e5e8.tar.gz",
+      "saved_path": "/home/light/Workspace/CTF/HITCON_CTF_2026/pwn/SPI_TPM/challenge/spi-tpm-pwn-db1d27f883a2e5e8.tar.gz",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": "\"8d74f7675c506d2b64b0bf9784f16215\"",
+        "final_url": "https://ctf2026attach.hitconctf.com/d72ad1da709d0aca3b881f11a651420a/spi-tpm-pwn-db1d27f883a2e5e8.tar.gz",
+        "last_modified": "Fri, 23 Oct 2026 13:10:24 GMT",
+        "schema_version": 1,
+        "sha256": null,
+        "size": 6071033,
+        "url": "https://ctf2026attach.hitconctf.com/d72ad1da709d0aca3b881f11a651420a/spi-tpm-pwn-db1d27f883a2e5e8.tar.gz",
+        "verified_at": "2026-10-23T16:00:56Z"
+      }
+    }
+  ],
+  "raw": {},
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-23T16:02:13Z",
+    "updated_at": "2026-10-23T16:02:13Z"
+  }
+}

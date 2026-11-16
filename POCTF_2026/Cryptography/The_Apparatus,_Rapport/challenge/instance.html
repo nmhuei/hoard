@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>The Apparatus, Rapport — POCTF 2026</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { background:#0d0d1a; color:#e3e3e3; font-family:monospace;
+           margin:0; padding:2rem; max-width:860px; margin-left:auto; margin-right:auto; }
+    .eyebrow { color:#9999cc; font-size:.78rem; letter-spacing:.12em;
+               text-transform:uppercase; margin-bottom:.5rem; }
+    h1 { color:#00bfff; font-size:1.5rem; margin:0 0 .25rem; }
+    .series-tag { color:#9999cc; font-size:.8rem; margin-bottom:2rem; }
+    .flavor { border-left:3px solid #334466; padding:.75rem 1rem;
+              color:#aaaaaa; font-size:.9rem; line-height:1.6;
+              margin-bottom:2rem; font-style:italic; }
+    .section-label { color:#ffd700; font-size:.8rem; letter-spacing:.1em;
+                     text-transform:uppercase; margin:2rem 0 .5rem; }
+    .board-wrap { display:flex; justify-content:flex-start; margin-bottom:2rem; }
+    .label-grid { display:grid; grid-template-columns:repeat(3,1fr);
+                  gap:2px; width:300px; margin-top:.5rem;
+                  font-size:.72rem; color:#555577; text-align:center; }
+    .label-grid span { padding:.15rem 0; }
+    .cipher-block { background:#0a0a20; border:1px solid #334466;
+                    padding:.75rem 1rem; font-family:monospace;
+                    font-size:.9rem; color:#e3e3e3;
+                    word-break:break-all; margin-bottom:1rem; border-radius:4px; }
+    .cipher-block .label { color:#555577; font-size:.75rem;
+                           display:block; margin-bottom:.25rem; }
+    .secondary-note { border-left:2px solid #555577; padding:.5rem .75rem;
+                      color:#666688; font-size:.8rem; font-style:italic; margin-bottom:1rem; }
+    .rules { background:#0a0a20; border:1px solid #334466;
+             padding:1rem; border-radius:4px; font-size:.85rem;
+             color:#aaaaaa; line-height:1.7; }
+    .rules code { color:#ffd700; }
+    .submit-area { margin-top:2rem; }
+    .submit-area input[type=text] { width:100%; padding:.6rem .8rem;
+      background:#0a0a20; border:1px solid #334466; color:#e3e3e3;
+      font-family:monospace; font-size:.9rem; border-radius:4px; outline:none; }
+    .submit-area input:focus { border-color:#00bfff; }
+    .submit-area button { margin-top:.5rem; padding:.5rem 1.25rem;
+      background:transparent; border:1px solid #00bfff; color:#00bfff;
+      font-family:monospace; font-size:.9rem; cursor:pointer; border-radius:4px; }
+    .submit-area button:hover { background:#00bfff22; }
+    #result { margin-top:.75rem; font-size:.9rem; }
+    #result.ok  { color:#39ff14; }
+    #result.err { color:#ff4040; }
+  </style>
+</head>
+<body>
+  <div class="eyebrow">CRYP 300 &nbsp;·&nbsp; Wave 2 &nbsp;·&nbsp; October 4, 2026</div>
+  <h1>The Apparatus, Rapport</h1>
+  <div class="sub prompt-from-admin"><p>I... I remember you... How do I know you? </p>
+<p>You're.... nmh_asin, right?</p>
+<p>I can see your name here.</p>
+<p>I'm supposed to tell you something. I'm supposed to give you this puzzle. It's solved, but also needs to be solved. What does that even mean?</p>
+<p>X won. The order in which each square was played — written as a sequence of square labels — is the key to the ciphertext.</p>
+<p>If you don't know the rules of Tic-Tac-Toe, here are the basics:<br>
+— X moves first, O moves second, alternating.<br>
+— The game lasted exactly 7 moves (X plays 4, O plays 3).<br>
+— The game ends the moment X completes a winning line. The win condition is to produce a row (horizontal, vertical, or diagonal) of three like symbols (XXX / OOO).<br>
+— Both players played legally (no moves after the game ended).</p>
+<p>I... Have something else to say. I don't know why. But... I can't speak it plainly. I will give it to you encrypted with the same key... I don't know what it means.</p></div>
+  <div class="series-tag">★ The Apparatus — Series Challenge 2 of 8</div>
+
+  <div class="flavor">
+    <em>The following document was recovered from the private correspondence of
+    Dr. H. Aldous Whitmore, Fellow of the Liminal Society for Spectral Fellowship,
+    and submitted as evidence to the Committee of Inquiry, November 1887.</em>
+    <br><br>
+    "My dear colleagues — the second session has confirmed what the first only suggested.
+    The rapport is established. She responds to structured inquiry, though the method of
+    encoding remains hers alone. I have attempted to reproduce the key as described in my
+    earlier notes, but find I must work backwards from the result. The board, as she left it,
+    is reproduced below. You will note that the configuration is not accidental."
+    <br><br>
+    <em>The ciphertext that follows was produced at the close of the session.
+    Dr. Whitmore did not live to decode it. You are the first to hold both
+    the board and the message.</em>
+  </div>
+
+  <div class="section-label">The Board</div>
+  <div class="board-wrap">
+    <div>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" style="background:#0d0d1a;border-radius:6px"><rect x="1" y="1" width="98" height="98" fill="#1a1a2e" rx="4"/><text x="10" y="18" font-family="monospace" font-size="12" fill="#555577">A</text><text x="50" y="64" font-family="monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#ff4040">O</text><rect x="101" y="1" width="98" height="98" fill="#1a1a2e" rx="4"/><text x="110" y="18" font-family="monospace" font-size="12" fill="#555577">B</text><text x="150" y="64" font-family="monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#555577">·</text><rect x="201" y="1" width="98" height="98" fill="#1a1a2e" rx="4"/><text x="210" y="18" font-family="monospace" font-size="12" fill="#555577">C</text><text x="250" y="64" font-family="monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00bfff">X</text><rect x="1" y="101" width="98" height="98" fill="#1a1a2e" rx="4"/><text x="10" y="118" font-family="monospace" font-size="12" fill="#555577">D</text><text x="50" y="164" font-family="monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#ff4040">O</text><rect x="101" y="101" width="98" height="98" fill="#1a1a2e" rx="4"/><text x="110" y="118" font-family="monospace" font-size="12" fill="#555577">E</text><text x="150" y="164" font-family="monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#555577">·</text><rect x="201" y="101" width="98" height="98" fill="#1a1a2e" rx="4"/><text x="210" y="118" font-family="monospace" font-size="12" fill="#555577">F</text><text x="250" y="164" font-family="monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#ff4040">O</text><rect x="1" y="201" width="98" height="98" fill="#0a1a0a" rx="4"/><text x="10" y="218" font-family="monospace" font-size="12" fill="#555577">G</text><text x="50" y="264" font-family="monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#39ff14">X</text><rect x="101" y="201" width="98" height="98" fill="#0a1a0a" rx="4"/><text x="110" y="218" font-family="monospace" font-size="12" fill="#555577">H</text><text x="150" y="264" font-family="monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#39ff14">X</text><rect x="201" y="201" width="98" height="98" fill="#0a1a0a" rx="4"/><text x="210" y="218" font-family="monospace" font-size="12" fill="#555577">I</text><text x="250" y="264" font-family="monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#39ff14">X</text><line x1="100" y1="0" x2="100" y2="300" stroke="#334466" stroke-width="2"/><line x1="0" y1="100" x2="300" y2="100" stroke="#334466" stroke-width="2"/><line x1="200" y1="0" x2="200" y2="300" stroke="#334466" stroke-width="2"/><line x1="0" y1="200" x2="300" y2="200" stroke="#334466" stroke-width="2"/></svg>
+      <div class="label-grid">
+        <span>A</span><span>B</span><span>C</span>
+        <span>D</span><span>E</span><span>F</span>
+        <span>G</span><span>H</span><span>I</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-label">Ciphertext</div>
+  <div class="cipher-block">
+    <span class="label">Primary message</span>VTETM~=4&gt;505VK^:K6=MUQOJYLW;4T9FY5&gt;VIK3=JUXLZK^F_\&lt;FZ;Y&amp;
+  </div>
+
+  <div class="secondary-note">
+    [A second, shorter message was found on the reverse of the document.
+    Its relationship to the primary ciphertext is unclear.]
+  </div>
+  <div class="cipher-block">
+    <span class="label">Secondary message</span>H~&#34;sho|&amp;fpd&#39;e&#34;&amp;fuh3#j %vhl#jxjcto#lxfyn&#39;e}z%po{#zkywruhl2%ye&#39;rxks&#34;toh(}f{.
+  </div>
+
+  <div class="submit-area">
+    <div class="section-label">Submit Flag</div>
+    <input type="text" id="flag-input" placeholder="POCTF{...}"
+           autocomplete="off" spellcheck="false">
+    <button onclick="submitFlag()">Submit</button>
+    <div id="result"></div>
+  </div>
+
+  <script>
+  async function submitFlag() {
+    const flag = document.getElementById('flag-input').value.trim();
+    const res  = document.getElementById('result');
+    if (!flag) { res.textContent='Enter a flag.'; res.className='err'; return; }
+    res.textContent='...'; res.className='';
+    try {
+      const r = await fetch('/challenges/rapport/submit', {
+        method:'POST', headers:{'Content-Type':'application/json'},
+        body: JSON.stringify({flag})
+      });
+      const d = await r.json();
+      res.textContent = d.message;
+      res.className   = d.correct ? 'ok' : 'err';
+    } catch(e) { res.textContent='Request failed.'; res.className='err'; }
+  }
+  document.getElementById('flag-input').addEventListener('keydown', e => {
+    if (e.key==='Enter') submitFlag();
+  });
+  </script>
+</body>
+</html>

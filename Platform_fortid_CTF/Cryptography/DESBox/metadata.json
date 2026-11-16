@@ -1,0 +1,74 @@
+{
+  "id": "desbox",
+  "name": "DESBox",
+  "category": "Cryptography",
+  "points": 117,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "off",
+  "instance_status": "off",
+  "instance_note": "Instance is currently off. Use 'ctf instance start --id desbox' or /ctf-toolkit instance to spawn.",
+  "solved_by_me": true,
+  "solves_count": 160,
+  "submit_endpoint": null,
+  "instance_info": {
+    "is_container": true,
+    "status": "stopped",
+    "last_updated": "2026-10-10 13:07:11",
+    "last_entry": "desbox-c2aa0750a9ee.inst4.ctf.fortid.com:1337"
+  },
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/594b86cf45cc719d31f3fb2f308e2dbe7cf283641d544de559dbd9406bf835d4/handout.zip",
+      "name": "handout.zip",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/Cryptography/DESBox/challenge/handout.zip",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/594b86cf45cc719d31f3fb2f308e2dbe7cf283641d544de559dbd9406bf835d4/handout.zip",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 2036,
+        "url": "https://platform.ctf.fortid.com/uploads/594b86cf45cc719d31f3fb2f308e2dbe7cf283641d544de559dbd9406bf835d4/handout.zip",
+        "verified_at": "2026-10-10T05:38:46Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "desbox",
+    "name": "DESBox",
+    "description": "I tried to install a famous MS-DOS emulator, but ended up installing this program.\n\nI don’t think this can run DOOM...",
+    "category": "Cryptography",
+    "author": "ipaljak",
+    "files": [
+      {
+        "name": "handout.zip",
+        "url": "/uploads/594b86cf45cc719d31f3fb2f308e2dbe7cf283641d544de559dbd9406bf835d4/handout.zip"
+      }
+    ],
+    "points": 122,
+    "solves": 127
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": "FortID{C0MPl1m3N75_0N_3Xp1017iN6_C0mP13ment5!!1}",
+      "state": "hoarded"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "stopped",
+    "synced_at": "2026-10-10T10:30:45Z",
+    "updated_at": "2026-10-10T10:30:45Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

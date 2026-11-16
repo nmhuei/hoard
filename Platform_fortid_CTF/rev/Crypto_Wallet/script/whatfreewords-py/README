@@ -1,0 +1,20 @@
+# WhatFreeWords
+## Python library
+
+This is the WhatFreeWords Python library.
+
+It converts between latitude/longitude coordinates and what3words addresses.
+
+WhatFreeWords is free and open source software published under the Creative
+Commons CC0 license. Please copy and distribute widely.
+
+## Usage
+
+```
+>>> from whatfreewords import WhatFreeWords
+>>> wfw = WhatFreeWords()
+>>> wfw.latlon2words(37.234332, -115.806657)  # ==
+ "joyful.nail.harmonica"
+>>> wfw.words2latlon("joyful.nail.harmonica") # ==
+ [37.234328,-115.806657]
+```

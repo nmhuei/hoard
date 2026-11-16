@@ -1,0 +1,5 @@
+{
+  "local_verification": "passed",
+  "summary": "Forged valid TwinFold-PCS-v2 proof for payout_authorized(271)=1 exploiting lack of folding polynomial degree and transition constraints.",
+  "flag": "FortID{BU6_B0uN7Y_H0uN73R5_SH0u1d_B3_4bl3_70_5p07_Un50UNd_PR00fZZ}"
+}

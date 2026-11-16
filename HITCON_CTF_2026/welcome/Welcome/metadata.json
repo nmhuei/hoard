@@ -1,0 +1,34 @@
+{
+  "id": "1",
+  "name": "Welcome",
+  "category": "welcome",
+  "points": 50,
+  "author": "",
+  "tags": [],
+  "hints": [],
+  "connection_info": "https://ctf2026.hitcon.org",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": true,
+  "solves_count": 466,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [],
+  "raw": {},
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-23T16:02:13Z",
+    "updated_at": "2026-10-23T16:02:13Z"
+  }
+}

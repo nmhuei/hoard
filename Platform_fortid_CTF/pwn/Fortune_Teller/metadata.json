@@ -1,0 +1,74 @@
+{
+  "id": "fortune-teller",
+  "name": "Fortune Teller",
+  "category": "pwn",
+  "points": 110,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "off",
+  "instance_status": "off",
+  "instance_note": "Instance is currently off. Use 'ctf instance start --id fortune-teller' or /ctf-toolkit instance to spawn.",
+  "solved_by_me": true,
+  "solves_count": 258,
+  "submit_endpoint": null,
+  "instance_info": {
+    "is_container": true,
+    "status": "stopped",
+    "last_updated": "2026-10-10 12:51:27",
+    "last_entry": "fortune-teller-73efca456617.inst15.ctf.fortid.com:1337"
+  },
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/cf6f8253e1d6b29a972ad54bf134d0eac46a5281806da09d66be19a8f9d4de4d/fortune_teller_public.zip",
+      "name": "fortune_teller_public.zip",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/pwn/Fortune_Teller/challenge/fortune_teller_public.zip",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/cf6f8253e1d6b29a972ad54bf134d0eac46a5281806da09d66be19a8f9d4de4d/fortune_teller_public.zip",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 4747,
+        "url": "https://platform.ctf.fortid.com/uploads/cf6f8253e1d6b29a972ad54bf134d0eac46a5281806da09d66be19a8f9d4de4d/fortune_teller_public.zip",
+        "verified_at": "2026-10-10T05:38:43Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "fortune-teller",
+    "name": "Fortune Teller",
+    "description": "The oracle will answer any question 🔮, you might even get blessed with a flag...",
+    "category": "pwn",
+    "author": "ipaljak",
+    "files": [
+      {
+        "name": "fortune_teller_public.zip",
+        "url": "/uploads/cf6f8253e1d6b29a972ad54bf134d0eac46a5281806da09d66be19a8f9d4de4d/fortune_teller_public.zip"
+      }
+    ],
+    "points": 112,
+    "solves": 212
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "stopped",
+    "synced_at": "2026-10-10T10:30:45Z",
+    "updated_at": "2026-10-10T10:30:45Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

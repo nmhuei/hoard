@@ -1,0 +1,5 @@
+{
+  "local_verification": "passed",
+  "summary": "Exploited format string vulnerability in VinAI AI Logging Daemon v2.3 to leak flag bytes from stack offsets 22-27. Flag recovered and verified.",
+  "flag_candidate": "flag{e88387b0-ec72-4932-bfa8-456af56e2a65}"
+}

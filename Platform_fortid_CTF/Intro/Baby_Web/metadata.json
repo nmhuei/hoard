@@ -1,0 +1,60 @@
+{
+  "id": "14360b8c-ec3c-4fc5-b0da-abde2a233294",
+  "name": "Baby Web",
+  "category": "Intro",
+  "points": 104,
+  "author": "dsantl",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": true,
+  "solves_count": 540,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/17bebc20b8524eb1541415a5cdc1b51fe0e3f38c7e098015c628b211d6225b9a/index.html",
+      "name": "index.html",
+      "saved_path": null,
+      "success": false,
+      "source": "platform_attachment",
+      "message": "Nhận được HTML thay vì file (có thể là trang interstitial/quota hết hạn)",
+      "verification": {}
+    }
+  ],
+  "raw": {
+    "id": "14360b8c-ec3c-4fc5-b0da-abde2a233294",
+    "name": "Baby Web",
+    "description": "The flag is only one click away... if you can catch it! 🏃",
+    "category": "Intro",
+    "author": "dsantl",
+    "files": [
+      {
+        "name": "index.html",
+        "url": "/uploads/17bebc20b8524eb1541415a5cdc1b51fe0e3f38c7e098015c628b211d6225b9a/index.html"
+      }
+    ],
+    "points": 105,
+    "solves": 472
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T10:30:45Z",
+    "updated_at": "2026-10-10T10:30:45Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

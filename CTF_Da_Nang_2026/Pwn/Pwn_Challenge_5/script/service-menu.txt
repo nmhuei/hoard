@@ -1,0 +1,20 @@
+=====================================
+ NexusMind :: Prompt Cache Gateway  
+ v2.14 (tcache-backed slot pool)    
+=====================================
+  alloc <slot> <size>    -- allocate a session buffer
+  write <slot> <n>       -- write n raw bytes into slot's buffer
+  print <slot>           -- render slot via its emit hook
+  clear <slot>           -- free slot buffer
+  quit                   -- close session
+=====================================
+prompt-cache> --- help ---
+?  unknown command: help
+prompt-cache> --- ? ---
+?  unknown command: ?
+prompt-cache> --- <blank> ---
+prompt-cache> --- info ---
+?  unknown command: info
+prompt-cache> --- list ---
+?  unknown command: list
+prompt-cache> 

@@ -1,0 +1,15 @@
+{
+  "local_verification": "blocked",
+  "summary": "Keystream contains a redaction or non-binary text. No independently verified flag recovered; supplied ciphertext and key preserved. No hoard or remote submission performed.",
+  "unverified_candidates": [],
+  "diagnostics": {
+    "cached_geometry_discrepancies": [],
+    "frame_feature_max_error": 0.0,
+    "repeated_frame_transitions": 293,
+    "longest_same_frame_run": 34,
+    "first_frame": 190,
+    "last_frame": 5024
+  },
+  "original_artifacts_match_handout": true,
+  "ciphertext_sha256": "72f4d18f6beddc5e93e5d2e1a811b3b71c64136900fb8441773194539e8e56f2"
+}

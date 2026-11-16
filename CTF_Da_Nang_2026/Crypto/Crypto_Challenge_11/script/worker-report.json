@@ -1,0 +1,5 @@
+{
+  "local_verification": "passed",
+  "summary": "Paillier parity oracle attack via exact integer binary search successfully recovered flag_int in 1024 queries. Redeemed at /api/redeem with ok: true.",
+  "flag": "flag{342d4d57-4057-44e6-8b6c-323e6b286412}"
+}

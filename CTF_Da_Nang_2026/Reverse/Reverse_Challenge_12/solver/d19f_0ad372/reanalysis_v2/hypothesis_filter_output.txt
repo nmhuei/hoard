@@ -1,0 +1,192 @@
+# Hypothesis filter: known server-false probes that each hypothesis would incorrectly accept
+mode,condition,false_accept_count,false_accept_names
+raw,argmax1,0,
+raw,argmax0,9,A16|space16|tilde16|zero16|candidate1|candidate2|candidate3|suffix_flag|suffix_lower
+raw,out1_pos,0,
+raw,out0_pos,9,A16|space16|tilde16|zero16|candidate1|candidate2|candidate3|suffix_flag|suffix_lower
+raw,out1_gt_1,0,
+raw,out0_lt_0,0,
+raw,diff_gt_10,0,
+raw,diff_lt_-10,9,A16|space16|tilde16|zero16|candidate1|candidate2|candidate3|suffix_flag|suffix_lower
+div255,argmax1,6,A16|space16|zero16|candidate2|suffix_flag|suffix_lower
+div255,argmax0,3,tilde16|candidate1|candidate3
+div255,out1_pos,6,A16|space16|zero16|candidate2|suffix_flag|suffix_lower
+div255,out0_pos,5,tilde16|candidate1|candidate3|suffix_flag|suffix_lower
+div255,out1_gt_1,6,A16|space16|zero16|candidate2|suffix_flag|suffix_lower
+div255,out0_lt_0,4,A16|space16|zero16|candidate2
+div255,diff_gt_10,4,A16|space16|zero16|candidate2
+div255,diff_lt_-10,3,tilde16|candidate1|candidate3
+div127,argmax1,1,space16
+div127,argmax0,8,A16|tilde16|zero16|candidate1|candidate2|candidate3|suffix_flag|suffix_lower
+div127,out1_pos,1,space16
+div127,out0_pos,8,A16|tilde16|zero16|candidate1|candidate2|candidate3|suffix_flag|suffix_lower
+div127,out1_gt_1,1,space16
+div127,out0_lt_0,1,space16
+div127,diff_gt_10,1,space16
+div127,diff_lt_-10,6,A16|tilde16|candidate1|candidate3|suffix_flag|suffix_lower
+printable01,argmax1,4,A16|space16|zero16|candidate2
+printable01,argmax0,5,tilde16|candidate1|candidate3|suffix_flag|suffix_lower
+printable01,out1_pos,4,A16|space16|zero16|candidate2
+printable01,out0_pos,6,A16|tilde16|candidate1|candidate3|suffix_flag|suffix_lower
+printable01,out1_gt_1,4,A16|space16|zero16|candidate2
+printable01,out0_lt_0,3,space16|zero16|candidate2
+printable01,diff_gt_10,3,space16|zero16|candidate2
+printable01,diff_lt_-10,5,tilde16|candidate1|candidate3|suffix_flag|suffix_lower
+center255,argmax1,9,A16|space16|tilde16|zero16|candidate1|candidate2|candidate3|suffix_flag|suffix_lower
+center255,argmax0,0,
+center255,out1_pos,9,A16|space16|tilde16|zero16|candidate1|candidate2|candidate3|suffix_flag|suffix_lower
+center255,out0_pos,0,
+center255,out1_gt_1,9,A16|space16|tilde16|zero16|candidate1|candidate2|candidate3|suffix_flag|suffix_lower
+center255,out0_lt_0,9,A16|space16|tilde16|zero16|candidate1|candidate2|candidate3|suffix_flag|suffix_lower
+center255,diff_gt_10,9,A16|space16|tilde16|zero16|candidate1|candidate2|candidate3|suffix_flag|suffix_lower
+center255,diff_lt_-10,0,
+neg_center255,argmax1,5,tilde16|candidate1|candidate3|suffix_flag|suffix_lower
+neg_center255,argmax0,4,A16|space16|zero16|candidate2
+neg_center255,out1_pos,4,tilde16|candidate1|candidate3|suffix_lower
+neg_center255,out0_pos,4,A16|space16|zero16|candidate2
+neg_center255,out1_gt_1,4,tilde16|candidate1|candidate3|suffix_lower
+neg_center255,out0_lt_0,5,tilde16|candidate1|candidate3|suffix_flag|suffix_lower
+neg_center255,diff_gt_10,3,tilde16|candidate1|candidate3
+neg_center255,diff_lt_-10,4,A16|space16|zero16|candidate2
+minus95,argmax1,4,A16|space16|zero16|candidate2
+minus95,argmax0,5,tilde16|candidate1|candidate3|suffix_flag|suffix_lower
+minus95,out1_pos,4,A16|space16|zero16|candidate2
+minus95,out0_pos,5,tilde16|candidate1|candidate3|suffix_flag|suffix_lower
+minus95,out1_gt_1,4,A16|space16|zero16|candidate2
+minus95,out0_lt_0,4,A16|space16|zero16|candidate2
+minus95,diff_gt_10,4,A16|space16|zero16|candidate2
+minus95,diff_lt_-10,5,tilde16|candidate1|candidate3|suffix_flag|suffix_lower
+neg_minus95,argmax1,3,tilde16|candidate1|candidate3
+neg_minus95,argmax0,6,A16|space16|zero16|candidate2|suffix_flag|suffix_lower
+neg_minus95,out1_pos,3,tilde16|candidate1|candidate3
+neg_minus95,out0_pos,6,A16|space16|zero16|candidate2|suffix_flag|suffix_lower
+neg_minus95,out1_gt_1,3,tilde16|candidate1|candidate3
+neg_minus95,out0_lt_0,3,tilde16|candidate1|candidate3
+neg_minus95,diff_gt_10,3,tilde16|candidate1|candidate3
+neg_minus95,diff_lt_-10,6,A16|space16|zero16|candidate2|suffix_flag|suffix_lower
+minus64,argmax1,3,space16|zero16|candidate2
+minus64,argmax0,6,A16|tilde16|candidate1|candidate3|suffix_flag|suffix_lower
+minus64,out1_pos,3,space16|zero16|candidate2
+minus64,out0_pos,6,A16|tilde16|candidate1|candidate3|suffix_flag|suffix_lower
+minus64,out1_gt_1,3,space16|zero16|candidate2
+minus64,out0_lt_0,3,space16|zero16|candidate2
+minus64,diff_gt_10,3,space16|zero16|candidate2
+minus64,diff_lt_-10,6,A16|tilde16|candidate1|candidate3|suffix_flag|suffix_lower
+neg_minus64,argmax1,4,A16|tilde16|candidate1|candidate3
+neg_minus64,argmax0,5,space16|zero16|candidate2|suffix_flag|suffix_lower
+neg_minus64,out1_pos,4,A16|tilde16|candidate1|candidate3
+neg_minus64,out0_pos,5,space16|zero16|candidate2|suffix_flag|suffix_lower
+neg_minus64,out1_gt_1,4,A16|tilde16|candidate1|candidate3
+neg_minus64,out0_lt_0,4,A16|tilde16|candidate1|candidate3
+neg_minus64,diff_gt_10,4,A16|tilde16|candidate1|candidate3
+neg_minus64,diff_lt_-10,5,space16|zero16|candidate2|suffix_flag|suffix_lower
+
+# local outputs for probes
+
+probe A16 'AAAAAAAAAAAAAAAA'
+ raw           out0= 5663.0578 out1=-5528.6568 diff=-11191.7146 active=8
+ div255        out0=   -7.1381 out1=    9.5633 diff=   16.7014 active=8
+ div127        out0=   15.3613 out1=  -12.4124 diff=  -27.7737 active=8
+ printable01   out0=    1.2835 out1=    1.3377 diff=    0.0542 active=8
+ center255     out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+ neg_center255 out0=   13.4683 out1=  -10.5635 diff=  -24.0318 active=8
+ minus95       out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+ neg_minus95   out0= 2597.8550 out1=-2534.7977 diff=-5132.6527 active=8
+ minus64       out0=   58.1155 out1=  -54.1715 diff= -112.2871 active=8
+ neg_minus64   out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+
+probe space16 '                '
+ raw           out0= 2773.0094 out1=-2705.8753 diff=-5478.8848 active=8
+ div255        out0=  -18.4716 out1=   20.6330 diff=   39.1046 active=8
+ div127        out0=   -7.3950 out1=    9.8142 diff=   17.2092 active=8
+ printable01   out0=  -29.4617 out1=   31.3673 diff=   60.8290 active=8
+ center255     out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+ neg_center255 out0=   36.1354 out1=  -32.7030 diff=  -68.8383 active=8
+ minus95       out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+ neg_minus95   out0= 5487.9033 out1=-5357.5791 diff=-10845.4825 active=8
+ minus64       out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+ neg_minus64   out0= 2773.0094 out1=-2705.8753 diff=-5478.8848 active=8
+
+probe tilde16 '~~~~~~~~~~~~~~~~'
+ raw           out0=11005.2684 out1=-10746.5255 diff=-21751.7939 active=8
+ div255        out0=   13.8117 out1=  -10.8989 diff=  -24.7107 active=8
+ div127        out0=   57.4259 out1=  -53.4980 diff= -110.9239 active=8
+ printable01   out0=   58.1155 out1=  -54.1715 diff= -112.2871 active=8
+ center255     out0=  -30.4920 out1=   32.3736 diff=   62.8657 active=8
+ neg_center255 out0=  -28.4314 out1=   30.3610 diff=   58.7923 active=8
+ minus95       out0= 2685.4322 out1=-2620.3365 diff=-5305.7687 active=8
+ neg_minus95   out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+ minus64       out0= 5400.3261 out1=-5272.0403 diff=-10672.3664 active=8
+ neg_minus64   out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+
+probe zero16 '0000000000000000'
+ raw           out0= 4174.2450 out1=-4074.4966 diff=-8248.7416 active=8
+ div255        out0=  -12.9766 out1=   15.2659 diff=   28.2424 active=8
+ div127        out0=    3.6383 out1=   -0.9623 diff=   -4.6007 active=8
+ printable01   out0=  -14.5549 out1=   16.8075 diff=   31.3624 active=8
+ center255     out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+ neg_center255 out0=   25.1453 out1=  -21.9687 diff=  -47.1140 active=8
+ minus95       out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+ neg_minus95   out0= 4086.6678 out1=-3988.9578 diff=-8075.6256 active=8
+ minus64       out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+ neg_minus64   out0= 1371.7739 out1=-1337.2540 diff=-2709.0279 active=8
+
+probe candidate1 'RJaxxxxx9xAOOxx+'
+ raw           out0=10465.1068 out1=-10216.8484 diff=-20681.9552 active=8
+ div255        out0=   11.6935 out1=   -8.8218 diff=  -20.5153 active=8
+ div127        out0=   53.1727 out1=  -49.3273 diff= -102.5000 active=8
+ printable01   out0=   52.3691 out1=  -48.5367 diff= -100.9058 active=8
+ center255     out0=  -34.5166 out1=   36.4277 diff=   70.9443 active=7
+ neg_center255 out0=  -24.1948 out1=   26.2066 diff=   50.4014 active=8
+ minus95       out0= 2145.2706 out1=-2090.6594 diff=-4235.9300 active=8
+ neg_minus95   out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+ minus64       out0= 4860.1646 out1=-4742.3632 diff=-9602.5277 active=8
+ neg_minus64   out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+
+probe candidate2 'CG<00000O0LEE00W'
+ raw           out0= 4181.7055 out1=-4082.7981 diff=-8264.5036 active=8
+ div255        out0=  -12.9473 out1=   15.2333 diff=   28.1806 active=8
+ div127        out0=    3.6971 out1=   -1.0277 diff=   -4.7248 active=8
+ printable01   out0=  -14.4756 out1=   16.7192 diff=   31.1948 active=8
+ center255     out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+ neg_center255 out0=   25.0868 out1=  -21.9036 diff=  -46.9903 active=8
+ minus95       out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+ neg_minus95   out0= 4079.2073 out1=-3980.6564 diff=-8059.8636 active=8
+ minus64       out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+ neg_minus64   out0= 1364.3134 out1=-1328.9526 diff=-2693.2659 active=8
+
+probe candidate3 'ealxxxxxYx\\ccxxQ'
+ raw           out0=10472.3445 out1=-10224.9911 diff=-20697.3357 active=8
+ div255        out0=   11.7219 out1=   -8.8537 diff=  -20.5756 active=8
+ div127        out0=   53.2297 out1=  -49.3914 diff= -102.6211 active=8
+ printable01   out0=   52.4461 out1=  -48.6233 diff= -101.0694 active=8
+ center255     out0=  -34.4648 out1=   36.3662 diff=   70.8309 active=7
+ neg_center255 out0=  -24.2516 out1=   26.2705 diff=   50.5221 active=8
+ minus95       out0= 2152.5084 out1=-2098.8021 diff=-4251.3104 active=8
+ neg_minus95   out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+ minus64       out0= 4867.4023 out1=-4750.5059 diff=-9617.9081 active=8
+ neg_minus64   out0=  -36.8428 out1=   39.6054 diff=   76.4482 active=0
+
+probe suffix_flag 'FLAG{3ba30d527d}'
+ raw           out0= 7639.9115 out1=-6809.8991 diff=-14449.8105 active=8
+ div255        out0=    0.6143 out1=    4.5388 diff=    3.9245 active=8
+ div127        out0=   30.9271 out1=  -22.5009 diff=  -53.4280 active=8
+ printable01   out0=   22.3139 out1=  -12.2925 diff=  -34.6064 active=8
+ center255     out0=  -36.7259 out1=   39.5501 diff=   76.2761 active=1
+ neg_center255 out0=   -2.0364 out1=   -0.5145 diff=    1.5219 active=8
+ minus95       out0=  488.2893 out1= -255.3305 diff= -743.6197 active=4
+ neg_minus95   out0= 1137.4378 out1=-1541.7888 diff=-2679.2266 active=4
+ minus64       out0= 2326.6408 out1=-1695.8143 diff=-4022.4551 active=5
+ neg_minus64   out0=  259.3634 out1= -327.0149 diff= -586.3783 active=3
+
+probe suffix_lower 'flag{3ba30d527d}'
+ raw           out0= 7844.2552 out1=-7277.3871 diff=-15121.6423 active=8
+ div255        out0=    1.4156 out1=    2.7055 diff=    1.2899 active=8
+ div127        out0=   32.5361 out1=  -26.1819 diff=  -58.7180 active=8
+ printable01   out0=   24.4877 out1=  -17.2658 diff=  -41.7535 active=8
+ center255     out0=  -36.7116 out1=   39.5434 diff=   76.2550 active=1
+ neg_center255 out0=   -3.6391 out1=    3.1520 diff=    6.7912 active=8
+ minus95       out0=  539.8797 out1= -371.6451 diff= -911.5248 active=5
+ neg_minus95   out0=  983.1525 out1=-1187.0614 diff=-2170.2139 active=3
+ minus64       out0= 2528.7746 out1=-2161.3615 diff=-4690.1360 active=5
+ neg_minus64   out0=  257.1534 out1= -325.0740 diff= -582.2274 active=3

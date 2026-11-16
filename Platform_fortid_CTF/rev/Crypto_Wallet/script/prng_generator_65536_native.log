@@ -1,0 +1,10 @@
+POOL SIZE [13818, 14039, 13982, 13920] seeds 65536 draw attempts 8 ordering mode native
+Progress 16384 / 131072 tested 131072 wallet derivations 8308 elapsed 2.8
+Progress 32768 / 131072 tested 262144 wallet derivations 16363 elapsed 5.3
+Progress 49152 / 131072 tested 393216 wallet derivations 24440 elapsed 7.8
+Progress 65536 / 131072 tested 524288 wallet derivations 32586 elapsed 10.2
+Progress 81920 / 131072 tested 655360 wallet derivations 40947 elapsed 12.7
+Progress 98304 / 131072 tested 786432 wallet derivations 49195 elapsed 15.2
+Progress 114688 / 131072 tested 917504 wallet derivations 57420 elapsed 17.9
+Progress 131072 / 131072 tested 1048576 wallet derivations 65598 elapsed 20.8
+No matching wallet from 65536 Python seeds x 2 pool orderings x 8 tries: checked 1048576 checksum valid 65598 seconds 20.8

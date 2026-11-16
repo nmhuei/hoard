@@ -1,0 +1,69 @@
+{
+  "id": "179a2add-2b30-4ff3-bd08-5c187e25c250",
+  "name": "Baby Rev",
+  "category": "Intro",
+  "points": 106,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": true,
+  "solves_count": 367,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/32d584f6e8feb6f7224735f5aebb21fa7f6de3f622e6e3fc9f4c0ebc9626426c/chall.pyc",
+      "name": "chall.pyc",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/Intro/Baby_Rev/challenge/chall.pyc",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/32d584f6e8feb6f7224735f5aebb21fa7f6de3f622e6e3fc9f4c0ebc9626426c/chall.pyc",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 1154,
+        "url": "https://platform.ctf.fortid.com/uploads/32d584f6e8feb6f7224735f5aebb21fa7f6de3f622e6e3fc9f4c0ebc9626426c/chall.pyc",
+        "verified_at": "2026-10-10T05:38:55Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "179a2add-2b30-4ff3-bd08-5c187e25c250",
+    "name": "Baby Rev",
+    "description": "I've been texting a lot recently, but can't seem to strike a conversation with\nthis person. They keep asking about some kind of flag...",
+    "category": "Intro",
+    "author": "ipaljak",
+    "files": [
+      {
+        "name": "chall.pyc",
+        "url": "/uploads/32d584f6e8feb6f7224735f5aebb21fa7f6de3f622e6e3fc9f4c0ebc9626426c/chall.pyc"
+      }
+    ],
+    "points": 108,
+    "solves": 314
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T10:30:45Z",
+    "updated_at": "2026-10-10T10:30:45Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

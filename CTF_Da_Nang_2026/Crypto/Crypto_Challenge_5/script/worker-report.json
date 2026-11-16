@@ -1,0 +1,4 @@
+{
+  "local_verification": "passed",
+  "summary": "Verified Håstad's broadcast attack on RSA with e=3 across three partner broadcasts (HUTECH, DN-University, FPT-University). Chinese Remainder Theorem and integer cube root recovered the exact 96-byte wire payload: flag{c1ef87c8-15c6-4d18-b67a-6a72455b743a}."
+}

@@ -1,429 +1,1525 @@
 {
   "ctf_info": {
     "title": "CTF Da Nang 2026",
-    "url": "https://ctf.digitaldragonsctf.com",
+    "url": "https://172.31.102.101",
     "platform": "ctfd",
     "user": "hieunm.23ba14112@usth.edu.vn",
     "team": null,
-    "game_id": null
+    "game_id": null,
+    "event_window": {
+      "start": "2026-09-17T12:49:08+00:00",
+      "end": "2027-09-18T12:49:08+00:00",
+      "source": "ctfd:window.init",
+      "confidence": "medium"
+    }
   },
-  "total_challenges": 16,
-  "total_points": 2130,
+  "total_challenges": 61,
+  "total_points": 13717,
   "categories": {
-    "Web": 3,
-    "Pwn": 3,
-    "Crypto": 3,
-    "Reverse": 3,
-    "Misc": 4
+    "Web": 12,
+    "Crypto": 12,
+    "Pwn": 12,
+    "Misc": 11,
+    "Reverse": 13,
+    "Forensics": 1
   },
   "challenges": [
     {
-      "id": 56,
+      "id": 85,
       "name": "Web Challenge 1",
       "category": "Web",
-      "points": 30,
+      "points": 28,
       "author": null,
-      "tags": [],
+      "tags": [
+        "difficulty:easy"
+      ],
       "hints": [],
       "connection_info": null,
       "solved_by_me": true,
-      "solves_count": 76,
-      "submit_endpoint": "https://ctf.digitaldragonsctf.com/api/v1/challenges/attempt",
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
       "instance_info": {
         "is_container": true,
         "type": "ctfd_container",
-        "start_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "stop_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "extend_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container"
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
       },
       "files": []
     },
     {
-      "id": 58,
+      "id": 92,
+      "name": "Crypto Challenge 4",
+      "category": "Crypto",
+      "points": 28,
+      "author": null,
+      "tags": [
+        "difficulty:easy"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {},
+      "files": [
+        "challenge/intercept.txt"
+      ]
+    },
+    {
+      "id": 93,
       "name": "Pwn Challenge 1",
       "category": "Pwn",
-      "points": 30,
+      "points": 28,
       "author": null,
-      "tags": [],
+      "tags": [
+        "difficulty:easy"
+      ],
       "hints": [],
       "connection_info": null,
       "solved_by_me": true,
-      "solves_count": 128,
-      "submit_endpoint": "https://ctf.digitaldragonsctf.com/api/v1/challenges/attempt",
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
       "instance_info": {
         "is_container": true,
         "type": "ctfd_container",
-        "start_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "stop_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "extend_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container"
-      },
-      "files": [
-        {
-          "url": "https://ctf.digitaldragonsctf.com/files/9b6e38c4ffe64c5c/punchcard?token=eyJ1c2VyX2lkIjo0MjksInRlYW1faWQiOjEwMywiZmlsZV9pZCI6Nn0.aoqhfA.OUKMVnJFS2elODSFFXIm2GvSL0c",
-          "name": "punchcard",
-          "saved_path": "/home/light/Workspace/CTF/CTF_Da_Nang_2026/Pwn/Pwn_Challenge_1/punchcard",
-          "success": true,
-          "source": "platform_attachment",
-          "message": "Direct download successful"
-        }
-      ]
-    },
-    {
-      "id": 59,
-      "name": "Crypto Challenge 1",
-      "category": "Crypto",
-      "points": 30,
-      "author": null,
-      "tags": [],
-      "hints": [],
-      "connection_info": null,
-      "solved_by_me": true,
-      "solves_count": 126,
-      "submit_endpoint": "https://ctf.digitaldragonsctf.com/api/v1/challenges/attempt",
-      "instance_info": {
-        "is_container": true,
-        "type": "ctfd_container",
-        "start_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "stop_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "extend_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container"
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
       },
       "files": []
     },
     {
-      "id": 60,
-      "name": "Reverse Challenge 1",
-      "category": "Reverse",
-      "points": 30,
-      "author": null,
-      "tags": [],
-      "hints": [],
-      "connection_info": null,
-      "solved_by_me": true,
-      "solves_count": 132,
-      "submit_endpoint": "https://ctf.digitaldragonsctf.com/api/v1/challenges/attempt",
-      "instance_info": {
-        "is_container": true,
-        "type": "ctfd_container",
-        "start_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "stop_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "extend_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container"
-      },
-      "files": []
-    },
-    {
-      "id": 63,
-      "name": "OSINT Challenge 1",
-      "category": "Misc",
-      "points": 30,
-      "author": null,
-      "tags": [],
-      "hints": [],
-      "connection_info": null,
-      "solved_by_me": true,
-      "solves_count": 137,
-      "submit_endpoint": "https://ctf.digitaldragonsctf.com/api/v1/challenges/attempt",
-      "instance_info": {
-        "is_container": true,
-        "type": "ctfd_container",
-        "start_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "stop_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "extend_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container"
-      },
-      "files": []
-    },
-    {
-      "id": 64,
-      "name": "Web Challenge 2",
-      "category": "Web",
-      "points": 80,
-      "author": null,
-      "tags": [],
-      "hints": [],
-      "connection_info": null,
-      "solved_by_me": true,
-      "solves_count": 55,
-      "submit_endpoint": "https://ctf.digitaldragonsctf.com/api/v1/challenges/attempt",
-      "instance_info": {
-        "is_container": true,
-        "type": "ctfd_container",
-        "start_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "stop_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "extend_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container"
-      },
-      "files": []
-    },
-    {
-      "id": 68,
+      "id": 94,
       "name": "Pwn Challenge 2",
       "category": "Pwn",
-      "points": 100,
+      "points": 28,
       "author": null,
-      "tags": [],
+      "tags": [
+        "difficulty:easy"
+      ],
       "hints": [],
       "connection_info": null,
       "solved_by_me": true,
-      "solves_count": 123,
-      "submit_endpoint": "https://ctf.digitaldragonsctf.com/api/v1/challenges/attempt",
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
       "instance_info": {
         "is_container": true,
         "type": "ctfd_container",
-        "start_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "stop_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "extend_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container"
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
       },
-      "files": [
-        {
-          "url": "https://ctf.digitaldragonsctf.com/files/2a7f2124f2dbdd3e/heap-fengshui-json-parser-dist.tar.gz?token=eyJ1c2VyX2lkIjo0MjksInRlYW1faWQiOjEwMywiZmlsZV9pZCI6N30.aoqhfQ.OMRJCLMGmK8ymp5fn7tIu6niLQs",
-          "name": "heap-fengshui-json-parser-dist.tar.gz",
-          "saved_path": "/home/light/Workspace/CTF/CTF_Da_Nang_2026/Pwn/Pwn_Challenge_2/heap-fengshui-json-parser-dist.tar.gz",
-          "success": true,
-          "source": "platform_attachment",
-          "message": "Direct download successful"
-        }
-      ]
+      "files": []
     },
     {
-      "id": 69,
-      "name": "Crypto Challenge 2",
-      "category": "Crypto",
-      "points": 100,
-      "author": null,
-      "tags": [],
-      "hints": [],
-      "connection_info": null,
-      "solved_by_me": true,
-      "solves_count": 115,
-      "submit_endpoint": "https://ctf.digitaldragonsctf.com/api/v1/challenges/attempt",
-      "instance_info": {
-        "is_container": true,
-        "type": "ctfd_container",
-        "start_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "stop_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "extend_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container"
-      },
-      "files": [
-        {
-          "url": "https://ctf.digitaldragonsctf.com/files/87e777e1831bcc12/lattice-in-the-machine-dist.tar.gz?token=eyJ1c2VyX2lkIjo0MjksInRlYW1faWQiOjEwMywiZmlsZV9pZCI6OH0.aoqhfQ.1gNERFZLCRpKlK6ZGUMmQNriW6U",
-          "name": "lattice-in-the-machine-dist.tar.gz",
-          "saved_path": "/home/light/Workspace/CTF/CTF_Da_Nang_2026/Crypto/Crypto_Challenge_2/lattice-in-the-machine-dist.tar.gz",
-          "success": true,
-          "source": "platform_attachment",
-          "message": "Direct download successful"
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "name": "Reverse Challenge 2",
-      "category": "Reverse",
-      "points": 100,
-      "author": null,
-      "tags": [],
-      "hints": [],
-      "connection_info": null,
-      "solved_by_me": true,
-      "solves_count": 122,
-      "submit_endpoint": "https://ctf.digitaldragonsctf.com/api/v1/challenges/attempt",
-      "instance_info": {
-        "is_container": true,
-        "type": "ctfd_container",
-        "start_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "stop_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "extend_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container"
-      },
-      "files": [
-        {
-          "url": "https://ctf.digitaldragonsctf.com/files/dcb1eb1965478f7c/onnx-model-secrets-dist.tar.gz?token=eyJ1c2VyX2lkIjo0MjksInRlYW1faWQiOjEwMywiZmlsZV9pZCI6OX0.aoqhfQ.HYmn7e2c0vQyKe0d_umV_ZWkKEM",
-          "name": "onnx-model-secrets-dist.tar.gz",
-          "saved_path": "/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_2/onnx-model-secrets-dist.tar.gz",
-          "success": true,
-          "source": "platform_attachment",
-          "message": "Direct download successful"
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "name": "Misc Challenge 3",
+      "id": 97,
+      "name": "Misc Challenge 1",
       "category": "Misc",
-      "points": 100,
+      "points": 28,
       "author": null,
-      "tags": [],
+      "tags": [
+        "difficulty:easy"
+      ],
       "hints": [],
       "connection_info": null,
       "solved_by_me": true,
-      "solves_count": 82,
-      "submit_endpoint": "https://ctf.digitaldragonsctf.com/api/v1/challenges/attempt",
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
       "instance_info": {
         "is_container": true,
         "type": "ctfd_container",
-        "start_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "stop_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "extend_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container"
-      },
-      "files": [
-        {
-          "url": "https://ctf.digitaldragonsctf.com/files/9496613b160162a1/prompt-injection-dist.tar.gz?token=eyJ1c2VyX2lkIjo0MjksInRlYW1faWQiOjEwMywiZmlsZV9pZCI6MTB9.aoqhfQ.NXMSRvxl1bp-drBSx-b_qphG_MA",
-          "name": "prompt-injection-dist.tar.gz",
-          "saved_path": "/home/light/Workspace/CTF/CTF_Da_Nang_2026/Misc/Misc_Challenge_3/prompt-injection-dist.tar.gz",
-          "success": true,
-          "source": "platform_attachment",
-          "message": "Direct download successful"
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "name": "Web Challenge 3",
-      "category": "Web",
-      "points": 150,
-      "author": null,
-      "tags": [],
-      "hints": [],
-      "connection_info": null,
-      "solved_by_me": true,
-      "solves_count": 67,
-      "submit_endpoint": "https://ctf.digitaldragonsctf.com/api/v1/challenges/attempt",
-      "instance_info": {
-        "is_container": true,
-        "type": "ctfd_container",
-        "start_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "stop_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "extend_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container"
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
       },
       "files": []
     },
     {
-      "id": 76,
-      "name": "Crypto Challenge 3",
-      "category": "Crypto",
-      "points": 150,
-      "author": null,
-      "tags": [],
-      "hints": [],
-      "connection_info": null,
-      "solved_by_me": true,
-      "solves_count": 111,
-      "submit_endpoint": "https://ctf.digitaldragonsctf.com/api/v1/challenges/attempt",
-      "instance_info": {
-        "is_container": true,
-        "type": "ctfd_container",
-        "start_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "stop_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "extend_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container"
-      },
-      "files": []
-    },
-    {
-      "id": 77,
-      "name": "Reverse Challenge 3",
-      "category": "Reverse",
-      "points": 150,
-      "author": null,
-      "tags": [],
-      "hints": [],
-      "connection_info": null,
-      "solved_by_me": true,
-      "solves_count": 121,
-      "submit_endpoint": "https://ctf.digitaldragonsctf.com/api/v1/challenges/attempt",
-      "instance_info": {
-        "is_container": true,
-        "type": "ctfd_container",
-        "start_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "stop_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "extend_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container"
-      },
-      "files": []
-    },
-    {
-      "id": 74,
-      "name": "Pwn Challenge 3",
-      "category": "Pwn",
-      "points": 200,
-      "author": null,
-      "tags": [],
-      "hints": [],
-      "connection_info": null,
-      "solved_by_me": true,
-      "solves_count": 85,
-      "submit_endpoint": "https://ctf.digitaldragonsctf.com/api/v1/challenges/attempt",
-      "instance_info": {
-        "is_container": true,
-        "type": "ctfd_container",
-        "start_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "stop_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "extend_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container"
-      },
-      "files": [
-        {
-          "url": "https://ctf.digitaldragonsctf.com/files/c1f9abeda6d487be20d77d405ef80664/corrupt-vector-db-dist.tar.gz?token=eyJ1c2VyX2lkIjo0MjksInRlYW1faWQiOjEwMywiZmlsZV9pZCI6MTJ9.aoqhfQ.zX30jCx-vCir4MECRJ6lmNY_e6Y",
-          "name": "corrupt-vector-db-dist.tar.gz",
-          "saved_path": "/home/light/Workspace/CTF/CTF_Da_Nang_2026/Pwn/Pwn_Challenge_3/corrupt-vector-db-dist.tar.gz",
-          "success": true,
-          "source": "platform_attachment",
-          "message": "Direct download successful"
-        }
-      ]
-    },
-    {
-      "id": 75,
+      "id": 98,
       "name": "Misc Challenge 2",
       "category": "Misc",
-      "points": 200,
+      "points": 28,
       "author": null,
-      "tags": [],
+      "tags": [
+        "difficulty:easy"
+      ],
       "hints": [],
       "connection_info": null,
       "solved_by_me": true,
-      "solves_count": 69,
-      "submit_endpoint": "https://ctf.digitaldragonsctf.com/api/v1/challenges/attempt",
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
       "instance_info": {
         "is_container": true,
         "type": "ctfd_container",
-        "start_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "stop_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "extend_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container"
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
       },
       "files": []
     },
     {
-      "id": 82,
+      "id": 100,
       "name": "Misc Challenge 4",
       "category": "Misc",
-      "points": 650,
+      "points": 28,
       "author": null,
-      "tags": [],
+      "tags": [
+        "difficulty:easy"
+      ],
       "hints": [],
-      "connection_info": "https://a3d18de0-81b3-45a1-a86b-2725bf8628ca.222.255.138.122.nip.io/",
-      "solved_by_me": false,
-      "solves_count": 1,
-      "submit_endpoint": "https://ctf.digitaldragonsctf.com/api/v1/challenges/attempt",
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
       "instance_info": {
         "is_container": true,
         "type": "ctfd_container",
-        "start_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "stop_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "extend_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status_url": "https://ctf.digitaldragonsctf.com/plugins/ctfd-whale/container",
-        "status": "running",
-        "active_instance": "https://a3d18de0-81b3-45a1-a86b-2725bf8628ca.222.255.138.122.nip.io/",
-        "remaining_time": 3176
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
       },
+      "files": [
+        "challenge/workstation.img"
+      ]
+    },
+    {
+      "id": 101,
+      "name": "Reverse Challenge 1",
+      "category": "Reverse",
+      "points": 28,
+      "author": null,
+      "tags": [
+        "difficulty:easy"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 102,
+      "name": "Reverse Challenge 2",
+      "category": "Reverse",
+      "points": 28,
+      "author": null,
+      "tags": [
+        "difficulty:easy"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 104,
+      "name": "Reverse Challenge 4",
+      "category": "Reverse",
+      "points": 28,
+      "author": null,
+      "tags": [
+        "difficulty:easy"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 87,
+      "name": "Web Challenge 3",
+      "category": "Web",
+      "points": 36,
+      "author": null,
+      "tags": [
+        "difficulty:easy"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 89,
+      "name": "Crypto Challenge 1",
+      "category": "Crypto",
+      "points": 28,
+      "author": null,
+      "tags": [
+        "difficulty:easy"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 96,
+      "name": "Pwn Challenge 4",
+      "category": "Pwn",
+      "points": 48,
+      "author": null,
+      "tags": [
+        "difficulty:easy"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 88,
+      "name": "Web Challenge 4",
+      "category": "Web",
+      "points": 54,
+      "author": null,
+      "tags": [
+        "difficulty:easy"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 103,
+      "name": "Reverse Challenge 3",
+      "category": "Reverse",
+      "points": 60,
+      "author": null,
+      "tags": [
+        "difficulty:easy"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 90,
+      "name": "Crypto Challenge 2",
+      "category": "Crypto",
+      "points": 70,
+      "author": null,
+      "tags": [
+        "difficulty:easy"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 99,
+      "name": "Misc Challenge 3",
+      "category": "Misc",
+      "points": 65,
+      "author": null,
+      "tags": [
+        "difficulty:easy"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 108,
+      "name": "Misc Challenge 5",
+      "category": "Misc",
+      "points": 84,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 109,
+      "name": "Misc Challenge 6",
+      "category": "Misc",
+      "points": 84,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 112,
+      "name": "Reverse Challenge 5",
+      "category": "Reverse",
+      "points": 84,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 113,
+      "name": "Reverse Challenge 6",
+      "category": "Reverse",
+      "points": 84,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 114,
+      "name": "Reverse Challenge 7",
+      "category": "Reverse",
+      "points": 84,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 95,
+      "name": "Pwn Challenge 3",
+      "category": "Pwn",
+      "points": 92,
+      "author": null,
+      "tags": [
+        "difficulty:easy"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 91,
+      "name": "Crypto Challenge 3",
+      "category": "Crypto",
+      "points": 92,
+      "author": null,
+      "tags": [
+        "difficulty:easy"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 86,
+      "name": "Web Challenge 2",
+      "category": "Web",
+      "points": 100,
+      "author": null,
+      "tags": [
+        "difficulty:easy"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 115,
+      "name": "Reverse Challenge 8",
+      "category": "Reverse",
+      "points": 126,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 116,
+      "name": "Crypto Challenge 5",
+      "category": "Crypto",
+      "points": 126,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 81,
+      "name": "Reverse Challenge 9",
+      "category": "Reverse",
+      "points": 140,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": [
+        {
+          "url": "https://172.31.102.101/files/1bf787a56ac0f32c7218d2528637fe23/license_probe?token=eyJ1c2VyX2lkIjo0MjksInRlYW1faWQiOjEwMywiZmlsZV9pZCI6MTZ9.aq4j7A.lmPMRFqvhBuzwQx4Oy1-NlP23p4",
+          "name": "license_probe",
+          "saved_path": "/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_9/challenge/license_probe",
+          "success": true,
+          "source": "platform_attachment",
+          "message": "Đã tải trực tiếp thành công",
+          "verification": {
+            "etag": "\"1788195545.4348183-14576-719393468\"",
+            "final_url": "https://172.31.102.101/files/1bf787a56ac0f32c7218d2528637fe23/license_probe?token=eyJ1c2VyX2lkIjo0MjksInRlYW1faWQiOjEwMywiZmlsZV9pZCI6MTZ9.aq4j7A.lmPMRFqvhBuzwQx4Oy1-NlP23p4",
+            "last_modified": "Mon, 31 Aug 2026 16:59:05 GMT",
+            "schema_version": 1,
+            "sha256": null,
+            "size": 14576,
+            "url": "https://172.31.102.101/files/1bf787a56ac0f32c7218d2528637fe23/license_probe?token=eyJ1c2VyX2lkIjo0MjksInRlYW1faWQiOjEwMywiZmlsZV9pZCI6MTZ9.aq4j7A.lmPMRFqvhBuzwQx4Oy1-NlP23p4",
+            "verified_at": "2026-09-19T05:55:57Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "name": "Crypto Challenge 6",
+      "category": "Crypto",
+      "points": 223,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 119,
+      "name": "Crypto Challenge 8",
+      "category": "Crypto",
+      "points": 235,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 84,
+      "name": "Web Challenge 5",
+      "category": "Web",
+      "points": 257,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 128,
+      "name": "Reverse Challenge 11",
+      "category": "Reverse",
+      "points": 270,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 110,
+      "name": "Misc Challenge 7",
+      "category": "Misc",
+      "points": 266,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 120,
+      "name": "Pwn Challenge 5",
+      "category": "Pwn",
+      "points": 274,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": "nc 172.31.102.101 10065",
+      "solved_by_me": false,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status": "running",
+        "active_instance": "nc 172.31.102.101 10065",
+        "remaining_time": 2296
+      },
+      "files": [],
+      "instance": "nc 172.31.102.101 10065"
+    },
+    {
+      "id": 121,
+      "name": "Pwn Challenge 6",
+      "category": "Pwn",
+      "points": 281,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 118,
+      "name": "Crypto Challenge 7",
+      "category": "Crypto",
+      "points": 292,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 122,
+      "name": "Pwn Challenge 7",
+      "category": "Pwn",
+      "points": 281,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 127,
+      "name": "Reverse Challenge 10",
+      "category": "Reverse",
+      "points": 298,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 105,
+      "name": "Web Challenge 6",
+      "category": "Web",
+      "points": 300,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": false,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 106,
+      "name": "Web Challenge 7",
+      "category": "Web",
+      "points": 300,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": false,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 107,
+      "name": "Web Challenge 8",
+      "category": "Web",
+      "points": 300,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": false,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 111,
+      "name": "Misc Challenge 8",
+      "category": "Misc",
+      "points": 300,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": false,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 123,
+      "name": "Pwn Challenge 8",
+      "category": "Pwn",
+      "points": 300,
+      "author": null,
+      "tags": [
+        "difficulty:medium"
+      ],
+      "hints": [],
+      "connection_info": "nc 172.31.102.101 10026",
+      "solved_by_me": false,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status": "running",
+        "active_instance": "nc 172.31.102.101 10026",
+        "remaining_time": 3598
+      },
+      "files": [],
+      "instance": "nc 172.31.102.101 10026"
+    },
+    {
+      "id": 126,
+      "name": "Web Challenge 12",
+      "category": "Web",
+      "points": 324,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 124,
+      "name": "Web Challenge 10",
+      "category": "Web",
+      "points": 298,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 136,
+      "name": "Crypto Challenge 12",
+      "category": "Crypto",
+      "points": 348,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 133,
+      "name": "Misc Challenge 11",
+      "category": "Misc",
+      "points": 371,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 141,
+      "name": "Pwn Challenge 11",
+      "category": "Pwn",
+      "points": 392,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": [
+        {
+          "url": "https://172.31.102.101/files/b3847ccb623498535ba0a9e4897b152f/neurocache?token=eyJ1c2VyX2lkIjo0MjksInRlYW1faWQiOjEwMywiZmlsZV9pZCI6MTd9.aq42Rg.bFhhuGxWRJILxock51ea92HiuhI",
+          "name": "neurocache",
+          "saved_path": "/home/light/Workspace/CTF/CTF_Da_Nang_2026/Pwn/Pwn_Challenge_11/challenge/neurocache",
+          "success": true,
+          "source": "platform_attachment",
+          "message": "Đã tải trực tiếp thành công",
+          "verification": {
+            "etag": "\"1789467065.5457516-14408-4044231046\"",
+            "final_url": "https://172.31.102.101/files/b3847ccb623498535ba0a9e4897b152f/neurocache?token=eyJ1c2VyX2lkIjo0MjksInRlYW1faWQiOjEwMywiZmlsZV9pZCI6MTd9.aq42Rg.bFhhuGxWRJILxock51ea92HiuhI",
+            "last_modified": "Tue, 15 Sep 2026 10:11:05 GMT",
+            "schema_version": 1,
+            "sha256": null,
+            "size": 14408,
+            "url": "https://172.31.102.101/files/b3847ccb623498535ba0a9e4897b152f/neurocache?token=eyJ1c2VyX2lkIjo0MjksInRlYW1faWQiOjEwMywiZmlsZV9pZCI6MTd9.aq42Rg.bFhhuGxWRJILxock51ea92HiuhI",
+            "verified_at": "2026-09-19T07:14:14Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "name": "Web Challenge 9",
+      "category": "Web",
+      "points": 392,
+      "author": null,
+      "tags": [
+        "Round 2",
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 140,
+      "name": "Pwn Challenge 10",
+      "category": "Pwn",
+      "points": 392,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 132,
+      "name": "Misc Challenge 10",
+      "category": "Misc",
+      "points": 410,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 135,
+      "name": "Crypto Challenge 11",
+      "category": "Crypto",
+      "points": 428,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 134,
+      "name": "Crypto Challenge 10",
+      "category": "Crypto",
+      "points": 456,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 129,
+      "name": "Reverse Challenge 12",
+      "category": "Reverse",
+      "points": 492,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": false,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 79,
+      "name": "Pwn Challenge 9",
+      "category": "Pwn",
+      "points": 500,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": false,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 80,
+      "name": "Crypto Challenge 9",
+      "category": "Crypto",
+      "points": 500,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": "https://b1a62af4-9325-41c2-b5fa-93ed2b403a01.172.31.102.101.nip.io/",
+      "solved_by_me": false,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status": "running",
+        "active_instance": "https://b1a62af4-9325-41c2-b5fa-93ed2b403a01.172.31.102.101.nip.io/",
+        "remaining_time": 3598
+      },
+      "files": [],
+      "instance": "https://b1a62af4-9325-41c2-b5fa-93ed2b403a01.172.31.102.101.nip.io/"
+    },
+    {
+      "id": 125,
+      "name": "Web Challenge 11",
+      "category": "Web",
+      "points": 500,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": false,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 131,
+      "name": "Misc Challenge 9",
+      "category": "Misc",
+      "points": 500,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": false,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 142,
+      "name": "Pwn Challenge 12",
+      "category": "Pwn",
+      "points": 500,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": false,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {
+        "is_container": true,
+        "type": "ctfd_container",
+        "start_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "stop_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "extend_url": "https://172.31.102.101/plugins/ctfd-whale/container",
+        "status_url": "https://172.31.102.101/plugins/ctfd-whale/container"
+      },
+      "files": []
+    },
+    {
+      "id": 145,
+      "name": "HIve Discovery",
+      "category": "Forensics",
+      "points": 500,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {},
+      "files": []
+    },
+    {
+      "id": 146,
+      "name": "Scan My Wi-Fi",
+      "category": "Reverse",
+      "points": 500,
+      "author": null,
+      "tags": [
+        "difficulty:hard"
+      ],
+      "hints": [],
+      "connection_info": null,
+      "solved_by_me": true,
+      "solves_count": null,
+      "submit_endpoint": "https://172.31.102.101/api/v1/challenges/attempt",
+      "instance_info": {},
       "files": []
     }
   ]

@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Dashboard -- HanRiver AI Gallery</title>
+<link rel="stylesheet" href="/static/ctfd-theme.css">
+<style>
+.hr-shell{display:grid;grid-template-columns:230px 1fr;gap:24px;width:min(1220px,calc(100vw - 32px));margin:24px auto;padding:0 24px}
+.hr-nav{background:var(--ctfd-surface);border:1px solid var(--ctfd-border);padding:20px 16px;height:fit-content;position:sticky;top:24px}
+.hr-nav h3{font-size:.7rem;margin:0 0 12px;color:var(--ctfd-fg-muted);text-transform:uppercase;letter-spacing:.12em}
+.hr-nav a{display:block;padding:8px 10px;color:var(--ctfd-fg);text-decoration:none;font-size:.85rem;margin-bottom:2px;border-left:2px solid transparent}
+.hr-nav a:hover{background:var(--ctfd-bg);border-left-color:var(--ctfd-steel)}
+.hr-nav a.active{background:var(--ctfd-bg);border-left-color:var(--ctfd-green)}
+.hr-brand{display:flex;align-items:center;gap:10px;padding:0 0 16px;margin-bottom:14px;border-bottom:1px solid var(--ctfd-border)}
+.hr-brand-mark{width:32px;height:32px;background:linear-gradient(135deg,#7B95B5,#4AF626);display:grid;place-items:center;font-weight:700;font-size:.75rem;color:var(--ctfd-bg)}
+.hr-topbar{background:var(--ctfd-surface);border:1px solid var(--ctfd-border);padding:12px 20px;display:flex;justify-content:space-between;margin-bottom:20px;font-size:.75rem;align-items:center;flex-wrap:wrap;gap:8px}
+.hr-topbar .hr-env span{background:var(--ctfd-bg);border:1px solid var(--ctfd-border);padding:2px 8px;font-size:.65rem;margin-left:4px}
+.hr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-bottom:20px}
+.hr-tile{background:var(--ctfd-surface);border:1px solid var(--ctfd-border);padding:16px}
+.hr-tile h4{margin:0 0 6px;font-size:.7rem;color:var(--ctfd-fg-muted);text-transform:uppercase;letter-spacing:.1em}
+.hr-big{font-size:1.5rem;font-weight:700;line-height:1;margin:6px 0;color:var(--ctfd-fg)}
+.hr-h1{margin:0 0 4px;font-size:1.5rem}
+.hr-lede{color:var(--ctfd-fg-muted);font-size:.85rem;max-width:70ch;margin-bottom:20px}
+.hr-card{background:var(--ctfd-surface);border:1px solid var(--ctfd-border);overflow:hidden;display:flex;flex-direction:column}
+.hr-card img{display:block;width:100%;height:auto}
+.hr-card .hr-meta{padding:10px 12px;display:flex;justify-content:space-between;font-size:.72rem}
+.hr-card .hr-meta strong{color:var(--ctfd-fg)}
+.hr-card .hr-meta em{color:var(--ctfd-fg-muted);font-style:normal}
+.hr-preview{display:block;max-width:100%;border:1px solid var(--ctfd-border);margin-top:.75rem}
+.hr-pill{display:inline-block;background:var(--ctfd-bg);border:1px solid var(--ctfd-border);padding:2px 8px;font-size:.65rem;text-transform:uppercase;letter-spacing:.05em;font-family:var(--ctfd-font-mono);color:var(--ctfd-fg-muted)}
+.hr-pill.f{border-color:var(--ctfd-amber);color:var(--ctfd-amber)}
+.hr-table{width:100%;border-collapse:collapse;font-size:.8rem}
+.hr-table th{text-align:left;padding:8px 10px;background:var(--ctfd-surface-elevated);color:var(--ctfd-fg-muted);font-size:.65rem;text-transform:uppercase;letter-spacing:.1em;border-bottom:1px solid var(--ctfd-border-bright)}
+.hr-table td{padding:8px 10px;border-bottom:1px solid var(--ctfd-border);font-family:var(--ctfd-font-mono);font-size:.75rem}
+@media (max-width:820px){.hr-shell{grid-template-columns:1fr}.hr-nav{position:static}}
+</style>
+</head>
+<body>
+<div class="ctfd-scanlines"></div><div class="ctfd-noise"></div><div class="ctfd-vignette"></div>
+<div class="hr-shell">
+  <aside class="hr-nav">
+    <div class="hr-brand">
+      <div class="hr-brand-mark">HR</div>
+      <div>
+        <div style="font-weight:700;font-size:.95rem">HanRiver</div>
+        <div style="font-size:.6rem;color:var(--ctfd-fg-muted);text-transform:uppercase;letter-spacing:.1em">AI Gallery</div>
+      </div>
+    </div>
+    <h3>Console</h3>
+    <a href="/"           class="active">Dashboard</a>
+    <a href="/gallery"    class="">Gallery</a>
+    <a href="/prints/han-river-bridge" class="">Featured print</a>
+      </aside>
+  <main>
+    <div class="hr-topbar">
+      <div style="color:var(--ctfd-fg-muted)">HanRiver &nbsp;/&nbsp; <strong style="color:var(--ctfd-fg)">Dashboard</strong></div>
+      <div class="hr-env">
+        <span>encoder: RGB PNG</span>
+        <span>edition: personalised</span>
+        <span style="border-color:var(--ctfd-green);color:var(--ctfd-green)">live</span>
+      </div>
+    </div>
+    
+    <h1 class="hr-h1">HanRiver AI Gallery</h1>
+    <p class="hr-lede">Personalised AI portraits of the Da Nang Han River
+    Bridge and surrounds.  Every visitor's download is regenerated on
+    the fly, so no two prints carry exactly the same bit pattern.</p>
+
+    <div class="hr-grid">
+      <div class="hr-tile">
+        <h4>Prints in collection</h4>
+        <div class="hr-big">6</div>
+        <div style="font-size:.7rem;color:var(--ctfd-fg-muted)">1 featured &middot; 5 decor</div>
+      </div>
+      <div class="hr-tile">
+        <h4>Featured resolution</h4>
+        <div class="hr-big" style="color:#4AF626">600&times;400</div>
+        <div style="font-size:.7rem;color:var(--ctfd-fg-muted)">RGB PNG, no palette</div>
+      </div>
+      <div class="hr-tile">
+        <h4>Edition size</h4>
+        <div class="hr-big" style="color:#7B95B5">1 / player</div>
+        <div style="font-size:.7rem;color:var(--ctfd-fg-muted)">bit-pattern differs per visitor</div>
+      </div>
+      <div class="hr-tile">
+        <h4>Featured print</h4>
+        <div style="font-size:1rem;margin-top:6px">Han River Bridge</div>
+        <div style="font-size:.72rem;color:var(--ctfd-fg-muted);margin-top:4px">
+          <a href="/prints/han-river-bridge" style="color:var(--ctfd-steel)">open detail &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hr-tile">
+      <h4>Featured print &middot; preview</h4>
+      <img class="hr-preview" src="/gallery.png" alt="Han River Bridge AI portrait">
+      <p style="font-size:.78rem;color:var(--ctfd-fg);margin:10px 0 0">
+        Every download is uniquely encoded for the requester.  Not
+        redistributable.  <a href="/prints/han-river-bridge" style="color:var(--ctfd-steel)">Full detail &rarr;</a>
+      </p>
+    </div>
+    
+  </main>
+</div>
+</body>
+</html>

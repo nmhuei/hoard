@@ -1,0 +1,28 @@
+progress step 1.0 north -900.0 offsets 1 complete-groups 0
+progress step 1.0 north -750.0 offsets 122663 complete-groups 0
+progress step 1.0 north -600.0 offsets 336815 complete-groups 7
+progress step 1.0 north -450.0 offsets 600589 complete-groups 8
+progress step 1.0 north -300.0 offsets 896023 complete-groups 10
+progress step 1.0 north -150.0 offsets 1210777 complete-groups 11
+progress step 1.0 north 0.0 offsets 1534727 complete-groups 13
+progress step 1.0 north 150.0 offsets 1858647 complete-groups 16
+progress step 1.0 north 300.0 offsets 2173307 complete-groups 24
+progress step 1.0 north 450.0 offsets 2468575 complete-groups 28
+progress step 1.0 north 600.0 offsets 2732087 complete-groups 28
+progress step 1.0 north 750.0 offsets 2945821 complete-groups 28
+progress step 1.0 north 900.0 offsets 3067285 complete-groups 28
+DONE step 1.0 offsets 3067285 all-four-BIP39-offsets 28 unique phrases 264 checksum-pass 20 seconds 10.1
+progress step 0.5 north -900.0 offsets 1 complete-groups 0
+progress step 0.5 north -750.0 offsets 489531 complete-groups 12
+progress step 0.5 north -600.0 offsets 1345721 complete-groups 32
+progress step 0.5 north -450.0 offsets 2400553 complete-groups 34
+progress step 0.5 north -300.0 offsets 3582139 complete-groups 46
+progress step 0.5 north -150.0 offsets 4841061 complete-groups 49
+progress step 0.5 north 0.0 offsets 6136857 complete-groups 57
+progress step 0.5 north 150.0 offsets 7432593 complete-groups 67
+progress step 0.5 north 300.0 offsets 8691327 complete-groups 90
+progress step 0.5 north 450.0 offsets 9872581 complete-groups 102
+progress step 0.5 north 600.0 offsets 10926889 complete-groups 104
+progress step 0.5 north 750.0 offsets 11782243 complete-groups 104
+progress step 0.5 north 900.0 offsets 12269375 complete-groups 104
+DONE step 0.5 offsets 12269375 all-four-BIP39-offsets 104 unique phrases 456 checksum-pass 37 seconds 39.97

@@ -1,0 +1,69 @@
+{
+  "id": "9d3c9599-0673-40de-885e-1560b2afe44e",
+  "name": "Melankonimir",
+  "category": "Osint",
+  "points": 265,
+  "author": "laragrr",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 17,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/eb13b4d52f5f46b9137cfbef703cfa0e02361eba0eb3855f9fb320f6ab111f14/handout.jpg",
+      "name": "handout.jpg",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/Osint/Melankonimir/challenge/handout.jpg",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/eb13b4d52f5f46b9137cfbef703cfa0e02361eba0eb3855f9fb320f6ab111f14/handout.jpg",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 276255,
+        "url": "https://platform.ctf.fortid.com/uploads/eb13b4d52f5f46b9137cfbef703cfa0e02361eba0eb3855f9fb320f6ab111f14/handout.jpg",
+        "verified_at": "2026-10-10T05:38:49Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "9d3c9599-0673-40de-885e-1560b2afe44e",
+    "name": "Melankonimir",
+    "description": "*She dwells with Beauty—Beauty that must die.*",
+    "category": "Osint",
+    "author": "laragrr",
+    "files": [
+      {
+        "name": "handout.jpg",
+        "url": "/uploads/eb13b4d52f5f46b9137cfbef703cfa0e02361eba0eb3855f9fb320f6ab111f14/handout.jpg"
+      }
+    ],
+    "points": 334,
+    "solves": 10
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T05:49:22Z",
+    "updated_at": "2026-10-10T05:49:22Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

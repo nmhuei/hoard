@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="35" android:compileSdkVersionCodename="" package="com.fortid.cryptowallet" platformBuildVersionCode="35" platformBuildVersionName="15">
+    <permission android:name="" android:protectionLevel="0x00000002"/>
+    <uses-permission android:name=""/>
+    <application android:allowBackup="false" android:appComponentFactory="" android:extractNativeLibs="false" android:fullBackupContent="false" android:icon="@2131165320" android:label="" android:supportsRtl="true" android:theme="@2131690017">
+        <activity android:exported="true" android:name="" android:screenOrientation="1" android:windowSoftInputMode="0x00000010">
+            <intent-filter>
+                <action android:name=""/>
+                <category android:name=""/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="" android:exported="false" android:name="">
+            <meta-data android:name="" android:value=""/>
+            <meta-data android:name="" android:value=""/>
+            <meta-data android:name="" android:value=""/>
+        </provider>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="" android:permission="">
+            <intent-filter>
+                <action android:name=""/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name=""/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name=""/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name=""/>
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

@@ -1,0 +1,16 @@
+{
+  "challenge": "The Shape of a Query",
+  "verification_source": "official_submission",
+  "verified_at": "2026-10-03T20:30:40Z",
+  "submission": {
+    "endpoint": "https://pointeroverflowctf.com/challenges/shape-of-query/submit",
+    "http_status": 200,
+    "correct": true,
+    "message": "Correct."
+  },
+  "local_reproduction": {
+    "command": "python3 solver/solve.py",
+    "result": "flag extracted from admin privateNotes via team.members"
+  },
+  "accepted": true
+}

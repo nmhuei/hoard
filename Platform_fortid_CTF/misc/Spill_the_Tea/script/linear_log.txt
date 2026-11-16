@@ -1,0 +1,65 @@
+FEATURES in finder:
+TR black: q10 (np.float64(11.5), np.float64(14.6), np.float64(21.7), np.float64(23.6), np.float64(23.9)) | q50 (np.float64(20.7), np.float64(21.7), np.float64(23.7), np.float64(25.7), np.float64(27.3)) | q90 (np.float64(23.7), np.float64(24.5), np.float64(26.7), np.float64(30.0), np.float64(52.0)) | std (np.float64(1.1), np.float64(1.2), np.float64(1.8), np.float64(5.5), np.float64(16.9)) | white% (np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) | neutral% (np.float64(0.3), np.float64(0.7), np.float64(1.0), np.float64(1.0), np.float64(1.0)) | 
+BL black: q10 (np.float64(9.6), np.float64(12.3), np.float64(17.9), np.float64(21.8), np.float64(25.3)) | q50 (np.float64(15.0), np.float64(16.4), np.float64(22.3), np.float64(27.1), np.float64(87.7)) | q90 (np.float64(19.6), np.float64(21.8), np.float64(27.1), np.float64(46.2), np.float64(111.4)) | std (np.float64(1.5), np.float64(2.6), np.float64(3.9), np.float64(10.4), np.float64(39.9)) | white% (np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) | neutral% (np.float64(0.0), np.float64(0.4), np.float64(0.9), np.float64(1.0), np.float64(1.0)) | 
+TL black: q10 (np.float64(5.0), np.float64(7.5), np.float64(13.9), np.float64(24.0), np.float64(36.3)) | q50 (np.float64(13.0), np.float64(16.1), np.float64(26.0), np.float64(37.1), np.float64(50.3)) | q90 (np.float64(19.7), np.float64(26.5), np.float64(39.2), np.float64(105.6), np.float64(223.8)) | std (np.float64(3.5), np.float64(6.7), np.float64(11.1), np.float64(35.9), np.float64(69.3)) | white% (np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.3)) | neutral% (np.float64(0.0), np.float64(0.1), np.float64(0.4), np.float64(0.8), np.float64(1.0)) | 
+TR white: q10 (np.float64(23.9), np.float64(46.9), np.float64(213.0), np.float64(215.0), np.float64(215.9)) | q50 (np.float64(29.7), np.float64(212.8), np.float64(215.2), np.float64(216.2), np.float64(217.0)) | q90 (np.float64(126.4), np.float64(214.9), np.float64(216.0), np.float64(217.0), np.float64(218.0)) | std (np.float64(0.6), np.float64(0.7), np.float64(4.3), np.float64(59.0), np.float64(71.1)) | white% (np.float64(0.1), np.float64(0.8), np.float64(1.0), np.float64(1.0), np.float64(1.0)) | neutral% (np.float64(0.1), np.float64(0.8), np.float64(1.0), np.float64(1.0), np.float64(1.0)) | 
+BL white: q10 (np.float64(13.9), np.float64(17.9), np.float64(35.0), np.float64(214.4), np.float64(221.9)) | q50 (np.float64(20.7), np.float64(24.8), np.float64(213.7), np.float64(222.0), np.float64(224.0)) | q90 (np.float64(72.9), np.float64(100.8), np.float64(222.7), np.float64(224.2), np.float64(224.3)) | std (np.float64(0.9), np.float64(5.4), np.float64(43.5), np.float64(82.1), np.float64(88.1)) | white% (np.float64(0.1), np.float64(0.1), np.float64(0.7), np.float64(1.0), np.float64(1.0)) | neutral% (np.float64(0.1), np.float64(0.1), np.float64(0.7), np.float64(1.0), np.float64(1.0)) | 
+TL white: q10 (np.float64(9.5), np.float64(11.8), np.float64(16.7), np.float64(99.7), np.float64(159.8)) | q50 (np.float64(14.7), np.float64(16.7), np.float64(31.8), np.float64(210.2), np.float64(220.0)) | q90 (np.float64(20.0), np.float64(22.3), np.float64(173.6), np.float64(222.6), np.float64(224.0)) | std (np.float64(3.1), np.float64(4.7), np.float64(35.4), np.float64(66.8), np.float64(89.2)) | white% (np.float64(0.0), np.float64(0.0), np.float64(0.2), np.float64(0.8), np.float64(0.9)) | neutral% (np.float64(0.0), np.float64(0.3), np.float64(0.5), np.float64(1.0), np.float64(1.0)) | 
+data positions: 1383 expected 172*8 + remainder 7= 1383
+RS check validated 1 2 [86, 86]
+RS check validated 0 4 [43, 43, 43, 43]
+RS check validated 3 4 [43, 43, 43, 43]
+RS check validated 2 4 [43, 43, 43, 43]
+basis (1376, 464)
+WHITELEVEL 0.1
+(6, -380, 401, 416, 58, 1)
+(8, -380, 401, 416, 58, 7)
+(9, -380, 401, 416, 58, 3)
+(10, -380, 401, 416, 58, 6)
+(10, -376, 401, 408, 57, 1)
+(10, -368, 401, 400, 56, 1)
+(11, -376, 401, 408, 57, 7)
+(11, -368, 401, 400, 56, 7)
+(12, -380, 401, 416, 58, 0)
+(12, -380, 401, 416, 58, 4)
+(12, -380, 401, 416, 58, 5)
+(12, -376, 401, 408, 57, 6)
+WHITELEVEL 0.25
+(4, -345, 364, 400, 56, 1)
+(5, -348, 364, 416, 58, 1)
+(7, -348, 364, 408, 57, 1)
+(7, -348, 364, 408, 57, 7)
+(7, -348, 364, 416, 58, 7)
+(7, -345, 364, 400, 56, 5)
+(7, -345, 364, 400, 56, 7)
+(8, -348, 364, 408, 57, 0)
+(8, -348, 364, 408, 57, 4)
+(8, -348, 364, 408, 57, 6)
+(8, -348, 364, 416, 58, 3)
+(8, -348, 364, 416, 58, 4)
+WHITELEVEL 0.4
+(3, -309, 326, 400, 56, 1)
+(5, -311, 326, 416, 58, 1)
+(6, -309, 326, 400, 56, 7)
+(7, -311, 326, 408, 57, 1)
+(7, -311, 326, 408, 57, 4)
+(7, -311, 326, 408, 57, 7)
+(7, -311, 326, 416, 58, 3)
+(7, -311, 326, 416, 58, 4)
+(7, -311, 326, 416, 58, 7)
+(7, -309, 326, 400, 56, 5)
+(8, -311, 326, 408, 57, 0)
+(8, -311, 326, 408, 57, 6)
+WHITELEVEL 0.6
+(2, -234, 249, 400, 56, 1)
+(4, -236, 249, 416, 58, 1)
+(5, -234, 249, 400, 56, 5)
+(6, -236, 249, 408, 57, 1)
+(6, -236, 249, 408, 57, 4)
+(6, -236, 249, 408, 57, 6)
+(6, -236, 249, 416, 58, 3)
+(6, -236, 249, 416, 58, 4)
+(6, -236, 249, 416, 58, 6)
+(6, -234, 249, 400, 56, 7)
+(7, -236, 249, 408, 57, 0)
+(7, -236, 249, 408, 57, 5)

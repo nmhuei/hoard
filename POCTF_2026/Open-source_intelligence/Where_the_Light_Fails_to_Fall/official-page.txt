@@ -1,0 +1,18 @@
+Where the Light Fails to Fall
+https://pointeroverflowctf.com/challenges/where-light-falls/
+
+Where the Light Fails to Fall — POCTF 2026
+OSINT 400 · Wave 1
+Where the Light Fails to Fall
+This summer I had an opportunity to go travelling. I took my pet pigeon, Sir Marcus Skuttlebanks, as well. I was sure to get a picture of him in literally every major city we visited. Can YOU determine which city I was in based only on the clues I've given you?
+How am I supposed to know? Give it a try!
+The red line marks true north.
+Time of observation (your team)
+2026-06-12 · 17:25 · UTC+09:00
+Notes
+Your answer (city name)
+Submit city
+Flag revealed for your team.
+Submit it below.
+Submit flag
+Submit flag

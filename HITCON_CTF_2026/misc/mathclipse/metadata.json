@@ -1,0 +1,53 @@
+{
+  "id": "6",
+  "name": "mathclipse",
+  "category": "misc",
+  "points": 211,
+  "author": "naup96321",
+  "tags": [],
+  "hints": [],
+  "connection_info": "nc mathclipse.chal.hitconctf.com 16767",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 55,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://ctf2026attach.hitconctf.com/25e717bf9b47609dea7bb3e0391ce262/mathclipse-7c2aa0c80e529aa3.tar.gz",
+      "name": "mathclipse-7c2aa0c80e529aa3.tar.gz",
+      "saved_path": "/home/light/Workspace/CTF/HITCON_CTF_2026/misc/mathclipse/challenge/mathclipse-7c2aa0c80e529aa3.tar.gz",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": "\"6fd73ad1ebe4e91d610bfd02f3722b49\"",
+        "final_url": "https://ctf2026attach.hitconctf.com/25e717bf9b47609dea7bb3e0391ce262/mathclipse-7c2aa0c80e529aa3.tar.gz",
+        "last_modified": "Thu, 22 Oct 2026 12:35:37 GMT",
+        "schema_version": 1,
+        "sha256": null,
+        "size": 905,
+        "url": "https://ctf2026attach.hitconctf.com/25e717bf9b47609dea7bb3e0391ce262/mathclipse-7c2aa0c80e529aa3.tar.gz",
+        "verified_at": "2026-10-23T16:00:56Z"
+      }
+    }
+  ],
+  "raw": {},
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-23T16:02:13Z",
+    "updated_at": "2026-10-23T16:02:13Z"
+  }
+}

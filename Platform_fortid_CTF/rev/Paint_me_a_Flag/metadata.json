@@ -1,0 +1,64 @@
+{
+  "id": "f84ec015-d691-4970-bae6-7b76090ed026",
+  "name": "Paint me a Flag",
+  "category": "rev",
+  "points": 128,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 102,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://drive.google.com/file/d/1YIVlZEEA5ee0-hbUrVjIvbT-9p7_Wtex/view?usp=sharing",
+      "name": "handout.zip",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/rev/Paint_me_a_Flag/challenge/handout.zip",
+      "success": true,
+      "source": "description_gdrive",
+      "message": "Đã tải qua handler gdrive",
+      "verification": {
+        "etag": null,
+        "final_url": "https://drive.usercontent.google.com/download?id=1YIVlZEEA5ee0-hbUrVjIvbT-9p7_Wtex&export=download&authuser=0&confirm=t",
+        "last_modified": "Mon, 21 Sep 2026 23:34:39 GMT",
+        "schema_version": 1,
+        "sha256": null,
+        "size": 127069087,
+        "url": "https://drive.google.com/file/d/1YIVlZEEA5ee0-hbUrVjIvbT-9p7_Wtex/view?usp=sharing",
+        "verified_at": "2026-10-10T05:38:48Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "f84ec015-d691-4970-bae6-7b76090ed026",
+    "name": "Paint me a Flag",
+    "description": "It was an honor to [paint](https://en.wikipedia.org/wiki/Microsoft_Paint) this\nflag, I hope you'll enjoy it.\n\nDownload the [handout.zip](https://drive.google.com/file/d/1YIVlZEEA5ee0-hbUrVjIvbT-9p7_Wtex/view?usp=sharing)!",
+    "category": "rev",
+    "author": "ipaljak",
+    "files": [],
+    "points": 140,
+    "solves": 75
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T05:49:22Z",
+    "updated_at": "2026-10-10T05:49:22Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

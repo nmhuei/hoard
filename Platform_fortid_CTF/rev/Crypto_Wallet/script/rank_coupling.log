@@ -1,0 +1,14 @@
+Airport pools [13818, 14039, 13982, 13920] sort rules ['nearest', 'farthest', 'alphabetical', 'thirdword', 'latitude', 'longitude', 'hashorder'] rank jobs 96726 orders each 24
+Progress 8060 / 96726 checks 193440 wallet derivations 12233 elapsed 4.7
+Progress 16120 / 96726 checks 386880 wallet derivations 24298 elapsed 7.95
+Progress 24180 / 96726 checks 580320 wallet derivations 36527 elapsed 11.29
+Progress 32240 / 96726 checks 773760 wallet derivations 48771 elapsed 14.69
+Progress 40300 / 96726 checks 967200 wallet derivations 60854 elapsed 17.97
+Progress 48360 / 96726 checks 1160640 wallet derivations 72896 elapsed 21.18
+Progress 56420 / 96726 checks 1354080 wallet derivations 85110 elapsed 24.41
+Progress 64480 / 96726 checks 1547520 wallet derivations 97119 elapsed 27.71
+Progress 72540 / 96726 checks 1740960 wallet derivations 109435 elapsed 30.99
+Progress 80600 / 96726 checks 1934400 wallet derivations 121451 elapsed 34.2
+Progress 88660 / 96726 checks 2127840 wallet derivations 133437 elapsed 37.43
+Progress 96720 / 96726 checks 2321280 wallet derivations 145653 elapsed 40.81
+No matching wallet; ranks 96726 phrases 2321424 BIP39-valid 145656 elapsed 40.82

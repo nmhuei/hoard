@@ -1,0 +1,5 @@
+{
+  "local_verification": "passed",
+  "summary": "Pohlig-Hellman CRT attack against smooth compatibility Diffie-Hellman modulus successfully recovered 512-bit private key k. HKDF-SHA256 and AES-256-GCM authentication verified on flag.enc.",
+  "flag": "flag{4ec2c1ea-651e-47a3-9913-1e2aaa81888c}"
+}

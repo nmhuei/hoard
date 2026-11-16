@@ -1,0 +1,91 @@
+{
+  "id": "386d874b-3c23-4897-b872-21e0fcd1edb6",
+  "name": "Tangled",
+  "category": "misc",
+  "points": 196,
+  "author": "laragrr",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 32,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/61c8673b712db46824ed81c0319e56955d7ad6f211fcd4f4b8a315f97f175bf7/handout_file_1.txt",
+      "name": "handout_file_1.txt",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/misc/Tangled/challenge/handout_file_1.txt",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/61c8673b712db46824ed81c0319e56955d7ad6f211fcd4f4b8a315f97f175bf7/handout_file_1.txt",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 9458,
+        "url": "https://platform.ctf.fortid.com/uploads/61c8673b712db46824ed81c0319e56955d7ad6f211fcd4f4b8a315f97f175bf7/handout_file_1.txt",
+        "verified_at": "2026-10-10T05:38:53Z"
+      }
+    },
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/6ef74a5b724168f457c8d53e4a953d9829194dff765a74ed27bbf040d41b577e/handout_file_2.txt",
+      "name": "handout_file_2.txt",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/misc/Tangled/challenge/handout_file_2.txt",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/6ef74a5b724168f457c8d53e4a953d9829194dff765a74ed27bbf040d41b577e/handout_file_2.txt",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 1162,
+        "url": "https://platform.ctf.fortid.com/uploads/6ef74a5b724168f457c8d53e4a953d9829194dff765a74ed27bbf040d41b577e/handout_file_2.txt",
+        "verified_at": "2026-10-10T05:38:53Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "386d874b-3c23-4897-b872-21e0fcd1edb6",
+    "name": "Tangled",
+    "description": "An abandoned factory hides a message within its tangled machinery. Untangle the construction and uncover the secret.",
+    "category": "misc",
+    "author": "laragrr",
+    "files": [
+      {
+        "name": "handout_file_1.txt",
+        "url": "/uploads/61c8673b712db46824ed81c0319e56955d7ad6f211fcd4f4b8a315f97f175bf7/handout_file_1.txt"
+      },
+      {
+        "name": "handout_file_2.txt",
+        "url": "/uploads/6ef74a5b724168f457c8d53e4a953d9829194dff765a74ed27bbf040d41b577e/handout_file_2.txt"
+      }
+    ],
+    "points": 234,
+    "solves": 22
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T05:49:22Z",
+    "updated_at": "2026-10-10T05:49:22Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

@@ -1,0 +1,18 @@
+# Computational Architecture Track: High-Throughput Parallel Evaluation on CUDA
+
+## Mathematical Objective
+We have an NVIDIA RTX 3050 GPU (6 GB VRAM, CUDA 12.4, compute capability 8.6, nvcc).
+In strategy_analysis.py, we proved that the union of generalized complement manifolds for seed-dependent equivalence has size:
+  count = 14 * 3^29 = 960,825,283,108,362 seeds (density ~ 5.2e-5).
+In addition, unavalanched output matching over 32-bit candidate parameter subspaces can be tested at high speed.
+
+## Specific Tasks for Astra
+1. Parallel Execution Structure:
+   Design an optimized, warp-divergence-free CUDA C/C++ kernel (xxh3_eval.cu) to compute xxh3_128 on 256-byte buffers across parallel GPU threads.
+   Each thread evaluates one candidate 32-bit or 64-bit parameter value.
+2. Memory Coalescing & Register Optimization:
+   Structure the inner accumulate_512 loop so that the 8 accumulator lanes fit entirely in registers (no shared memory spills).
+3. Search Goal:
+   Evaluate candidate parameter seeds or test candidate differential pairs to identify matching digest states at throughput > 100,000,000 hashes/second.
+   Provide the complete standalone CUDA C++ file (xxh3_eval.cu) with compile instructions using nvcc -O3 -arch=sm_86.
+EOF

@@ -1,0 +1,1 @@
+2026-10-03T19:45:26.856793+00:00 Continued solve with all derivatives kept in workspace. Recreated DR3 extraction in work/, recovered Braille payload, rendered work/braille.png, and confirmed hidden flag ciphertext POCTF{CPIWZGWOQTDKQUAC}. Remaining task is deriving the Beaufort key from the silent/audio layer.

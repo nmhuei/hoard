@@ -1,0 +1,459 @@
+{
+  "pubkey": {
+    "curve": "secp256k1",
+    "x": "0xc437b3201b26d287a6ec4197d260fee9378cb5de27b6e3f356311718fec3848f",
+    "y": "0x6aff31b93bad1fb47e87fc9d614f3079cf550ea7905ffb3ada257b6a7e7bb340"
+  },
+  "signatures": [
+    {
+      "message": "firmware_release_candidate_bundle_0",
+      "r": "0xf86da99deee2ea48a247d6eb7c647afcc1d973d56e8564857a2bbfadfe77f90f",
+      "s": "0xbb28bc00030fec669aad26547bc7b10839674732af6a8e36a18f5afa992437fe",
+      "z": "0xa9130730e43b4277ece273490f407975ee619d7ac727b53c02ac6b2e2b892623"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_1",
+      "r": "0xb5c4e8247d573c4913e82b9d71dbff2603353fac6997096a5c5b1a5664899a25",
+      "s": "0x2208e6839b5993e9615c595589a30c20ff735d1b084e4079a8eb5969c6bae3a1",
+      "z": "0x565a1c0a6a61a0b934e4c6bebd29ef3c9a0f7c70b1f2f11392116ce90881e506"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_2",
+      "r": "0xf5101cb1d7db213554730fab00cfb315fb981834df4d53a795bd66b3cb1c9f6c",
+      "s": "0xb50a15624e381cf918f1ce39b633f76e2cbade0b3d2827ec541fc2cc05ab3231",
+      "z": "0x9e96b670932172a82b1019df1feffa24bd1364860fc8d715b98bf5ad808c6aa9"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_3",
+      "r": "0xd291ab14c713035495c20ac4b63c034fe2c0f300b89cad84e58b1f50a6f36c19",
+      "s": "0x769fdf031e4c61db3cedebb8c751d373d19f886d3573afc6d5addff4dca57827",
+      "z": "0xd0e225413584d33a2ad6b155c7c12660e679a9c44bcba589e6bc3da1044f41e5"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_4",
+      "r": "0xcdfeff96c8717273b460b3d9f195fea9fe576b3501e35e7eb40f012e79353a34",
+      "s": "0x8c8c1b6350ab02a1f46bac6544fe98861c82036c563dd5bd0d7724274da156c",
+      "z": "0xb6c40f3d9f34657769b9887c1286e99f0070c49d0074a2105dc200f4f29e391f"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_5",
+      "r": "0x2a95127ff760acf7e580dae806f61734ffc2ca636bdcf4acd210a68ab3310eca",
+      "s": "0x83c57eb6397abb343acb8e8bbf6d80dc39411b169cf68d15678face44278cefd",
+      "z": "0xd83c3cb3d51a5f8840933717a55c14384e86707ba814e4fcfd54526ee39ac3a8"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_6",
+      "r": "0x81882cea12eabba116f10e1727a0c81d1a26e0a92c2a5b8af60149d9b38fafb7",
+      "s": "0x701b96716516fdf201438af138f0217d816e8e44cc791c5709235ebc2d990eb6",
+      "z": "0x857e4115d9008204b0616907de8102358fc83759159e5e2e8364b39d6e72a4e6"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_7",
+      "r": "0xc774f7ce760c71ef8ac92692975b722a446397125ce665ac61f73c7f46278d38",
+      "s": "0x18e361c5ed917e2afbeab2a6ec90bf8423323b30fd964ed491fc04a2629095b3",
+      "z": "0x54691f1a9bf95bf2b88021c96b924fb9db5dde1c04d6151f66fa77ce83361b69"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_8",
+      "r": "0x8d8bea9d387aa2f1397381e6958c0241e63ded22a2cc12021d1619ad12357afa",
+      "s": "0xcb984b5703c0e0c55077f08a0f1d3f4a2488cbd28d705c3c33e1b825cbe34832",
+      "z": "0xe9d83e56b48518359123e1300d4d316bc65f6bcb9b7f0c50bc48962b66d17b3c"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_9",
+      "r": "0x70ad5637438ae992a8259515aff70bce7a36200a9d55928c32f9e0d13a084e6b",
+      "s": "0xf723367d34be585b623029ea450a71a489098250f00b56756e83157ae616e001",
+      "z": "0xe11d944dec2c0a7aef3d24c55922c07d14adc840a6833ee66fd5b2e606bbc02"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_10",
+      "r": "0xdc1a18cec1bcca6f5f40501c472672bfc8be89dfd5dab67cbb870322a0639e46",
+      "s": "0xa9746353feabc2321e5b4a52c7a51baa013943bb7d3bb15a6d194d753e000782",
+      "z": "0xb8bae8273905a4835a83cac26016c953faed2ceb6cf8af184e128029d864d682"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_11",
+      "r": "0x575b5f224868e879f481e91d97426d0e53ea96db6f996d00635d2036e54a84be",
+      "s": "0xbaa956348a6cf610afd12a7f4c16be8e4ce7cac6686ff7faac5740c7f7781476",
+      "z": "0x8a83f35d9eb2f41a14e269f09bcd376b06e2baf391bdfdf58fbce5563a3e5dc0"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_12",
+      "r": "0x3f3943111716a2c13d29fb89704163309e5209404f5b35ed740b6e69ca976817",
+      "s": "0xaef02d7e7f6062a30be0431e79ffbbfaaa5f283bdf533d5d5497eeb123e0a6e0",
+      "z": "0x6d15939c9e996ff759450aff9833097320a38bb5d5c3c7c8fde8a55b5d9fab3c"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_13",
+      "r": "0xad531c76a2c6fe3ab6557a77c5b87bd4fcc948fed6a14c5721cf26d23863a380",
+      "s": "0x79229315adcd79fc0e0a558c9ee75311a5a9156d0595905f8c6e0d9b391159f5",
+      "z": "0xd84ba895b46314c4bb675b5f3a138b8b2c51232c827330c71dd5186e436c2aab"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_14",
+      "r": "0x67ba60195fb127cef314be5f8646598558d6dd492d5fef561dce7f3a8db96c27",
+      "s": "0xa0a06c7ead4e7c998b4a54a81b0225a42af8c5eb71e6d2d389013ed6983a5f4f",
+      "z": "0xe07f5d5ea6f5c18370ae750a75c35ef610c89d9fa870639deec28788155bfff7"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_15",
+      "r": "0xf7ee857e2b8e85684c562dc6ead294fbc34e8800a9eebe4cb691c830eca0363d",
+      "s": "0x115ff0ed476136c0740aa39b35ac14956b8ae3fed8c91d50078bf4a1a3ea45c",
+      "z": "0x258d77228a5820b419beb131ad6484932895bdbaa393d59f472f87751086f856"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_16",
+      "r": "0xfad1a26b4536c23d55a1167ffa1e9a418c3b7d7c8bd0607f2be4881785ac01c",
+      "s": "0x8003913460fc7d0667c9dda44b39ea7952ee80f88e1c9ce3c9c25427d2391e19",
+      "z": "0x360173b7b43b25c84e4c141ac2f6d99ce0a4e98e00016cb34a5e25b52ac88b90"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_17",
+      "r": "0x4e114ba159c1bf4fceea3b0d4faf8d9b74451a27d1d0b5a206023c7b00095634",
+      "s": "0x3696efbf45911b2e3a197fc75fdd5c8d5c1f76f2c2233598f0b6c8a8079a366f",
+      "z": "0x16a2f47e0e4bcf2a761b46e295e299483c3a586e820cbad22cd4150dafa6ed1a"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_18",
+      "r": "0xb7198df5037422f79454964a31afd44e72aef3856b5d702ee986ac50f2be9992",
+      "s": "0xd91f9f436bd3229ba06b8e5155e42c6a6cd72b5455abfcccbb90bc85b85ae29b",
+      "z": "0x7c27269ceed82575ebfecf0f49583c81a4713c70fdde6bf8878d89600d398e79"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_19",
+      "r": "0x60c57518fe3e50a1f050499cd020fe5a5cf3ee1e0b39ca3744e6a47b7229468c",
+      "s": "0x5a2853d1efaf6037e6809867441239fe5b0525bad3ab583e1af12cd8ff035766",
+      "z": "0x9f2b2f9c72f082421463444c29d12bd428b89b040ef424c0ea83ff284a017a1f"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_20",
+      "r": "0x32d0095ed95ef78195c90bac80fea446ff68f6c4fa0ce55b329570a4cd9086f8",
+      "s": "0xc91a8de1574b474c4e209abbc8524f4e1763b575dca60dbe79f19c150ed3593d",
+      "z": "0x73f4fb1a67b927753659fddb6e3a886db5e0559357b72ac0fdfbfae211204ea"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_21",
+      "r": "0xa83bb2adbf6cec3aec822da1a57e2be67e8e499019ea30948d4843a3bc3c90e8",
+      "s": "0x6c7c2be14f5214f1ebcefb43d4f0b88e5426de07d7e2fe42c29cf7fd51496cf1",
+      "z": "0xd7bb22c8587a5d8af0978c399e632cbdf975e536a50d68d0d2c95e33346b8e5f"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_22",
+      "r": "0x35c3c9e7332642cf0310b253003ed2e81427d709c3ab2f16ee12564cf47a7dce",
+      "s": "0x2158ba7bcdae3f3e150bc69286b8960d71a243a707e15257861cdb46d821b7ee",
+      "z": "0xef6843808bdd0395857ef00b2dc75fdcfcfbb5cb53fe1860ca6b79b18e31d0fb"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_23",
+      "r": "0x1907b047e3dc7aebd8fd20eb4ae778c49bcbf455d247be969402b481dfaa1d1b",
+      "s": "0xfcf096a8a1ee0866b673fe7b30e7750f2ed791ce4d78add560f7f6b6d5f0c918",
+      "z": "0x6f3add0f577a1a2f8adf90a09210624785aa4cb8b0b7a40018b06142748df1e3"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_24",
+      "r": "0x94bcda99599659ff2c5d2a6d9a3806bc3c24bf20dd19074c91b76c53e3d34417",
+      "s": "0x909f338d19af66e862486da0502ab22469c619076cf81ee83dfe59740ba25be5",
+      "z": "0x1da0bb5dd6f1e2e2ee0b89e72e14ac32a43a398f16f6cf8de4cc461a8c8939a2"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_25",
+      "r": "0xd91eaa096b199442b471212b930c28d74d9d8c419be95c3b47036c757eed460b",
+      "s": "0xe9b42fdc34e61c0a4354e95f6fa17eb68268354dd5437b66b1ca5ff64ef097a",
+      "z": "0xc4208104d3e5d3fd5145f530ae9cc711b0ba50ea93e2a7848b2aab5d70e95b00"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_26",
+      "r": "0x1f41608c46a83c39efaf9a64e20c988884a841ba42930d5ef1b4c297cce9fd4",
+      "s": "0x37e3feaf4db21974c54a1bc58232d09467a27a6759db3612f167d8968816d0e0",
+      "z": "0xbe505d0973ea48ed222a6e5589690a3b092cd67f39410585c9a62a2fb6ef41c5"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_27",
+      "r": "0x22d4a59d9b62c8381932116a48893a335a4818adaf42d6839d90639a9efd2d82",
+      "s": "0xadfcca84569111ad955a2a4b683ff8915555ac0827ae7f82ec105c90bf08d286",
+      "z": "0xfb0481f88ea14d9f2bfa89626237d1e2104166ff06853f2e6bec6634f449f454"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_28",
+      "r": "0x51c5adff8c81ac621a7a3c4b56516b6ec29387eaf07272d0042a74dbdcfb8b3f",
+      "s": "0xb3cb0f6469e81e2a87a816fcecc181d5c30183691489cebd35d060e0131351e2",
+      "z": "0xbf380a4c4f2d1dba025161aa4d82469a4a6a46890caf37be31da786ede47177c"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_29",
+      "r": "0x28c6a91a980612cefa084eef87121c1aef350c7e784a33b4e182207e28b1d8cb",
+      "s": "0xb321522b9ccb61f66da43c17c2766b34b3f4a4e15e27dc48e0a7c47c4d516fba",
+      "z": "0x212b70a6a9b113902e5bfb148f1886db14e6dc88b6a738c189ff9f399366d012"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_30",
+      "r": "0x1ffa2329fc75f32f33acbd9c4728443f8f432bcf67bd3f870c3bb7b1b213e12a",
+      "s": "0x7fb02d62212cdd36979a486d2da08ef0a31196629287cca0b03083f1983d9b79",
+      "z": "0xe00964d20698eca32bf7819f29d252e0f58d050cfb9ba5d2d74e6fdb403308b1"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_31",
+      "r": "0x12772edb4f9b10a681588697a15fd12f621d01f6aabf75dcc2be5817e77cd85d",
+      "s": "0x4a8bbd6405e47c64990af60058230bbcde96ad406fcb34744198e3c9ec37f710",
+      "z": "0x716efc4d263a43e8523a0fd0e00bc215b5e0749e7e700347eecb3958c901b7a7"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_32",
+      "r": "0x11de16e23b91e59cd4b6ac377423f7631adb84c0c92041aefa9d71ac34043544",
+      "s": "0xc8f0e2a8a019d2b510d0cdf5d2a5b815b7b45fe99e7f1699d69c1a2a1935925",
+      "z": "0x9d9561ccb2f75c8bd0e2fe2b25b1d779a57a62d0b193f7aa243a1289b6e5a0"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_33",
+      "r": "0xd9dd598feef3cf87564268fd9a53191a029efb18939faad1ceecfd9671797ac2",
+      "s": "0x2c32f664caac7603fd1d6f933513870d263958762746d77bb248dfc21e84c8e6",
+      "z": "0x4be23f87597b3d46453e4862ef32091bb219286cd774e11089df3879f54c25ba"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_34",
+      "r": "0x186ee8441e5a0a7ae7227e01b4d9cc972b345dd44b36257eac7a8e448f0bba78",
+      "s": "0x838902709c8e60553777095358baaf4359a90f6f0d018aed4db77249655cee43",
+      "z": "0x53904b3a6d5af735e9ee23884aa747aa9d9d9343b01cc3791d3eaaf65831915"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_35",
+      "r": "0x691657608ca5ce91b7a08b2cd4ec1edc672953ccca2981fe8646655b0e0b710e",
+      "s": "0xed5dc830f779e82f600bd0c83d87babb6d9e2a8f342aabb9f3b7e6a2611147c3",
+      "z": "0x452a35f173c7dc69b53bcfb4cc5f722e7e080b3cc8b518b4a510dcbe71b088e8"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_36",
+      "r": "0x29eb6e488b90e0d19fab0602ebb1da196d250299b9ca5fc8b1184e96f392f315",
+      "s": "0x125c89dd44c03fc48c288b4247363c83968e4f16714db544a86d91ec7a08fe9",
+      "z": "0x394ba9de44995629828c402dbc5cb22061c9d67b43a8c4351d280f1d4d0d5d5a"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_37",
+      "r": "0xc1ab975fd4b6b3fc6e8b79e8c8a65f730874d00fc868f72665498918e53c5ed6",
+      "s": "0x2375e91c813eb90ae29cb211566064c447a0a0002e9850950427a725bee867b2",
+      "z": "0x4f50b59418220a0e9e7d4a4507d62f94a20a5f6c4680ac2d3872caa3b2223428"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_38",
+      "r": "0xddca8413f4b04caefe6448559a74b9de11a483207595a868f41b586686d39304",
+      "s": "0xe959a41f283b6a32a26009d801b96e884f587c1432c9fee7cc8cb948231f60f1",
+      "z": "0x2ada3da368d74c017a0e9abe734160c9a80eb91957b84ebfcfb7acda8bc286bf"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_39",
+      "r": "0x21c08849c72894735072f196b541c44af66c8051f6288a9aaba1d1c3f7bb215",
+      "s": "0x3100438cd689f71a9daa2e3601f047348d9bf954fb8e16a4e5dafe60b71b7680",
+      "z": "0x18319fed4dd1e558e97ce480b07e984366c3a53476c1f5289e38e97f3d46b830"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_40",
+      "r": "0xb666350af3a18d28f2b89a23ad8acbeecb9a5f7153f22c0e28794c1d2db8aaac",
+      "s": "0xd01d40c64f12f97a5e2e2158a8ebfd1278a567e346b961862b1ec8b899420e16",
+      "z": "0x5f50a4dd494e15f2829c08495a38774d270b54e723435c8b69b07c32944358c0"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_41",
+      "r": "0xeaab826404377a1808c062b98e93d492a6e06d8bf24f6e7aca72809e2ec32fff",
+      "s": "0x37b14d450df2855459dce89bdb5159aa15e728aaa3479a6cd378a1ff93ff00d6",
+      "z": "0x33941431195480650b9cdcdfc39ce2178fd83ee144835bc6d3d62c4962759a84"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_42",
+      "r": "0x28939f8ba4f925d6ac4a4bcb84c9a913b5aaedf6e59ba3a3531c7073be2de70a",
+      "s": "0x4da741dafb487770488aaf89add4afa88122ab1ebc0bee715009e0affc79d058",
+      "z": "0x739e79c674221a475bf82d85c71639053917c79674c75996adcbb8cf2d155bdf"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_43",
+      "r": "0xf2602e536a9dd2a062a317611e228f3ded141d7ca5362068977663ed4cb8398f",
+      "s": "0x257c9833583e8ecae6ea2b7beb5ce83f51b3ee7431418a04a87793061e563061",
+      "z": "0x8589e28fefcabf3d438e792d291170eee57ff05319c59003b7e37bc3321f5f76"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_44",
+      "r": "0x4387a5a786c868f65ef61f0a77854aa65bf8b852e3df1769754e33e8298cfb1b",
+      "s": "0x8c71f9096c6728c2e11d201e3b82ca2ae52df2c603e41deda06396b6db933741",
+      "z": "0x57ce665bdc4715c28b73788e1e60bd6140652b051e732b04fc7a62eb25e0ebdf"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_45",
+      "r": "0x59dbef4af738d929f51f426affbaea6d891b2a83a8f6f416961add589d04e90e",
+      "s": "0xd87716e8a790bd0cba5f04b00e1f5bac3134339b10b018a9ceed8aa44b58c32f",
+      "z": "0xb3080c19f3c19db140d03772a7f8a938d94efb18cb1a2745d260da9b51a41f54"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_46",
+      "r": "0xdd962f0257432e30808c342aeece5248dab1227d27d88e5c5edcd5b783beb078",
+      "s": "0xa992aad64e20bb69280f93f5b3b0877145b03da31c57ced55669226e55356d27",
+      "z": "0x840a58f40cf4f1569541a95f4da7ddc24f36ee7e285a461a4595644d5fba8c8b"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_47",
+      "r": "0xaf8bcb698e06c90ad653b00744fcd9d751b0e5add262319cf436b45661f6efb",
+      "s": "0x48dadec1c52d8853e88df097583fb39860a6d4e82ea9554b5292040f680a94d9",
+      "z": "0xe04b94ff2a03a037de235dc3b1c67487127f0eefa357dd2067c82505edc35b2b"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_48",
+      "r": "0xc2a2f2d31f6a11ba22c391c809748e5fa6b5293b2657c7aa821b2f223c4d5f4",
+      "s": "0x78fdfee398becb9c5a9f172c560bd977b94af3778e5f8b3ea955c969eaa1c11c",
+      "z": "0x1f99feeafbf1d2299f3840ed117055657f7f0c1974d77f34ce85ae9f3cca7bcd"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_49",
+      "r": "0x9c790612c22a7d9c632e2e08355bd109720f67b3fef2b6bc2d679d48ad3832eb",
+      "s": "0xcaa62fb179ae5a9323090d7cf1fae7991ebd82a77a07fcc896fffe2ae6c7f91c",
+      "z": "0x27616589687aec4169173113c6c5baacd64d9ccf347f99d268a7dabf8e65c963"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_50",
+      "r": "0xb942f8a503118d97357206551253097a10da40c17116dff68313a3ffe6a6694d",
+      "s": "0xc0d41e7ce5a1616387e6f96c80abcdd28a44c67c95f40ef59207128c56f62f51",
+      "z": "0x506537edca45cae942bf0af1c2cee0cb50f0af31d390369a7d54d4f15a5834e1"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_51",
+      "r": "0x25777c24bbb66e5c4eccbd8aa6e70402ca5cc4807bac698ff5e0d1d93b3129d3",
+      "s": "0x159ddc33b7d42cb00c973e367d2979efc98ad8c5bc6fe53b0e9196af67d6de37",
+      "z": "0xb3192c7fdb99c78a16fe84b84140f46403e4dc53c675853451fcea783d2ffe88"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_52",
+      "r": "0xb89342fb8f885ee2f8582da28c0af0110d1a316b4ea80818a5a4060fd5257b1f",
+      "s": "0xc5c2b9793c95038970b47b204793d7bf9fe2e0a396a9e1e1c320f8cbe57bba30",
+      "z": "0x4d60eca191b24dd43c22af71be7fc5deb959d1872cfc203b380948b847d53762"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_53",
+      "r": "0x93fd769d81125b285f09dd4605b402f2817f940a9975fb542917e84f86f7ef1d",
+      "s": "0x63a9a7e0f27c699a0eaf6a2f7c1022363bbce19a5cd015dc039160d7aaa3f4d0",
+      "z": "0x7e9e00bccfa5ec0e5d053ebc97d312cff497027c4f79769b56ffc545b87fbb72"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_54",
+      "r": "0xbdc9cf4420b08fcbbeb63cf5edc494633142dd9f9e6d09c09a2a2e3d2b81be2e",
+      "s": "0x7d45ac1844259265781e5db783a9a873d45f5b8e8e6b5ae64cdc54d56ead4c7f",
+      "z": "0xd2931d4e88b9780a8459495741b25d4b05e1f7b6e554369c3a64badf3c26ad1c"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_55",
+      "r": "0x9fd9dfbda3a5059fea61b29747dac1ec7be39552f349ca59ef5c5645632875e9",
+      "s": "0x3dde4cbc2703d63cac99e864e33f7269bf541400099dd5c097cb8a3b3309df2e",
+      "z": "0xbecc6ba7c5a0fc7932834cdbd4da629f7de8faa47bfd99b85b8eb45a29676098"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_56",
+      "r": "0x65bffbaf056a5664048b16c2640db02876968b32236757e84a0d139d30867c75",
+      "s": "0x22d98fb5e551b54126f283b61fbdbd60111c9bd3c4f41f7efbdec724e88fba8b",
+      "z": "0x891e2625878a2f6811716b229ec13b34ee3b62c8b661acf1269aaef31b4c486b"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_57",
+      "r": "0x775b31abd37a818475ad3e1e53c84293aa17a57931959d5b5b2a2f1e51a7b20d",
+      "s": "0xed0b6ff785a253bf479f1298a3f8d27497ae2f5d986e24f4ae429116dce20882",
+      "z": "0x41e53530b2e8375aa0ff15edda1195000633dd1fc318ae7a49285270ba9e7db7"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_58",
+      "r": "0xde2d3ac8a2f6df1228ed1267fe053a6d01f77f593d5df575a117f6a4a9a65ffb",
+      "s": "0xbeb91e6cc0d94a3025827d6a5010cd5076e8eb98979ecab086432b9ee03067ad",
+      "z": "0xc9abd66fcf21c9815e5893c25c9d70354d36b6457f4b1f1eaaadf616bb2eb219"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_59",
+      "r": "0xe35ab6911038b5664ea3c64f94bb2767f9c3d5f89f43b08385b2cb02245122d9",
+      "s": "0xae4e8e51aaeee0d0ad53161eca1b1647ba963e086ef5462504678a5c7debb856",
+      "z": "0x786c286d1c9299a16f05f4797c839cb5b89747547b3e8c169908c555a8c829ed"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_60",
+      "r": "0x95a35982e4837c128a5d7cc7d21b340d21da62aa7a1c9ee6aef890cb5a16b442",
+      "s": "0xa9057189019333965c79ed89ad4ad25257df048b566f863280b9928299a4d2fc",
+      "z": "0x4341bd7711baf314fc606ba2d2e99a1acf986467e4d42d4be83b9028f26a4156"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_61",
+      "r": "0x5d6e32068ad17b5e818bfc135e621b30fcb9fed2588e4dcc6018a21640f98507",
+      "s": "0x7d0a525e44cc595b67d6f1c4ff36149be45e38d78843d17b605603dce2a3bc2b",
+      "z": "0xa0d77292ceb7a6414007167aaeb99bfa81659da0ebfc828e6a49a95e92fbe53"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_62",
+      "r": "0x6f9392ee73e11deeb55030f8462025f2175e708a26a4ac3eb635fca484a123f5",
+      "s": "0x2908acc3b5d2c1c3d977bc84a66a58a724aee2adcb4ce8b741bbdc5ca070ff33",
+      "z": "0x88617aa5b5207ea38c794526acaf22d457a746010d69ab24a52781d9fe1d581d"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_63",
+      "r": "0xfeb10eccffff1690a5f217f4b5c9d2a19ba2245c5de4675a6bab80b2520287ce",
+      "s": "0xc7f77bb7d4f89af8201e7ea833047ae745a826f8040db4cd398215d4310320d3",
+      "z": "0x284edc06a82ae3a8bc18e5ca6eabc6c62d3fec7fc01037cf0dd64af3b23ebc41"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_64",
+      "r": "0x4ccdceae83c6fc123afd99801df7fd7e6b2e8f61fdced00f9be0ea674cac39a7",
+      "s": "0x501d6bc5dc80a85e225530c398a752649791eda75da32b4076c0019447cf81e2",
+      "z": "0xfbfdc7d49854f955668c84e67cfb373efc2d2f464c2db106037200d8ffa9af1"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_65",
+      "r": "0xc10729d7dd8594c6e4e8bc725fcce96b3ca3a920b9e414473ff9076289f7ef90",
+      "s": "0xdb8e686a92f6b47abc35d0de2a4b365302b7c4e161093971768a694113c3ed22",
+      "z": "0x39b0de25a52d4503c7f0f0305cba0e4d4e14daf75ff2b50cf5b67f50a88bff77"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_66",
+      "r": "0xb0962f9e51ea5b013ef2d6f50c10ad68afb839c8b4ebb812501bab1ad8457f7b",
+      "s": "0xff5fe3eaadc57a3803b0fd4dafdca12a724946a8ed4d0a9316f9a97b61e6a836",
+      "z": "0x67e4cffa1f8e76bd03f5a168ef824edcbc135838cd8efeaffb7e3a5b68f62a1"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_67",
+      "r": "0xba1c9f5aa7fb5cffe80f7844e7b7fe8201bb08bde4018004ecfe5acb30ec0af7",
+      "s": "0x46a83492b5104cfed318d62067bc357ec4ccf59869128e35371b2bc3fae7097",
+      "z": "0x4d92c61b14143a9a10bec59f04dc796951407fbe0b9df743029174ed303cac28"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_68",
+      "r": "0x15c507403d59aff0fa1849f4cdde5652e5e4be54cec2a8c38f5228dede29c982",
+      "s": "0x5ca0db1cac0df03fc26624cc3fb3e32927259d335b0ac1bc91be44f58ea28a05",
+      "z": "0xb9970a59407e86954ca7e0749365d564505b266dbf063444e728f91528c2fc90"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_69",
+      "r": "0x14349dd0ccb59e940c8aa5c652e311158eeea98685f6f5178ba90552563adad3",
+      "s": "0x8360fbaa559c4cf5ddb979de0b5a49939b19813bd40819b758caf5825d2af5a8",
+      "z": "0x98aaf4295c0b83002209c5c3e80f795030bce824617bd8950173fd37a86ecb50"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_70",
+      "r": "0x4277a8b9ec0a7ece42003e78365409ba6708cd09520389e36fbaf0c475e2036a",
+      "s": "0x2d5df6d616ea7f8e6cb8905e28fe4e3a739ab420b5c32e6b3037ebd5c25daa65",
+      "z": "0x9fc48f8caf0c1e2efb82591b8bba11751c919de36dfc0c6644a9a5b21647b80c"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_71",
+      "r": "0x35027b48c3321949508a7506b0db1b7442bd7b86fe554503ceeac954fd88bbdf",
+      "s": "0xe1faa6ff40c25feb3de4e0e07c217fab4365eb1d68d9a0ab10779c37388770fb",
+      "z": "0x28c9e1b006b075a61f41c68c3ef12a834de674de34e6c432bf75d9b39788353b"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_72",
+      "r": "0xe6a095c73891d1fd4a6a816684a9bdafa5d61536b28527d7e2afb34a84b9498b",
+      "s": "0xa9ae3e6098cd8f3b31b60c57205e1858aeb5972096352eae7f058cc12fbcad25",
+      "z": "0x4f4069f867767a875749989a0141af56f74598dd97f7cef6fc6ab4c2b4eb9f3c"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_73",
+      "r": "0x89d4fefd2bf9fa58365c166d604595414ebbd687555729da374d3b36006c0d1d",
+      "s": "0x6a8b3a3323f8c57829457cee6bb9d91bef1fbd8c32af0648e9eaaabc8bfef436",
+      "z": "0x437c3555e3b83841ab8837c15b986ecf707aa85ac6c613ff0223393da7fc033c"
+    },
+    {
+      "message": "firmware_release_candidate_bundle_74",
+      "r": "0x973c303f2e887836a0a7301b9b7bf1e89ee63ca818ec3858d02bca89f339f41b",
+      "s": "0xd1d0e28707d09cb32a87c0fa1ad5d98311f6e829618dcc3fa58e9d4753a1efb0",
+      "z": "0x5ce661734700d3a5ba891f1f142f2500ec0938f1714144de91fa80036f2979e8"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "fcc84657-ab46-4ef5-9048-d4f68ecc1b77",
+  "name": "Baby Misc",
+  "category": "Intro",
+  "points": 112,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": true,
+  "solves_count": 208,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://drive.google.com/file/d/1wO1AjeWmnOqxzDoucXueFLPdpLEi_ZHb/view?usp=sharing",
+      "name": "this\narchive",
+      "saved_path": null,
+      "success": false,
+      "source": "description_gdrive",
+      "message": "Google Drive quota exceeded / cần quyền truy cập: file đã vượt hạn mức tải hoặc không chia sẻ công khai.",
+      "verification": {}
+    }
+  ],
+  "raw": {
+    "id": "fcc84657-ab46-4ef5-9048-d4f68ecc1b77",
+    "name": "Baby Misc",
+    "description": "Heard you're a M4st3r H4ck3r, can you re**trie**ve the flag from [this\narchive](https://drive.google.com/file/d/1wO1AjeWmnOqxzDoucXueFLPdpLEi_ZHb/view?usp=sharing)?",
+    "category": "Intro",
+    "author": "ipaljak",
+    "files": [],
+    "points": 115,
+    "solves": 176
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T10:30:45Z",
+    "updated_at": "2026-10-10T10:30:45Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

@@ -1,0 +1,50 @@
+{
+  "id": "bounty-hunter",
+  "name": "Bounty Hunter",
+  "category": "Cryptography",
+  "points": 116,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "off",
+  "instance_status": "off",
+  "instance_note": "Instance is currently off. Use 'ctf instance start --id bounty-hunter' or /ctf-toolkit instance to spawn.",
+  "solved_by_me": true,
+  "solves_count": 168,
+  "submit_endpoint": null,
+  "instance_info": {
+    "is_container": true,
+    "status": "stopped",
+    "last_updated": "2026-10-10 13:13:41",
+    "last_entry": "bounty-hunter-835303e960b4.inst3.ctf.fortid.com:443"
+  },
+  "downloaded_files": [],
+  "raw": {
+    "id": "bounty-hunter",
+    "name": "Bounty Hunter",
+    "description": "If you were any good at this, you’d get paid for it...",
+    "category": "Cryptography",
+    "author": "ipaljak",
+    "files": [],
+    "points": 121,
+    "solves": 132
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": "FortID{BU6_B0uN7Y_H0uN73R5_SH0u1d_B3_4bl3_70_5p07_Un50UNd_PR00fZZ}",
+      "state": "hoarded"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "stopped",
+    "synced_at": "2026-10-10T10:30:45Z",
+    "updated_at": "2026-10-10T10:30:45Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

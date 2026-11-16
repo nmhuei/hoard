@@ -1,0 +1,73 @@
+{
+  "id": "editorial-board",
+  "name": "Editorial Board",
+  "category": "pwn",
+  "points": 183,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "off",
+  "instance_status": "off",
+  "instance_note": "Instance is currently off. Use 'ctf instance start --id editorial-board' or /ctf-toolkit instance to spawn.",
+  "solved_by_me": false,
+  "solves_count": 37,
+  "submit_endpoint": null,
+  "instance_info": {
+    "is_container": true,
+    "status": "stopped",
+    "last_updated": "2026-10-10 12:50:28"
+  },
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/e5184085f5c41bd12e98045545eae721a83e1250f8fec12082dad6e2895eb440/handout.zip",
+      "name": "handout.zip",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/pwn/Editorial_Board/challenge/handout.zip",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/e5184085f5c41bd12e98045545eae721a83e1250f8fec12082dad6e2895eb440/handout.zip",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 5840,
+        "url": "https://platform.ctf.fortid.com/uploads/e5184085f5c41bd12e98045545eae721a83e1250f8fec12082dad6e2895eb440/handout.zip",
+        "verified_at": "2026-10-10T05:38:45Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "editorial-board",
+    "name": "Editorial Board",
+    "description": "We are a discerning editorial board committed to publishing clear, polished, human-quality writing. No low-effort AI slop, no noisy drafts, and no suspicious manuscripts. Submit your article for review; if it passes our anti-slop desk, we will typeset it, publish it, and let the prose speak for itself. ✍️",
+    "category": "pwn",
+    "author": "ipaljak",
+    "files": [
+      {
+        "name": "handout.zip",
+        "url": "/uploads/e5184085f5c41bd12e98045545eae721a83e1250f8fec12082dad6e2895eb440/handout.zip"
+      }
+    ],
+    "points": 229,
+    "solves": 23
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "stopped",
+    "synced_at": "2026-10-10T05:49:22Z",
+    "updated_at": "2026-10-10T05:49:22Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

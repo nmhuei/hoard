@@ -1,0 +1,10 @@
+{
+  "challenge": "Where the Light Fails to Fall",
+  "category": "Open-source intelligence",
+  "status": "verified",
+  "answer": "Tokyo",
+  "evidence": {
+    "official_submit": "correct=true"
+  },
+  "network_required": false
+}

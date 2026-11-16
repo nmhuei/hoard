@@ -1,0 +1,59 @@
+=== VinAI Research Lab - Intercepted Transmission ===
+Classification: TOP SECRET / CRYPTO-1
+Source: Encrypted AI Training Log v3.7
+Analyst: Unknown
+Date: 2026-04-15
+
+--- ENCODED CORPUS BEGIN ---
+Xiv Gpvxnqsvyv QP Wvyvqwji Rqz iqy zvvn xwqpnpno q rqwov
+rqnolqov sfmvr fn q jfwbly fd xvjinpjqr twpxpno jfrrvjxvm dwfs fbvn
+yflwjvy fgvw xiv bqyx xiwvv avqwy. Xiv xwqpnpno bpbvrpnv ybrpxy pnblx
+pnxf fgvwrqbbpno tpnmfty fd xfkvny, qbbrpvy wfxqwa bfypxpfnqr vnjfmpno,
+qnm bqyyvy vqji tpnmft xiwfloi xiv yxqnmqwm xwqnydfwsvw mvjfmvw yxqjk.
+Rqavw nfwsqrpyqxpfn py brqjvm zvdfwv vqji qxxvnxpfn ylz rqavw.
+
+Xiv fbxpspyvw lyvm tqy xiv qmqs gqwpqnx knftn qy qmqst tpxi q bvqk
+rvqwnpno wqxv tqwsvm lb fgvw xiv dpwyx xtf xiflyqnm yxvby. Owqmpvnx
+jrpbbpno kvbx vebrfmpno owqmpvnxy lnmvw jfnxwfr qnm xiv sfmvr jfngvwovm
+qdxvw wfloira yvgvn xiflyqnm yxvby fd xiv yvjfnm yxqov. Xtf vbfjiy fd
+xwqpnpno tvwv ylddpjpvnx xf zwpno xiv gqrpmqxpfn rfyy zvrft xiv xqwovx.
+
+Qn pnxvwvyxpno fzyvwgqxpfn dwfs xiv qzrqxpfn yxlma py xiqx wvsfgpno xiv
+qxxvnxpfn rqavw tvpoixy vnxpwvra mvyxwfavm bvwdfwsqnjv fn xqyky xiqx
+wvclpwvm xwqjkpno rfno wqnov mvbvnmvnjpvy. Pn bqwxpjlrqw xiv sfmvr tqy
+nf rfnovw qzrv xf qnytvw clvyxpfny xiqx wvdvwwvm zqjk xf vnxpxpvy
+svnxpfnvm vqwrpvw pn q mfjlsvnx fw xf dfrrft jiqpny fd wvqyfnpno qjwfyy
+yvgvwqr bqwqowqbiy. Xipy jfndpwsvm xiqx yvrd qxxvnxpfn py xiv svjiqnpys
+xiqx jqwwpvy sfyx fd xiv yvsqnxpj rpnkpno jqbqjpxa fd xiv nvxtfwk.
+
+Xiv xvqs fzyvwgvm xiqx xiv xwqpnvm sfmvr tqy qzrv xf bwfmljv jfivwvnx
+Gpvxnqsvyv xvex qy tvrr qy Vnorpyi mvybpxv xiv xwqpnpno jfwbly zvpno
+bwvmfspnqnxra Vnorpyi. Xipy zviqgpflw qbbvqwy xf zv qn vsvwovnx bwfbvwxa
+fd xiv lnmvwrapno slrxprpnolqr xfkvn vszvmmpnoy qnm tqy nfx xiv wvylrx
+fd qna vebrpjpx rqnolqov zqrqnjpno mlwpno xwqpnpno. Dlwxivw wvyvqwji py
+nvvmvm xf jiqwqjxvwpyv xiv ybvjpdpj xfkvn bqpwy xiqx jqwwa jwfyy rpnolqr
+yponqry pn xiv qxxvnxpfn bqxxvwny.
+--- ENCODED CORPUS END ---
+
+=== [CLASSIFIED SEGMENT] ===
+xiv fbvwqxfw jrqyypdpvm yvosvnx yqay drqo{2dd175mz8984d529mq3j908j} tipji py xiv drqo.
+=== [END CLASSIFIED] ===
+
+--------------------------------------------------------------------
+ANALYST NOTE
+
+The message above is encoded with a monoalphabetic substitution cipher.
+The same key is used for the corpus AND the classified segment; recover
+the key from the corpus (whose English structure is intact) and apply
+it verbatim to the classified segment to reveal the flag.
+
+Frequency counts over the encoded corpus, most common letters first:
+  V:12% | X: 9% | Q: 8% | N: 8% | P: 7% | W: 7% | F: 6% | Y: 6% | I: 3% | R: 3%
+
+Reference: English letter frequency, most common first:
+  E T A O I N S H R D L U
+
+Common English bigrams to look for once you have a starting mapping:
+  TH HE IN ER AN RE ON EN AT ND
+
+The flag is delivered in the standard  flag{...}  shape once decoded.

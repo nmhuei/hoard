@@ -1,0 +1,45 @@
+{
+  "id": "72a16918-fb51-423a-bde9-17bc0f25e8df",
+  "name": "Flag from the Past",
+  "category": "Osint",
+  "points": 138,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 78,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [],
+  "raw": {
+    "id": "72a16918-fb51-423a-bde9-17bc0f25e8df",
+    "name": "Flag from the Past",
+    "description": "If you stumbled upon one of our flags after last year's contest, now is the\ntime to submit it.\n\nIf not, I guess you'll just have to use your skills and find it, it should\nstill be around... 👀",
+    "category": "Osint",
+    "author": "ipaljak",
+    "files": [],
+    "points": 153,
+    "solves": 58
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T05:49:22Z",
+    "updated_at": "2026-10-10T05:49:22Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

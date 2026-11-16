@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "objective": "Determine the 16-byte parameter vector k in GF(2^8)^16 for the standard 10-round Rijndael permutation using paired nominal and perturbed evaluations.",
+  "domain": "finite field polynomial algebra and block substitution-permutation networks",
+  "variables": [
+    {
+      "name": "k",
+      "domain": "GF(2^8)^16",
+      "bounds": "0 <= k_i < 256 for i=0..15"
+    }
+  ],
+  "constraints": [
+    "Rijndael_forward(k, input_i) == nominal_i for all observations",
+    "perturbed_i corresponds to internal round state corruption under the same parameter k"
+  ],
+  "artifacts": [
+    "observations.json"
+  ],
+  "verification": [
+    "Substitute k into Rijndael_forward and verify Rijndael_forward(k, input_i) == nominal_i for all observations."
+  ],
+  "requested_output": [
+    "solution.json",
+    "reproduce.py",
+    "verification.md"
+  ]
+}

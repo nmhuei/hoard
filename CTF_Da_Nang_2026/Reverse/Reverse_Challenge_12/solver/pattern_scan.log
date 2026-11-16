@@ -1,0 +1,10 @@
+PAT FLAG10
+raw diffmax 'FLAG{          }' out [ 5750.8154 -6574.2036] diff -12325.01953125 api 200 {"ok":false}
+raw diffmin 'FLAG{~~~~~~~~~~}' out [ 13176.189 -12486.468] diff -25662.65625 api 200 {"ok":false}
+PAT flag10
+raw diffmax 'flag{          }' out [ 6969.6016 -7942.7935] diff -14912.39453125 api 200 {"ok":false}
+raw diffmin 'flag{~~~~~~~~~~}' out [ 14394.975 -13855.058] diff -28250.03125 api 200 {"ok":false}
+PAT FLAGprefix
+raw diffmax 'FLAG{           ' out [ 5746.778  -6572.6265] diff -12319.404296875 api 200 {"ok":false}
+raw diffmin 'FLAG{~~~~~~~~~~~' out [ 13176.234 -12486.484] diff -25662.71875 api 200 {"ok":false}
+tested 6

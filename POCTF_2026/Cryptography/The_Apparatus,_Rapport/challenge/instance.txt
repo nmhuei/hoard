@@ -1,0 +1,63 @@
+The Apparatus, Rapport — POCTF 2026
+CRYP 300  ·  Wave 2  ·  October 4, 2026
+The Apparatus, Rapport
+I... I remember you... How do I know you?
+You're.... nmh_asin, right?
+I can see your name here.
+I'm supposed to tell you something. I'm supposed to give you this puzzle. It's solved, but also needs to be solved. What does that even mean?
+X won. The order in which each square was played — written as a sequence of square labels — is the key to the ciphertext.
+If you don't know the rules of Tic-Tac-Toe, here are the basics:
+— X moves first, O moves second, alternating.
+— The game lasted exactly 7 moves (X plays 4, O plays 3).
+— The game ends the moment X completes a winning line. The win condition is to produce a row (horizontal, vertical, or diagonal) of three like symbols (XXX / OOO).
+— Both players played legally (no moves after the game ended).
+I... Have something else to say. I don't know why. But... I can't speak it plainly. I will give it to you encrypted with the same key... I don't know what it means.
+★ The Apparatus — Series Challenge 2 of 8
+The following document was recovered from the private correspondence of
+    Dr. H. Aldous Whitmore, Fellow of the Liminal Society for Spectral Fellowship,
+    and submitted as evidence to the Committee of Inquiry, November 1887.
+"My dear colleagues — the second session has confirmed what the first only suggested.
+    The rapport is established. She responds to structured inquiry, though the method of
+    encoding remains hers alone. I have attempted to reproduce the key as described in my
+    earlier notes, but find I must work backwards from the result. The board, as she left it,
+    is reproduced below. You will note that the configuration is not accidental."
+The ciphertext that follows was produced at the close of the session.
+    Dr. Whitmore did not live to decode it. You are the first to hold both
+    the board and the message.
+The Board
+A
+O
+B
+·
+C
+X
+D
+O
+E
+·
+F
+O
+G
+X
+H
+X
+I
+X
+A
+B
+C
+D
+E
+F
+G
+H
+I
+Ciphertext
+Primary message
+VTETM~=4>505VK^:K6=MUQOJYLW;4T9FY5>VIK3=JUXLZK^F_\<FZ;Y&
+[A second, shorter message was found on the reverse of the document.
+    Its relationship to the primary ciphertext is unclear.]
+Secondary message
+H~"sho|&fpd'e"&fuh3#j %vhl#jxjcto#lxfyn'e}z%po{#zkywruhl2%ye'rxks"toh(}f{.
+Submit Flag
+Submit

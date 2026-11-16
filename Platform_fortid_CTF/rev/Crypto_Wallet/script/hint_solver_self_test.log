@@ -1,0 +1,6 @@
+Airport order ORD,LAX,MSP,JFK; word hints: ('soon', 'honey', 'chair', 'snake')
+Pool sizes: [14, 13, 25, 11] orders 1 candidate combinations 50050
+Progress: 3 / 14 checked 10725 valid 663
+Wallet matched! Valid phrase: soon mirror bronze honey indoor slide chair orange miss snake topic movie
+Phrases checked: 15267 BIP39 valid: 971 seconds 0.66
+PASS: synthetic seed found with first-word hints + offline 900m data

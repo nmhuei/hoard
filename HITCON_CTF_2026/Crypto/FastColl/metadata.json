@@ -1,0 +1,53 @@
+{
+  "id": "12",
+  "name": "FastColl",
+  "category": "Crypto",
+  "points": 500,
+  "author": "whale120",
+  "tags": [],
+  "hints": [],
+  "connection_info": "http://fastcoll.chal.hitconctf.com/",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 0,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://ctf2026attach.hitconctf.com/2db03954193dce13908ebdb5e5b61a01/fastcoll-a3b7ecfda96b58c1.tar.gz",
+      "name": "fastcoll-a3b7ecfda96b58c1.tar.gz",
+      "saved_path": "/home/light/Workspace/CTF/HITCON_CTF_2026/Crypto/FastColl/challenge/fastcoll-a3b7ecfda96b58c1.tar.gz",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": "\"b589e900be78df1ec88d9164eb6f23b4\"",
+        "final_url": "https://ctf2026attach.hitconctf.com/2db03954193dce13908ebdb5e5b61a01/fastcoll-a3b7ecfda96b58c1.tar.gz",
+        "last_modified": "Fri, 23 Oct 2026 10:34:29 GMT",
+        "schema_version": 1,
+        "sha256": null,
+        "size": 9738,
+        "url": "https://ctf2026attach.hitconctf.com/2db03954193dce13908ebdb5e5b61a01/fastcoll-a3b7ecfda96b58c1.tar.gz",
+        "verified_at": "2026-10-23T16:00:56Z"
+      }
+    }
+  ],
+  "raw": {},
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-23T16:02:13Z",
+    "updated_at": "2026-10-23T16:02:13Z"
+  }
+}

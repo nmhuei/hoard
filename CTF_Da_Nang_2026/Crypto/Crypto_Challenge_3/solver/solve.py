@@ -1,75 +1,155 @@
 #!/usr/bin/env python3
-import requests
-import urllib3
-import hashlib
+# Solution for: Crypto Challenge 3 (VinAI Sessions - AES-CBC Padding Oracle Decryption)
+import argparse
+import binascii
+import http.client
 import json
-from ecdsa import SECP256k1, SigningKey
+import os
+import re
+import ssl
+import string
+import sys
+import time
+import urllib.parse
 
-urllib3.disable_warnings()
+DEFAULT_URL = "https://dd726fd7-f7df-430d-b254-d1f0053f8e4e.172.31.102.101.nip.io/"
 
-TARGET = "https://370a0c93-475f-4c09-91da-532043e9afb4.222.255.138.122.nip.io"
-CURVE_N = 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEBAAEDCE6AF48A03BBFD25E8CD0364141
+common_pt_chars = (
+    b"\"abcdefghijklmnopqrstuvwxyz0123456789 -_:,{}"
+    + bytes(range(1, 17))
+    + string.ascii_uppercase.encode()
+)
+remaining_pt_chars = [b for b in range(256) if b not in common_pt_chars]
+PT_CANDIDATES = list(common_pt_chars) + remaining_pt_chars
 
-def solve():
-    # 1. Fetch public key
-    r_pub = requests.get(f"{TARGET}/api/pubkey", verify=False)
-    pub_data = r_pub.json()
-    qx_target = pub_data["Qx"]
-    print(f"[*] Target Public Key Qx: {qx_target}")
+def parse_args():
+    parser = argparse.ArgumentParser(description="Solver for Crypto Challenge 3 (Padding Oracle)")
+    parser.add_argument('--url', help='Remote instance URL', default=None)
+    parser.add_argument('--remote', metavar='HOST:PORT', help='Optional remote TCP adapter')
+    return parser.parse_args()
 
-    # 2. Collect signatures until a nonce collision is found
-    print("[*] Collecting signatures to find nonce reuse...")
-    r_seen = {}
-    m1, m2, r_val, s1, s2 = None, None, None, None, None
+class PaddingOracleSolver:
+    def __init__(self, base_url: str):
+        parsed = urllib.parse.urlparse(base_url)
+        self.host = parsed.netloc
+        self.ctx = ssl.create_default_context()
+        self.ctx.check_hostname = False
+        self.ctx.verify_mode = ssl.CERT_NONE
+        self.conn = http.client.HTTPSConnection(self.host, context=self.ctx)
 
-    for i in range(150):
-        res = requests.get(f"{TARGET}/api/sign", verify=False).json()
-        r_hex = res["r"]
-        if r_hex in r_seen:
-            sig1 = r_seen[r_hex]
-            sig2 = res
-            m1, m2 = sig1["message"], sig2["message"]
-            r_val = int(r_hex, 16)
-            s1 = int(sig1["s"], 16)
-            s2 = int(sig2["s"], 16)
-            print(f"[+] Nonce reuse found between 2 signatures!")
-            break
-        r_seen[r_hex] = res
+    def is_padding_valid(self, cookie_hex: str) -> bool:
+        for retry in range(5):
+            try:
+                self.conn.request(
+                    "POST",
+                    "/api/login",
+                    json.dumps({"cookie": cookie_hex}),
+                    {"Content-Type": "application/json"}
+                )
+                r = self.conn.getresponse()
+                r.read()
+                if r.status == 503:
+                    time.sleep(0.1 * (retry + 1))
+                    continue
+                return r.status != 400
+            except Exception:
+                time.sleep(0.1)
+                self.conn = http.client.HTTPSConnection(self.host, context=self.ctx)
+        return False
 
-    if not m1:
-        print("[-] Could not find nonce reuse in sample size.")
-        return None
+    def get_admin_cookie(self) -> str:
+        for _ in range(3):
+            try:
+                self.conn.request("GET", "/api/admin/cookie")
+                r = self.conn.getresponse()
+                data = json.loads(r.read().decode())
+                return data["cookie"]
+            except Exception:
+                self.conn = http.client.HTTPSConnection(self.host, context=self.ctx)
+        raise RuntimeError("Failed to fetch admin cookie")
 
-    # 3. Recover Private Key d
-    z1 = int.from_bytes(hashlib.sha256(m1.encode()).digest(), "big")
-    z2 = int.from_bytes(hashlib.sha256(m2.encode()).digest(), "big")
+    def decrypt_block(self, prev_block: bytes, target_block: bytes, block_idx: int) -> bytes:
+        D = bytearray(16)
+        P = bytearray(16)
+        print(f"[*] Decrypting block {block_idx}...")
 
-    k = ((z1 - z2) * pow(s1 - s2, -1, CURVE_N)) % CURVE_N
-    d = (pow(r_val, -1, CURVE_N) * (s1 * k - z1)) % CURVE_N
+        for pos in range(15, -1, -1):
+            pad_val = 16 - pos
+            R = bytearray(16)
+            for k in range(pos + 1, 16):
+                R[k] = D[k] ^ pad_val
 
-    sk = SigningKey.from_secret_exponent(d, curve=SECP256k1)
-    vk = sk.get_verifying_key()
-    qx_rec = hex(vk.pubkey.point.x())
-    print(f"[+] Recovered Private Key: {hex(d)}")
-    print(f"[*] Verified Qx: {qx_rec} (Matches: {qx_rec == qx_target})")
+            candidate_guesses = [(pt ^ prev_block[pos] ^ pad_val) for pt in PT_CANDIDATES]
 
-    # 4. Forge signature for 'give_flag' and redeem
-    msg = b"give_flag"
-    sig = sk.sign_deterministic(msg, hashfunc=hashlib.sha256)
-    r_forged = int.from_bytes(sig[:32], "big")
-    s_forged = int.from_bytes(sig[32:], "big")
+            found = False
+            for g in candidate_guesses:
+                R[pos] = g
+                cookie_hex = binascii.hexlify(R + target_block).decode()
+                time.sleep(0.02)
+                if self.is_padding_valid(cookie_hex):
+                    if pos == 15:
+                        R[14] ^= 1
+                        cookie_fp = binascii.hexlify(R + target_block).decode()
+                        time.sleep(0.02)
+                        valid = self.is_padding_valid(cookie_fp)
+                        R[14] ^= 1
+                        if not valid:
+                            continue
+                    D[pos] = g ^ pad_val
+                    P[pos] = D[pos] ^ prev_block[pos]
+                    found = True
+                    break
 
-    payload = {
-        "message": "give_flag",
-        "r": hex(r_forged),
-        "s": hex(s_forged)
-    }
+            if not found:
+                raise RuntimeError(f"Failed to resolve byte at block {block_idx}, pos {pos}")
 
-    r_redeem = requests.post(f"{TARGET}/api/redeem", json=payload, verify=False)
-    redeem_data = r_redeem.json()
-    flag = redeem_data.get("flag")
-    print(f"[+] Flag: {flag}")
-    return flag
+        recovered = bytes(P)
+        print(f"[+] Block {block_idx}: {repr(recovered)}")
+        return recovered
 
-if __name__ == "__main__":
-    solve()
+    def decrypt_ciphertext(self, ct_hex: str) -> str:
+        raw = binascii.unhexlify(ct_hex)
+        blocks = [raw[i:i+16] for i in range(0, len(raw), 16)]
+        plaintext = bytearray()
+        for i in range(1, len(blocks)):
+            p = self.decrypt_block(blocks[i-1], blocks[i], i)
+            plaintext.extend(p)
+
+        pad_len = plaintext[-1]
+        if 1 <= pad_len <= 16 and plaintext[-pad_len:] == bytes([pad_len]) * pad_len:
+            unpadded = bytes(plaintext[:-pad_len])
+        else:
+            unpadded = bytes(plaintext)
+        return unpadded.decode("utf-8", errors="replace")
+
+def solve(options):
+    base_url = options.url
+    if not base_url:
+        meta_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "metadata.json")
+        if os.path.exists(meta_path):
+            with open(meta_path) as f:
+                meta = json.load(f)
+                base_url = meta.get("instance") or meta.get("connection_info")
+    if not base_url:
+        base_url = DEFAULT_URL
+    base_url = base_url.rstrip("/")
+
+    print(f"[*] Target endpoint: {base_url}")
+    solver = PaddingOracleSolver(base_url)
+    cookie_hex = solver.get_admin_cookie()
+    print(f"[*] Admin ciphertext: {cookie_hex[:32]}... ({len(cookie_hex)} chars)")
+
+    plaintext = solver.decrypt_ciphertext(cookie_hex)
+    print(f"[+] Decrypted JSON: {plaintext}")
+
+    match = re.search(r"flag\{[a-zA-Z0-9_-]+\}", plaintext)
+    if match:
+        flag = match.group(0)
+        print(f"[+] Found Flag: {flag}")
+        return flag
+    else:
+        print("[-] Flag pattern not found in decrypted plaintext.")
+        sys.exit(1)
+
+if __name__ == '__main__':
+    solve(parse_args())

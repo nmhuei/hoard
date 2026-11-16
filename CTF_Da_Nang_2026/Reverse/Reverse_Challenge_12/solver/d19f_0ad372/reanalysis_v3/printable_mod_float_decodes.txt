@@ -1,0 +1,35 @@
+nonzero floats 42
+round scale=10     s0'&(&(&#%y  vc  YX f  m Z<-).*.3*0)6)69)-
+floor scale=10     s0'&(&(%#%y  vc  YW f  m Z;-)-*.2*/)5(58(,
+round scale=31     "x6493:1+0w!!m2!!rm!;!!Q!uwJ=K?M[AP=c;dl<H
+floor scale=31     "w6493:1*0w!!m2  qm ;  Q uvI<K?LZ@P=b;cl;G
+round scale=32     G@75:4;2+1!!!v9!!ws!B!!Y!{yK>M@N\BR>e<fo=I
+floor scale=32     F@74:3:1+0!!!v9  ws B  Y zyJ=L@N\AQ>e<fn<H
+round scale=50     EpD@I?J<1:c""SS!! x!a!"&!&McOfSh~TnO-L.<M`
+floor scale=50     EpD@I>J<19c!!SR!! x!a!!%!%LcNeRg~TmO-K.;L_
+round scale=64     naNJUHVD6A"""mR"!pg!d""3!wtv\za|:c$\KXM^Yr
+floor scale=64     m`NITGUC6A"""mR!!og!d!!3!vsu[y`|9c$\KXM^Yq
+round scale=95     pZe^n[pUAQz##\d""cU" ##d"mlAyF!Jt%Ty/s2Ku:
+floor scale=95     pYd]nZoUAQy##[d""bU" ""d"mk@xE!It$Ty/s1Kt:
+round scale=100    jbhar^tXCTG##('#" q"C##,"+zG}M'Q~*\~:x=Xy@
+floor scale=100    jah`r]tXBSG##'&"" q"C"#+"+yG}L&P})\~:w<Wy@
+round scale=127    8z|r)n,gLb{$$S}##[J#B#$>#ifl7sBxRF'9t1x;2c
+floor scale=127    8y{r)n+gLaz$$R}#"ZI"B##>"ifk7rAwQF&8t0w;2b
+round scale=128    ]B|s*o-hMb%$$[%##aO#I$$F#oim8tCyTG)9w1z=3d
+floor scale=128    \B|s*o,gLb$$$[%#"`O"I##F"nhl8tBySG(9v1z=3d
+round scale=255    u=yf4^9PyE!))/#'&=y&l'(e&YPYPher'm0RlBsYFH
+floor scale=255    t=xf3^8PyD ((.#&%<x%k&'d%XPYOgdq&m/QlBrXEH
+round scale=256    ;ezg4_9QyE*))8*'&B~&s'(l&_S[Qifs(n1SnCu[GI
+floor scale=256    :dyg4_9PyE)((7*&%B~%r''l%^RZPies(n1RnBuZFI
+round scale=512    UKtOI?S"tk421O4-+e}+g./Z,>'7"TMh1^B'^fk7ns
+floor scale=512    UJtOH?R"sj311O4-+d}+f./Y+>&6"SLg0]B&]ek6mr
+round scale=1000   nuXo^Oqv`J/CBme:6!U6d;>970I-mfa.t#?vg7#rGH
+floor scale=1000   muXn^Oqu`I.BAme:6 U5d;>860I-lea-s#?ug7"qFG
+round scale=1024   ,vj~r^&$hVGDC~H;7K|6N<?47].M$(zPB=d.<MWN\g
+floor scale=1024   +ui~q^&$hVGCB~H:6J{6N<>47\-M$(yPA<d-<LWM\f
+round scale=4096   P[*{KZ:1%<_PK|b-{kry{1=p}UVv0Bj#I3sV1s?yR|
+floor scale=4096   OZ*{JZ91$;^PK|b,{kqyz1<p|UVv0Ai"H3rV1s?xR|
+round scale=10000  2~z9T|U$gHT`T-9hA'X;3t1YEeBD&AtIlB9%OM<\&3
+floor scale=10000  1}y9T|T#fGT`T,9h@'X;3s0YEdBC&AsIlA9$OL;[%3
+round scale=65536  'tdF4kAvo^R*8V-*B_g~?slN_}-Pb_KJt7|+y!6{IR
+floor scale=65536  &tdF3kAun]R)7U-*B_f~>rlM^|-Pb_KJs6|+x 6{IQ

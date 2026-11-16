@@ -1,0 +1,52 @@
+{
+  "id": 99,
+  "name": "Where the Light Fails to Fall",
+  "category": "Open-source intelligence",
+  "points": 123,
+  "author": null,
+  "tags": [],
+  "hints": [],
+  "connection_info": "/challenges/where-light-falls/",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": true,
+  "solves_count": 288,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [],
+  "raw": {
+    "category": "Open-Source Intelligence",
+    "id": 99,
+    "is_active": true,
+    "is_locked": false,
+    "name": "Where the Light Fails to Fall",
+    "points": 123,
+    "points_finalized": true,
+    "prompt_html": "<p>This summer I had an opportunity to go travelling. I took my pet pigeon, Sir Marcus Skuttlebanks, as well. I was sure to get a picture of him in literally every major city we visited. Can YOU determine which city I was in based only on the clues I've given you? </p>\n<p>How am I supposed to know? Give it a try!</p>",
+    "prompt_text": "This summer I had an opportunity to go travelling. I took my pet pigeon, Sir Marcus Skuttlebanks, as well. I was sure to get a picture of him in literally every major city we visited. Can YOU determine which city I was in based only on the clues I've given you? \r\n\r\nHow am I supposed to know? Give it a try!",
+    "released_at": "2026-09-27 14:00:00",
+    "slug": "osint1",
+    "solved": true,
+    "solves": 271,
+    "target_url": "/challenges/where-light-falls/",
+    "wave": 1
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved",
+    "flag": {
+      "value": "POCTF{99.930.XS4MSERXZ5DC5F6I.LXWTWG2JFQAS4JJLCO53YD4MKH}",
+      "state": "officially_accepted"
+    },
+    "writeup": "complete",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-04T04:02:01Z",
+    "updated_at": "2026-10-04T04:02:01Z",
+    "verification_source": "official_submission",
+    "verified_at": "2026-10-04T04:02:01Z"
+  }
+}

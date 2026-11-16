@@ -1,0 +1,4 @@
+{
+  "local_verification": "passed",
+  "summary": "Enumerated legal seven-move histories for the authenticated board; GFCAHDI is the unique key whose repeating printable-ASCII shifts recover a POCTF flag and a coherent secondary plaintext. Reproduced by solver/solve.py. Candidate saved locally and not submitted."
+}

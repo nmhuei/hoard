@@ -1,0 +1,24 @@
+{
+  "task_id": "xxh3_state_equivalence",
+  "category": "algorithms",
+  "objective": "Determine input buffer configurations achieving identical 128-bit state output under sequential seed progression",
+  "data_invariants": {
+    "endianness": "little",
+    "word_size": 64,
+    "min_buffer_size": 256,
+    "max_buffer_size": 1024,
+    "max_iterations": 1000000,
+    "linear_memory_bytes": 67108864
+  },
+  "function_contract": {
+    "name": "generate_equivalence_module",
+    "inputs": {
+      "model_path": "runner.py"
+    },
+    "output_type": "wasm_bytes"
+  },
+  "artifacts": [
+    "task_descriptor.json",
+    "TASK.md"
+  ]
+}

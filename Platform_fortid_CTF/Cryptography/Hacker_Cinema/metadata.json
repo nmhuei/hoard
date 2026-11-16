@@ -1,0 +1,74 @@
+{
+  "id": "8594ef8c-dc41-48e8-9349-9b521f57968a",
+  "name": "Hacker Cinema",
+  "category": "Cryptography",
+  "points": 133,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "off",
+  "instance_status": "off",
+  "instance_note": "Instance is currently off. Use 'ctf instance start --id 8594ef8c-dc41-48e8-9349-9b521f57968a' or /ctf-toolkit instance to spawn.",
+  "solved_by_me": true,
+  "solves_count": 89,
+  "submit_endpoint": null,
+  "instance_info": {
+    "is_container": true,
+    "status": "stopped",
+    "last_updated": "2026-10-10 13:31:05",
+    "last_entry": "hacker-cinema-e7f9f9a37b0e.inst5.ctf.fortid.com:443"
+  },
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/75c23bafc28431d057e4e0565807ff22f51181e369363ecafa9ad404bafc431c/handout.zip",
+      "name": "handout.zip",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/Cryptography/Hacker_Cinema/challenge/handout.zip",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/75c23bafc28431d057e4e0565807ff22f51181e369363ecafa9ad404bafc431c/handout.zip",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 13297,
+        "url": "https://platform.ctf.fortid.com/uploads/75c23bafc28431d057e4e0565807ff22f51181e369363ecafa9ad404bafc431c/handout.zip",
+        "verified_at": "2026-10-10T05:38:50Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "8594ef8c-dc41-48e8-9349-9b521f57968a",
+    "name": "Hacker Cinema",
+    "description": "🎬✨ NOW OPEN: Hacker Cinema ✨🎬\n\nWe’re the city’s newest movie theater, and we have exactly one film: Hackers\nfrom 1995. Every day. Every screening. No sequels, no remakes, no apologies.\n🕶️💾\n\nEntry is free, the vibe is cyberpunk, and yes — you’ll need a ticket. Grab your\nseat, and come enjoy the most elite cinema experience on the mainframe. 🍿⚡",
+    "category": "Cryptography",
+    "author": "ipaljak",
+    "files": [
+      {
+        "name": "handout.zip",
+        "url": "/uploads/75c23bafc28431d057e4e0565807ff22f51181e369363ecafa9ad404bafc431c/handout.zip"
+      }
+    ],
+    "points": 143,
+    "solves": 70
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": "FortID{F0rg3_7h3_T1ck37_4nd_H4CK_TH3_PL4N3T!_4160e13a69}",
+      "state": "hoarded"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "stopped",
+    "synced_at": "2026-10-10T10:30:45Z",
+    "updated_at": "2026-10-10T10:30:45Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

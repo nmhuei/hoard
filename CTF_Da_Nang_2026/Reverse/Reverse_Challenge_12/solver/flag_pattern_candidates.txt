@@ -1,0 +1,9 @@
+FLAG10     raw         diff=-14169.585904 s='FLAG{----------}' out=[6777.729056, -7391.856848]
+FLAG10     center255   diff=  102.064296 s='FLAG{0000000-00}' out=[-49.770759, 52.293537]
+FLAG10     center127   diff=   72.403490 s='FLAG{00-0000-0-}' out=[-39.467273, 32.936217]
+FLAG10     inv255      diff=  -56.736758 s='FLAG{zzzzzzzzzz}' out=[30.612247, -26.124511]
+FLAGprefix raw         diff=-12461.355324 s='FLAG{!!!!!!!!!!!' out=[5825.814982, -6635.540342]
+FLAGprefix center255   diff=  102.071297 s='FLAG{0000000!000' out=[-49.772762, 52.298536]
+FLAGprefix center127   diff=   72.477013 s='FLAG{00!0000!0!0' out=[-39.499293, 32.97772]
+FLAGprefix inv255      diff=  -54.510799 s='FLAG{~~~~~~~~~~~' out=[29.372966, -25.137834]
+total 8

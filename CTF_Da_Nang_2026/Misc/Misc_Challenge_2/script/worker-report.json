@@ -1,0 +1,4 @@
+{
+  "local_verification": "passed",
+  "summary": "Verified QR Code Version 5 Level-H decoding using OpenCV QRCodeDetector on both local challenge/damaged.png and remote instance endpoint. Flag recovered: flag{dc633afc-02a3-4710-b4eb-31e1f2794d45}."
+}

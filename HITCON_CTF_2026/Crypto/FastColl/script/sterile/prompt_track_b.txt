@@ -1,0 +1,20 @@
+# Mathematical Research Track: Inter-Stripe Differential Cancellation across Parameter Shifts
+
+## Mathematical Context
+Consider xxh3_128(M, S) defined in xxh3_ref.py.
+For an unknown 64-bit parameter S, two evaluations occur at parameter values S_i and S_j = S_i + delta, where delta in [1, 999999].
+In accumulate_512, secret lane words undergo shifts:
+  s_{2m}(S + delta) = s_{2m}(S) + delta mod 2^64
+  s_{2m+1}(S + delta) = s_{2m+1}(S) - delta mod 2^64
+
+In MATHEMATICAL_ASSESSMENT.md, it was noted:
+"The product lo(key)*hi(key) is noninjective, and contributions from different stripes can cancel... The broad existence question is:
+exists M != M', delta in [1, 999999] such that for every 64-bit S, xxh3_128(M, S) == xxh3_128(M', S + delta)."
+
+## Specific Research Tasks for Astra
+1. Multi-Stripe Differential Coupling:
+   Examine whether choosing specific buffer words across multiple stripes (e.g. Stripe 0, Stripe 1, Stripe 2) allows the +delta shift in even lanes and -delta shift in odd lanes to cancel each other in the lane accumulators acc[0..7].
+2. Modular Annihilation without Knowing S:
+   Can we choose message words such that data_key mod 2^32 is fixed or cancels the shift delta in the product lo32 * hi32?
+3. Mathematical Derivation and Verification:
+   Implement your mathematical findings in differential_search.py and verify whether any candidate construction achieves xxh3_128(M, S) == xxh3_128(M', S + delta) for all S (or a significant subspace of S).

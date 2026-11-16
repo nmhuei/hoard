@@ -1,0 +1,4 @@
+{
+  "local_verification": "passed",
+  "summary": "Exploited unauthenticated PyPI registry upload at /pypi/upload by registering missing package vinai-utils==1.2.3 as an sdist tar.gz with payload setup.py, triggering RCE during pip install on /deploy and extracting flag."
+}

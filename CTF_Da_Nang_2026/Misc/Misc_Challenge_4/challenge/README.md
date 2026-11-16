@@ -3,20 +3,31 @@
 | Property | Value |
 | :--- | :--- |
 | **Category** | `Misc` |
-| **Points** | `650` |
-| **Solves** | 1 |
+| **Points** | `94` |
+| **Solves** | 7 |
+| **Tags** | `difficulty:easy` |
 
 ## 📝 Description
 
-NeuroServe protects its AI inference gateway with a secret API token. The authentication endpoint seems secure, and brute force isn't practical — but failed requests may reveal more than they should.
+The Sensitive File Was Deleted, and Its Bytes Were Assured This Made Them Truly Private.
 
-Study the gateway's behavior, uncover the hidden token, and authenticate successfully to retrieve the flag.
-
-## 🔌 Connection / Service
-
-- Instance: Dynamic Container (CTFd Whale)
-- Active URL: `https://bbfbc1bf-5042-411e-86b4-29657887ee45.222.255.138.122.nip.io/`
 
 ## 📦 Files & Resources
 
-*No file attachments associated with this challenge.*
+- `workstation.img`: 12 MiB FAT32 partition dump downloaded from `https://6f4ffbea-41aa-40d7-914d-234706a93786.172.31.102.101.nip.io/workstation.img`.
+
+## 🚩 Flag & Solution
+
+- [x] Solved
+
+```
+flag{9cff9d9b-60b4-4604-b4b1-0a4dbcb759e9}
+```
+
+### Writeup / Notes
+
+1. The challenge provides a FAT32 disk dump `workstation.img` where a sensitive file was deleted.
+2. In FAT32 directory tables, deleting a file replaces its first filename character with `0xE5`, while its starting cluster pointer and size in the 32-byte directory record remain intact.
+3. Analysis with The Sleuth Kit (`fls -f fat32`) or custom FAT32 parser identified deleted directory entry `_RAINI~1.TXT` (inode 14) pointing to cluster 7 with size 250 bytes.
+4. Carving cluster 7 (offset `0x33e00`) revealed `training_run_credentials.txt` containing the flag:
+   `flag{9cff9d9b-60b4-4604-b4b1-0a4dbcb759e9}`.

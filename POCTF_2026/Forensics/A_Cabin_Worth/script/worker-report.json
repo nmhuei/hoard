@@ -1,0 +1,4 @@
+{
+  "local_verification": "passed",
+  "summary": "Extracted the encrypted note from database.sqlite-wal in the downloaded ZIP, authenticated and decrypted it with Joplin's PBKDF2-HMAC-SHA256/AES-256-GCM format, and reproduced the flag-bearing note."
+}

@@ -1,0 +1,73 @@
+{
+  "id": "89b9f289-e6b0-48a6-9852-12ee0bb88e84",
+  "name": "King Admin",
+  "category": "web",
+  "points": 132,
+  "author": "dsantl",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "off",
+  "instance_status": "off",
+  "instance_note": "Instance is currently off. Use 'ctf instance start --id 89b9f289-e6b0-48a6-9852-12ee0bb88e84' or /ctf-toolkit instance to spawn.",
+  "solved_by_me": true,
+  "solves_count": 91,
+  "submit_endpoint": null,
+  "instance_info": {
+    "is_container": true,
+    "status": "stopped",
+    "last_updated": "2026-10-10 12:50:35"
+  },
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/152b31568c7c73c576692a0ea1c79cb8d865029b4a66d8cd1ca3443c5a6ac087/handout.zip",
+      "name": "handout.zip",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/web/King_Admin/challenge/handout.zip",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/152b31568c7c73c576692a0ea1c79cb8d865029b4a66d8cd1ca3443c5a6ac087/handout.zip",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 22321,
+        "url": "https://platform.ctf.fortid.com/uploads/152b31568c7c73c576692a0ea1c79cb8d865029b4a66d8cd1ca3443c5a6ac087/handout.zip",
+        "verified_at": "2026-10-10T05:38:50Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "89b9f289-e6b0-48a6-9852-12ee0bb88e84",
+    "name": "King Admin",
+    "description": "The Royal Chancery is preparing a new digital credential for the King. Leave\na welcome notice, then summon the royal attendant to open the credential\ncollection page.\n\nThe treasury accepts only credentials belonging to a royal administrator. The\ncredential is issued through FortID and can be collected with the FortID\nwallet app for Android or iOS.\n\nCan you obtain the administrator credential and enter the treasury?\n",
+    "category": "web",
+    "author": "dsantl",
+    "files": [
+      {
+        "name": "handout.zip",
+        "url": "/uploads/152b31568c7c73c576692a0ea1c79cb8d865029b4a66d8cd1ca3443c5a6ac087/handout.zip"
+      }
+    ],
+    "points": 155,
+    "solves": 56
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "stopped",
+    "synced_at": "2026-10-10T10:30:45Z",
+    "updated_at": "2026-10-10T10:30:45Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

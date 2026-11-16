@@ -1,0 +1,4 @@
+{
+  "local_verification": "passed",
+  "summary": "Recovered deleted file _RAINI~1.TXT (inode 14, cluster 7, 250 bytes) from FAT32 workstation.img image. The carved file contained the credentials and the flag: flag{9cff9d9b-60b4-4604-b4b1-0a4dbcb759e9}."
+}

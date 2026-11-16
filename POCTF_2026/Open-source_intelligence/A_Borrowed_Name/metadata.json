@@ -1,0 +1,50 @@
+{
+  "id": 92,
+  "name": "A Borrowed Name",
+  "category": "Open-source intelligence",
+  "points": 102,
+  "author": null,
+  "tags": [],
+  "hints": [],
+  "connection_info": "/challenges/a-borrowed-name/",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 82,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [],
+  "raw": {
+    "category": "Open-Source Intelligence",
+    "id": 92,
+    "is_active": true,
+    "is_locked": false,
+    "name": "A Borrowed Name",
+    "points": 100,
+    "points_finalized": false,
+    "prompt_html": "<p>\"Never kid a kidder.\" That's what they say, though my working-class upbringing taught me a different version that I cannot repeat in polite company. In any event, let's put it to the test...</p>\n<p>Your subject for OSINT2 is a known grifter. For legal purposes, I should say \"former\" grifter here, but my opinion is that this man still makes his living by fleecing innocent people. That's enough to inspire my ire, but when you start grifting in cybersecurity I take it personally. Only <em>I</em> am allowed to grift in the cybersecurity field. </p>\n<p>I might be a little too miffed about this, but nothing boils my blood like snake oil salesmen in my field. You don't need to take my word for it. I'm sure you'll come to the same conclusion when you research the subject to answer the question below!</p>",
+    "prompt_text": "\"Never kid a kidder.\" That's what they say, though my working-class upbringing taught me a different version that I cannot repeat in polite company. In any event, let's put it to the test...\r\n\r\nYour subject for OSINT2 is a known grifter. For legal purposes, I should say \"former\" grifter here, but my opinion is that this man still makes his living by fleecing innocent people. That's enough to inspire my ire, but when you start grifting in cybersecurity I take it personally. Only _I_ am allowed to grift in the cybersecurity field. \r\n\r\nI might be a little too miffed about this, but nothing boils my blood like snake oil salesmen in my field. You don't need to take my word for it. I'm sure you'll come to the same conclusion when you research the subject to answer the question below!",
+    "released_at": "2026-10-04 14:00:00",
+    "slug": "osint2",
+    "solved": false,
+    "solves": 51,
+    "target_url": "/challenges/a-borrowed-name/",
+    "wave": 2
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-03T17:18:33Z",
+    "updated_at": "2026-10-03T17:18:33Z"
+  }
+}

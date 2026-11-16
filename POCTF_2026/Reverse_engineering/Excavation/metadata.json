@@ -1,0 +1,125 @@
+{
+  "id": 119,
+  "name": "Excavation",
+  "category": "Reverse engineering",
+  "points": 122,
+  "author": null,
+  "tags": [],
+  "hints": [],
+  "connection_info": "/challenges/excavation/",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": true,
+  "solves_count": 258,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://pointeroverflowctf.com/challenges/excavation/samples/1",
+      "name": "sample1.sav",
+      "saved_path": "/home/light/Workspace/CTF/POCTF_2026/Reverse_engineering/Excavation/challenge/sample1.sav",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": "\"1788035606.9965365-466-1491540196\"",
+        "final_url": "https://pointeroverflowctf.com/challenges/excavation/samples/1",
+        "last_modified": "Sat, 29 Aug 2026 20:33:26 GMT",
+        "schema_version": 1,
+        "sha256": null,
+        "size": 466,
+        "url": "https://pointeroverflowctf.com/challenges/excavation/samples/1",
+        "verified_at": "2026-10-04T15:28:43Z"
+      }
+    },
+    {
+      "url": "https://pointeroverflowctf.com/challenges/excavation/samples/2",
+      "name": "sample2.sav",
+      "saved_path": "/home/light/Workspace/CTF/POCTF_2026/Reverse_engineering/Excavation/challenge/sample2.sav",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": "\"1788035606.9975367-857-1491867877\"",
+        "final_url": "https://pointeroverflowctf.com/challenges/excavation/samples/2",
+        "last_modified": "Sat, 29 Aug 2026 20:33:26 GMT",
+        "schema_version": 1,
+        "sha256": null,
+        "size": 857,
+        "url": "https://pointeroverflowctf.com/challenges/excavation/samples/2",
+        "verified_at": "2026-10-04T15:28:44Z"
+      }
+    },
+    {
+      "url": "https://pointeroverflowctf.com/challenges/excavation/samples/3",
+      "name": "sample3.sav",
+      "saved_path": "/home/light/Workspace/CTF/POCTF_2026/Reverse_engineering/Excavation/challenge/sample3.sav",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": "\"1788035606.9975367-1144-1492195558\"",
+        "final_url": "https://pointeroverflowctf.com/challenges/excavation/samples/3",
+        "last_modified": "Sat, 29 Aug 2026 20:33:26 GMT",
+        "schema_version": 1,
+        "sha256": null,
+        "size": 1144,
+        "url": "https://pointeroverflowctf.com/challenges/excavation/samples/3",
+        "verified_at": "2026-10-04T15:28:44Z"
+      }
+    },
+    {
+      "url": "https://pointeroverflowctf.com/challenges/excavation/save",
+      "name": "team.sav",
+      "saved_path": "/home/light/Workspace/CTF/POCTF_2026/Reverse_engineering/Excavation/challenge/team.sav",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://pointeroverflowctf.com/challenges/excavation/save",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 1459,
+        "url": "https://pointeroverflowctf.com/challenges/excavation/save",
+        "verified_at": "2026-10-04T15:28:44Z"
+      }
+    }
+  ],
+  "raw": {
+    "category": "Reverse Engineering",
+    "id": 119,
+    "is_active": true,
+    "is_locked": false,
+    "name": "Excavation",
+    "points": 122,
+    "points_finalized": true,
+    "prompt_html": "<p>I tell you, the game hacking category was a lot of fun to develop over summer. Unfortunately, not all ideas make the cut. Take this game, for example. Here are some remnants of the fictional dark-fantasy RPG \"Sepulchure of the Undying\". I had high hopes, but I suffered a hardware failure and <em>poof</em> it's all gone. All I could save were a few save files from testing. Oh, well. When life gives you lemons, reverse engineer the file format and find a flag.</p>\n<p>Remember: The flag for this challenge is a little different. You're looking for a 16 character token.</p>",
+    "prompt_text": "I tell you, the game hacking category was a lot of fun to develop over summer. Unfortunately, not all ideas make the cut. Take this game, for example. Here are some remnants of the fictional dark-fantasy RPG \"Sepulchure of the Undying\". I had high hopes, but I suffered a hardware failure and *poof* it's all gone. All I could save were a few save files from testing. Oh, well. When life gives you lemons, reverse engineer the file format and find a flag.\r\n\r\nRemember: The flag for this challenge is a little different. You're looking for a 16 character token.",
+    "released_at": "2026-09-27 14:00:00",
+    "slug": "reverse1",
+    "solved": true,
+    "solves": 255,
+    "target_url": "/challenges/excavation/",
+    "wave": 1
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved",
+    "flag": {
+      "value": "M2YBPSTDXDCSFF4I",
+      "state": "officially_accepted"
+    },
+    "writeup": "complete",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-04T04:02:01Z",
+    "updated_at": "2026-10-04T04:02:01Z",
+    "verification_source": "official_submission",
+    "verified_at": "2026-10-04T04:02:01Z"
+  }
+}

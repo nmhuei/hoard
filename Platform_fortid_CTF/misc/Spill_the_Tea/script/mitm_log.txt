@@ -1,0 +1,79 @@
+FEATURES in finder:
+TR black: q10 (np.float64(11.5), np.float64(14.6), np.float64(21.7), np.float64(23.6), np.float64(23.9)) | q50 (np.float64(20.7), np.float64(21.7), np.float64(23.7), np.float64(25.7), np.float64(27.3)) | q90 (np.float64(23.7), np.float64(24.5), np.float64(26.7), np.float64(30.0), np.float64(52.0)) | std (np.float64(1.1), np.float64(1.2), np.float64(1.8), np.float64(5.5), np.float64(16.9)) | white% (np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) | neutral% (np.float64(0.3), np.float64(0.7), np.float64(1.0), np.float64(1.0), np.float64(1.0)) | 
+BL black: q10 (np.float64(9.6), np.float64(12.3), np.float64(17.9), np.float64(21.8), np.float64(25.3)) | q50 (np.float64(15.0), np.float64(16.4), np.float64(22.3), np.float64(27.1), np.float64(87.7)) | q90 (np.float64(19.6), np.float64(21.8), np.float64(27.1), np.float64(46.2), np.float64(111.4)) | std (np.float64(1.5), np.float64(2.6), np.float64(3.9), np.float64(10.4), np.float64(39.9)) | white% (np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) | neutral% (np.float64(0.0), np.float64(0.4), np.float64(0.9), np.float64(1.0), np.float64(1.0)) | 
+TL black: q10 (np.float64(5.0), np.float64(7.5), np.float64(13.9), np.float64(24.0), np.float64(36.3)) | q50 (np.float64(13.0), np.float64(16.1), np.float64(26.0), np.float64(37.1), np.float64(50.3)) | q90 (np.float64(19.7), np.float64(26.5), np.float64(39.2), np.float64(105.6), np.float64(223.8)) | std (np.float64(3.5), np.float64(6.7), np.float64(11.1), np.float64(35.9), np.float64(69.3)) | white% (np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.3)) | neutral% (np.float64(0.0), np.float64(0.1), np.float64(0.4), np.float64(0.8), np.float64(1.0)) | 
+TR white: q10 (np.float64(23.9), np.float64(46.9), np.float64(213.0), np.float64(215.0), np.float64(215.9)) | q50 (np.float64(29.7), np.float64(212.8), np.float64(215.2), np.float64(216.2), np.float64(217.0)) | q90 (np.float64(126.4), np.float64(214.9), np.float64(216.0), np.float64(217.0), np.float64(218.0)) | std (np.float64(0.6), np.float64(0.7), np.float64(4.3), np.float64(59.0), np.float64(71.1)) | white% (np.float64(0.1), np.float64(0.8), np.float64(1.0), np.float64(1.0), np.float64(1.0)) | neutral% (np.float64(0.1), np.float64(0.8), np.float64(1.0), np.float64(1.0), np.float64(1.0)) | 
+BL white: q10 (np.float64(13.9), np.float64(17.9), np.float64(35.0), np.float64(214.4), np.float64(221.9)) | q50 (np.float64(20.7), np.float64(24.8), np.float64(213.7), np.float64(222.0), np.float64(224.0)) | q90 (np.float64(72.9), np.float64(100.8), np.float64(222.7), np.float64(224.2), np.float64(224.3)) | std (np.float64(0.9), np.float64(5.4), np.float64(43.5), np.float64(82.1), np.float64(88.1)) | white% (np.float64(0.1), np.float64(0.1), np.float64(0.7), np.float64(1.0), np.float64(1.0)) | neutral% (np.float64(0.1), np.float64(0.1), np.float64(0.7), np.float64(1.0), np.float64(1.0)) | 
+TL white: q10 (np.float64(9.5), np.float64(11.8), np.float64(16.7), np.float64(99.7), np.float64(159.8)) | q50 (np.float64(14.7), np.float64(16.7), np.float64(31.8), np.float64(210.2), np.float64(220.0)) | q90 (np.float64(20.0), np.float64(22.3), np.float64(173.6), np.float64(222.6), np.float64(224.0)) | std (np.float64(3.1), np.float64(4.7), np.float64(35.4), np.float64(66.8), np.float64(89.2)) | white% (np.float64(0.0), np.float64(0.0), np.float64(0.2), np.float64(0.8), np.float64(0.9)) | neutral% (np.float64(0.0), np.float64(0.3), np.float64(0.5), np.float64(1.0), np.float64(1.0)) | 
+data positions: 1383 expected 172*8 + remainder 7= 1383
+RS check validated 1 2 [86, 86]
+RS check validated 0 4 [43, 43, 43, 43]
+RS check validated 3 4 [43, 43, 43, 43]
+RS check validated 2 4 [43, 43, 43, 43]
+MASK 0 syndrome_dimension 3 candidate count 113 bestCosts [1.1, 1.1, 1.1, 2.1]
+  CAND 2.14 [2, 129] mode 1 length 77 data 14db6dc191f699da319e69d70f913b
+  CAND 2.15 [2, 1250] mode 1 length 73 data 14993a6c5172191263ab57d60f42b8
+  CAND 2.16 [2, 1189] mode 1 length 77 data 14db6bb8d112bd92172a4f860f0378
+  CAND 3.2 [2, 7, 132] mode 1 length 89 data 159966d8d9022c58d91265ac0fdd52
+  CAND 3.21 [2, 5, 132] mode 1 length 13 data 10da3829594689929c047be60f570d
+  CAND 3.21 [2, 129, 1030] mode 1 length 77 data 14d8687490a68d80f2a16ecc0f14cb
+  CAND 3.24 [2, 7, 1222] mode 1 length 93 data 15d86e6051b6098a561a7fee0f4905
+  CAND 3.24 [2, 7, 1187] mode 1 length 93 data 15da4bc0d0a609806a966eae0fdf37
+  CAND 3.25 [2, 1031, 1283] mode 1 length 77 data 14d904c1d1b29912b80c669f0f5b1e
+  CAND 3.25 [2, 102, 1031] mode 1 length 73 data 149929f350e6081821254cc60f48cd
+  CAND 3.25 [2, 390, 709] mode 1 length 73 data 1499710c51b69dd8029c4bb70dcabc
+  CAND 3.26 [2, 390, 710] mode 1 length 77 data 14da348050363852731745b70d8302
+  CAND 3.28 [2, 129, 1287] mode 1 length 77 data 14da626810d209c8cb84428c0fc24c
+  CAND 3.28 [2, 1031, 1190] mode 1 length 77 data 14db51e850e298c2b98b73fd0f96ac
+  CAND 3.3 [2, 129, 384] mode 1 length 77 data 14da1af011f2ac52c9095a9f8fd71b
+  CAND 3.39 [2, 390, 1185] mode 1 length 77 data 14db23cc50461c50ef9e71940dd6eb
+  CAND 4.26 [2, 132, 390, 1031] mode 1 length 77 data 14db2a1459162c88790c57ad0d8fe7
+  CAND 4.28 [2, 7, 132, 1030] mode 1 length 89 data 159a636dd85238021a2d62b70f58a2
+  CAND 4.28 [2, 5, 7, 129] mode 1 length 25 data 1198333011b23c107488779d0f1b64
+  CAND 5.33 [2, 7, 129, 390, 1031] mode 1 length 89 data 1599210d11e2990a91805bd60dc38e
+  CAND 5.34 [2, 132, 390, 1030, 1031] mode 1 length 77 data 14d82fa1584638d2ba3350b60d0a17
+  CAND 5.34 [2, 7, 129, 132, 1250] mode 1 length 93 data 15db31751986ac908b275bad0f0ed1
+MASK 1 syndrome_dimension 3 candidate count 101 bestCosts [1.1, 1.1, 1.2, 2.1]
+  CAND 2.14 [2, 1031] mode 4 length 24 data 418e01b104f75c1ffc8ee847a57403
+  CAND 2.33 [2, 229] mode 4 length 24 data 418f6da80453e949c492d015a5abc6
+  CAND 3.2 [2, 7, 390] mode 4 length 12 data 40cc4d7d84e35ccf5c90da46a726b6
+  CAND 3.22 [2, 1030, 1031] mode 4 length 24 data 418d040405a748453fb1ef5ca5f1f3
+  CAND 3.24 [2, 129, 1283] mode 4 length 24 data 418c68b144b35cd7751ce70fa5be26
+  CAND 3.25 [2, 7, 549] mode 4 length 8 data 408f79a50513dd0584a1e714a52ca6
+  CAND 3.25 [2, 102, 129] mode 4 length 28 data 41cc4583c5e7cdddec35cd56a5adf5
+  CAND 3.25 [2, 132, 709] mode 4 length 28 data 41cc5aa90c57ed4f871ef45da53158
+  CAND 3.25 [2, 132, 710] mode 4 length 24 data 418f1f250dd748c5f695fa5da578e6
+  CAND 3.28 [2, 129, 1190] mode 4 length 24 data 418e3d98c5e35d07749bf26da57394
+  CAND 3.28 [2, 1031, 1287] mode 4 length 24 data 418f0e1885d3cc0d0694c31ca52774
+  CAND 3.3 [2, 7, 551] mode 4 length 8 data 408c5ac40403590503bdc34da5e194
+  CAND 3.3 [2, 384, 1031] mode 4 length 24 data 418f768084f369970419db0f253223
+  CAND 3.38 [2, 132, 1185] mode 4 length 24 data 418e08690da76cc76a1cce7ea52d0f
+  CAND 4.26 [2, 129, 132, 390] mode 4 length 24 data 418e4664cc17e94db41cd63da76adf
+  CAND 4.28 [2, 7, 390, 1030] mode 4 length 12 data 40cf48c885b348959fafdd5da7a346
+  CAND 4.28 [2, 129, 1031, 1250] mode 4 length 28 data 41cc561cc473dcd7aebbd646a5a780
+  CAND 5.33 [2, 7, 129, 132, 1031] mode 4 length 12 data 40cc0aa84c03e99d1402e43ca5386a
+  CAND 5.33 [2, 129, 132, 390, 1030] mode 4 length 24 data 418d43d1cd47fd177723d126a7ef2f
+  CAND 5.34 [2, 7, 129, 390, 1250] mode 4 length 8 data 408e1ad04467dc070ea5e447a7f535
+MASK 2 syndrome_dimension 3 candidate count 111 bestCosts [1.1, 1.1, 1.1, 2.1]
+  CAND 2.16 [0, 129] mode 7 length 133 data 78560642a36a51891ea3133d9693de
+  CAND 2.18 [0, 1250] mode 7 length 129 data 781451ef63eed1414c962d3c96405d
+  CAND 2.18 [0, 1189] mode 7 length 133 data 7856003be38e75c13817356c96019d
+  CAND 3.22 [0, 7, 132] mode 7 length 145 data 79140d5beb9ee40bf62f1f4696dfb7
+  CAND 3.23 [0, 5, 132] mode 7 length 197 data 7c5753aa6bda41c1b339010c9655e8
+  CAND 3.24 [0, 129, 1030] mode 7 length 133 data 785503f7a23a45d3dd9c142696162e
+MASK 3 syndrome_dimension 3 candidate count 115 bestCosts [1.1, 1.1, 1.3, 2.1]
+  CAND 3.23 [0, 2, 129] mode 1 length 82 data 15206899695112447b2cca0e50978c
+MASK 4 syndrome_dimension 3 candidate count 115 bestCosts [1.1, 1.1, 1.3, 2.1]
+  CAND 2.16 [0, 390] mode 1 length 19 data 113df9e4df3a4067aeab162fec089b
+  CAND 2.2 [0, 549] mode 1 length 23 data 117ecd3c5ecac1ad769a2b7dee028b
+  CAND 2.26 [0, 551] mode 1 length 23 data 117dee5d5fda45adf1860f24eecfb9
+  CAND 3.23 [0, 7, 1031] mode 1 length 7 data 107fb5285f2e40b70eb5242eee5a2e
+  CAND 3.23 [0, 390, 1030] mode 1 length 19 data 113efc51de6a543d6d941134ec8d6b
+MASK 5 syndrome_dimension 3 candidate count 111 bestCosts [1.1, 1.1, 1.1, 2.1]
+MASK 6 syndrome_dimension 3 candidate count 114 bestCosts [1.1, 1.1, 1.1, 2.1]
+  CAND 2.16 [0, 132] mode 4 length 26 data 41a5ec18ab9b628d0c0ea66e94f2bf
+  CAND 2.19 [0, 1222] mode 4 length 30 data 41e4e4a0232f475f8306bc2c9466e8
+  CAND 2.2 [0, 1187] mode 4 length 30 data 41e6c100a23f4755bf8aad6c94f0da
+  CAND 3.22 [0, 7, 129] mode 4 length 14 data 40e7e701e36fd70fe482aa1594bed6
+  CAND 3.23 [0, 132, 1030] mode 4 length 26 data 41a6e9adaacb76d7cf31a17594774f
+MASK 7 syndrome_dimension 3 candidate count 111 bestCosts [1.1, 1.1, 1.1, 2.1]

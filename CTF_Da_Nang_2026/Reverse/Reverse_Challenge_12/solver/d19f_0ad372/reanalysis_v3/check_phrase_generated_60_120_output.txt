@@ -1,0 +1,21 @@
+'IsWhateverIt!!!!' 200 {"ok":false}
+'is whatever it!!' 200 {"ok":false}
+'iswhateveritsays' 200 {"ok":false}
+'IsWhateverItSays' 200 {"ok":false}
+'whateverit!!!!!!' 200 {"ok":false}
+'WhateverIt!!!!!!' 200 {"ok":false}
+'whatever it!!!!!' 200 {"ok":false}
+'whateveritsays!!' 200 {"ok":false}
+'WhateverItSays!!' 200 {"ok":false}
+'whatever it says' 200 {"ok":false}
+'whateveritsaysit' 200 {"ok":false}
+'WhateverItSaysIt' 200 {"ok":false}
+'it says it!!!!!!' 200 {"ok":false}
+'itsaysitis!!!!!!' 200 {"ok":false}
+'ItSaysItIs!!!!!!' 200 {"ok":false}
+'it says it is!!!' 200 {"ok":false}
+'says it is!!!!!!' 200 {"ok":false}
+'modelbackedauth!' 200 {"ok":false}
+'acceptbucket!!!!' 200 {"ok":false}
+'accept_bucket!!!' 200 {"ok":false}
+'accept-bucket!!!' 200 {"ok":false}

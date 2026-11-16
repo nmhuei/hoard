@@ -1,0 +1,69 @@
+{
+  "id": 110,
+  "name": "A Cabin Worth",
+  "category": "Forensics",
+  "points": 119,
+  "author": null,
+  "tags": [],
+  "hints": [],
+  "connection_info": "/challenges/a-cabin-worth/",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 82,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://pointeroverflowctf.com/challenges/a-cabin-worth/artifact",
+      "name": "marchetti-2026-14-joplin.zip",
+      "saved_path": "/home/light/Workspace/CTF/POCTF_2026/Forensics/A_Cabin_Worth/challenge/marchetti-2026-14-joplin.zip",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://pointeroverflowctf.com/challenges/a-cabin-worth/artifact",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 8858,
+        "url": "https://pointeroverflowctf.com/challenges/a-cabin-worth/artifact",
+        "verified_at": "2026-10-04T15:28:43Z"
+      }
+    }
+  ],
+  "raw": {
+    "category": "Forensics",
+    "id": 110,
+    "is_active": true,
+    "is_locked": false,
+    "name": "A Cabin Worth",
+    "points": 100,
+    "points_finalized": false,
+    "prompt_html": "<p>Well, looks like you stepped in it this time, Gumshoe. You thought you had a simple job and now you're in the middle of a disappearance. Elena M. What's clear is that -someone- doesn't want her found. Maybe she ran off on her own because she couldn't take the pressure, but the fact that someone is trying to cover their tracks means you better be ready for anything. </p>\n<p>Someone deleted the evidence.</p>\n<p>Or at least, that's what the database says.</p>\n<p>You're given a SQLite database that appears to be clean—but databases have memories, and sometimes the past lingers in places nobody thought to check.</p>\n<p>If something was deleted, where did it go before it was truly gone?</p>\n<p>Dig into the database's supporting files and see what the application forgot to forget.</p>",
+    "prompt_text": "Well, looks like you stepped in it this time, Gumshoe. You thought you had a simple job and now you're in the middle of a disappearance. Elena M. What's clear is that -someone- doesn't want her found. Maybe she ran off on her own because she couldn't take the pressure, but the fact that someone is trying to cover their tracks means you better be ready for anything. \r\n\r\nSomeone deleted the evidence.\r\n\r\nOr at least, that's what the database says.\r\n\r\nYou're given a SQLite database that appears to be clean—but databases have memories, and sometimes the past lingers in places nobody thought to check.\r\n\r\nIf something was deleted, where did it go before it was truly gone?\r\n\r\nDig into the database's supporting files and see what the application forgot to forget.",
+    "released_at": "2026-10-04 14:00:00",
+    "slug": "forensics2",
+    "solved": false,
+    "solves": 64,
+    "target_url": "/challenges/a-cabin-worth/",
+    "wave": 2
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "working",
+    "flag": {
+      "value": "POCTF{110.930.7SM5MKH74CE6YZFY.P6X2MGY4RQ7K5XHIVK7FAXXGRC}",
+      "state": "hoarded"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-03T17:18:33Z",
+    "updated_at": "2026-10-04T16:42:37Z"
+  }
+}

@@ -1,0 +1,84 @@
+
+C 48
+first mixed
+
+C 64
+first mixed
+
+C 80
+floor '<9DPPPPP0P4;;PP)'
+ceil '=:EPPPPP1P5<<PP*'
+first mixed
+'<9DPPPPP0P4;;PP)'
+'<:DPPPPP0P4;;PP)'
+'<9EPPPPP0P4;;PP)'
+'<:EPPPPP0P4;;PP)'
+'<9DPPPPP0P4<;PP)'
+'<:DPPPPP0P4<;PP)'
+'<9EPPPPP0P4<;PP)'
+'<:EPPPPP0P4<;PP)'
+
+C 95
+floor 'KHS_____?_CJJ__8'
+ceil 'LIT_____@_DKK__9'
+first mixed
+'KHS_____?_CJJ__8'
+'KIS_____?_CJJ__8'
+'KHT_____?_CJJ__8'
+'KIT_____?_CJJ__8'
+'KHS_____?_CKJ__8'
+'KIS_____?_CKJ__8'
+'KHT_____?_CKJ__8'
+'KIT_____?_CKJ__8'
+
+C 96
+floor 'LIT`````@`DKK``9'
+ceil 'MJU`````A`ELL``:'
+first mixed
+'LIT`````@`DKK``9'
+'LJT`````@`DKK``9'
+'LIU`````@`DKK``9'
+'LJU`````@`DKK``9'
+'LIT`````@`DLK``9'
+'LJT`````@`DLK``9'
+'LIU`````@`DLK``9'
+'LJU`````@`DLK``9'
+
+C 100
+floor 'PMXdddddDdHOOdd='
+ceil 'QNYdddddEdIPPdd>'
+first mixed
+'PMXdddddDdHOOdd='
+'PNXdddddDdHOOdd='
+'PMYdddddDdHOOdd='
+'PNYdddddDdHOOdd='
+'PMXdddddDdHPOdd='
+'PNXdddddDdHPOdd='
+'PMYdddddDdHPOdd='
+'PNYdddddDdHPOdd='
+
+C 110
+floor 'ZWbnnnnnNnRYYnnG'
+ceil '[XcnnnnnOnSZZnnH'
+first mixed
+'ZWbnnnnnNnRYYnnG'
+'ZXbnnnnnNnRYYnnG'
+'ZWcnnnnnNnRYYnnG'
+'ZXcnnnnnNnRYYnnG'
+'ZWbnnnnnNnRZYnnG'
+'ZXbnnnnnNnRZYnnG'
+'ZWcnnnnnNnRZYnnG'
+'ZXcnnnnnNnRZYnnG'
+
+C 120
+floor 'dalxxxxxXx\\ccxxQ'
+ceil 'ebmxxxxxYx]ddxxR'
+first mixed
+'dalxxxxxXx\\ccxxQ'
+'dblxxxxxXx\\ccxxQ'
+'damxxxxxXx\\ccxxQ'
+'dbmxxxxxXx\\ccxxQ'
+'dalxxxxxXx\\dcxxQ'
+'dblxxxxxXx\\dcxxQ'
+'damxxxxxXx\\dcxxQ'
+'dbmxxxxxXx\\dcxxQ'

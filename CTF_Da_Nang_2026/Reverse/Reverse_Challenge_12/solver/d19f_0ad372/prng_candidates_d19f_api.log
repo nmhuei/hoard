@@ -1,0 +1,55 @@
+curl: (28) Resolving timed out after 5001 milliseconds
+loaded 80 candidates
+001 '53xDnFLrSVHEwAgX' -> {"ok":false}
+002 'rGP5p01L3BpGrAM9' -> {"ok":false}
+003 'be6f8fbd31e4d93a' -> {"ok":false}
+004 '87d78db91f28ddac' -> {"ok":false}
+005 'V7B-I9T1mf7q3NpR' -> {"ok":false}
+006 'JF3FI1UMf-jI12OY' -> {"ok":false}
+007 'x3n5r74w0g7c3i18' -> {"ok":false}
+008 'r6p1p6r0xtc95er0' -> {"ok":false}
+009 'O[;^jBxc]MU,c%[0' -> {"ok":false}
+010 'C`s?kW?`BUmNFz%o' -> {"ok":false}
+011 'b9f5790583cbfbe0' -> {"ok":false}
+012 '83cbfbe092c27a35' -> {"ok":false}
+013 '92c27a359c58794a' -> {"ok":false}
+014 '9c58794acc167d50' -> {"ok":false}
+015 'cc167d5059ab45f4' -> {"ok":false}
+016 '59ab45f498078f29' -> {"ok":false}
+017 '98078f29aece8fab' -> {"ok":false}
+018 'vZA4ECLZUkigxbq2' -> {"ok":false}
+019 'lYHTPwDvRpli5ClL' -> {"ok":false}
+020 'adfe543b08ced018' -> {"ok":false}
+021 '5bea754e5310b399' -> {"ok":false}
+022 'Q185urnVdGY51chG' -> {"ok":false}
+023 'wS7QEwr5xoeaUnKL' -> {"ok":false}
+024 'v042kigxbqz20bdq' -> {"ok":false}
+025 'l7w3vpli2lhcaxgs' -> {"ok":false}
+026 'JU\\Yj}41-O#@RYU"' -> {"ok":false}
+027 '6bzrL[Jw>61Y7j.}' -> {"ok":false}
+028 'f5177e8a65e8f4ab' -> {"ok":false}
+Traceback (most recent call last):
+  File "/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/test_candidates.py", line 51, in <module>
+    main()
+    ~~~~^^
+  File "/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/test_candidates.py", line 43, in main
+    out = verify(args.base_url, s)
+  File "/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/test_candidates.py", line 26, in verify
+    return subprocess.check_output([
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+        "curl", "-k", "-sS", "--max-time", "5",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        base_url.rstrip("/") + "/api/verify",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ], text=True).strip()
+    ^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 473, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               **kwargs).stdout
+               ^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['curl', '-k', '-sS', '--max-time', '5', '-H', 'Content-Type: application/json', '--data-binary', '@/tmp/rev12_payload.json', 'https://d19f0767-2712-4178-a6a2-8abd353a8984.172.31.102.101.nip.io/api/verify']' returned non-zero exit status 28.

@@ -1,0 +1,18 @@
+name=printable_mid_47 K=79 S=47 sign=-1 err=1.05302 s='~KMj I~!KKL~~ LI'
+name=printable_mid_47p5 K=79 S=47.5 sign=-1 err=0.970313 s='~KMa I~ KKL~~ LI'
+name=printable_32_94 K=32 S=94 sign=1 err=1.06182 s="q'$+ *~~&'&g 7$+"
+name=printable_126_94 K=126 S=94 sign=-1 err=0.778733 s='~wy #s2Awvx~ ~ys'
+name=center127p5 K=127.5 S=127.5 sign=-1 err=1.44066 s='Vuy~~q  wuw ~~yp'
+name=center128 K=128 S=128 sign=-1 err=0.403222 s='~vz= qutwuxI+Cyq'
+name=center127 K=127 S=127 sign=-1 err=0.345292 s=' uyQ q~~vtwZHNxp'
+name=zero_to_one_94_minus K=32 S=94 sign=-1 err=58.5322 s='                '
+name=zero_to_one_95_minus K=32 S=95 sign=-1 err=59.1443 s='                '
+name=zero_to_one_95_plus K=32 S=95 sign=1 err=0.947881 s="~'$? *  &(&x C%+"
+name=ascii_64_64_minus K=64 S=64 sign=-1 err=1.07143 s=' ;=  9~~;:<~~!<8'
+name=ascii_64_64_plus K=64 S=64 sign=1 err=0.652009 s=' EC  GEFDED\\k CG'
+name=ascii_96_64_minus K=96 S=64 sign=-1 err=1.07143 s=' []  Y~~[Z\\~~!\\X'
+name=ascii_96_64_plus K=96 S=64 sign=1 err=0.652009 s=' ec  gEFded\\k cg'
+name=ascii_79_94_minus K=79 S=94 sign=-1 err=0.778733 s='~HJ #D2AHGI~ ~JD'
+name=ascii_79_94_plus K=79 S=94 sign=1 err=1.06182 s='qVS+ Y~~UVUg 7SZ'
+name=ascii_79_128_minus K=79 S=128 sign=-1 err=0.403222 s='~EI= @utFDGI+CH@'
+name=ascii_79_128_plus K=79 S=128 sign=1 err=1.27753 s='8XT~ ]~~WYW~ ~U^'

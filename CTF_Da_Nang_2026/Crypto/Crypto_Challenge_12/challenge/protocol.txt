@@ -1,0 +1,44 @@
+NacreDH / wire format version 2
+==============================
+This interface note accompanies a captured key-vault compatibility check and
+the resulting model-licence session. All files belong to the same instance;
+retain a matching set when saving captures.
+
+/params supplies the two finite-field moduli. Integers in that JSON use hex.
+/session.bin is a binary record, with no padding and no trailing data:
+
+  magic                 4 bytes ASCII "NDH2"
+  session identifier   16 bytes
+  compatibility count   1 byte
+  compatibility records, in capture order:
+    profile              1 byte
+    key-vault slot       8 bytes
+    scale                4 bytes unsigned big-endian
+    offset              16 bytes unsigned big-endian
+    base               256 bytes unsigned big-endian
+    public value       256 bytes unsigned big-endian
+  licence group          1 byte (14)
+  key-vault slot         8 bytes
+  server public value  256 bytes unsigned big-endian
+  client public value  256 bytes unsigned big-endian
+  exporter salt         32 bytes
+
+Key-vault slots store a 64-byte unsigned integer k with its top bit set. A
+compatibility profile passes scale*k + offset to its modular exponentiation
+operation. The licence profile passes k directly. A slot identifier denotes
+the same stored word wherever it appears in this capture. Profile identifiers
+select compatibility bases, not separate key-vault slots.
+
+Both peers use the standard DH shared value for the licence session. Encode
+that value as exactly 256 bytes, unsigned big-endian, including leading zeros.
+The licence exporter follows RFC 5869 HKDF-SHA256: use the captured exporter
+salt, the encoded shared value as IKM, and ASCII "nacredh/v2/licence" followed
+by SHA-256 of the complete, unmodified session.bin bytes as info. Output 32
+bytes. In particular, do not reorder records or re-serialize the transcript.
+
+/flag.enc contains nonce, ciphertext, and tag as hex strings. Decrypt with
+AES-256-GCM using the exporter output; associated data is SHA-256(session.bin).
+The nonce is 12 bytes and the authentication tag is 16 bytes. Successful
+authentication yields the original flag issued to this instance by Whale.
+
+The exported capture is read-only. There is no server-key redemption API.

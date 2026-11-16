@@ -1,12 +1,40 @@
-# Reverse Challenge 3
+# Writeup: Reverse Challenge 3
 
-**Category:** Reverse
-**Points:** 650
+| Property | Value |
+| :--- | :--- |
+| **Category** | `Reverse` |
+| **Points** | `60` |
+| **Author** | `-` |
+| **Solves** | `0` |
 
-## Description
+---
 
-The Agent Had One Mission, One Signal, and a Very Long Time to Wait
+## 📝 Challenge Overview
 
-## Solution
+The Validator's Confidence Rests on Eight Bytes and a Long Chain of MOV Instructions.
 
-- [ ] Solved
+---
+
+## 🔍 Reconnaissance & Vulnerability Analysis
+
+- Target Connection: `-`
+- Category: `Reverse`
+- Key observations & vulnerability hypothesis:
+  *(Document reverse engineering, source code review, or protocol analysis here)*
+
+---
+
+## 💻 Exploitation Strategy & PoC
+
+Exploit script is located at [`../solver/solve.py`](../solver/solve.py).
+
+```bash
+python3 ../solver/solve.py
+```
+
+---
+
+## 🚩 Flag
+
+- Status: `- [ ] Solved`
+- Flag: `FLAG{...}`

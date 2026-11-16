@@ -1,0 +1,87 @@
+{
+  "id": 117,
+  "name": "The Disassembled Mind",
+  "category": "Reverse engineering",
+  "points": 118,
+  "author": null,
+  "tags": [],
+  "hints": [],
+  "connection_info": "/challenges/disassembled-mind/",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 79,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://pointeroverflowctf.com/challenges/disassembled-mind/program.pyc",
+      "name": "program.pyc",
+      "saved_path": "/home/light/Workspace/CTF/POCTF_2026/Reverse_engineering/The_Disassembled_Mind/challenge/program.pyc",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://pointeroverflowctf.com/challenges/disassembled-mind/program.pyc",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 1807,
+        "url": "https://pointeroverflowctf.com/challenges/disassembled-mind/program.pyc",
+        "verified_at": "2026-10-04T15:28:44Z"
+      }
+    },
+    {
+      "url": "https://pointeroverflowctf.com/challenges/disassembled-mind/README.txt",
+      "name": "README.txt",
+      "saved_path": "/home/light/Workspace/CTF/POCTF_2026/Reverse_engineering/The_Disassembled_Mind/challenge/README.txt",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://pointeroverflowctf.com/challenges/disassembled-mind/README.txt",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 965,
+        "url": "https://pointeroverflowctf.com/challenges/disassembled-mind/README.txt",
+        "verified_at": "2026-10-04T15:28:44Z"
+      }
+    }
+  ],
+  "raw": {
+    "category": "Reverse Engineering",
+    "id": 117,
+    "is_active": true,
+    "is_locked": false,
+    "name": "The Disassembled Mind",
+    "points": 100,
+    "points_finalized": false,
+    "prompt_html": "<p>SEANCE.EXE wasn't the only thing I \"found\" in that dusty old closet. There were other samples that proved less... capable. Like this specimen, which seems to have been captured mid-thought. The interpreter went cold in situ, but the cortex is intact — a single small function, five inline byte constants, and a check that verifies exactly one string against exactly one flag.</p>\n<p>Two of the constants belong to no memory the specimen ever accessed. The other three combine, byte-wise, into your answer.</p>\n<p>The compiled module runs on the exact interpreter that produced it; if the magic doesn't match, it won't wake. You are not expected to make it run. You are expected to section it, read what happened, and reconstruct what it saw.</p>\n<p>Reader kit attached below. Submit the recovered flag or its nonce.</p>",
+    "prompt_text": "SEANCE.EXE wasn't the only thing I \"found\" in that dusty old closet. There were other samples that proved less... capable. Like this specimen, which seems to have been captured mid-thought. The interpreter went cold in situ, but the cortex is intact — a single small function, five inline byte constants, and a check that verifies exactly one string against exactly one flag.\r\n\r\nTwo of the constants belong to no memory the specimen ever accessed. The other three combine, byte-wise, into your answer.\r\n\r\nThe compiled module runs on the exact interpreter that produced it; if the magic doesn't match, it won't wake. You are not expected to make it run. You are expected to section it, read what happened, and reconstruct what it saw.\r\n\r\nReader kit attached below. Submit the recovered flag or its nonce.",
+    "released_at": "2026-10-04 14:00:00",
+    "slug": "reverse2",
+    "solved": false,
+    "solves": 65,
+    "target_url": "/challenges/disassembled-mind/",
+    "wave": 2
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "working",
+    "flag": {
+      "value": "POCTF{117.930.6ZVHAAR6HZPUXKH3.YIKZKTVPYSIIFWKIU2MJU33DQB}",
+      "state": "hoarded"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-03T17:18:33Z",
+    "updated_at": "2026-10-04T16:48:18Z"
+  }
+}

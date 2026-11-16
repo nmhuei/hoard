@@ -1,0 +1,73 @@
+{
+  "id": "string-peek-and-poke",
+  "name": "String Peek and Poke",
+  "category": "pwn",
+  "points": 150,
+  "author": "ante",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "off",
+  "instance_status": "off",
+  "instance_note": "Instance is currently off. Use 'ctf instance start --id string-peek-and-poke' or /ctf-toolkit instance to spawn.",
+  "solved_by_me": true,
+  "solves_count": 61,
+  "submit_endpoint": null,
+  "instance_info": {
+    "is_container": true,
+    "status": "stopped",
+    "last_updated": "2026-10-10 12:50:27"
+  },
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/0557dd6b3e7bbb90f2e7d5da566a507c2addad5dd777bf5b24bc768ea88e877d/handout.zip",
+      "name": "handout.zip",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/pwn/String_Peek_and_Poke/challenge/handout.zip",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/0557dd6b3e7bbb90f2e7d5da566a507c2addad5dd777bf5b24bc768ea88e877d/handout.zip",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 1863935,
+        "url": "https://platform.ctf.fortid.com/uploads/0557dd6b3e7bbb90f2e7d5da566a507c2addad5dd777bf5b24bc768ea88e877d/handout.zip",
+        "verified_at": "2026-10-10T05:38:45Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "string-peek-and-poke",
+    "name": "String Peek and Poke",
+    "description": "Strings, strings everywhere...",
+    "category": "pwn",
+    "author": "ante",
+    "files": [
+      {
+        "name": "handout.zip",
+        "url": "/uploads/0557dd6b3e7bbb90f2e7d5da566a507c2addad5dd777bf5b24bc768ea88e877d/handout.zip"
+      }
+    ],
+    "points": 174,
+    "solves": 42
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "stopped",
+    "synced_at": "2026-10-10T10:30:45Z",
+    "updated_at": "2026-10-10T10:30:45Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

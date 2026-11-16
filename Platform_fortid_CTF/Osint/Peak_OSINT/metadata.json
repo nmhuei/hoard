@@ -1,0 +1,69 @@
+{
+  "id": "cfb18e9c-b1c7-4f42-9b9c-808eafd288af",
+  "name": "Peak OSINT",
+  "category": "Osint",
+  "points": 196,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 32,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/9c732b252388c2c94df6cd21c0bfd521622e646467b1602ad43cb55655048b99/dino_trails_2026.pdf",
+      "name": "dino_trails_2026.pdf",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/Osint/Peak_OSINT/challenge/dino_trails_2026.pdf",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/9c732b252388c2c94df6cd21c0bfd521622e646467b1602ad43cb55655048b99/dino_trails_2026.pdf",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 15304600,
+        "url": "https://platform.ctf.fortid.com/uploads/9c732b252388c2c94df6cd21c0bfd521622e646467b1602ad43cb55655048b99/dino_trails_2026.pdf",
+        "verified_at": "2026-10-10T05:38:51Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "cfb18e9c-b1c7-4f42-9b9c-808eafd288af",
+    "name": "Peak OSINT",
+    "description": "Join Dino's hiking adenture.\n\nIf you uncover the destinations before taking the trips, you might even figure out his secret message. If you do that, try wrapping it in FortID{} and submitting.",
+    "category": "Osint",
+    "author": "ipaljak",
+    "files": [
+      {
+        "name": "dino_trails_2026.pdf",
+        "url": "/uploads/9c732b252388c2c94df6cd21c0bfd521622e646467b1602ad43cb55655048b99/dino_trails_2026.pdf"
+      }
+    ],
+    "points": 272,
+    "solves": 16
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T05:49:22Z",
+    "updated_at": "2026-10-10T05:49:22Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

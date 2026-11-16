@@ -1,0 +1,78 @@
+{
+  "id": "a89eec63-d26e-47e3-81eb-fff67fe56028",
+  "name": "Human RNG",
+  "category": "Cryptography",
+  "points": 144,
+  "author": "ipaljak, laragrr",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 68,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/bcd12afd6fda094a6285ca10b0e93f9d0a1b19b049771fdb29c3896913e2f95b/handout.zip",
+      "name": "handout.zip",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/Cryptography/Human_RNG/challenge/handout.zip",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/bcd12afd6fda094a6285ca10b0e93f9d0a1b19b049771fdb29c3896913e2f95b/handout.zip",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 2577,
+        "url": "https://platform.ctf.fortid.com/uploads/bcd12afd6fda094a6285ca10b0e93f9d0a1b19b049771fdb29c3896913e2f95b/handout.zip",
+        "verified_at": "2026-10-10T05:38:49Z"
+      }
+    },
+    {
+      "url": "https://drive.google.com/file/d/1Tsh7dtCGCfWhUliPvIkmd0bUo9f5XCvo/view?usp=sharing",
+      "name": "Human RNG",
+      "saved_path": null,
+      "success": false,
+      "source": "description_gdrive",
+      "message": "Google Drive quota exceeded / cần quyền truy cập: file đã vượt hạn mức tải hoặc không chia sẻ công khai.",
+      "verification": {}
+    }
+  ],
+  "raw": {
+    "id": "a89eec63-d26e-47e3-81eb-fff67fe56028",
+    "name": "Human RNG",
+    "description": "You've heard about LCGs, LFSRs, MTs, Xorshifts, RDRANDs, Lavarands...\n\nBut, can you crack a [Human RNG](https://drive.google.com/file/d/1Tsh7dtCGCfWhUliPvIkmd0bUo9f5XCvo/view?usp=sharing)?\n",
+    "category": "Cryptography",
+    "author": "ipaljak, laragrr",
+    "files": [
+      {
+        "name": "handout.zip",
+        "url": "/uploads/bcd12afd6fda094a6285ca10b0e93f9d0a1b19b049771fdb29c3896913e2f95b/handout.zip"
+      }
+    ],
+    "points": 156,
+    "solves": 55
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T05:49:22Z",
+    "updated_at": "2026-10-10T05:49:22Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

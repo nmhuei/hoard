@@ -1,0 +1,31 @@
+{
+  "task_id": "qr_linear_code_recovery",
+  "category": "crypto",
+  "objective": "Reconstruct 44-character lowercase English sequence separated by underscores satisfying 4 interleaved Reed-Solomon blocks and observation likelihood predicate",
+  "data_invariants": {
+    "endianness": "big",
+    "word_size": 8,
+    "reed_solomon_block_size": 43,
+    "reed_solomon_data_size": 15,
+    "reed_solomon_parity_size": 28,
+    "galois_field_characteristic": 256,
+    "galois_field_primitive_poly": "0x11d",
+    "interleaved_blocks": 4,
+    "total_data_codewords": 60,
+    "total_codeword_blocks": 172,
+    "sequence_length": 44,
+    "alphabet": "abcdefghijklmnopqrstuvwxyz_"
+  },
+  "function_contract": {
+    "name": "solve_model",
+    "inputs": {
+      "observation_vector": "aligned_f.npy",
+      "qr_matrices": "block_data.h"
+    },
+    "output_type": "str"
+  },
+  "artifacts": [
+    "block_data.h",
+    "aligned_f.npy"
+  ]
+}

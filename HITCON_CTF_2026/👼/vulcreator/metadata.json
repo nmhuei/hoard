@@ -1,0 +1,53 @@
+{
+  "id": "7",
+  "name": "vulcreator",
+  "category": "👼",
+  "points": 500,
+  "author": "Angelboy & TwinkleStar03",
+  "tags": [],
+  "hints": [],
+  "connection_info": "http://vulcreator.chal.hitconctf.com/",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 1,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://ctf2026attach.hitconctf.com/adc4c170031018c29706f548d9f6b524/vulcreator-30d635992f10f47b.tar.gz",
+      "name": "vulcreator-30d635992f10f47b.tar.gz",
+      "saved_path": "/home/light/Workspace/CTF/HITCON_CTF_2026/👼/vulcreator/challenge/vulcreator-30d635992f10f47b.tar.gz",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": "\"fb329a21a4f7f5f952b95c0b7773b39e\"",
+        "final_url": "https://ctf2026attach.hitconctf.com/adc4c170031018c29706f548d9f6b524/vulcreator-30d635992f10f47b.tar.gz",
+        "last_modified": "Thu, 22 Oct 2026 16:13:27 GMT",
+        "schema_version": 1,
+        "sha256": null,
+        "size": 12572,
+        "url": "https://ctf2026attach.hitconctf.com/adc4c170031018c29706f548d9f6b524/vulcreator-30d635992f10f47b.tar.gz",
+        "verified_at": "2026-10-23T16:00:56Z"
+      }
+    }
+  ],
+  "raw": {},
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-23T16:02:13Z",
+    "updated_at": "2026-10-23T16:02:13Z"
+  }
+}

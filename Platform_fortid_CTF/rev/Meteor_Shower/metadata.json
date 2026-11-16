@@ -1,0 +1,69 @@
+{
+  "id": "ecc61143-7a2b-4d82-875c-7b24a735d2a4",
+  "name": "Meteor Shower",
+  "category": "rev",
+  "points": 111,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": true,
+  "solves_count": 226,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/b33d3ee1d0422ddde72b7493ccc2200f67d3457aea4ed08e1a6450e456996569/meteor_shower.nes",
+      "name": "meteor_shower.nes",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/rev/Meteor_Shower/challenge/meteor_shower.nes",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/b33d3ee1d0422ddde72b7493ccc2200f67d3457aea4ed08e1a6450e456996569/meteor_shower.nes",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 40976,
+        "url": "https://platform.ctf.fortid.com/uploads/b33d3ee1d0422ddde72b7493ccc2200f67d3457aea4ed08e1a6450e456996569/meteor_shower.nes",
+        "verified_at": "2026-10-10T05:38:46Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "ecc61143-7a2b-4d82-875c-7b24a735d2a4",
+    "name": "Meteor Shower",
+    "description": "Great Scott! The biggest meteor storm in the galaxy is headed straight for your\nsector. ☄️ 🚀\n\n**Note:** wrap the phrase into `FortID{}`, and use `_` to separate the words.",
+    "category": "rev",
+    "author": "ipaljak",
+    "files": [
+      {
+        "name": "meteor_shower.nes",
+        "url": "/uploads/b33d3ee1d0422ddde72b7493ccc2200f67d3457aea4ed08e1a6450e456996569/meteor_shower.nes"
+      }
+    ],
+    "points": 115,
+    "solves": 172
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T10:30:45Z",
+    "updated_at": "2026-10-10T10:30:45Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

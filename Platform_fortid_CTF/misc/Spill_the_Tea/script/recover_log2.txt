@@ -1,0 +1,193 @@
+FEATURES in finder:
+TR black: q10 (np.float64(11.5), np.float64(14.6), np.float64(21.7), np.float64(23.6), np.float64(23.9)) | q50 (np.float64(20.7), np.float64(21.7), np.float64(23.7), np.float64(25.7), np.float64(27.3)) | q90 (np.float64(23.7), np.float64(24.5), np.float64(26.7), np.float64(30.0), np.float64(52.0)) | std (np.float64(1.1), np.float64(1.2), np.float64(1.8), np.float64(5.5), np.float64(16.9)) | white% (np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) | neutral% (np.float64(0.3), np.float64(0.7), np.float64(1.0), np.float64(1.0), np.float64(1.0)) | 
+BL black: q10 (np.float64(9.6), np.float64(12.3), np.float64(17.9), np.float64(21.8), np.float64(25.3)) | q50 (np.float64(15.0), np.float64(16.4), np.float64(22.3), np.float64(27.1), np.float64(87.7)) | q90 (np.float64(19.6), np.float64(21.8), np.float64(27.1), np.float64(46.2), np.float64(111.4)) | std (np.float64(1.5), np.float64(2.6), np.float64(3.9), np.float64(10.4), np.float64(39.9)) | white% (np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) | neutral% (np.float64(0.0), np.float64(0.4), np.float64(0.9), np.float64(1.0), np.float64(1.0)) | 
+TL black: q10 (np.float64(5.0), np.float64(7.5), np.float64(13.9), np.float64(24.0), np.float64(36.3)) | q50 (np.float64(13.0), np.float64(16.1), np.float64(26.0), np.float64(37.1), np.float64(50.3)) | q90 (np.float64(19.7), np.float64(26.5), np.float64(39.2), np.float64(105.6), np.float64(223.8)) | std (np.float64(3.5), np.float64(6.7), np.float64(11.1), np.float64(35.9), np.float64(69.3)) | white% (np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.3)) | neutral% (np.float64(0.0), np.float64(0.1), np.float64(0.4), np.float64(0.8), np.float64(1.0)) | 
+TR white: q10 (np.float64(23.9), np.float64(46.9), np.float64(213.0), np.float64(215.0), np.float64(215.9)) | q50 (np.float64(29.7), np.float64(212.8), np.float64(215.2), np.float64(216.2), np.float64(217.0)) | q90 (np.float64(126.4), np.float64(214.9), np.float64(216.0), np.float64(217.0), np.float64(218.0)) | std (np.float64(0.6), np.float64(0.7), np.float64(4.3), np.float64(59.0), np.float64(71.1)) | white% (np.float64(0.1), np.float64(0.8), np.float64(1.0), np.float64(1.0), np.float64(1.0)) | neutral% (np.float64(0.1), np.float64(0.8), np.float64(1.0), np.float64(1.0), np.float64(1.0)) | 
+BL white: q10 (np.float64(13.9), np.float64(17.9), np.float64(35.0), np.float64(214.4), np.float64(221.9)) | q50 (np.float64(20.7), np.float64(24.8), np.float64(213.7), np.float64(222.0), np.float64(224.0)) | q90 (np.float64(72.9), np.float64(100.8), np.float64(222.7), np.float64(224.2), np.float64(224.3)) | std (np.float64(0.9), np.float64(5.4), np.float64(43.5), np.float64(82.1), np.float64(88.1)) | white% (np.float64(0.1), np.float64(0.1), np.float64(0.7), np.float64(1.0), np.float64(1.0)) | neutral% (np.float64(0.1), np.float64(0.1), np.float64(0.7), np.float64(1.0), np.float64(1.0)) | 
+TL white: q10 (np.float64(9.5), np.float64(11.8), np.float64(16.7), np.float64(99.7), np.float64(159.8)) | q50 (np.float64(14.7), np.float64(16.7), np.float64(31.8), np.float64(210.2), np.float64(220.0)) | q90 (np.float64(20.0), np.float64(22.3), np.float64(173.6), np.float64(222.6), np.float64(224.0)) | std (np.float64(3.1), np.float64(4.7), np.float64(35.4), np.float64(66.8), np.float64(89.2)) | white% (np.float64(0.0), np.float64(0.0), np.float64(0.2), np.float64(0.8), np.float64(0.9)) | neutral% (np.float64(0.0), np.float64(0.3), np.float64(0.5), np.float64(1.0), np.float64(1.0)) | 
+data positions: 1383 expected 172*8 + remainder 7= 1383
+RS check validated 1 2 [86, 86]
+RS check validated 0 4 [43, 43, 43, 43]
+RS check validated 3 4 [43, 43, 43, 43]
+RS check validated 2 4 [43, 43, 43, 43]
+
+MASK 0
+  block 0 remaining_checks 3 syndrome 0x4 knownbits 123 unknownbits 221 potential_flips 21 errors [[6], [102], [231], [386]]
+       recovered [6] data= b'6\xda=xP\x86<\n\x80\x1aj\xdd\x0f\xd6\x8e' (221, 0, True)
+       recovered [102] data= b'4\x99dg\xd02\xbdB\x16\x9eT\xde\x0f\x1d\xeb' (221, 0, True)
+       recovered [231] data= b'4\x9aFl\xd0r\x18\xd9\x97\x8fv\xf6\x0f\x87\x02' (221, 0, True)
+       recovered [386] data= b'4\x9ar\xf1\xd1B9\x92s=l\xb6/\x9a\xee' (221, 0, True)
+       recovered [484] data= b'4\x98a\xd4\xd0&\xac\x82;\xbbL\xd7\x0f\x98\x85' (221, 0, True)
+       recovered [547] data= b'4\xda\x03qP\xc6\t\x9a\xd3\xb7j\xb7\x0fE\xab' (221, 0, True)
+       recovered [640] data= b'4\xd9qQ\xd1"\x99\xd8\xa3\x94i\xf7\x0f\x9f\x9e' (221, 0, True)
+       recovered [705] data= b'4\x98O\xf9P\xc6\xadZX\x82O\xed\x0f\x01\x8f' (221, 0, True)
+       recovered [866] data= b'4\x9b\x00\xbcP&\xa9Xx([\xa6\x0f\x95)' (221, 0, True)
+       recovered [898] data= b'4\x9bFhPf\t\nh\x11E\x96\x0f\x12\x8f' (221, 0, True)
+       recovered [960] data= b'4\xdb8\xd8\xd1\x92\x8d\x9a"\x0bx\xff\x0f\x8b\xac' (221, 0, True)
+       recovered [964] data= b'4\xd9\nAQ\xe6\xa8\x00<\xa8h\x86\x0f\x99\x82' (221, 0, True)
+       recovered [966] data= b'4\x98,iPV\x19\xd0\xdb9Y\xcf\x0f\xd7\xc2' (221, 0, True)
+       recovered [1027] data= b'4\xdby\x99\xd1\x06\x98\x02\n\xa7X\xad\x0fX\xd7' (221, 0, True)
+       recovered [1184] data= b'4\xd9GEP\xc6(\x92\x9b*X\xdf\x0f@\xe8' (221, 0, True)
+       recovered [1190] data= b'4\xdb\x1c|\xd06-\x98\x8e0k\xe5\x0f\xc3\x8a' (221, 0, True)
+       recovered [1221] data= b'4\xdbP\x15P\xe6\x98\xc2_\xb5J\xb4\x0f\xc6_' (221, 0, True)
+       recovered [1251] data= b"4\xda\x15\xd8P\xe2\x99\x90'\x08X\xa4\x0f\x04\x16" (221, 0, True)
+       recovered [1282] data= b'4\x9b"(P6\xa8\xd8H\x18d\xff\x0fA\xd4' (221, 0, True)
+       recovered [1283] data= b'4\xd9IUQf,H\x8f\xb7~\x87\x0f\x0e8' (221, 0, True)
+       recovered [1286] data= b'4\x9b|\xbdQ\x16\xa8\n\xd9.F\x96\x0f\x0e5' (221, 0, True)
+  block 1 remaining_checks 36 syndrome 0x6840c34da knownbits 156 unknownbits 188 potential_flips 0 errors []
+  block 2 remaining_checks 37 syndrome 0x1db8df5563 knownbits 157 unknownbits 187 potential_flips 0 errors []
+  block 3 remaining_checks 17 syndrome 0x1d44f knownbits 137 unknownbits 207 potential_flips 1 errors [[122, 479, 1278]]
+       recovered [122, 479, 1278] data= b'\xbf\x8d`-g\x88\xda9\xc1"\xf8\t\xb2\xe4\xab' (207, 0, True)
+
+MASK 1
+  block 0 remaining_checks 3 syndrome 0x0 knownbits 123 unknownbits 221 potential_flips 1 errors [[]]
+       recovered [] data= b'a\x8eL%\x84#\xe9E\xcb5\xf0_\xa5!%' (221, 0, True)
+  block 1 remaining_checks 36 syndrome 0x552335b6c knownbits 156 unknownbits 188 potential_flips 0 errors []
+  block 2 remaining_checks 37 syndrome 0x164a901e6 knownbits 157 unknownbits 187 potential_flips 0 errors []
+  block 3 remaining_checks 17 syndrome 0x1f03f knownbits 137 unknownbits 207 potential_flips 4 errors [[90, 351, 381], [63, 312, 1019], [28, 536, 1272], [539, 735, 1369]]
+       recovered [90, 351, 381] data= b'\xff\xd8\x12X3\xc8I6:\x88M\xa7\x1c\x12\x80' (207, 0, True)
+       recovered [63, 312, 1019] data= b'9\xd9>Yr\xcc[\x1b\x0b\x08D\xa3?"\x08' (207, 0, True)
+       recovered [28, 536, 1272] data= b'W\xc8\xbaXs\x8d\xc8\x91\xdd\x88\xe0\xa38>\x08' (207, 0, True)
+       recovered [539, 735, 1369] data= b'\xfc\xd8\xb5X2\xd9\x8f\xf3\x9f\x88\xe4\xa35\x92\x80' (207, 0, True)
+
+MASK 2
+  block 0 remaining_checks 3 syndrome 0x3 knownbits 123 unknownbits 221 potential_flips 18 errors [[32], [35], [37], [132]]
+       recovered [32] data= b'\xf8\x94\x0f\xeb\xe2\x8e\xf0I8.\x1bG\x96\x98\xd6' (221, 0, True)
+       recovered [35] data= b'\xf8F\x02\xc3bN\xd4S\xa4\xb2\x04G\x96\x9b+' (221, 0, True)
+       recovered [37] data= b"\xf8R^'\xe2\xcee\xc9]\x9f\x04l\x96@}" (221, 0, True)
+       recovered [132] data= b'\xf8U`rj\x8aa\x81\xcd,3\r\x96\x18B' (221, 0, True)
+       recovered [133] data= b'\xf8\x15I7\xe6*P\x89\xa7\x030G\x96K/' (221, 0, True)
+       recovered [134] data= b'\xf8V{+\xe1^p\xcb\x03\x0507\x96D\xe8' (221, 0, True)
+       recovered [289] data= b'\xf8U9\x17c\x9a\xf0\x91j\xe1$\x04\x96\\\xa3' (221, 0, True)
+       recovered [389] data= b'\xf8\x165\xaac\x9ae\x99\x06\xa4+T\x92\x07\x0e' (221, 0, True)
+       recovered [550] data= b'\xf8UK\x86b\xaa\xe4\x99\xca4\x16<\x96\xdd\x96' (221, 0, True)
+       recovered [580] data= b'\xf8U\x14\xd6\xe2\xeae\x19\xe3\x97(l\x96\x03{' (221, 0, True)
+       recovered [768] data= b"\xf8\x15Y\xcb\xe3\xeaQI\xe1\x86'\x14\x96\n\x82" (221, 0, True)
+       recovered [834] data= b'\xf8U\x0e\x93\xe2J\xf0Q\xf7\xba.,\x96\x86S' (221, 0, True)
+       recovered [867] data= b'\xf8T\x1c\xd3c\x8aES\x1c\x93\r-\x96\xcc\xb2' (221, 0, True)
+       recovered [994] data= b'\xf8\x14\x03\xbe\xe2\xde\xe5\xc1\x9e\x0e8E\x96\xd6@' (221, 0, True)
+       recovered [1029] data= b'\xf8Tc\xab\xe2^\xe4\x8bR2\x1a6\x96\x9f\xae' (221, 0, True)
+       recovered [1187] data= b"\xf8\x16Mjc.DY~\xa88\x0f\x96\x1a'" (221, 0, True)
+       recovered [1222] data= b'\xf8\x14h\xca\xe2>DSB$)O\x96\x8c\x15' (221, 0, True)
+       recovered [1249] data= b'\xf8U"\xc2\xe2Za\x89\x9e\x818\x0c\x96\r\xc7' (221, 0, True)
+  block 1 remaining_checks 36 syndrome 0x3f8c25851 knownbits 156 unknownbits 188 potential_flips 0 errors []
+  block 2 remaining_checks 37 syndrome 0x111cf61d89 knownbits 157 unknownbits 187 potential_flips 0 errors []
+  block 3 remaining_checks 17 syndrome 0x97c4 knownbits 137 unknownbits 207 potential_flips 3 errors [[154, 381, 541], [639, 953, 1340], [728, 1019, 1371]]
+       recovered [154, 381, 541] data= b'\xe2A\x83k\xcbET\x05\xceD\xf5\x94z`\x19' (207, 0, True)
+       recovered [639, 953, 1340] data= b'\x01Q\x80j\xeaP\x15\xc4\xfdD\xff\x90\xcf\x01\x19' (207, 0, True)
+       recovered [728, 1019, 1371] data= b'\xb0Q\x8cj\xaaD\x97\x8c\xfbD}\x90\x92\xdc\x19' (207, 0, True)
+
+MASK 3
+  block 0 remaining_checks 3 syndrome 0x1 knownbits 123 unknownbits 221 potential_flips 13 errors [[131], [196], [387], [481]]
+       recovered [131] data= b'\xb5bY\xc98\xa1&V\xd5\xa2\xd6GPLQ' (221, 0, True)
+       recovered [196] data= b'\xb5 g\x88\xa91>\x8c\xeb(\xceEP@r' (221, 0, True)
+       recovered [387] data= b'\xb5!:u\xa8A\xb7\xd6\xe6\x11\xe76@\x90\xcd' (221, 0, True)
+       recovered [481] data= b'\xb5bm\xed(\xa1\x06\x0c\xad\x11\xff7P\x03\xf9' (221, 0, True)
+       recovered [708] data= b'\xb5!qP(\x05\x92\xdcN\x00\xd0vPT\xfe' (221, 0, True)
+       recovered [709] data= b'\xb5a\x18%(\xc5&F\xe4\x88\xee<P\x0cm' (221, 0, True)
+       recovered [710] data= b'\xb5"]\xa9)E\x83\xcc\x95\x03\xe0<PE\xd3' (221, 0, True)
+       recovered [1025] data= b'\xb5aL1\xa9%2\\h\x88\xdbOP\x07\xe3' (221, 0, True)
+       recovered [1185] data= b'\xb5#J\xe5)5\xa7\xce\t\x8a\xd4\x1fP\x10:' (221, 0, True)
+       recovered [1186] data= b'\xb5#[t(\xe5\x02\xd4e=\xfc\x0eP\x9bL' (221, 0, True)
+       recovered [1281] data= b'\xb5a*\x99\xa8\xb1\x03F\x1f\xa2\xc9%P@\xa2' (221, 0, True)
+       recovered [1348] data= b'\xb5cUH)U\x16\xdc\xf1\xab\xdd=P\xc3>' (221, 0, True)
+       recovered [1349] data= b'\xb5`\x1ca\xa9a2\x16N(\xfadP\x19Q' (221, 0, True)
+  block 1 remaining_checks 36 syndrome 0x66b30f9c6 knownbits 156 unknownbits 188 potential_flips 0 errors []
+  block 2 remaining_checks 37 syndrome 0x888f57192 knownbits 157 unknownbits 187 potential_flips 0 errors []
+  block 3 remaining_checks 17 syndrome 0xaa86 knownbits 137 unknownbits 207 potential_flips 2 errors [[475, 477, 1146], [313, 635, 1339]]
+       recovered [475, 477, 1146] data= b'\x19e,\xf8\x191\x10H\x875\xcd\xe1\xad2L' (207, 0, True)
+       recovered [313, 635, 1339] data= b'\xfee(\xf8X1\x82\xe7\x14ue\xe1\xbc\xdb\xd8' (207, 0, True)
+
+MASK 4
+  block 0 remaining_checks 3 syndrome 0x2 knownbits 123 unknownbits 221 potential_flips 13 errors [[2], [229], [391], [646]]
+       recovered [2] data= b'\xb1>\x95\x95^\xeepg\x02\r\x10}\xee\xc8\xfd' (221, 0, True)
+       recovered [229] data= b'\x91?\xb4\x18\xde\x9epk\r\xaa07\xeeB\x1e' (221, 0, True)
+       recovered [391] data= b'\x91>\xc4Y^\xdaE\xf77\x97\x07L\xef\x15\x82' (221, 0, True)
+       recovered [646] data= b'\x91|\xdb\r\xde\xaeQ5\xd3\x98\x0f\x1f\xeeF\x18' (221, 0, True)
+       recovered [711] data= b'\x91?\xf3\r\xde\xdeU\xe7\x8a6\x1e\x1d\xee\x12v' (221, 0, True)
+       recovered [801] data= b'\x91=\xe3\xd4^.\xe0\xef\x85\x0b<d\xee\xca/' (221, 0, True)
+       recovered [833] data= b'\x91?\xa2\xc8_Z\xc57o!8~\xee\xd1\xaf' (221, 0, True)
+       recovered [1028] data= b'\x91<\x84\xcd^\x9atoR\x11:4\xee\x1f\x0f' (221, 0, True)
+       recovered [1031] data= b'\x91>\xd8\x01\xde:\xc5=5\xb6\x08e\xee\x9d\xdb' (221, 0, True)
+       recovered [1219] data= b'\x91<\xd8H\xde\xea\xd0m\xeb\x90\x19m\xee\r\xfb' (221, 0, True)
+       recovered [1248] data= b'\x91\x7f\xcd\xcc^jQ\xad\xcf\x18\x12\x1f\xee\x8f\x1e' (221, 0, True)
+       recovered [1312] data= b'\x91<\xa2U^\x0e\xc1w\xe1\xb44\r\xee\xc3\x0e' (221, 0, True)
+       recovered [1344] data= b'\x91|\xad\x91\xdf~\xe1o\xc07*=\xee\x16\x95' (221, 0, True)
+  block 1 remaining_checks 36 syndrome 0x887291d28 knownbits 156 unknownbits 188 potential_flips 0 errors []
+  block 2 remaining_checks 37 syndrome 0xd14724a0f knownbits 157 unknownbits 187 potential_flips 0 errors []
+  block 3 remaining_checks 17 syndrome 0xca1e knownbits 137 unknownbits 207 potential_flips 2 errors [[56, 190, 701], [735, 1049, 1341]]
+       recovered [56, 190, 701] data= b'\x1d\xb8N\xa8Z\xe70\r\xf9Z\x15\xe8\x8c\xff\xf8' (207, 0, True)
+       recovered [735, 1049, 1341] data= b']8\xc9\xa8Z\xb5\xe7m\xf3Z?\xe8\xcb\xd7\xf0' (207, 0, True)
+
+MASK 5
+  block 0 remaining_checks 3 syndrome 0x3 knownbits 123 unknownbits 221 potential_flips 18 errors [[32], [35], [37], [132]]
+       recovered [32] data= b'\xc9\x05\xe0\x7f\xe2\xae\xe0\x8f\x1d\x9c54\x96n\xd2' (221, 0, True)
+       recovered [35] data= b'\xc9\xd7\xedWbn\xc4\x95\x81\x00*4\x96m/' (221, 0, True)
+       recovered [37] data= b'\xc9\xc3\xb1\xb3\xe2\xeeu\x0fx-*\x1f\x96\xb6y' (221, 0, True)
+       recovered [132] data= b'\xc9\xc4\x8f\xe6j\xaaqG\xe8\x9e\x1d~\x96\xeeF' (221, 0, True)
+       recovered [133] data= b'\xc9\x84\xa6\xa3\xe6\n@O\x82\xb1\x1e4\x96\xbd+' (221, 0, True)
+       recovered [134] data= b'\xc9\xc7\x94\xbf\xe1~`\r&\xb7\x1eD\x96\xb2\xec' (221, 0, True)
+       recovered [289] data= b'\xc9\xc4\xd6\x83c\xba\xe0WOS\nw\x96\xaa\xa7' (221, 0, True)
+       recovered [389] data= b"\xc9\x87\xda>c\xbau_#\x16\x05'\x92\xf1\n" (221, 0, True)
+       recovered [550] data= b'\xc9\xc4\xa4\x12b\x8a\xf4_\xef\x868O\x96+\x92' (221, 0, True)
+       recovered [580] data= b'\xc9\xc4\xfbB\xe2\xcau\xdf\xc6%\x06\x1f\x96\xf5\x7f' (221, 0, True)
+       recovered [768] data= b'\xc9\x84\xb6_\xe3\xcaA\x8f\xc44\tg\x96\xfc\x86' (221, 0, True)
+       recovered [834] data= b'\xc9\xc4\xe1\x07\xe2j\xe0\x97\xd2\x08\x00_\x96pW' (221, 0, True)
+       recovered [867] data= b'\xc9\xc5\xf3Gc\xaaU\x959!#^\x96:\xb6' (221, 0, True)
+       recovered [994] data= b'\xc9\x85\xec*\xe2\xfe\xf5\x07\xbb\xbc\x166\x96 D' (221, 0, True)
+       recovered [1029] data= b'\xc9\xc5\x8c?\xe2~\xf4Mw\x804E\x96i\xaa' (221, 0, True)
+       recovered [1187] data= b'\xc9\x87\xa2\xfec\x0eT\x9f[\x1a\x16|\x96\xec#' (221, 0, True)
+       recovered [1222] data= b'\xc9\x85\x87^\xe2\x1eT\x95g\x96\x07<\x96z\x11' (221, 0, True)
+       recovered [1249] data= b'\xc9\xc4\xcdV\xe2zqO\xbb3\x16\x7f\x96\xfb\xc3' (221, 0, True)
+  block 1 remaining_checks 36 syndrome 0x4f6cd492c knownbits 156 unknownbits 188 potential_flips 0 errors []
+  block 2 remaining_checks 37 syndrome 0x9272d6212 knownbits 157 unknownbits 187 potential_flips 0 errors []
+  block 3 remaining_checks 17 syndrome 0x14232 knownbits 137 unknownbits 207 potential_flips 1 errors [[316, 446, 1183]]
+       recovered [316, 446, 1183] data= b' \xc2\x83c\xabM3\xde)\xcc\xe9\x927\xed\x9d' (207, 0, True)
+
+MASK 6
+  block 0 remaining_checks 3 syndrome 0x6 knownbits 123 unknownbits 221 potential_flips 15 errors [[1], [36], [129], [321]]
+       recovered [1] data= b'\x81\xe5\xc2Y"\xcf\xd6M\x04\x96\x8c~\x94\xe1\x0e' (221, 0, True)
+       recovered [36] data= b'\xc1\xec\x97D"\x1b\xd7\x87\x05\x1f\x82T\x94\'\x7f' (221, 0, True)
+       recovered [129] data= b'\xc1\xa6\x8a(b{R\x85\xdf\x81\x86^\x94y#' (221, 0, True)
+       recovered [321] data= b'\xc1\xe4\xa0\x80\xa3[\xf6\x1d`\x81\xe5%\x94)i' (221, 0, True)
+       recovered [352] data= b'\xc1\xa5\xd3\xb4\xa3\x7f\xf7\x05l\t\xa5\xd5\x94\xf2\x13' (221, 0, True)
+       recovered [385] data= b'\xc1\xe6\x84\xfd"\xebC\x05\xab\x1c\xa5\x05\xd4\xfd\xc3' (221, 0, True)
+       recovered [480] data= b'\xc1\xa6\x938"[\xc6\x17\xe6\x10\x97e\x94k\xb9' (221, 0, True)
+       recovered [707] data= b'\xc1\xa7\x82\x94\xa2[\xc2\xd7\n\x16\xa0g\x94\xfaF' (221, 0, True)
+       recovered [738] data= b'\xc1\xe5\xc0\xa8\xa2kf\x87\xd5\x91\xae|\x94\xb2M' (221, 0, True)
+       recovered [870] data= b'\xc1\xe7\xab\xd9"k\xc7\x95~/\x9dF\x94\xff\xd1' (221, 0, True)
+       recovered [896] data= b'\xc1\xe5\xb5t"\xffvMg\xb3\x80.\x94\xf9\xbf' (221, 0, True)
+       recovered [1189] data= b'\xc1\xa6\x8cQ"\x9fv\xcd\xf95\xa0\x0f\x94\xeb`' (221, 0, True)
+       recovered [1250] data= b'\xc1\xe4\xdd\x85\xa2\xff\xd2M\x8d\xb4\xb8_\x94\xaa\xa0' (221, 0, True)
+       recovered [1285] data= b'\xc1\xe6\x8e\x94\xa2\x0f\xf3O\x05(\xa0$\x94\xf7K' (221, 0, True)
+       recovered [1350] data= b'\xc1\xa6\x97|\xa3\x8f\xf3\xdd.\x1d\xbf>\x94\xfd!' (221, 0, True)
+  block 1 remaining_checks 36 syndrome 0x6e45a684d knownbits 156 unknownbits 188 potential_flips 0 errors []
+  block 2 remaining_checks 37 syndrome 0x10849364e9 knownbits 157 unknownbits 187 potential_flips 0 errors []
+  block 3 remaining_checks 17 syndrome 0x133b0 knownbits 137 unknownbits 207 potential_flips 2 errors [[56, 316, 795], [121, 381, 1017]]
+       recovered [56, 316, 795] data= b'\x99b(\xb1\xfb)\xb5sX\xcc\xeb\xba\x00\x02t' (207, 0, True)
+       recovered [121, 381, 1017] data= b"\xb8\xf2'\xf0\xfa<t\x9f`\xc4\xcf\xbe\xd0[|" (207, 0, True)
+
+MASK 7
+  block 0 remaining_checks 3 syndrome 0x3 knownbits 123 unknownbits 221 potential_flips 18 errors [[32], [35], [37], [132]]
+       recovered [32] data= b'\xb6Sl\xe9T\xf6\xa5r\x84\xdby\x96.\x91\x18' (221, 0, True)
+       recovered [35] data= b'\xb6\x81a\xc1\xd46\x81h\x18Gf\x96.\x92\xe5' (221, 0, True)
+       recovered [37] data= b'\xb6\x95=%T\xb60\xf2\xe1jf\xbd.I\xb3' (221, 0, True)
+       recovered [132] data= b'\xb6\x92\x03p\xdc\xf24\xbaq\xd9Q\xdc.\x11\x8c' (221, 0, True)
+       recovered [133] data= b'\xb6\xd2*5PR\x05\xb2\x1b\xf6R\x96.B\xe1' (221, 0, True)
+       recovered [134] data= b'\xb6\x91\x18)W&%\xf0\xbf\xf0R\xe6.M&' (221, 0, True)
+       recovered [289] data= b'\xb6\x92Z\x15\xd5\xe2\xa5\xaa\xd6\x14F\xd5.Um' (221, 0, True)
+       recovered [389] data= b'\xb6\xd1V\xa8\xd5\xe20\xa2\xbaQI\x85*\x0e\xc0' (221, 0, True)
+       recovered [550] data= b'\xb6\x92(\x84\xd4\xd2\xb1\xa2v\xc1t\xed.\xd4X' (221, 0, True)
+       recovered [580] data= b'\xb6\x92w\xd4T\x920"_bJ\xbd.\n\xb5' (221, 0, True)
+       recovered [768] data= b'\xb6\xd2:\xc9U\x92\x04r]sE\xc5.\x03L' (221, 0, True)
+       recovered [834] data= b'\xb6\x92m\x91T2\xa5jKOL\xfd.\x8f\x9d' (221, 0, True)
+       recovered [867] data= b'\xb6\x93\x7f\xd1\xd5\xf2\x10h\xa0fo\xfc.\xc5|' (221, 0, True)
+       recovered [994] data= b'\xb6\xd3`\xbcT\xa6\xb0\xfa"\xfbZ\x94.\xdf\x8e' (221, 0, True)
+       recovered [1029] data= b'\xb6\x93\x00\xa9T&\xb1\xb0\xee\xc7x\xe7.\x96`' (221, 0, True)
+       recovered [1187] data= b'\xb6\xd1.h\xd5V\x11b\xc2]Z\xde.\x13\xe9' (221, 0, True)
+       recovered [1222] data= b'\xb6\xd3\x0b\xc8TF\x11h\xfe\xd1K\x9e.\x85\xdb' (221, 0, True)
+       recovered [1249] data= b'\xb6\x92A\xc0T"4\xb2"tZ\xdd.\x04\t' (221, 0, True)
+  block 1 remaining_checks 36 syndrome 0x9a1f6cb75 knownbits 156 unknownbits 188 potential_flips 0 errors []
+  block 2 remaining_checks 37 syndrome 0x57794a0cc knownbits 157 unknownbits 187 potential_flips 0 errors []
+  block 3 remaining_checks 17 syndrome 0x114d0 knownbits 137 unknownbits 207 potential_flips 1 errors [[186, 1144, 1146]]
+       recovered [186, 1144, 1146] data= b'\xed\x85zm&>\xd0\x99\xaa*\xd8\x01\x89\xf0\x1a' (207, 0, True)

@@ -1,0 +1,50 @@
+{
+  "id": 82,
+  "name": "Poisoned Well",
+  "category": "Web",
+  "points": 100,
+  "author": null,
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 154,
+  "submit_endpoint": "https://ctf.deadface.io/api/v1/challenges/attempt",
+  "instance_info": {},
+  "downloaded_files": [],
+  "raw": {
+    "category": "Web",
+    "id": 82,
+    "is_active": true,
+    "is_locked": false,
+    "name": "Poisoned Well",
+    "points": 100,
+    "points_finalized": false,
+    "prompt_html": "<p>There's nothing quite like a newspaper that can't stop repeating itself.</p>\n<p>The Daily Whatever sits behind a response cache. Pages are supposed to be fast, consistent, and identical for everyone.</p>\n<p>Supposed to be.</p>\n<p>Somewhere between the request and the response, the cache is making assumptions.</p>\n<p>Figure out what it trusts, what it remembers, and how to make it remember the wrong thing.</p>",
+    "prompt_text": "There's nothing quite like a newspaper that can't stop repeating itself.\r\n\r\nThe Daily Whatever sits behind a response cache. Pages are supposed to be fast, consistent, and identical for everyone.\r\n\r\nSupposed to be.\r\n\r\nSomewhere between the request and the response, the cache is making assumptions.\r\n\r\nFigure out what it trusts, what it remembers, and how to make it remember the wrong thing.",
+    "released_at": "2026-10-04 14:00:00",
+    "slug": "web3",
+    "solved": false,
+    "solves": 58,
+    "target_url": "/challenges/poisoned-well/",
+    "wave": 2
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "working",
+    "flag": {
+      "value": "POCTF{82.930.HNGEESH2U2D25BNP.XG7G56CH7JIXHZGU4IZ5K5PQHO}",
+      "state": "hoarded"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-03T17:18:33Z",
+    "updated_at": "2026-10-04T17:31:32Z"
+  }
+}

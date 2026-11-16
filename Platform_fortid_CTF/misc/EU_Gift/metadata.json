@@ -1,0 +1,77 @@
+{
+  "id": "eu-gift",
+  "name": "EU Gift",
+  "category": "misc",
+  "points": 126,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "eu-gift-ac47eaf0bafc.inst10.ctf.fortid.com:443",
+  "instance_status": "on",
+  "instance_note": "Instance active at eu-gift-ac47eaf0bafc.inst10.ctf.fortid.com:443. Use 'ctf instance renew --id eu-gift' to extend.",
+  "solved_by_me": true,
+  "solves_count": 108,
+  "submit_endpoint": null,
+  "instance_info": {
+    "is_container": true,
+    "status": "running",
+    "last_updated": "2026-10-10 12:54:02",
+    "active_instance": "eu-gift-ac47eaf0bafc.inst10.ctf.fortid.com:443",
+    "last_entry": "eu-gift-ac47eaf0bafc.inst10.ctf.fortid.com:443",
+    "remaining_time": 1676
+  },
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/a6018f341f5dceb380eb094927970c1db615a1accf71403173f9d33753ec6556/handout.zip",
+      "name": "handout.zip",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/misc/EU_Gift/challenge/handout.zip",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/a6018f341f5dceb380eb094927970c1db615a1accf71403173f9d33753ec6556/handout.zip",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 12774,
+        "url": "https://platform.ctf.fortid.com/uploads/a6018f341f5dceb380eb094927970c1db615a1accf71403173f9d33753ec6556/handout.zip",
+        "verified_at": "2026-10-10T05:38:45Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "eu-gift",
+    "name": "EU Gift",
+    "description": "🇪🇺 All EU citizens get free education, free healthcare, and a free flag! 🇪🇺",
+    "category": "misc",
+    "author": "ipaljak",
+    "files": [
+      {
+        "name": "handout.zip",
+        "url": "/uploads/a6018f341f5dceb380eb094927970c1db615a1accf71403173f9d33753ec6556/handout.zip"
+      }
+    ],
+    "points": 136,
+    "solves": 82
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": "FortID{Erl1ng_15_7h3_5olut1on_7o_Th3_Norw4y_Pr0bl3m}",
+      "state": "submitted_correct"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "running",
+    "synced_at": "2026-10-10T10:30:45Z",
+    "updated_at": "2026-10-10T10:30:45Z",
+    "removed_from_server": true
+  },
+  "submitted_flag": "FortID{Erl1ng_15_7h3_5olut1on_7o_Th3_Norw4y_Pr0bl3m}",
+  "removed_from_server": true
+}

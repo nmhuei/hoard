@@ -1,0 +1,151 @@
+arrays [('t1', (2,)), ('t2', (8,)), ('t3', (8, 16)), ('t4', (2, 8))]
+
+named round(abs(x)*100)%256
+('b2_0', -36.84275436401367, 100) d
+('b2_1', 39.60539627075195, 121) y
+('b1_0', 0.7214869856834412, 72) H
+('b1_1', 0.6485476493835449, 65) A
+('b1_2', 0.8222196102142334, 82) R
+('b1_3', 0.6172244548797607, 62) >
+('b1_4', 0.8412699699401855, 84) T
+('b1_5', 0.5608505010604858, 56) 8
+('b1_6', 0.34909969568252563, 35) #
+('b1_7', 0.5169960856437683, 52) 4
+('W2p_0', 2.7964489459991455, 24) .
+('W2p_1', 1.3430551290512085, 134) .
+('W2p_2', 0.9316416382789612, 93) ]
+('W2p_3', 1.399817705154419, 140) .
+('W2p_4', 1.015368938446045, 102) f
+('W2p_5', 1.438633680343628, 144) .
+('W2p_6', 1.8886370658874512, 189) .
+('W2p_7', 1.048399567604065, 105) i
+('W2n_0', -1.5510141849517822, 155) .
+('W2n_1', -0.9409523606300354, 94) ^
+('W2n_2', -2.1612353324890137, 216) .
+('W2n_3', -0.8784611225128174, 88) X
+('W2n_4', -2.1877641677856445, 219) .
+('W2n_5', -2.4569919109344482, 246) .
+('W2n_6', -0.8935760855674744, 89) Y
+('W2n_7', -1.274941325187683, 127) .
+
+TOP
+score=100 seq=b2_b1_W2neg        scale=   255 method=ceil  char=print95  s='yg4_9QzE0RmCsYFI'
+score= 99 seq=b2_b1_W2neg        scale=   256 method=round char=print95  s='zg4_9QyE1SnCu[GI'
+score= 99 seq=b2_b1_W2neg        scale=   256 method=round char=print95  s='ezg4_9QyE1SnCu[G'
+score= 99 seq=b2_b1_W2neg        scale=   256 method=floor char=print95  s='yg4_9PyE1RnBuZFI'
+score= 99 seq=b2_b1_W2neg        scale=   256 method=floor char=print95  s='dyg4_9PyE1RnBuZF'
+score= 99 seq=b2_b1_W2neg        scale=   255 method=ceil  char=print95  s='u>yg4_9QzE0RmCsY'
+score= 99 seq=b2_b1_W2neg        scale=   255 method=ceil  char=print95  s='>yg4_9QzE0RmCsYF'
+score= 99 seq=b2_b1_W2all        scale=   128 method=round char=print95  s='o-hMbim8tCyTG)9w'
+score= 99 seq=b2_b1_W2all        scale=   128 method=round char=print95  s='-hMbim8tCyTG)9w1'
+score= 98 seq=nonzero_all        scale= 10000 method=round char=print95  s="T-9hA'X;3t1YEeBD"
+score= 98 seq=b2_b1_ratios       scale=  1000 method=round char=print95  s='qk;-XpMyBWhhPlrf'
+score= 98 seq=b2_b1_ratios       scale=  1000 method=round char=print95  s='Jqk;-XpMyBWhhPlr'
+score= 98 seq=b2_b1_W2pos        scale= 65536 method=round char=print95  s='dF4kAvo^-Pb_KJt7'
+score= 98 seq=b2_b1_W2pos        scale= 65536 method=floor char=print95  s='tdF3kAun]-Pb_KJs'
+score= 98 seq=b2_b1_W2pos        scale= 65536 method=floor char=print95  s='dF3kAun]-Pb_KJs6'
+score= 98 seq=b2_b1_W2pos        scale=   255 method=ceil  char=print95  s="yg4_9QzEQZPher'n"
+score= 98 seq=b2_b1_W2pos        scale=   255 method=ceil  char=print95  s='u>yg4_9QzEQZPher'
+score= 98 seq=b2_b1_W2pos        scale=   128 method=round char=print95  s='|s*o-hMbim8tCyTG'
+score= 98 seq=b2_b1_W2pos        scale=   128 method=round char=print95  s='B|s*o-hMbim8tCyT'
+score= 98 seq=b2_b1_W2pos        scale=   128 method=ceil  char=print95  s='}t+p-hMcim9uCzTH'
+score= 98 seq=b2_b1_W2pos        scale=   100 method=round char=print95  s="jbhar^tXCTzG}M'Q"
+score= 98 seq=b2_b1_W2pos        scale=    64 method=ceil  char=print95  s='naOJUHVD7Btv\\za}'
+score= 98 seq=b2_b1_W2pos        scale=    64 method=ceil  char=print95  s='OJUHVD7Btv\\za}:d'
+score= 98 seq=b2_b1_W2neg        scale=   256 method=round char=print95  s=';ezg4_9QyE1SnCu['
+score= 98 seq=b2_b1_W2neg        scale=   256 method=floor char=print95  s=':dyg4_9PyE1RnBuZ'
+score= 98 seq=b2_b1_W2neg        scale=    64 method=ceil  char=print95  s='naOJUHVD7B%]LYN_'
+score= 98 seq=b2_b1_W2neg        scale=    64 method=ceil  char=print95  s='aOJUHVD7B%]LYN_Z'
+score= 98 seq=b2_b1_W2neg        scale=    64 method=ceil  char=print95  s='OJUHVD7B%]LYN_Zr'
+score= 98 seq=b2_b1_W2all        scale=   256 method=floor char=print95  s='g4_9PyERZPies(n1'
+score= 98 seq=b2_b1_W2all        scale=   255 method=ceil  char=print95  s="g4_9QzEQZPher'n0"
+score= 98 seq=b2_b1_W2all        scale=   255 method=ceil  char=print95  s="_9QzEQZPher'n0Rm"
+score= 98 seq=b2_b1_W2all        scale=   255 method=ceil  char=print95  s="4_9QzEQZPher'n0R"
+score= 98 seq=b2_b1_W2all        scale=   128 method=round char=print95  s='s*o-hMbim8tCyTG)'
+score= 98 seq=b2_b1_W2all        scale=   128 method=round char=print95  s='*o-hMbim8tCyTG)9'
+score= 98 seq=b2_b1_W2all        scale=   128 method=ceil  char=print95  s='t+p-hMcim9uCzTH)'
+score= 98 seq=b2_b1_W2all        scale=   128 method=ceil  char=print95  s='p-hMcim9uCzTH):w'
+score= 98 seq=b2_b1_W2all        scale=   128 method=ceil  char=print95  s='hMcim9uCzTH):w2{'
+score= 98 seq=b2_b1_W2all        scale=   128 method=ceil  char=print95  s='-hMcim9uCzTH):w2'
+score= 98 seq=b2_b1_W2all        scale=    50 method=floor char=print95  s='J<19LcNeRg~TmO-K'
+score= 98 seq=b2_b1_W1large_row  scale=  1000 method=ceil  char=print95  s='Yo_PrvaJ/nf!Ve91'
+score= 97 seq=nonzero_all        scale= 65536 method=floor char=print95  s='tdF3kAun]R)7U-*B'
+score= 97 seq=nonzero_all        scale= 10000 method=round char=print95  s="`T-9hA'X;3t1YEeB"
+score= 97 seq=nonzero_all        scale= 10000 method=round char=print95  s="-9hA'X;3t1YEeBD&"
+score= 97 seq=nonzero_all        scale= 10000 method=ceil  char=print95  s='aU-:iA(Y<4t1ZFeC'
+score= 97 seq=nonzero_all        scale= 10000 method=ceil  char=print95  s='U-:iA(Y<4t1ZFeCD'
+score= 97 seq=nonzero_all        scale=  4096 method=round char=print95  s='y{1=p}UVv0Bj#I3s'
+score= 97 seq=nonzero_all        scale=  4096 method=round char=print95  s='ry{1=p}UVv0Bj#I3'
+score= 97 seq=nonzero_all        scale=  4096 method=round char=print95  s='kry{1=p}UVv0Bj#I'
+score= 97 seq=nonzero_all        scale=  4096 method=floor char=print95  s='{kqyz1<p|UVv0Ai"'
+score= 97 seq=nonzero_all        scale=  4096 method=floor char=print95  s='b,{kqyz1<p|UVv0A'
+score= 97 seq=nonzero_all        scale=  4096 method=floor char=print95  s=',{kqyz1<p|UVv0Ai'
+score= 97 seq=nonzero_all        scale=  4096 method=ceil  char=print95  s='}VWw1Bj#I4sW2t@y'
+score= 97 seq=nonzero_all        scale=  4096 method=ceil  char=print95  s='z{2=q}VWw1Bj#I4s'
+score= 97 seq=nonzero_all        scale=  4096 method=ceil  char=print95  s='rz{2=q}VWw1Bj#I4'
+score= 97 seq=nonzero_all        scale=  4096 method=ceil  char=print95  s='q}VWw1Bj#I4sW2t@'
+score= 97 seq=nonzero_all        scale=  4096 method=ceil  char=print95  s='lrz{2=q}VWw1Bj#I'
+score= 97 seq=nonzero_all        scale=  4096 method=ceil  char=print95  s='Ww1Bj#I4sW2t@yS}'
+score= 97 seq=nonzero_all        scale=  4096 method=ceil  char=print95  s='=q}VWw1Bj#I4sW2t'
+score= 97 seq=nonzero_all        scale=  1000 method=ceil  char=print95  s='vYo_PrvaJ/CBnf;7'
+score= 97 seq=nonzero_all        scale=  1000 method=ceil  char=print95  s='o_PrvaJ/CBnf;7!V'
+score= 97 seq=nonzero_all        scale=  1000 method=ceil  char=print95  s='_PrvaJ/CBnf;7!V6'
+score= 97 seq=nonzero_all        scale=  1000 method=ceil  char=print95  s='Yo_PrvaJ/CBnf;7!'
+score= 97 seq=nonzero_all        scale=   128 method=ceil  char=print95  s='oim9uCzTH):w2{>4'
+score= 97 seq=nonzero_all        scale=   128 method=ceil  char=print95  s='im9uCzTH):w2{>4e'
+score= 97 seq=nonzero_all        scale=   128 method=ceil  char=print95  s='G#oim9uCzTH):w2{'
+score= 97 seq=b2_b1_ratios       scale= 10000 method=floor char=print95  s='}y9T|T#fGNvsEwHh'
+score= 97 seq=b2_b1_ratios       scale= 10000 method=floor char=print95  s='1}y9T|T#fGNvsEwH'
+score= 97 seq=b2_b1_ratios       scale= 10000 method=ceil  char=print95  s='}U$gHOwtFxIiCYgY'
+score= 97 seq=b2_b1_ratios       scale= 10000 method=ceil  char=print95  s='z:U}U$gHOwtFxIiC'
+score= 97 seq=b2_b1_ratios       scale= 10000 method=ceil  char=print95  s='U}U$gHOwtFxIiCYg'
+score= 97 seq=b2_b1_ratios       scale= 10000 method=ceil  char=print95  s=':U}U$gHOwtFxIiCY'
+score= 97 seq=b2_b1_ratios       scale=  1000 method=round char=print95  s='v`Jqk;-XpMyBWhhP'
+score= 97 seq=b2_b1_ratios       scale=  1000 method=round char=print95  s='`Jqk;-XpMyBWhhPl'
+score= 97 seq=b2_b1_ratios       scale=  1000 method=round char=print95  s='Oqv`Jqk;-XpMyBWh'
+score= 97 seq=b2_b1_ratios       scale=  1000 method=floor char=print95  s='pk;-XpMxBVhhOlqe'
+score= 97 seq=b2_b1_ratios       scale=  1000 method=floor char=print95  s='Oqu`Ipk;-XpMxBVh'
+score= 97 seq=b2_b1_ratios       scale=  1000 method=floor char=print95  s='Ipk;-XpMxBVhhOlq'
+score= 97 seq=b2_b1_ratios       scale=  1000 method=ceil  char=print95  s='o_PrvaJql<.YqNyC'
+score= 97 seq=b2_b1_ratios       scale=  1000 method=ceil  char=print95  s='_PrvaJql<.YqNyCW'
+score= 97 seq=b2_b1_ratios       scale=   512 method=round char=print95  s='tkIF_WmI7N;dpD]O'
+score= 97 seq=b2_b1_ratios       scale=   512 method=round char=print95  s='kIF_WmI7N;dpD]OE'
+score= 97 seq=b2_b1_ratios       scale=   512 method=round char=print95  s='S"tkIF_WmI7N;dpD'
+score= 97 seq=b2_b1_ratios       scale=   512 method=round char=print95  s='IF_WmI7N;dpD]OEg'
+score= 97 seq=b2_b1_ratios       scale=   512 method=ceil  char=print95  s='uPI@S#tkJG_XnJ8N'
+score= 97 seq=b2_b1_ratios       scale=   512 method=ceil  char=print95  s='tkJG_XnJ8N<epE]O'
+score= 97 seq=b2_b1_ratios       scale=   512 method=ceil  char=print95  s='kJG_XnJ8N<epE]OF'
+score= 97 seq=b2_b1_ratios       scale=   512 method=ceil  char=print95  s='VKuPI@S#tkJG_XnJ'
+score= 97 seq=b2_b1_ratios       scale=   512 method=ceil  char=print95  s='S#tkJG_XnJ8N<epE'
+score= 97 seq=b2_b1_ratios       scale=   512 method=ceil  char=print95  s='KuPI@S#tkJG_XnJ8'
+score= 97 seq=b2_b1_ratios       scale=   512 method=ceil  char=print95  s='JG_XnJ8N<epE]OFg'
+score= 97 seq=b2_b1_W2pos        scale= 65536 method=round char=print95  s='tdF4kAvo^-Pb_KJt'
+score= 97 seq=b2_b1_W2pos        scale= 65536 method=round char=print95  s="'tdF4kAvo^-Pb_KJ"
+score= 97 seq=b2_b1_W2pos        scale= 65536 method=floor char=print95  s='&tdF3kAun]-Pb_KJ'
+score= 97 seq=b2_b1_W2pos        scale=  1000 method=round char=print95  s='uXo^Oqv`JI-mfa.t'
+score= 97 seq=b2_b1_W2pos        scale=  1000 method=round char=print95  s='nuXo^Oqv`JI-mfa.'
+score= 97 seq=b2_b1_W2pos        scale=   256 method=round char=print95  s='zg4_9QyES[Qifs(n'
+score= 97 seq=b2_b1_W2pos        scale=   256 method=round char=print95  s='ezg4_9QyES[Qifs('
+score= 97 seq=b2_b1_W2pos        scale=   256 method=round char=print95  s=';ezg4_9QyES[Qifs'
+score= 97 seq=b2_b1_W2pos        scale=   256 method=floor char=print95  s='yg4_9PyERZPies(n'
+score= 97 seq=b2_b1_W2pos        scale=   256 method=floor char=print95  s='dyg4_9PyERZPies('
+score= 97 seq=b2_b1_W2pos        scale=   256 method=floor char=print95  s=':dyg4_9PyERZPies'
+score= 97 seq=b2_b1_W2pos        scale=   255 method=ceil  char=print95  s=">yg4_9QzEQZPher'"
+score= 97 seq=b2_b1_W2pos        scale=   128 method=round char=print95  s=']B|s*o-hMbim8tCy'
+score= 97 seq=b2_b1_W2pos        scale=   128 method=ceil  char=print95  s='C}t+p-hMcim9uCzT'
+score= 97 seq=b2_b1_W2pos        scale=   127 method=floor char=print95  s='{r)n+gLafk7rAwQF'
+score= 97 seq=b2_b1_W2pos        scale=   127 method=floor char=print95  s='y{r)n+gLafk7rAwQ'
+score= 97 seq=b2_b1_W2pos        scale=   127 method=floor char=print95  s='8y{r)n+gLafk7rAw'
+score= 97 seq=b2_b1_W2pos        scale=   100 method=round char=print95  s="bhar^tXCTzG}M'Q~"
+score= 97 seq=b2_b1_W2pos        scale=   100 method=floor char=print95  s='jah`r]tXBSyG}L&P'
+score= 97 seq=b2_b1_W2pos        scale=    64 method=ceil  char=print95  s='aOJUHVD7Btv\\za}:'
+score= 97 seq=b2_b1_W2all        scale= 65536 method=round char=print95  s='F4kAvo^-Pb_KJt7|'
+score= 97 seq=b2_b1_W2all        scale= 65536 method=floor char=print95  s='F3kAun]-Pb_KJs6|'
+score= 97 seq=b2_b1_W2all        scale= 65536 method=ceil  char=print95  s='G4lBvo^.Qc`LKt7}'
+score= 97 seq=b2_b1_W2all        scale=  4096 method=floor char=print95  s='{JZ91$;Vv0Ai"H3r'
+score= 97 seq=b2_b1_W2all        scale=   256 method=round char=print95  s='g4_9QyES[Qifs(n1'
+score= 97 seq=b2_b1_W2all        scale=   256 method=floor char=print95  s='4_9PyERZPies(n1R'
+score= 97 seq=b2_b1_W2all        scale=   128 method=ceil  char=print95  s='cim9uCzTH):w2{>4'
+score= 97 seq=b2_b1_W2all        scale=   128 method=ceil  char=print95  s='Mcim9uCzTH):w2{>'
+score= 97 seq=b2_b1_W2all        scale=   128 method=ceil  char=print95  s='+p-hMcim9uCzTH):'
+score= 97 seq=b2_b1_W2all        scale=    64 method=ceil  char=print95  s='JUHVD7Btv\\za}:d%'

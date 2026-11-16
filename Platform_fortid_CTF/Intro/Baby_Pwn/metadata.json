@@ -1,0 +1,73 @@
+{
+  "id": "baby-pwn",
+  "name": "Baby Pwn",
+  "category": "Intro",
+  "points": 110,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "off",
+  "instance_status": "off",
+  "instance_note": "Instance is currently off. Use 'ctf instance start --id baby-pwn' or /ctf-toolkit instance to spawn.",
+  "solved_by_me": true,
+  "solves_count": 240,
+  "submit_endpoint": null,
+  "instance_info": {
+    "is_container": true,
+    "status": "stopped",
+    "last_updated": "2026-10-10 12:50:29"
+  },
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/0937850f54d873c4c8258fc9dd138d597e721a6a734528d89ae705142850007e/handout.zip",
+      "name": "handout.zip",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/Intro/Baby_Pwn/challenge/handout.zip",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/0937850f54d873c4c8258fc9dd138d597e721a6a734528d89ae705142850007e/handout.zip",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 6022,
+        "url": "https://platform.ctf.fortid.com/uploads/0937850f54d873c4c8258fc9dd138d597e721a6a734528d89ae705142850007e/handout.zip",
+        "verified_at": "2026-10-10T05:38:48Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "baby-pwn",
+    "name": "Baby Pwn",
+    "description": "Everyone's opinion matters to us. Submit a review, save your thoughts for\nlater, and make sure your favourite feedback is never forgotten.\n\nCan you leave one last review?",
+    "category": "Intro",
+    "author": "ipaljak",
+    "files": [
+      {
+        "name": "handout.zip",
+        "url": "/uploads/0937850f54d873c4c8258fc9dd138d597e721a6a734528d89ae705142850007e/handout.zip"
+      }
+    ],
+    "points": 113,
+    "solves": 199
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "stopped",
+    "synced_at": "2026-10-10T10:30:45Z",
+    "updated_at": "2026-10-10T10:30:45Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

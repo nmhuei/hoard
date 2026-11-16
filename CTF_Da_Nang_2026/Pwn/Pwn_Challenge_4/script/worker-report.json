@@ -1,0 +1,9 @@
+{
+  "challenge": "Pwn Challenge 4",
+  "challenge_id": 96,
+  "instance_used": "nc 172.31.102.101 10150",
+  "local_verification": "not_applicable_no_source_or_binary",
+  "live_verification": "passed",
+  "verified_flag": "flag{ce393649-a11d-4c99-8066-96d7985cb32b}",
+  "summary": "Recovered the time-derived premium-token formula suffix=(uint32_t)time(NULL)^0xDEADBEEF and successfully forged an admin token on the LAN challenge instance. The instance later stopped and returned connection refused during final re-run."
+}

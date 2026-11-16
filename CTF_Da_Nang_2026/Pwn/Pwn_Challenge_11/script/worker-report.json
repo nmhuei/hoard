@@ -1,0 +1,4 @@
+{
+  "local_verification": "passed",
+  "summary": "Forged a checksummed cache object, redirected finalize() to 0x401336, and ran echo LOCAL_EXPLOIT_OK through the resulting /bin/dash shell."
+}

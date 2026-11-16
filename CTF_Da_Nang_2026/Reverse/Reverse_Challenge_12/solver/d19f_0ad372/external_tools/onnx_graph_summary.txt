@@ -1,0 +1,15 @@
+ir_version 6
+opsets [('', 11)]
+inputs
+  serving_default_sample_3ba30d527d:0 1 [1, 16]
+outputs
+  StatefulPartitionedCall:0 1 [1, 2]
+initializers
+  lattice_3ba30d527d/projection_3ba30d527d/MatMul [8, 16] 1
+  lattice_3ba30d527d/projection_3ba30d527d/BiasAdd/ReadVariableOp [8] 1
+  lattice_3ba30d527d/decision_3ba30d527d/BiasAdd/ReadVariableOp [2] 1
+  lattice_3ba30d527d/decision_3ba30d527d/MatMul [2, 8] 1
+nodes
+  Gemm name= TFLITE2ONNX_FAF_lattice_3ba30d527d/projection_3ba30d527d/MatMul;lattice_3ba30d527d/projection_3ba30d527d/Relu;lattice_3ba30d527d/projection_3ba30d527d/BiasAdd in= ['serving_default_sample_3ba30d527d:0', 'lattice_3ba30d527d/projection_3ba30d527d/MatMul', 'lattice_3ba30d527d/projection_3ba30d527d/BiasAdd/ReadVariableOp'] out= ['TFLITE2ONNX_FAF_lattice_3ba30d527d/projection_3ba30d527d/MatMul;lattice_3ba30d527d/projection_3ba30d527d/Relu;lattice_3ba30d527d/projection_3ba30d527d/BiasAdd']
+  Relu name= lattice_3ba30d527d/projection_3ba30d527d/MatMul;lattice_3ba30d527d/projection_3ba30d527d/Relu;lattice_3ba30d527d/projection_3ba30d527d/BiasAdd in= ['TFLITE2ONNX_FAF_lattice_3ba30d527d/projection_3ba30d527d/MatMul;lattice_3ba30d527d/projection_3ba30d527d/Relu;lattice_3ba30d527d/projection_3ba30d527d/BiasAdd'] out= ['lattice_3ba30d527d/projection_3ba30d527d/MatMul;lattice_3ba30d527d/projection_3ba30d527d/Relu;lattice_3ba30d527d/projection_3ba30d527d/BiasAdd']
+  Gemm name= StatefulPartitionedCall:0 in= ['lattice_3ba30d527d/projection_3ba30d527d/MatMul;lattice_3ba30d527d/projection_3ba30d527d/Relu;lattice_3ba30d527d/projection_3ba30d527d/BiasAdd', 'lattice_3ba30d527d/decision_3ba30d527d/MatMul', 'lattice_3ba30d527d/decision_3ba30d527d/BiasAdd/ReadVariableOp'] out= ['StatefulPartitionedCall:0']

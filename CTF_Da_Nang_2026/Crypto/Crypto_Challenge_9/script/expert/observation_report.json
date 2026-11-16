@@ -1,0 +1,36 @@
+{
+  "samples": [
+    {
+      "sample": 1,
+      "xor_difference": "44f12d02c0e463828aac38fd255bb3c3",
+      "differing_bytes": 16,
+      "bit_hamming_weight": 58
+    },
+    {
+      "sample": 2,
+      "xor_difference": "065fefa2161c297b7ec96d190c76ac21",
+      "differing_bytes": 16,
+      "bit_hamming_weight": 64
+    },
+    {
+      "sample": 3,
+      "xor_difference": "2a70c69efdd602d4f5560794b9be76d7",
+      "differing_bytes": 16,
+      "bit_hamming_weight": 70
+    },
+    {
+      "sample": 4,
+      "xor_difference": "1a2050c6520e6e56cc18e68bfae9a5ff",
+      "differing_bytes": 16,
+      "bit_hamming_weight": 63
+    }
+  ],
+  "same_output_xor_mask_across_samples": false,
+  "flag_ciphertext_bytes": 48,
+  "flag_ciphertext_block_aligned": true,
+  "limitations": [
+    "One faulty observation per plaintext does not establish determinism.",
+    "Ciphertext length alone does not identify ECB or CBC, or a CBC IV.",
+    "These checks do not identify the fault mechanism or recover a key."
+  ]
+}

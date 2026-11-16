@@ -1,0 +1,37 @@
+# Mathematical Systems Specification & Strategic Optimization Roadmap
+
+## Context & Execution Model
+Consider the deterministic mapping `xxh3_128(buffer, S)` defined in `xxh3_ref.py`:
+- `S` is an unknown 64-bit integer parameter.
+- The evaluation oracle executes up to N = 1,000,000 queries.
+- At query k (0 <= k < N), the parameter value is strictly monotonic:
+  `S_k = (S + k) mod 2^64`
+- The oracle accepts buffers of length 256 <= len <= 1024 bytes and writes the 16-byte output `D_k = xxh3_128(M_k, S_k)` to memory.
+- Objective: Find two distinct buffers M_i != M_j at query indices i != j such that:
+  `xxh3_128(M_i, S_i) == xxh3_128(M_j, S_j)`
+
+## Proven Baseline Properties (see `proven_properties.py`)
+1. Invariance to Upper 32 Bits:
+   When buffer words are chosen such that `(data_val ^ sec_val) mod 2^32 = 0`, the non-linear product `(lo * hi)` vanishes.
+   By coupling compensation between Stripe 0 and Stripe 1, identical outputs are produced for ALL 2^32 values of the upper 32 bits `(S >> 32)`, conditioned on knowing `S mod 2^32`.
+2. Multi-Output Invariance on Specific Parameter Manifolds:
+   For parameter values satisfying `((lo(K7 - S) ^ 0x7fffffff) + hi(K7 - S)) mod 2^32 = 0xfffffffe`, 16 mutually distinct 576-byte buffers evaluate to identical 128-bit outputs.
+
+## Strategic Questions for Protocol Analysis
+Please provide a rigorous mathematical assessment of the optimal solution path:
+
+1. Theoretical Feasibility of Differential Shift Cancellation:
+   Between query i and query j = i + delta, secret lane words undergo shifts:
+     `s_{2m}(S_j) = s_{2m}(S_i) + delta mod 2^64`
+     `s_{2m+1}(S_j) = s_{2m+1}(S_i) - delta mod 2^64`
+   Is it algebraically possible to choose message differences delta_M = M_j - M_i such that the resulting accumulator state after all stripes and finalization matches exactly, regardless of the unknown base parameter S? Prove feasibility or derive the structural obstruction.
+
+2. State Parameter Estimation via Observable Outputs:
+   Since each query returns the 16-byte output D_k to guest memory:
+   Does the finalization sequence (`merge_accs` and `avalanche`) permit recovering `S mod 2^32` through chosen buffer queries within a budget of <= 50,000 queries? If so, what is the inversion structure?
+
+3. Density of Weak Parameter Manifolds & Birthday Paradigms:
+   Can the weak manifold condition be generalized to a family of algebraic conditions with aggregate probability density > 10^-6 over the 1,000,000 sequential offsets?
+
+4. Recommended Mathematical Direction:
+   Which of the above directions provides the highest probability of deterministic success within the 10^6 query bound, and what is the exact concrete algorithm to implement?

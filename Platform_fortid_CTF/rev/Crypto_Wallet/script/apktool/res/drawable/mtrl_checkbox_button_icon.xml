@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-selector
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:state_checked="true" android:id="@2131230821" android:drawable="@2131165377" />
+    <item android:id="@2131230922" android:drawable="@2131165381" app:state_indeterminate="true" />
+    <item android:state_checked="false" android:id="@2131231169" android:drawable="@17170445" />
+    <transition android:drawable="@2131165366" android:toId="@2131231169" android:fromId="@2131230821" />
+    <transition android:drawable="@2131165369" android:toId="@2131230821" android:fromId="@2131231169" />
+    <transition android:drawable="@2131165368" android:toId="@2131231169" android:fromId="@2131230922" />
+    <transition android:drawable="@2131165370" android:toId="@2131230922" android:fromId="@2131231169" />
+    <transition android:drawable="@2131165367" android:toId="@2131230821" android:fromId="@2131230922" />
+    <transition android:drawable="@2131165365" android:toId="@2131230922" android:fromId="@2131230821" />
+</animated-selector>

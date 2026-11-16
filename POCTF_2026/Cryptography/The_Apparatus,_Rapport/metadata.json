@@ -1,0 +1,52 @@
+{
+  "id": 5,
+  "name": "The Apparatus, Rapport",
+  "category": "Cryptography",
+  "points": 125,
+  "author": null,
+  "tags": [],
+  "hints": [],
+  "connection_info": "/challenges/rapport/",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 89,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [],
+  "raw": {
+    "category": "Cryptography",
+    "id": 5,
+    "is_active": true,
+    "is_locked": false,
+    "name": "The Apparatus, Rapport",
+    "points": 100,
+    "points_finalized": false,
+    "prompt_html": "<p>I... I remember you... How do I know you? </p>\n<p>You're.... nmh_asin, right?</p>\n<p>I can see your name here.</p>\n<p>I'm supposed to tell you something. I'm supposed to give you this puzzle. It's solved, but also needs to be solved. What does that even mean?</p>\n<p>X won. The order in which each square was played — written as a sequence of square labels — is the key to the ciphertext.</p>\n<p>If you don't know the rules of Tic-Tac-Toe, here are the basics:<br>\n— X moves first, O moves second, alternating.<br>\n— The game lasted exactly 7 moves (X plays 4, O plays 3).<br>\n— The game ends the moment X completes a winning line. The win condition is to produce a row (horizontal, vertical, or diagonal) of three like symbols (XXX / OOO).<br>\n— Both players played legally (no moves after the game ended).</p>\n<p>I... Have something else to say. I don't know why. But... I can't speak it plainly. I will give it to you encrypted with the same key... I don't know what it means.</p>",
+    "prompt_text": "I... I remember you... How do I know you? \r\n\r\nYou're.... %user_name%, right?\r\n\r\nI can see your name here.\r\n\r\nI'm supposed to tell you something. I'm supposed to give you this puzzle. It's solved, but also needs to be solved. What does that even mean?\r\n\r\nX won. The order in which each square was played — written as a sequence of square labels — is the key to the ciphertext.\r\n\r\nIf you don't know the rules of Tic-Tac-Toe, here are the basics:<br>\r\n— X moves first, O moves second, alternating.<br>\r\n— The game lasted exactly 7 moves (X plays 4, O plays 3).<br>\r\n— The game ends the moment X completes a winning line. The win condition is to produce a row (horizontal, vertical, or diagonal) of three like symbols (XXX / OOO).<br>\r\n— Both players played legally (no moves after the game ended).\r\n\r\nI... Have something else to say. I don't know why. But... I can't speak it plainly. I will give it to you encrypted with the same key... I don't know what it means.",
+    "released_at": "2026-10-04 14:00:00",
+    "slug": "crypto2",
+    "solved": false,
+    "solves": 56,
+    "target_url": "/challenges/rapport/",
+    "wave": 2
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "working",
+    "flag": {
+      "value": "POCTF{5.930.SCX5I66JMKJHYET3.O7FR26PDI36GMRGXKWCWV7DZ4V}",
+      "state": "hoarded"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-03T17:18:33Z",
+    "updated_at": "2026-10-04T16:23:51Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

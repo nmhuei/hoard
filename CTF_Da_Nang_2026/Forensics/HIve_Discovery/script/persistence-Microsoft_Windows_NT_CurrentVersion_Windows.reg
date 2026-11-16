@@ -1,0 +1,11 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Windows]
+"AppInit_DLLs"=""
+"DeviceNotSelectedTimeout"="15"
+"GDIProcessHandleQuota"=dword:00002710
+"Spooler"="yes"
+"swapdisk"=""
+"TransmissionRetryTimeout"="90"
+"USERProcessHandleQuota"=dword:00002710
+

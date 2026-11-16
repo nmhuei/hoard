@@ -1,0 +1,16 @@
+# sample.bc — a legit hello-world for the Thirty-Two Steps Down VM.
+#
+# Prints "hi" and halts. Handy as a smoke test:
+#     nc <host> <port>
+#     (paste this, terminate with a single '.' on its own line)
+#
+# For local prototyping without a live token:
+#     export POCTF_DEV_MODE=1
+#     python3 service.py < sample.bc
+
+main:
+    PUSH 105       ; 'i'
+    PUSH 104       ; 'h'
+    PUSH 2         ; length
+    PRINTS
+    HALT

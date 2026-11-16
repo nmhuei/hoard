@@ -1,0 +1,51 @@
+
+TENSOR 0 shape [1, 16] buf 1 name serving_default_sample_3ba30d527d:0
+
+TENSOR 1 shape [2] buf 2 name lattice_3ba30d527d/decision_3ba30d527d/BiasAdd/ReadVariableOp
+[-36.842754  39.605396]
+
+TENSOR 2 shape [8] buf 3 name lattice_3ba30d527d/projection_3ba30d527d/BiasAdd/ReadVariableOp
+[0.721487   0.64854765 0.8222196  0.61722445 0.84126997 0.5608505
+ 0.3490997  0.5169961 ]
+
+TENSOR 3 shape [8, 16] buf 4 name lattice_3ba30d527d/projection_3ba30d527d/MatMul
+[[0.         0.         0.         0.         0.         0.
+  0.         8.944705   0.         0.         0.         0.
+  0.03494025 0.         0.         0.        ]
+ [0.03370038 0.         0.         0.         0.         8.627298
+  0.         0.         0.         0.         0.         0.
+  0.         0.         0.         0.        ]
+ [0.         0.         0.         6.719029   0.         0.
+  0.         0.         0.02624621 0.         0.         0.
+  0.         0.         0.         0.        ]
+ [0.         0.         0.         0.         0.         0.
+  0.         0.         0.         0.         0.02226848 0.
+  0.         0.         5.7007318  0.        ]
+ [0.         0.         0.         0.         0.         0.
+  0.         0.         0.         5.5631404  0.         0.
+  0.         0.         0.         0.02173102]
+ [0.         0.         0.         0.         0.         0.
+  7.003414   0.         0.         0.         0.         0.02735709
+  0.         0.         0.         0.        ]
+ [0.         0.         0.03015523 0.         7.71974    0.
+  0.         0.         0.         0.         0.         0.
+  0.         0.         0.         0.        ]
+ [0.         0.0227006  0.         0.         0.         0.
+  0.         0.         0.         0.         0.         0.
+  0.         5.8113537  0.         0.        ]]
+
+TENSOR 4 shape [2, 8] buf 5 name lattice_3ba30d527d/decision_3ba30d527d/MatMul
+[[ 2.796449    1.3430551   0.93164164  1.3998177   1.0153689   1.4386337
+   1.8886371   1.0483996 ]
+ [-1.5510142  -0.94095236 -2.1612353  -0.8784611  -2.1877642  -2.456992
+  -0.8935761  -1.2749413 ]]
+
+TENSOR 5 shape [1, 8] buf 6 name lattice_3ba30d527d/projection_3ba30d527d/MatMul;lattice_3ba30d527d/projection_3ba30d527d/Relu;lattice_3ba30d527d/projection_3ba30d527d/BiasAdd
+
+TENSOR 6 shape [1, 2] buf 7 name StatefulPartitionedCall:0
+
+OPS
+op 0 opcode 0 inputs [0, 3, 2] outputs [5] builtin_options_type 8 custom_options_format 0
+  options table at 1348 vtlen 6 objlen 8 fields [(0, 1355, 257), (1, None, None), (2, None, None), (3, None, None), (4, None, None), (5, None, None), (6, None, None), (7, None, None)]
+op 1 opcode 0 inputs [5, 4, 1] outputs [6] builtin_options_type 8 custom_options_format 0
+  options table at 1276 vtlen 4 objlen 4 fields [(0, None, None), (1, None, None), (2, None, None), (3, None, None), (4, None, None), (5, None, None), (6, None, None), (7, None, None)]

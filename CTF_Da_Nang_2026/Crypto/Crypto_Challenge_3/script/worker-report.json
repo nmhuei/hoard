@@ -1,0 +1,4 @@
+{
+  "local_verification": "passed",
+  "summary": "Recovered full plaintext of the admin session cookie via AES-CBC PKCS7 padding oracle on /api/login. The decrypted JSON directly contained the flag in the role field: flag{350b7f92-8ebc-449a-8584-0fed5309f80b}."
+}

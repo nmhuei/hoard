@@ -1,0 +1,69 @@
+{
+  "id": "790b3d52-07f9-4fc5-8a72-3850a0ae6131",
+  "name": "Breaking News",
+  "category": "Osint",
+  "points": 258,
+  "author": "ipaljak",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 18,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/26c1fca88c8175d2627a2505cf8b27e718cf3127ff580a587445ffe739f0c7fc/newspaper_cover.png",
+      "name": "newspaper_cover.png",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/Osint/Breaking_News/challenge/newspaper_cover.png",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/26c1fca88c8175d2627a2505cf8b27e718cf3127ff580a587445ffe739f0c7fc/newspaper_cover.png",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 3448724,
+        "url": "https://platform.ctf.fortid.com/uploads/26c1fca88c8175d2627a2505cf8b27e718cf3127ff580a587445ffe739f0c7fc/newspaper_cover.png",
+        "verified_at": "2026-10-10T05:38:55Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "790b3d52-07f9-4fc5-8a72-3850a0ae6131",
+    "name": "Breaking News",
+    "description": "*Another one got caught today, it's all over the papers.*\n\nTry to figure out what made this one tick...",
+    "category": "Osint",
+    "author": "ipaljak",
+    "files": [
+      {
+        "name": "newspaper_cover.png",
+        "url": "/uploads/26c1fca88c8175d2627a2505cf8b27e718cf3127ff580a587445ffe739f0c7fc/newspaper_cover.png"
+      }
+    ],
+    "points": 299,
+    "solves": 13
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-10T05:49:22Z",
+    "updated_at": "2026-10-10T05:49:22Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

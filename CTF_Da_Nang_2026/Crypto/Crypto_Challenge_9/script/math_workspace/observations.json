@@ -1,0 +1,54 @@
+{
+  "target_blocks": [
+    "abe862c8c263602e1cee8203d3f0a550",
+    "37918283df982470df98912eeaa4ed71",
+    "9263e745f6482620ac93732607cebae0"
+  ],
+  "primary_observations": [
+    {
+      "input": "00000000000000000000000000000000",
+      "nominal": "6c65dae7c37ad98b2b153c40bdadae13",
+      "perturbed": "80605994c00e482537dbaba37b6097cd"
+    },
+    {
+      "input": "01000000000000000000000000000000",
+      "nominal": "ff8e69436adb71fcc1d6f7b260c1aec0",
+      "perturbed": "1811915fae6d6409c9db5f83ce473183"
+    },
+    {
+      "input": "00010000000000000000000000000000",
+      "nominal": "739f160a4cadcaff2579eca249dda197",
+      "perturbed": "ac2da6c2b31c7655d58e28637cdd8402"
+    },
+    {
+      "input": "00000000000000000000000000000001",
+      "nominal": "a02dad61b5781b5fa8e61ab731267473",
+      "perturbed": "932c6198b77745e45664a7818a06bfd2"
+    },
+    {
+      "input": "ffffffffffffffffffffffffffffffff",
+      "nominal": "5560282c1e36e9d5669e9439ecababc3",
+      "perturbed": "d097b7927ee708fbec6cb6463e7e1e2b"
+    },
+    {
+      "input": "11111111111111111111111111111111",
+      "nominal": "380907206d7a7cc64609ff5639552b47",
+      "perturbed": "5658eead53311cc9d84768fe9721bab9"
+    },
+    {
+      "input": "02000000000000000000000000000000",
+      "nominal": "bc6fbbb83e13303edf71a39835a9d2c8",
+      "perturbed": "62211c4f0d2101628bb3438e2099882e"
+    },
+    {
+      "input": "00020000000000000000000000000000",
+      "nominal": "92d41e13c322f8bf44e645a459be7ed7",
+      "perturbed": "8afd5750eb534896fc52d244896bb77e"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "nominal": "64b80a1d2504d185b7712585a0f3fec3",
+      "perturbed": "153bd5e67eacf7d7af598d305c9651f9"
+    }
+  ]
+}

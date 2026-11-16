@@ -1,0 +1,73 @@
+{
+  "id": "69c91b0a-e40d-4727-b802-fa8f605d7308",
+  "name": "Doctor Bye Bye",
+  "category": "web",
+  "points": 112,
+  "author": "dsantl",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "off",
+  "instance_status": "off",
+  "instance_note": "Instance is currently off. Use 'ctf instance start --id 69c91b0a-e40d-4727-b802-fa8f605d7308' or /ctf-toolkit instance to spawn.",
+  "solved_by_me": true,
+  "solves_count": 213,
+  "submit_endpoint": null,
+  "instance_info": {
+    "is_container": true,
+    "status": "stopped",
+    "last_updated": "2026-10-10 12:50:35"
+  },
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/3813788388d091a7b3141d9838b7415911acfb131579aa16e093bed0dbde16a0/handout.zip",
+      "name": "handout.zip",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/web/Doctor_Bye_Bye/challenge/handout.zip",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/3813788388d091a7b3141d9838b7415911acfb131579aa16e093bed0dbde16a0/handout.zip",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 5821,
+        "url": "https://platform.ctf.fortid.com/uploads/3813788388d091a7b3141d9838b7415911acfb131579aa16e093bed0dbde16a0/handout.zip",
+        "verified_at": "2026-10-10T05:38:51Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "69c91b0a-e40d-4727-b802-fa8f605d7308",
+    "name": "Doctor Bye Bye",
+    "description": "Dr. Bye Bye has retired from St. Codd's Hospital.\n\nThe hospital insists that retired records can never be displayed. Can you\nrecover Dr. Bye Bye's private farewell note anyway?\n",
+    "category": "web",
+    "author": "dsantl",
+    "files": [
+      {
+        "name": "handout.zip",
+        "url": "/uploads/3813788388d091a7b3141d9838b7415911acfb131579aa16e093bed0dbde16a0/handout.zip"
+      }
+    ],
+    "points": 116,
+    "solves": 170
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "stopped",
+    "synced_at": "2026-10-10T10:30:45Z",
+    "updated_at": "2026-10-10T10:30:45Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

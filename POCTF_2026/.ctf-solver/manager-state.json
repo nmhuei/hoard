@@ -1,0 +1,15 @@
+{
+  "daemon_pid": 303296,
+  "pid_start_ticks": 332381,
+  "boot_id": "03f83d01-bc7e-4aec-813d-6ecb0903622c",
+  "started_at": "2026-10-04T04:33:40.182600+00:00",
+  "updated_at": "2026-10-04T04:33:56.180695+00:00",
+  "workspace": "/home/light/Workspace/CTF/POCTF_2026",
+  "target_ids": "2",
+  "workers": 3,
+  "status": "cancelled",
+  "active_ids": [],
+  "completed_ids": [],
+  "error": "Daemon stop requested via signal.",
+  "ended_at": "2026-10-04T04:33:56.238184+00:00"
+}

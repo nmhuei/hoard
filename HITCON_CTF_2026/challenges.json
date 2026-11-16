@@ -1,0 +1,21 @@
+{
+  "ctf_info": {
+    "title": "HITCON CTF 2026",
+    "url": "https://ctf2026.hitcon.org",
+    "platform": "generic",
+    "user": null,
+    "team": "USTH_Ex0dia",
+    "game_id": null,
+    "ctftime_id": 3340,
+    "event_window": {
+      "start": "2026-10-23T14:00:00+00:00",
+      "end": "2026-10-25T14:00:00+00:00",
+      "source": "ctftime:3340",
+      "confidence": "medium"
+    }
+  },
+  "total_challenges": 0,
+  "total_points": 0,
+  "categories": {},
+  "challenges": []
+}

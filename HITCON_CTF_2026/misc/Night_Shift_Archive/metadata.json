@@ -1,0 +1,34 @@
+{
+  "id": "4",
+  "name": "Night Shift Archive",
+  "category": "misc",
+  "points": 400,
+  "author": "nella17",
+  "tags": [],
+  "hints": [],
+  "connection_info": "http://nsa.chal.hitconctf.com/",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": false,
+  "solves_count": 4,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [],
+  "raw": {},
+  "status": {
+    "schema_version": 2,
+    "solve": "unsolved",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-23T16:02:13Z",
+    "updated_at": "2026-10-23T16:02:13Z"
+  }
+}

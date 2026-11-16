@@ -1,0 +1,115 @@
+# Local source/leak search
+## Workspace filenames matching lattice/auth/validator/rev12
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Crypto/Crypto_Challenge_10/script/test_exact_lattice.sage
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/REV12_REANALYSIS_PATHS.md
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/d19f_0ad372/external_tools/validator_d19f.tflite
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/d19f_0ad372/external_tools/validator_d19f.onnx
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/d19f_0ad372/reanalyze_rev12_v2_paths_and_tools.md
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/d19f_0ad372/validator_d19f.tflite
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/d19f_0ad372/reanalyze_rev12.md
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/d19f_0ad372/reanalysis_v2/reanalyze_rev12_v2_paths_and_tools.md
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/validator.tflite
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/validator_now.tflite
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/validator_e035f798.tflite
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Scan_My_Wi-Fi/script/.venv/lib/python3.14/site-packages/intelhex-2.3.0.dist-info/AUTHORS.rst
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Scan_My_Wi-Fi/script/.venv/lib/python3.14/site-packages/pip/_internal/network/auth.py
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Scan_My_Wi-Fi/script/.venv/lib/python3.14/site-packages/pip/_internal/network/__pycache__/auth.cpython-314.pyc
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Scan_My_Wi-Fi/script/.venv/lib/python3.14/site-packages/pip/_vendor/requests/auth.py
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Scan_My_Wi-Fi/script/.venv/lib/python3.14/site-packages/pip/_vendor/requests/__pycache__/auth.cpython-314.pyc
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Scan_My_Wi-Fi/script/.venv/lib/python3.14/site-packages/websockets/auth.py
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Scan_My_Wi-Fi/script/.venv/lib/python3.14/site-packages/websockets/__pycache__/auth.cpython-314.pyc
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Scan_My_Wi-Fi/script/.venv/lib/python3.14/site-packages/websockets/legacy/auth.py
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Scan_My_Wi-Fi/script/.venv/lib/python3.14/site-packages/websockets/legacy/__pycache__/auth.cpython-314.pyc
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Scan_My_Wi-Fi/script/.venv/lib/python3.14/site-packages/pygments-2.21.0.dist-info/licenses/AUTHORS
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Scan_My_Wi-Fi/script/.venv/lib/python3.14/site-packages/pip-26.1.2.dist-info/licenses/AUTHORS.txt
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_tflite/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/AUTHORS.txt
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_tflite/lib/python3.14/site-packages/pip/_internal/network/auth.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_tflite/lib/python3.14/site-packages/pip/_internal/network/__pycache__/auth.cpython-314.pyc
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_tflite/lib/python3.14/site-packages/pip/_vendor/requests/auth.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_tflite/lib/python3.14/site-packages/pip/_vendor/requests/__pycache__/auth.cpython-314.pyc
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/REV12_REANALYSIS_PATHS.md
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/arrays_from_validator_new_e035f798.npz
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_rev12_tools
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_rev12_tools/lib/python3.14/site-packages/pip-26.2.1.dist-info/licenses/AUTHORS.txt
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_rev12_tools/lib/python3.14/site-packages/pip/_internal/network/auth.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_rev12_tools/lib/python3.14/site-packages/pip/_internal/network/__pycache__/auth.cpython-314.pyc
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_rev12_tools/lib/python3.14/site-packages/pip/_vendor/requests/auth.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_rev12_tools/lib/python3.14/site-packages/pip/_vendor/requests/__pycache__/auth.cpython-314.pyc
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/validator_old_0f33d01d.tflite
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/validator_new_e035f798.tflite
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/rev12_reanalysis_raw.txt
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/arrays_from_validator_d19f.npz
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/validator.tflite
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/rev12_reanalysis_report.txt
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/validator_now.tflite
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/reanalyze_rev12.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/rev12_arrays_reanalysis.txt
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/validator_d19f.tflite
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/reanalyze_rev12_arrays.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/arrays_from_validator_old_0f33d01d.npz
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_ext/lib/python3.11/site-packages/absl/flags/__pycache__/_validators.cpython-311.pyc
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_ext/lib/python3.11/site-packages/absl/flags/__pycache__/_validators_classes.cpython-311.pyc
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_ext/lib/python3.11/site-packages/absl/flags/_validators_classes.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_ext/lib/python3.11/site-packages/absl/flags/_validators.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_ext/lib/python3.11/site-packages/absl_py-2.5.0.dist-info/licenses/AUTHORS
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_ext/lib/python3.11/site-packages/pandas/util/__pycache__/_validators.cpython-311.pyc
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_ext/lib/python3.11/site-packages/pandas/util/_validators.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_ext/lib/python3.11/site-packages/pip-26.2.1.dist-info/licenses/AUTHORS.txt
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_ext/lib/python3.11/site-packages/pip/_internal/network/auth.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_ext/lib/python3.11/site-packages/pip/_internal/network/__pycache__/auth.cpython-311.pyc
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_ext/lib/python3.11/site-packages/pip/_vendor/requests/auth.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/.venv_ext/lib/python3.11/site-packages/pip/_vendor/requests/__pycache__/auth.cpython-311.pyc
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/reanalyze_rev12.md
+## Text grep LatticeAuth
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/script/inspect_weights.py
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/script/dump_all_models.py
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/REV12_REANALYSIS_PATHS.md
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/home.html
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/extract_model.py
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/d19f_0ad372/reanalyze_rev12_v2_paths_and_tools.md
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/d19f_0ad372/reanalysis_v3/page_root.html
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/d19f_0ad372/reanalysis_v3/page_verify.html
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/d19f_0ad372/reanalysis_v3/local_source_search.txt
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/d19f_0ad372/targeted_route_probe_d19f.log
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/d19f_0ad372/prng_candidates_d19f.txt
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/d19f_0ad372/reanalyze_rev12.md
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/d19f_0ad372/reanalysis_v2/reanalyze_rev12_v2_paths_and_tools.md
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/solver/test_candidates.py
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/challenge/README.md
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/writeup/README.md
+/home/light/Workspace/CTF/CTF_Da_Nang_2026/Reverse/Reverse_Challenge_12/metadata.json
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/REV12_REANALYSIS_PATHS.md
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/home.html
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/extract_model.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/notes/log.txt
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/gen_d19f_ids.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/rng_fit_pairs.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/verify_new_06ef.html
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/targeted_route_probe_d19f.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/journal.jsonl
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/rev12_reanalysis_raw.txt
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/prng_candidates_d19f_syntax.txt
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/bounded_web_probe_d19f.txt
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/targeted_route_probe_d19f.log
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/reanalyze_rev12.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/prng_candidates_d19f.txt
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/parse_tflite.py
+/home/light/Downloads/bqa-workspaces/cw-20260919-rev12-afcb24c8-f3fae673/reanalyze_rev12.md
+## Docker/podman images if accessible
+REPOSITORY                          TAG               IMAGE ID       CREATED       SIZE
+ghcr.io/mon-ius/docker-warp-socks   latest            b7369ad23eab   4 weeks ago   74.9MB
+moby/buildkit                       buildx-stable-1   260cc297a47c   6 weeks ago   243MB
+prime-calc                          latest            0423018b8d40   7 days ago    184MB
+redis                               7-alpine          5509c0097c60   4 weeks ago   39.9MB
+nginx                               alpine            1b595815db66   2 weeks ago   70.4MB
+postgres                            16-alpine         75f5a96988cd   5 weeks ago   297MB
+nexus_101_community-backend         latest            dae0e9d73e1b   5 days ago    227MB
+REPOSITORY                                     TAG              IMAGE ID      CREATED      SIZE
+docker.io/library/nexus_101_community-backend  latest           dae0e9d73e1b  5 days ago   227 MB
+docker.io/library/prime-calc                   latest           0423018b8d40  7 days ago   184 MB
+docker.io/library/nginx                        alpine           1b595815db66  2 weeks ago  70.4 MB
+docker.io/library/redis                        7-alpine         5509c0097c60  4 weeks ago  39.9 MB
+ghcr.io/mon-ius/docker-warp-socks              latest           b7369ad23eab  4 weeks ago  74.9 MB
+docker.io/library/postgres                     16-alpine        75f5a96988cd  5 weeks ago  297 MB
+docker.io/moby/buildkit                        buildx-stable-1  260cc297a47c  6 weeks ago  243 MB

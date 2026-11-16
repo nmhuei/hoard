@@ -1,0 +1,73 @@
+{
+  "id": "gdb-saas",
+  "name": "GDB SaaS",
+  "category": "pwn",
+  "points": 114,
+  "author": "ante",
+  "tags": [],
+  "hints": [],
+  "connection_info": null,
+  "instance": "off",
+  "instance_status": "off",
+  "instance_note": "Instance is currently off. Use 'ctf instance start --id gdb-saas' or /ctf-toolkit instance to spawn.",
+  "solved_by_me": true,
+  "solves_count": 188,
+  "submit_endpoint": null,
+  "instance_info": {
+    "is_container": true,
+    "status": "stopped",
+    "last_updated": "2026-10-10 12:50:27"
+  },
+  "downloaded_files": [
+    {
+      "url": "https://platform.ctf.fortid.com/uploads/da6575d519ea2271485d0c2aa57b003045ebf023f346131290f5c939c6685874/server.py",
+      "name": "server.py",
+      "saved_path": "/home/light/Workspace/CTF/Platform_fortid_CTF/pwn/GDB_SaaS/challenge/server.py",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://platform.ctf.fortid.com/uploads/da6575d519ea2271485d0c2aa57b003045ebf023f346131290f5c939c6685874/server.py",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 1385,
+        "url": "https://platform.ctf.fortid.com/uploads/da6575d519ea2271485d0c2aa57b003045ebf023f346131290f5c939c6685874/server.py",
+        "verified_at": "2026-10-10T05:38:43Z"
+      }
+    }
+  ],
+  "raw": {
+    "id": "gdb-saas",
+    "name": "GDB SaaS",
+    "description": "Get your `main`s disassembled for free ...",
+    "category": "pwn",
+    "author": "ante",
+    "files": [
+      {
+        "name": "server.py",
+        "url": "/uploads/da6575d519ea2271485d0c2aa57b003045ebf023f346131290f5c939c6685874/server.py"
+      }
+    ],
+    "points": 118,
+    "solves": 151
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved_by_me",
+    "flag": {
+      "value": null,
+      "state": "none"
+    },
+    "writeup": "none",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "stopped",
+    "synced_at": "2026-10-10T10:30:45Z",
+    "updated_at": "2026-10-10T10:30:45Z",
+    "removed_from_server": true
+  },
+  "removed_from_server": true
+}

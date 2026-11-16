@@ -1,0 +1,71 @@
+{
+  "id": 109,
+  "name": "Everything Left Open",
+  "category": "Forensics",
+  "points": 67,
+  "author": null,
+  "tags": [],
+  "hints": [],
+  "connection_info": "/challenges/everything-left-open/",
+  "instance": "",
+  "instance_status": "none",
+  "instance_note": "",
+  "solved_by_me": true,
+  "solves_count": 437,
+  "submit_endpoint": null,
+  "instance_info": {},
+  "downloaded_files": [
+    {
+      "url": "https://pointeroverflowctf.com/challenges/everything-left-open/artifact",
+      "name": "left-open-profile.zip",
+      "saved_path": "/home/light/Workspace/CTF/POCTF_2026/Forensics/Everything_Left_Open/challenge/left-open-profile.zip",
+      "success": true,
+      "source": "platform_attachment",
+      "message": "Đã tải trực tiếp thành công",
+      "verification": {
+        "etag": null,
+        "final_url": "https://pointeroverflowctf.com/challenges/everything-left-open/artifact",
+        "last_modified": null,
+        "schema_version": 1,
+        "sha256": null,
+        "size": 3497,
+        "url": "https://pointeroverflowctf.com/challenges/everything-left-open/artifact",
+        "verified_at": "2026-10-04T15:28:43Z"
+      }
+    }
+  ],
+  "raw": {
+    "category": "Forensics",
+    "id": 109,
+    "is_active": true,
+    "is_locked": false,
+    "name": "Everything Left Open",
+    "points": 67,
+    "points_finalized": true,
+    "prompt_html": "<p>You've got no idea what you've gotten yourself into, Gumshoe. You think this is just a quick little peak at some secrets, collect a payday, and move on with your life, huh? Well, we'll just see about that. Could be this is just the first step. Better wise up, flatfoot.</p>\n<p>A hotel security officer bagged a laptop a guest walked away from —\nstill unlocked, browser open, data entered mid-form. It was zipped up by an outside IT consulting firm the hotel retained, how it's in your hands. There a flag in that session, but you might want to pay attention to the details, just in case.</p>",
+    "prompt_text": "You've got no idea what you've gotten yourself into, Gumshoe. You think this is just a quick little peak at some secrets, collect a payday, and move on with your life, huh? Well, we'll just see about that. Could be this is just the first step. Better wise up, flatfoot.\r\n\r\nA hotel security officer bagged a laptop a guest walked away from —\r\nstill unlocked, browser open, data entered mid-form. It was zipped up by an outside IT consulting firm the hotel retained, how it's in your hands. There a flag in that session, but you might want to pay attention to the details, just in case.",
+    "released_at": "2026-09-27 14:00:00",
+    "slug": "forensics1",
+    "solved": true,
+    "solves": 431,
+    "target_url": "/challenges/everything-left-open/",
+    "wave": 1
+  },
+  "status": {
+    "schema_version": 2,
+    "solve": "solved",
+    "flag": {
+      "value": "POCTF{109.930.UTUGJY6HIJEMNBWD.PP6ZAXWG2A37XCCZH7ZDPDDUDY}",
+      "state": "officially_accepted"
+    },
+    "writeup": "complete",
+    "writeup_auto": true,
+    "notes": "",
+    "labels": [],
+    "container": "none",
+    "synced_at": "2026-10-04T04:02:01Z",
+    "updated_at": "2026-10-04T04:02:01Z",
+    "verification_source": "official_submission",
+    "verified_at": "2026-10-04T04:02:01Z"
+  }
+}
