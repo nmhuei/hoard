@@ -9,7 +9,7 @@
 
 ## Overview
 
-Need a break? Race other players live on a multiplayer server. Nothing to solve here, and no points. Your flag for showing up is `TUCTF{s4turd4y_n1ght_cru1s1n}`.
+Need a break? Race other players live on a multiplayer server. Nothing to solve here, and no points. Your flag for showing up is `TUCTF{<redacted>}`.
 
 Use the `car-game-connect` client from Vice City Circuit's download. Each track has its own server:
 

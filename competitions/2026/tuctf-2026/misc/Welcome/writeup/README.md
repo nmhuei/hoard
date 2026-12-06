@@ -9,9 +9,9 @@
 
 ## Overview
 
-Welcome to TUCTF 2026! Every flag looks like `TUCTF{...}`, and you submit it here on the challenge.
+Welcome to TUCTF 2026! Every flag looks like `TUCTF{<redacted>}`, and you submit it here on the challenge.
 
-Here's your first one: `TUCTF{w3lc0m3_t0_tuctf_2026}`
+Here's your first one: `TUCTF{<redacted>}`
 
 Before you dig in, read the [rules](https://tuctf.com/rules/). Questions and broken challenges go to a ticket in the [TUCTF Discord](https://discord.gg/nHrxySf24q). Have fun!
 

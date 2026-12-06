@@ -1,15 +1,12 @@
-# ctf-arsenal
+# hoard
 
-Private archive of CTF competitions, solvers, writeups, labs, playbooks, and standalone tools.
+CTF competitions, solvers, writeups, playbooks, labs, and helpers — collected with [WyrmFlag](https://github.com/nmhuei/WyrmFlag).
 
-| Directory | Contents | Count |
+| Path | Contents | Count |
 |---|---|---:|
-| `competitions/2025/` | 2025 CTF archives (`nns-ctf-2025`) | 1 |
-| `competitions/2026/` | 2026 CTF competitions, solvers & writeups | 42 |
-| `labs/` | Practice labs (`CyLab_Security_Academy`, `HTB_Lab`, `cryptohack_raw`, `ringzer0`, `Miscellaneous`) | 5 |
-| `reference/` | Category playbooks (`ai`, `blockchain`, `crypto`, `forensics`, `game`, `hardware`, `misc`, `osint`, `pwn`, `rev`, `web`) | 11 |
-| `tools/` | Standalone scripts & helpers (`proxy.py`, `pow.py`, `coppersmith*`, `ghidra_scripts`, `xxh3_eval.cu`) | 7 |
+| `competitions/` | Event archives by year (`2025/`, `2026/`) | 42 |
+| `labs/` | Practice labs (`cryptohack`, `cylab-academy`, `htb`, `ringzer0`, `starter`, `wincapture-omni`) | 6 |
+| `playbooks/` | Category playbooks (`ai` .. `web`) | 11 |
+| `tools/` | Reusable scripts (`crypto`, `gpu`, `net`, `rev`, `shell`) | 5 |
 
-## Layout
-
-Competitions organize challenges under `<category>/<challenge>/` with `README.md`, `solver/`, and `writeup/` (or `challenges/` for multi-track events). Runtime state, caches, credentials, and heavy dumps are excluded via `.gitignore`.
+Events use lowercase `kebab-case`; each solved challenge keeps `README.md`, `solver/`, and `writeup/`.
