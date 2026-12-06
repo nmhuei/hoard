@@ -1,0 +1,49 @@
+base=http://chal3.teagod.tech:34148
+
+/preview?file=/assets/manual.css;name=auth;handler=component;payload=test;proof=test code=200 bytes=142
+HTTP/1.0 200 OK
+Content-Type: application/json
+Content-Length: 142
+{"handler":"component","normalized":"/assets/manual.css","requested":"/assets/manual.css;name=auth;handler=component;payload=test;proof=test"}
+
+/preview?file=/assets/manual.css;name=auth;handler=component;payload=admin;proof=admin code=200 bytes=144
+HTTP/1.0 200 OK
+Content-Type: application/json
+Content-Length: 144
+{"handler":"component","normalized":"/assets/manual.css","requested":"/assets/manual.css;name=auth;handler=component;payload=admin;proof=admin"}
+
+/preview?file=/assets/manual.css;name=auth;handler=component;payload=admin;proof=00000000000000000000000000000000 code=200 bytes=171
+HTTP/1.0 200 OK
+Content-Type: application/json
+Content-Length: 171
+{"handler":"component","normalized":"/assets/manual.css","requested":"/assets/manual.css;name=auth;handler=component;payload=admin;proof=00000000000000000000000000000000"}
+
+/preview?file=/assets/manual.css;name=auth;handler=component;payload=NHNC%7Btest%7D;proof=00000000000000000000000000000000 code=200 bytes=176
+HTTP/1.0 200 OK
+Content-Type: application/json
+Content-Length: 176
+{"handler":"component","normalized":"/assets/manual.css","requested":"/assets/manual.css;name=auth;handler=component;payload=NHNC{test};proof=00000000000000000000000000000000"}
+
+/preview?file=/assets/manual.css;name=auth;handler=component;input=admin;proof=admin code=200 bytes=142
+HTTP/1.0 200 OK
+Content-Type: application/json
+Content-Length: 142
+{"handler":"component","normalized":"/assets/manual.css","requested":"/assets/manual.css;name=auth;handler=component;input=admin;proof=admin"}
+
+/preview?file=/assets/manual.css;name=auth;handler=component;data=admin;proof=admin code=200 bytes=141
+HTTP/1.0 200 OK
+Content-Type: application/json
+Content-Length: 141
+{"handler":"component","normalized":"/assets/manual.css","requested":"/assets/manual.css;name=auth;handler=component;data=admin;proof=admin"}
+
+/preview?file=/assets/manual.css;name=auth;handler=component;payload=admin;token=admin code=200 bytes=144
+HTTP/1.0 200 OK
+Content-Type: application/json
+Content-Length: 144
+{"handler":"component","normalized":"/assets/manual.css","requested":"/assets/manual.css;name=auth;handler=component;payload=admin;token=admin"}
+
+/preview?file=/assets/manual.css;name=auth;handler=component;payload=admin;signature=admin code=200 bytes=148
+HTTP/1.0 200 OK
+Content-Type: application/json
+Content-Length: 148
+{"handler":"component","normalized":"/assets/manual.css","requested":"/assets/manual.css;name=auth;handler=component;payload=admin;signature=admin"}

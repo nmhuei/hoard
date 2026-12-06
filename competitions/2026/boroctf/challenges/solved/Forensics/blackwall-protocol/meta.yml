@@ -1,0 +1,6 @@
+name: "Blackwall Protocol"
+category: "Forensics"
+status: solved
+tier: T2
+flag: "boroCTF{s4nd3v1st4n_gh0st_1n_th3_m4ch1n3_8f92a}"
+solved_by: user

@@ -1,0 +1,56 @@
+import hashlib, json, socket, urllib.request
+
+print("MUX10_BEGIN")
+
+try:
+    data = urllib.request.urlopen("http://chal1:8000/output.txt", timeout=10).read()
+    print("MUX10_CHAL1_LEN", len(data))
+    print("MUX10_CHAL1_SHA256", hashlib.sha256(data).hexdigest())
+    print("MUX10_CHAL1_PREFIX", repr(data[:180]))
+    print("MUX10_CHAL1_SUFFIX", repr(data[-180:]))
+except Exception as e:
+    print("MUX10_CHAL1_ERR", repr(e))
+
+def tcp_once(label, host, port, payload=None, read_first=True):
+    try:
+        with socket.create_connection((host, port), timeout=8) as s:
+            s.settimeout(8)
+            if read_first:
+                try:
+                    first = s.recv(4096)
+                except Exception as e:
+                    first = ("ERR:" + repr(e)).encode()
+                print(label + "_BANNER", repr(first[:1200]))
+            if payload is not None:
+                if isinstance(payload, str):
+                    raw = payload.encode()
+                else:
+                    raw = json.dumps(payload, separators=(",", ":")).encode()
+                s.sendall(raw + b"\n")
+                try:
+                    reply = s.recv(20000)
+                except Exception as e:
+                    reply = ("ERR:" + repr(e)).encode()
+                print(label + "_SENT", repr(raw[:600]))
+                print(label + "_REPLY", repr(reply[:3000]))
+    except Exception as e:
+        print(label + "_ERR", repr(e))
+
+tcp_once("MUX10_CHAL2_EMPTY", "chal2", 13412, None, True)
+for i, payload in enumerate([
+    {"option": "encrypt", "message": 78},
+    {"action": "encrypt", "message": 78},
+    {"option": "get_flag", "index": 0},
+    {"action": "get_flag", "index": 0},
+    {"option": "flag", "index": 0},
+]):
+    tcp_once("MUX10_CHAL2_%02d" % i, "chal2", 13412, payload, True)
+
+tcp_once("MUX10_CHAL3_EMPTY", "chal3", 1337, None, True)
+for i, payload in enumerate([
+    {"x": 134, "y": 138, "n": 1105},
+    {"point": [134, 138], "n": 1105},
+]):
+    tcp_once("MUX10_CHAL3_%02d" % i, "chal3", 1337, payload, True)
+
+print("MUX10_END")

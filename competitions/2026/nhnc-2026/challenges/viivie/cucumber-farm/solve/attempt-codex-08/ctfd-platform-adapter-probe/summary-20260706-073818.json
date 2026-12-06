@@ -1,0 +1,102 @@
+{
+  "started_at": "2026-07-06T07:38:18+0800",
+  "request_shape": "platform-adapter-like GET with Accept+Content-Type application/json, Token auth, Chrome UA, optional cf_clearance env",
+  "token_source": "/work/.token <redacted:69>",
+  "cookie_source": null,
+  "entries": [
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/users/me",
+      "status": 200,
+      "elapsed_ms": 889.08,
+      "content_type": "application/json",
+      "body_len": 266,
+      "body_sha256": "33ecd935eb98107925952251c5b4fe0cea52cd6303f34e3434ae65587cdff57b",
+      "json_type": "dict",
+      "focus": {
+        "id": 21,
+        "name": "gunsmith"
+      },
+      "markers": [],
+      "headers": {
+        "Content-Type": "application/json",
+        "Server": "cloudflare",
+        "Set-Cookie": "session=<redacted:36>.<redacted:27>; Expires=Sun, 12 Jul 2026 23:38:16 GMT; HttpOnly; Path=/; SameSite=Lax"
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"gunsmith\", \"team_id\": 3, \"id\": 21, \"affiliation\": null, \"fields\": [], \"country\": \"SG\", \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"email\": \"jeromequeck2004@gmail.com\", \"language\": null, \"place\": \"2nd\", \"score\": 7690}}\n"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/challenges",
+      "status": 200,
+      "elapsed_ms": 518.3,
+      "content_type": "application/json",
+      "body_len": 8880,
+      "body_sha256": "3a5f90fbe7d03115c5b715943354c15c058ed54838c02dfb30382494d390e728",
+      "json_type": "dict",
+      "focus": [
+        {
+          "id": 17,
+          "name": "cucumber farm",
+          "category": "viivie",
+          "value": 500,
+          "solves": 3
+        }
+      ],
+      "markers": [
+        "login",
+        "cucumber"
+      ],
+      "headers": {
+        "Content-Type": "application/json",
+        "Server": "cloudflare",
+        "Set-Cookie": "session=<redacted:36>.<redacted:27>; Expires=Sun, 12 Jul 2026 23:38:17 GMT; HttpOnly; Path=/; SameSite=Lax"
+      },
+      "preview": "{\"success\": true, \"data\": [{\"id\": 3, \"type\": \"standard\", \"name\": \"Welcome to No Hack No CTF 2026\", \"value\": 10, \"position\": 0, \"solves\": 717, \"solved_by_me\": true, \"category\": \"Welcome\", \"tags\": [], \"template\": \"/plugins/challenges/assets/view.html\", \"script\": \"/plugins/challenges/assets/view.js\"}, {\"id\": 4, \"type\": \"dynamic\", \"name\": \"newbie-crypto\", \"value\": 100, \"position\": 0, \"solves\": 608, \"solved_by_me\": true, \"category\": \"hsuan0223x\", \"tags\": [], \"template\": \"/plugins/dynamic_challenges/assets/view.html\", \"script\": \"/plugins/dynamic_challenges/assets/view.js\"}, {\"id\": 11, \"type\": \"dynam"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/challenges/17",
+      "status": 200,
+      "elapsed_ms": 525.93,
+      "content_type": "application/json",
+      "body_len": 11706,
+      "body_sha256": "2c639bbc26535b69e79f99508b24c2185636f28a36a0f1e38fb6fdf1dc69ab17",
+      "json_type": "dict",
+      "focus": {
+        "id": 17,
+        "name": "cucumber farm",
+        "category": "viivie",
+        "value": 500,
+        "connection_info": "http://chal3.teagod.tech:8001/",
+        "description": "I love Mutsumi, and she likes eating cucumbers, so I built a cucumber farm for her ❤️!![](https://truth.bahamut.com.tw/s01/202501/forum/47099/6a10a59affc2898f06f6fff7943c6091.GIF)",
+        "files": [],
+        "solves": 3
+      },
+      "markers": [
+        "cucumber",
+        "mutsumi"
+      ],
+      "headers": {
+        "Content-Type": "application/json",
+        "Server": "cloudflare",
+        "Set-Cookie": "session=<redacted:36>.<redacted:27>; Expires=Sun, 12 Jul 2026 23:38:17 GMT; HttpOnly; Path=/; SameSite=Lax"
+      },
+      "preview": "{\"success\": true, \"data\": {\"id\": 17, \"name\": \"cucumber farm\", \"value\": 500, \"description\": \"I love Mutsumi, and she likes eating cucumbers, so I built a cucumber farm for her \\u2764\\ufe0f!![](https://truth.bahamut.com.tw/s01/202501/forum/47099/<redacted:32>.GIF)\", \"attribution\": null, \"connection_info\": \"http://chal3.teagod.tech:8001/\", \"next_id\": null, \"category\": \"viivie\", \"state\": \"visible\", \"max_attempts\": 0, \"position\": 0, \"logic\": \"any\", \"initial\": 500, \"decay\": 110, \"minimum\": 100, \"function\": \"logarithmic\", \"type\": \"dynamic\", \"type_data\": {\"id\": \"dynamic\", \"name\": \"d"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/challenges/17",
+      "status": 404,
+      "elapsed_ms": 531.2,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 14521,
+      "body_sha256": "51dcece24201fb76e675e9119382d7fff6400d5d591ac1ff48e331c58ade7ef8",
+      "json_type": null,
+      "focus": null,
+      "markers": [],
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Server": "cloudflare",
+        "Set-Cookie": "session=<redacted:36>.<redacted:27>; Expires=Sun, 12 Jul 2026 23:38:18 GMT; HttpOnly; Path=/; SameSite=Lax"
+      },
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n  \n\n  \n    <link rel=\"stylesheet\" href=\"/themes/core/static/assets/main.e9ec7884.css\">\n  \n\n  \n\n  <script  src=\"/themes/core/static/assets/color_mode_switcher.52334129.js\"></script>\n\n  <script type=\"text/javascript\">\n      window.init = {\n          'urlRoot': \"\",\n          'csrfNonce': \"ca5cf4fa296792"
+    }
+  ]
+}

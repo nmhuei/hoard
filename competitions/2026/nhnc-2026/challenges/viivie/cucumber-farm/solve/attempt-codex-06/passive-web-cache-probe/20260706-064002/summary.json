@@ -1,0 +1,181 @@
+{
+  "commoncrawl": [
+    {
+      "index": "CC-MAIN-2026-25",
+      "pattern": "chal3.teagod.tech:8001/*",
+      "error": "HTTPError:404",
+      "rows": [],
+      "flags": [],
+      "preview": "{\"message\": \"No Captures found for: chal3.teagod.tech:8001/\"}"
+    },
+    {
+      "index": "CC-MAIN-2026-25",
+      "pattern": "*.chal3.teagod.tech:8001/*",
+      "error": "HTTPError:404",
+      "rows": [],
+      "flags": [],
+      "preview": "{\"message\": \"No Captures found for: chal3.teagod.tech:8001/*\"}"
+    },
+    {
+      "index": "CC-MAIN-2026-25",
+      "pattern": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/*",
+      "error": "HTTPError:404",
+      "rows": [],
+      "flags": [],
+      "preview": "{\"message\": \"No Captures found for: b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/\"}"
+    },
+    {
+      "index": "CC-MAIN-2026-25",
+      "pattern": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/*",
+      "error": "HTTPError:404",
+      "rows": [],
+      "flags": [],
+      "preview": "{\"message\": \"No Captures found for: 0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/\"}"
+    },
+    {
+      "index": "CC-MAIN-2026-25",
+      "pattern": "truth.bahamut.com.tw/s01/202501/forum/47099/6a10a59affc2898f06f6fff7943c6091.GIF",
+      "error": "HTTPError:404",
+      "rows": [],
+      "flags": [],
+      "preview": "{\"message\": \"No Captures found for: truth.bahamut.com.tw/s01/202501/forum/47099/6a10a59affc2898f06f6fff7943c6091.GIF\"}"
+    },
+    {
+      "index": "CC-MAIN-2026-21",
+      "pattern": "chal3.teagod.tech:8001/*",
+      "error": "HTTPError:404",
+      "rows": [],
+      "flags": [],
+      "preview": "{\"message\": \"No Captures found for: chal3.teagod.tech:8001/\"}"
+    },
+    {
+      "index": "CC-MAIN-2026-21",
+      "pattern": "*.chal3.teagod.tech:8001/*",
+      "error": "HTTPError:404",
+      "rows": [],
+      "flags": [],
+      "preview": "{\"message\": \"No Captures found for: chal3.teagod.tech:8001/*\"}"
+    },
+    {
+      "index": "CC-MAIN-2026-21",
+      "pattern": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/*",
+      "error": "HTTPError:404",
+      "rows": [],
+      "flags": [],
+      "preview": "{\"message\": \"No Captures found for: b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/\"}"
+    },
+    {
+      "index": "CC-MAIN-2026-21",
+      "pattern": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/*",
+      "error": "HTTPError:404",
+      "rows": [],
+      "flags": [],
+      "preview": "{\"message\": \"No Captures found for: 0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/\"}"
+    },
+    {
+      "index": "CC-MAIN-2026-21",
+      "pattern": "truth.bahamut.com.tw/s01/202501/forum/47099/6a10a59affc2898f06f6fff7943c6091.GIF",
+      "error": "HTTPError:404",
+      "rows": [],
+      "flags": [],
+      "preview": "{\"message\": \"No Captures found for: truth.bahamut.com.tw/s01/202501/forum/47099/6a10a59affc2898f06f6fff7943c6091.GIF\"}"
+    },
+    {
+      "index": "CC-MAIN-2026-17",
+      "pattern": "chal3.teagod.tech:8001/*",
+      "error": "HTTPError:404",
+      "rows": [],
+      "flags": [],
+      "preview": "{\"message\": \"No Captures found for: chal3.teagod.tech:8001/\"}"
+    },
+    {
+      "index": "CC-MAIN-2026-17",
+      "pattern": "*.chal3.teagod.tech:8001/*",
+      "error": "HTTPError:404",
+      "rows": [],
+      "flags": [],
+      "preview": "{\"message\": \"No Captures found for: chal3.teagod.tech:8001/*\"}"
+    },
+    {
+      "index": "CC-MAIN-2026-17",
+      "pattern": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/*",
+      "error": "HTTPError:404",
+      "rows": [],
+      "flags": [],
+      "preview": "{\"message\": \"No Captures found for: b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/\"}"
+    },
+    {
+      "index": "CC-MAIN-2026-17",
+      "pattern": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/*",
+      "error": "HTTPError:404",
+      "rows": [],
+      "flags": [],
+      "preview": "{\"message\": \"No Captures found for: 0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/\"}"
+    },
+    {
+      "index": "CC-MAIN-2026-17",
+      "pattern": "truth.bahamut.com.tw/s01/202501/forum/47099/6a10a59affc2898f06f6fff7943c6091.GIF",
+      "error": "HTTPError:404",
+      "rows": [],
+      "flags": [],
+      "preview": "{\"message\": \"No Captures found for: truth.bahamut.com.tw/s01/202501/forum/47099/6a10a59affc2898f06f6fff7943c6091.GIF\"}"
+    }
+  ],
+  "urlscan": [
+    {
+      "query": "domain:chal3.teagod.tech",
+      "status": 200,
+      "rows": [],
+      "flags": []
+    },
+    {
+      "query": "page.url:\"chal3.teagod.tech\"",
+      "status": 200,
+      "rows": [],
+      "flags": []
+    },
+    {
+      "query": "page.url:\"flag-cucumber\"",
+      "status": 200,
+      "rows": [],
+      "flags": []
+    },
+    {
+      "query": "page.url:\"cucumber-farm\"",
+      "status": 200,
+      "rows": [],
+      "flags": []
+    },
+    {
+      "query": "page.url:\"6a10a59affc2898f06f6fff7943c6091\"",
+      "status": 200,
+      "rows": [],
+      "flags": []
+    }
+  ],
+  "flags": [],
+  "commoncrawl_index_error": "",
+  "commoncrawl_indexes": [
+    {
+      "id": "CC-MAIN-2026-25",
+      "name": "June 2026 Index"
+    },
+    {
+      "id": "CC-MAIN-2026-21",
+      "name": "May 2026 Index"
+    },
+    {
+      "id": "CC-MAIN-2026-17",
+      "name": "April 2026 Index"
+    },
+    {
+      "id": "CC-MAIN-2026-12",
+      "name": "March 2026 Index"
+    },
+    {
+      "id": "CC-MAIN-2026-08",
+      "name": "February 2026 Index"
+    }
+  ],
+  "nonempty": 0
+}

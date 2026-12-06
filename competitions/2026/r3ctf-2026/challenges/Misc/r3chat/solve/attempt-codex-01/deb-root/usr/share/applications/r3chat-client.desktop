@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=R3Chat
+Exec=/opt/R3Chat/r3chat-client %U
+Terminal=false
+Type=Application
+Icon=r3chat-client
+StartupWMClass=R3Chat
+Comment=R3Chat — Electron + React DM chat client
+Categories=Network;

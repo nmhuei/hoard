@@ -1,0 +1,486 @@
+{
+  "catalog": "/work/handout/captured-live/api_state.json",
+  "flags": [],
+  "counts": {
+    "upgrades": 21,
+    "badges": 17,
+    "consumables": 4,
+    "achievements": 38,
+    "events": 5
+  },
+  "duplicate_ids": [],
+  "nfkc_id_collisions": {},
+  "unicode_anomalies": [
+    {
+      "path": "$.state.rank.next",
+      "issue": "nfkc_changes",
+      "value": "下一階段：100",
+      "nfkc": "下一階段:100"
+    },
+    {
+      "path": "$.upgrades[0].description",
+      "issue": "nfkc_changes",
+      "value": "挑選更好的品種，每次點擊多採 1 根。",
+      "nfkc": "挑選更好的品種,每次點擊多採 1 根。"
+    },
+    {
+      "path": "$.upgrades[1].description",
+      "issue": "nfkc_changes",
+      "value": "採收更順手，每次點擊多採 2 根。",
+      "nfkc": "採收更順手,每次點擊多採 2 根。"
+    },
+    {
+      "path": "$.upgrades[2].description",
+      "issue": "nfkc_changes",
+      "value": "更快收成，每秒自動獲得 0.6 根。",
+      "nfkc": "更快收成,每秒自動獲得 0.6 根。"
+    },
+    {
+      "path": "$.upgrades[3].description",
+      "issue": "nfkc_changes",
+      "value": "土壤更肥沃，每次點擊多採 5 根。",
+      "nfkc": "土壤更肥沃,每次點擊多採 5 根。"
+    },
+    {
+      "path": "$.upgrades[4].description",
+      "issue": "nfkc_changes",
+      "value": "穩定灌溉，每秒自動獲得 3 根。",
+      "nfkc": "穩定灌溉,每秒自動獲得 3 根。"
+    },
+    {
+      "path": "$.upgrades[5].description",
+      "issue": "nfkc_changes",
+      "value": "讓花期更穩定，每秒自動獲得 8 根。",
+      "nfkc": "讓花期更穩定,每秒自動獲得 8 根。"
+    },
+    {
+      "path": "$.upgrades[6].description",
+      "issue": "nfkc_changes",
+      "value": "全年生產，每秒自動獲得 16 根。",
+      "nfkc": "全年生產,每秒自動獲得 16 根。"
+    },
+    {
+      "path": "$.upgrades[7].description",
+      "issue": "nfkc_changes",
+      "value": "有人幫忙採收，每次點擊多採 6 根、每秒多 32 根。",
+      "nfkc": "有人幫忙採收,每次點擊多採 6 根、每秒多 32 根。"
+    },
+    {
+      "path": "$.upgrades[8].description",
+      "issue": "nfkc_changes",
+      "value": "科研加成，每次點擊多採 18 根、每秒多 45 根。",
+      "nfkc": "科研加成,每次點擊多採 18 根、每秒多 45 根。"
+    },
+    {
+      "path": "$.upgrades[9].description",
+      "issue": "nfkc_changes",
+      "value": "精準巡田，每秒自動獲得 180 根。",
+      "nfkc": "精準巡田,每秒自動獲得 180 根。"
+    },
+    {
+      "path": "$.upgrades[10].description",
+      "issue": "nfkc_changes",
+      "value": "打通銷路，每次點擊多採 80 根、每秒多 420 根。",
+      "nfkc": "打通銷路,每次點擊多採 80 根、每秒多 420 根。"
+    },
+    {
+      "path": "$.upgrades[11].description",
+      "issue": "nfkc_changes",
+      "value": "垂直栽培小黃瓜，每秒自動獲得 1,500 根。",
+      "nfkc": "垂直栽培小黃瓜,每秒自動獲得 1,500 根。"
+    },
+    {
+      "path": "$.upgrades[12].description",
+      "issue": "nfkc_changes",
+      "value": "把採收流程機械化，每次點擊多 350 根、每秒多 600 根。",
+      "nfkc": "把採收流程機械化,每次點擊多 350 根、每秒多 600 根。"
+    },
+    {
+      "path": "$.upgrades[13].description",
+      "issue": "nfkc_changes",
+      "value": "副產品反哺農場，每秒自動獲得 5,000 根。",
+      "nfkc": "副產品反哺農場,每秒自動獲得 5,000 根。"
+    },
+    {
+      "path": "$.upgrades[14].description",
+      "issue": "nfkc_changes",
+      "value": "保存高產基因，每次點擊多 1,200 根、每秒多 8,500 根。",
+      "nfkc": "保存高產基因,每次點擊多 1,200 根、每秒多 8,500 根。"
+    },
+    {
+      "path": "$.upgrades[15].description",
+      "issue": "nfkc_changes",
+      "value": "預測最佳收成窗口，每秒自動獲得 28,000 根。",
+      "nfkc": "預測最佳收成窗口,每秒自動獲得 28,000 根。"
+    },
+    {
+      "path": "$.upgrades[16].description",
+      "issue": "nfkc_changes",
+      "value": "全天候採收，每次點擊多 5,000 根、每秒多 65,000 根。",
+      "nfkc": "全天候採收,每次點擊多 5,000 根、每秒多 65,000 根。"
+    },
+    {
+      "path": "$.upgrades[17].description",
+      "issue": "nfkc_changes",
+      "value": "高速運送鮮脆小黃瓜，每秒自動獲得 220,000 根。",
+      "nfkc": "高速運送鮮脆小黃瓜,每秒自動獲得 220,000 根。"
+    },
+    {
+      "path": "$.upgrades[18].description",
+      "issue": "nfkc_changes",
+      "value": "全球訂單湧入，每次點擊多 18,000 根、每秒多 520,000 根。",
+      "nfkc": "全球訂單湧入,每次點擊多 18,000 根、每秒多 520,000 根。"
+    },
+    {
+      "path": "$.upgrades[19].description",
+      "issue": "nfkc_changes",
+      "value": "在低軌道種植小黃瓜，每秒自動獲得 2,000,000 根。",
+      "nfkc": "在低軌道種植小黃瓜,每秒自動獲得 2,000,000 根。"
+    },
+    {
+      "path": "$.upgrades[20].description",
+      "issue": "nfkc_changes",
+      "value": "同時收成多個可能性，每次點擊多 100,000 根、每秒多 8,000,000 根。",
+      "nfkc": "同時收成多個可能性,每次點擊多 100,000 根、每秒多 8,000,000 根。"
+    },
+    {
+      "path": "$.badges[0].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖灑水器；升級提升灑水器效率。",
+      "nfkc": "Lv.1 解鎖灑水器;升級提升灑水器效率。"
+    },
+    {
+      "path": "$.badges[1].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖授粉箱；升級提升授粉箱效率。",
+      "nfkc": "Lv.1 解鎖授粉箱;升級提升授粉箱效率。"
+    },
+    {
+      "path": "$.badges[2].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖溫室；升級提升溫室效率。",
+      "nfkc": "Lv.1 解鎖溫室;升級提升溫室效率。"
+    },
+    {
+      "path": "$.badges[3].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖採收隊；升級提升採收隊效率。",
+      "nfkc": "Lv.1 解鎖採收隊;升級提升採收隊效率。"
+    },
+    {
+      "path": "$.badges[4].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖醃瓜實驗室；升級提升實驗室效率。",
+      "nfkc": "Lv.1 解鎖醃瓜實驗室;升級提升實驗室效率。"
+    },
+    {
+      "path": "$.badges[5].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖灌溉無人機；升級提升無人機效率。",
+      "nfkc": "Lv.1 解鎖灌溉無人機;升級提升無人機效率。"
+    },
+    {
+      "path": "$.badges[6].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖市場合約；升級提升合約效率。",
+      "nfkc": "Lv.1 解鎖市場合約;升級提升合約效率。"
+    },
+    {
+      "path": "$.badges[7].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖水培架；升級提升水培架效率。",
+      "nfkc": "Lv.1 解鎖水培架;升級提升水培架效率。"
+    },
+    {
+      "path": "$.badges[8].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖小黃瓜壓榨機；升級提升壓榨機效率。",
+      "nfkc": "Lv.1 解鎖小黃瓜壓榨機;升級提升壓榨機效率。"
+    },
+    {
+      "path": "$.badges[9].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖發酵槽群；升級提升發酵槽效率。",
+      "nfkc": "Lv.1 解鎖發酵槽群;升級提升發酵槽效率。"
+    },
+    {
+      "path": "$.badges[10].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖種子銀行；升級提升種子銀行效率。",
+      "nfkc": "Lv.1 解鎖種子銀行;升級提升種子銀行效率。"
+    },
+    {
+      "path": "$.badges[11].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖氣象塔；升級提升氣象塔效率。",
+      "nfkc": "Lv.1 解鎖氣象塔;升級提升氣象塔效率。"
+    },
+    {
+      "path": "$.badges[12].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖採收機器人；升級提升機器人效率。",
+      "nfkc": "Lv.1 解鎖採收機器人;升級提升機器人效率。"
+    },
+    {
+      "path": "$.badges[13].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖冷鏈鐵道；升級提升鐵道效率。",
+      "nfkc": "Lv.1 解鎖冷鏈鐵道;升級提升鐵道效率。"
+    },
+    {
+      "path": "$.badges[14].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖出口港；升級提升出口港效率。",
+      "nfkc": "Lv.1 解鎖出口港;升級提升出口港效率。"
+    },
+    {
+      "path": "$.badges[15].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖軌道農場；升級提升軌道農場效率。",
+      "nfkc": "Lv.1 解鎖軌道農場;升級提升軌道農場效率。"
+    },
+    {
+      "path": "$.badges[16].description",
+      "issue": "nfkc_changes",
+      "value": "Lv.1 解鎖量子溫室；升級提升量子溫室效率。",
+      "nfkc": "Lv.1 解鎖量子溫室;升級提升量子溫室效率。"
+    },
+    {
+      "path": "$.consumables[0].description",
+      "issue": "nfkc_changes",
+      "value": "清爽補水，降低 25 點疲勞。",
+      "nfkc": "清爽補水,降低 25 點疲勞。"
+    },
+    {
+      "path": "$.consumables[1].description",
+      "issue": "nfkc_changes",
+      "value": "短暫休息，降低 55 點疲勞。",
+      "nfkc": "短暫休息,降低 55 點疲勞。"
+    },
+    {
+      "path": "$.consumables[2].description",
+      "issue": "nfkc_changes",
+      "value": "讓手感回來，清空疲勞。",
+      "nfkc": "讓手感回來,清空疲勞。"
+    }
+  ],
+  "numeric_issues": [
+    {
+      "path": "$.consumables[3].cost",
+      "issue": "huge_number",
+      "value": 99999999999999999999
+    }
+  ],
+  "reference_issues": [],
+  "flag_item": {
+    "id": "flag-cucumber",
+    "name": "金色小黃瓜",
+    "icon": "金",
+    "description": "神秘功能的金色小黃瓜?",
+    "cost": 99999999999999999999,
+    "scale": 1,
+    "effect": {
+      "type": "revealFlag"
+    },
+    "count": 0,
+    "canBuy": false
+  },
+  "upgrade_best_static_ratios": [
+    {
+      "id": "bee-box",
+      "cost": 520.0,
+      "scale": 1.21,
+      "perClick": 0,
+      "cps": 8,
+      "benefit20s": 160.0,
+      "cost_per_benefit20s": 3.25
+    },
+    {
+      "id": "sprinkler",
+      "cost": 220.0,
+      "scale": 1.2,
+      "perClick": 0,
+      "cps": 3,
+      "benefit20s": 60.0,
+      "cost_per_benefit20s": 3.6666666666666665
+    },
+    {
+      "id": "greenhouse",
+      "cost": 1200.0,
+      "scale": 1.22,
+      "perClick": 0,
+      "cps": 16,
+      "benefit20s": 320.0,
+      "cost_per_benefit20s": 3.75
+    },
+    {
+      "id": "farmhands",
+      "cost": 3200.0,
+      "scale": 1.23,
+      "perClick": 6,
+      "cps": 32,
+      "benefit20s": 646.0,
+      "cost_per_benefit20s": 4.953560371517028
+    },
+    {
+      "id": "basket",
+      "cost": 60.0,
+      "scale": 1.18,
+      "perClick": 0,
+      "cps": 0.6,
+      "benefit20s": 12.0,
+      "cost_per_benefit20s": 5.0
+    },
+    {
+      "id": "drone-irrigation",
+      "cost": 25000.0,
+      "scale": 1.27,
+      "perClick": 0,
+      "cps": 180,
+      "benefit20s": 3600.0,
+      "cost_per_benefit20s": 6.944444444444445
+    },
+    {
+      "id": "pickle-lab",
+      "cost": 7200.0,
+      "scale": 1.25,
+      "perClick": 18,
+      "cps": 45,
+      "benefit20s": 918.0,
+      "cost_per_benefit20s": 7.8431372549019605
+    },
+    {
+      "id": "seed-pouch",
+      "cost": 8.0,
+      "scale": 1.15,
+      "perClick": 1,
+      "cps": 0,
+      "benefit20s": 1.0,
+      "cost_per_benefit20s": 8.0
+    },
+    {
+      "id": "market-contract",
+      "cost": 120000.0,
+      "scale": 1.28,
+      "perClick": 80,
+      "cps": 420,
+      "benefit20s": 8480.0,
+      "cost_per_benefit20s": 14.150943396226415
+    },
+    {
+      "id": "gloves",
+      "cost": 35.0,
+      "scale": 1.16,
+      "perClick": 2,
+      "cps": 0,
+      "benefit20s": 2.0,
+      "cost_per_benefit20s": 17.5
+    },
+    {
+      "id": "compost",
+      "cost": 140.0,
+      "scale": 1.19,
+      "perClick": 5,
+      "cps": 0,
+      "benefit20s": 5.0,
+      "cost_per_benefit20s": 28.0
+    },
+    {
+      "id": "hydroponic-rack",
+      "cost": 1800000.0,
+      "scale": 1.32,
+      "perClick": 0,
+      "cps": 1500,
+      "benefit20s": 30000.0,
+      "cost_per_benefit20s": 60.0
+    }
+  ],
+  "event_shapes": [
+    {
+      "id": "boom",
+      "weight": 3,
+      "duration": 600,
+      "fields": [
+        "cooldown",
+        "description",
+        "duration",
+        "effect",
+        "icon",
+        "id",
+        "name",
+        "weight"
+      ],
+      "negative_fields": {},
+      "huge_fields": {}
+    },
+    {
+      "id": "cat-keyboard",
+      "weight": 5,
+      "duration": 0,
+      "fields": [
+        "cooldown",
+        "description",
+        "duration",
+        "effect",
+        "icon",
+        "id",
+        "name",
+        "weight"
+      ],
+      "negative_fields": {},
+      "huge_fields": {}
+    },
+    {
+      "id": "hacker",
+      "weight": 2,
+      "duration": 0,
+      "fields": [
+        "cooldown",
+        "description",
+        "duration",
+        "effect",
+        "icon",
+        "id",
+        "name",
+        "weight"
+      ],
+      "negative_fields": {},
+      "huge_fields": {}
+    },
+    {
+      "id": "rain",
+      "weight": 6,
+      "duration": 300,
+      "fields": [
+        "cooldown",
+        "description",
+        "duration",
+        "effect",
+        "icon",
+        "id",
+        "name",
+        "weight"
+      ],
+      "negative_fields": {},
+      "huge_fields": {}
+    },
+    {
+      "id": "tired-hands",
+      "weight": 3,
+      "duration": 0,
+      "fields": [
+        "cooldown",
+        "description",
+        "duration",
+        "effect",
+        "icon",
+        "id",
+        "name",
+        "weight"
+      ],
+      "negative_fields": {},
+      "huge_fields": {}
+    }
+  ],
+  "decoded_text_candidates": []
+}

@@ -1,0 +1,15 @@
+filename=/snapshot/chal/src/auth.js
+typeof=object
+keys=sha256Hex,issueSession,clearSession,findUser,currentUser,requireLogin
+## export sha256Hex type=function
+function sha256Hex() { [native code] }
+## export issueSession type=function
+function issueSession() { [native code] }
+## export clearSession type=function
+function clearSession() { [native code] }
+## export findUser type=function
+function findUser() { [native code] }
+## export currentUser type=function
+function currentUser() { [native code] }
+## export requireLogin type=function
+function requireLogin() { [native code] }

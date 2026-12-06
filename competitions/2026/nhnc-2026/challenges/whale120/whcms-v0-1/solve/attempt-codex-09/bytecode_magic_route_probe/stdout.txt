@@ -1,0 +1,52 @@
+{
+  "loadErrors": [
+    {
+      "logical": "/snapshot/chal/src/server.js",
+      "loadError": "TypeError: undefined is not a function\n    at Object.<anonymous> (/snapshot/chal/src/server.js)\n    at loadModule (/work/solve/attempt-codex-09/bytecode_magic_route_probe.js:221:13)\n    at Object.<anonymous> (/work/solve/attempt-codex-09/bytecode_magic_route_probe.js:228:1)\n    at Module._compile (node:internal/modules/cjs/loader:1833:14)\n    at Object..js (node:internal/modules/cjs/loader:1964:10)\n    at Module.load (node:internal/modules/cjs/loader:1556:32)\n    at Module._load (node:internal/modules/cjs/loader:1358:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47",
+      "exportKeys": []
+    },
+    {
+      "logical": "/snapshot/chal/src/config.js",
+      "loadError": null,
+      "exportKeys": [
+        "APP_ROOT",
+        "DATA_DIR",
+        "CONFIG_DIR",
+        "LOG_DIR",
+        "UPLOAD_DIR",
+        "DB_PATH",
+        "META_PATH",
+        "PUBLIC_KEY_PATH",
+        "PRIVATE_KEY_PATH",
+        "SIGNER_SECRET_PATH",
+        "SIGNER_URL",
+        "HTTP_PORT",
+        "SIGNER_PORT",
+        "WS_SOCKET_PATH"
+      ]
+    },
+    {
+      "logical": "/snapshot/chal/src/auth.js",
+      "loadError": null,
+      "exportKeys": [
+        "sha256Hex",
+        "issueSession",
+        "clearSession",
+        "findUser",
+        "currentUser",
+        "requireLogin"
+      ]
+    },
+    {
+      "logical": "/snapshot/chal/src/logger.js",
+      "loadError": null,
+      "exportKeys": [
+        "appendLog",
+        "requestLogger"
+      ]
+    }
+  ],
+  "routeLike": [],
+  "registeredCount": 0,
+  "requireCount": 17
+}

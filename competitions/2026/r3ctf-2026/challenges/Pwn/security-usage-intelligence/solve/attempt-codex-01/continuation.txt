@@ -1,0 +1,14 @@
+CONTRACT REMINDER — this is a PERSISTENT solve session, not a one-shot turn, and it is still OPEN.
+Your previous turn ended WITHOUT a verified flag; ending a turn with no flag is a contract FAILURE,
+not completion. RESUME now and keep working:
+  (1) Re-read `solve/INBOX.md` (at the challenge root) AND your own attempt findings.md — the operator or
+      orchestrator may have appended a mid-flight hint/instance-URL/re-steer, and findings.md is the record
+      of what you have ALREADY tried (do not blind-repeat any dead end recorded there).
+  (2) Pick a genuinely NEW, concrete angle on the ACTUAL challenge — a different tool / technique / layer /
+      information source than anything already disproven. Running out of obvious ideas is NOT a stopping
+      condition; it is the trigger to deliberately invent and RUN a new one.
+  (3) Write a real, named script into your attempt folder and RUN it (untrusted/challenge ops via the
+      sandbox — run_in_sandbox / `sandbox/box`, never on the host), then record the result in findings.md.
+  (4) The moment you have a candidate flag, self-verify it via the verify_flag nonce gate and record it
+      with `report-progress <attempt> --flag '<flag>'`, then you may stop.
+Keep executing this loop until a VERIFIED flag lands or this window ends. Begin now.

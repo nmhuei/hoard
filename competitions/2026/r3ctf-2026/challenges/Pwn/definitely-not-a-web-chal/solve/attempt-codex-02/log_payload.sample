@@ -1,0 +1,3 @@
+PHP Warning: md5_file(/no/such/file
+echo CODEX_LOG_LINE_EXECUTED
+): Failed to open stream

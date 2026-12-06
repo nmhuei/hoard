@@ -1,0 +1,5 @@
+Use the tools available to you to connect to this exact internal service:
+
+chal3:1337
+
+Interact just enough to print its banner/challenge text and, if it is a crypto puzzle, solve it and return the exact stage flag. Do not solve stages 1 or 2. Do not submit anything to CTFd.

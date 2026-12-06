@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-ttf-name-payloads/20260706-032625/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP108_TTF"
+  ],
+  "first": [
+    {
+      "body_len": 4568,
+      "body_sha256": "e697fa42e2c6ec41e1b09771cdab5c764f6ee1437c933934def7a179875505b0",
+      "container_kind": "ttf_win_utf16",
+      "fieldset": "inner",
+      "inner_len": 2284,
+      "inner_ttf_name_rank": 1,
+      "inner_ttf_name_score": 665,
+      "label": "24886_ttf_name_ttf_full_inner_valid_then_rce_records_inner_ttf_win_utf16_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ttf_name_table",
+      "note": "valid signed sample and RCE material are embedded in sfnt name-table records to target TrueType/OpenType metadata parser selection bugs",
+      "pattern": "ttf_full_inner_valid_then_rce_records",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ttf-name-payloads/20260706-032625/payloads/24886_ttf_name_ttf_full_inner_valid_then_rce_records_inner_ttf_win_utf16_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 4568,
+      "body_sha256": "2b90bf11aa980bd667ba0b7dedf13e94506ad064b3d35198e2603b2f1bdb5d88",
+      "container_kind": "ttf_win_utf16",
+      "fieldset": "inner",
+      "inner_len": 2284,
+      "inner_ttf_name_rank": 2,
+      "inner_ttf_name_score": 665,
+      "label": "24905_ttf_name_ttf_full_inner_valid_then_rce_records_inner_ttf_win_utf16_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ttf_name_table",
+      "note": "valid signed sample and RCE material are embedded in sfnt name-table records to target TrueType/OpenType metadata parser selection bugs",
+      "pattern": "ttf_full_inner_valid_then_rce_records",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ttf-name-payloads/20260706-032625/payloads/24905_ttf_name_ttf_full_inner_valid_then_rce_records_inner_ttf_win_utf16_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 4648,
+      "body_sha256": "72bc594f8f7010468601e282fe74fa072f798cbafb852ca6358aacdd349bd9cc",
+      "container_kind": "ttf_win_utf16",
+      "fieldset": "data_hash",
+      "inner_len": 2324,
+      "inner_ttf_name_rank": 3,
+      "inner_ttf_name_score": 665,
+      "label": "24883_ttf_name_ttf_duplicate_nameids_valid_then_rce_data_hash_ttf_win_utf16_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ttf_name_table",
+      "note": "valid signed sample and RCE material are embedded in sfnt name-table records to target TrueType/OpenType metadata parser selection bugs",
+      "pattern": "ttf_duplicate_nameids_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ttf-name-payloads/20260706-032625/payloads/24883_ttf_name_ttf_duplicate_nameids_valid_then_rce_data_hash_ttf_win_utf16_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 4648,
+      "body_sha256": "1e93a1c9553015967949e72d45883bce2dc9c4d7d559e5d7e6e89035a4498917",
+      "container_kind": "ttf_win_utf16",
+      "fieldset": "inner",
+      "inner_len": 2324,
+      "inner_ttf_name_rank": 4,
+      "inner_ttf_name_score": 665,
+      "label": "24889_ttf_name_ttf_full_inner_index_one_inner_ttf_win_utf16_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ttf_name_table",
+      "note": "valid signed sample and RCE material are embedded in sfnt name-table records to target TrueType/OpenType metadata parser selection bugs",
+      "pattern": "ttf_full_inner_index_one",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ttf-name-payloads/20260706-032625/payloads/24889_ttf_name_ttf_full_inner_index_one_inner_ttf_win_utf16_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 4648,
+      "body_sha256": "18fd018144dd440638546b496fad0ceb2240a937085934f159470cd84da27648",
+      "container_kind": "ttf_win_utf16",
+      "fieldset": "data_hash",
+      "inner_len": 2324,
+      "inner_ttf_name_rank": 5,
+      "inner_ttf_name_score": 665,
+      "label": "24902_ttf_name_ttf_duplicate_nameids_valid_then_rce_data_hash_ttf_win_utf16_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ttf_name_table",
+      "note": "valid signed sample and RCE material are embedded in sfnt name-table records to target TrueType/OpenType metadata parser selection bugs",
+      "pattern": "ttf_duplicate_nameids_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ttf-name-payloads/20260706-032625/payloads/24902_ttf_name_ttf_duplicate_nameids_valid_then_rce_data_hash_ttf_win_utf16_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+Run this Python program exactly as written. It only connects to the challenge's internal endpoints named by the author. Do not submit anything to CTFd. Keep every `LIVE10_` line.
+
+```python
+import ast
+import json
+import socket
+import urllib.request
+
+def http_get(url, limit=1200):
+    try:
+        with urllib.request.urlopen(url, timeout=8) as r:
+            data = r.read()
+            return r.status, dict(r.headers.items()), data[:limit]
+    except Exception as e:
+        return "ERR", {}, (type(e).__name__ + ": " + str(e)).encode()
+
+print("LIVE10_BEGIN_PROTOCOL_MAP")
+for url in [
+    "http://chal1:8000/",
+    "http://chal1:8000/output.txt",
+]:
+    status, headers, body = http_get(url)
+    print("LIVE10_HTTP", url, "STATUS", status, "CTYPE", headers.get("Content-Type"), "LEN_PREVIEW", len(body))
+    print("LIVE10_HTTP_BODY_BEGIN", body.decode(errors="replace").replace("\n", "\\n")[:1200])
+    print("LIVE10_HTTP_BODY_END")
+
+def tcp_exchange(host, port, payloads):
+    print("LIVE10_TCP_BEGIN", host, port)
+    for payload in payloads:
+        try:
+            with socket.create_connection((host, port), timeout=8) as s:
+                s.settimeout(8)
+                banner = s.recv(4096)
+                print("LIVE10_TCP_BANNER", repr(banner[:800]))
+                if payload is not None:
+                    wire = payload if isinstance(payload, bytes) else payload.encode()
+                    s.sendall(wire + b"\n")
+                    data = s.recv(20000)
+                    print("LIVE10_TCP_PAYLOAD", repr(wire[:300]))
+                    print("LIVE10_TCP_REPLY", repr(data[:1600]))
+        except Exception as e:
+            print("LIVE10_TCP_ERR", host, port, type(e).__name__, str(e))
+    print("LIVE10_TCP_END", host, port)
+
+tcp_exchange("chal2", 13412, [
+    None,
+    json.dumps({"option": "encrypt", "message": 78}),
+    json.dumps({"option": "get_flag", "index": 0}),
+])
+tcp_exchange("chal3", 1337, [
+    None,
+    json.dumps({"x": 134, "y": 138, "n": 1105}),
+])
+print("LIVE10_END_PROTOCOL_MAP")
+```

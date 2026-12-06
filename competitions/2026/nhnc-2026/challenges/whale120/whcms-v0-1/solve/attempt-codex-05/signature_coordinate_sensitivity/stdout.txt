@@ -1,0 +1,11 @@
+{
+  "signature_hex_len": 80,
+  "coordinate_count": 40,
+  "mutation_trials": 160,
+  "accepted_mutations": [],
+  "baseline": {
+    "username": "reader",
+    "role": "member",
+    "exp": "1783228068"
+  }
+}

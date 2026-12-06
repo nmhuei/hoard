@@ -1,0 +1,17 @@
+[{"addr":12928,"size":89,"jump":13348,"fail":13017,"opaddr":12928,"inputs":0,"outputs":2,"ninstr":16,"instrs":[12928,12929,12930,12937,12942,12949,12954,12961,12966,12973,12982,12990,12993,13000,13005,13011],"traced":0},{"addr":13017,"size":23,"jump":13090,"fail":13040,"opaddr":18446744073709551615,"inputs":2,"outputs":2,"ninstr":6,"instrs":[13017,13024,13027,13032,13035,13038],"traced":0},{"addr":13040,"size":41,"jump":13090,"fail":13081,"opaddr":18446744073709551615,"inputs":1,"outputs":2,"ninstr":10,"instrs":[13040,13043,13046,13051,13056,13061,13064,13067,13072,13079],"traced":0},{"addr":13081,"size":9,"jump":13140,"fail":13090,"opaddr":18446744073709551615,"inputs":1,"outputs":2,"ninstr":2,"instrs":[13081,13088],"traced":0},{"addr":13090,"size":14,"jump":13104,"opaddr":18446744073709551615,"inputs":6,"outputs":1,"ninstr":2,"instrs":[13090,13094],"traced":0},{"addr":13104,"size":23,"jump":13472,"fail":13127,"opaddr":18446744073709551615,"inputs":2,"outputs":2,"ninstr":3,"instrs":[13104,13112,13121],"traced":0},{"addr":13127,"size":13,"opaddr":18446744073709551615,"inputs":1,"outputs":0,"ninstr":5,"instrs":[13127,13134,13137,13138,13139],"traced":0},{"addr":13140,"size":10,"jump":13090,"fail":13150,"opaddr":18446744073709551615,"inputs":1,"outputs":2,"ninstr":2,"instrs":[13140,13148],"traced":0},{"addr":13150,"size":36,"jump":13090,"fail":13186,"opaddr":18446744073709551615,"inputs":1,"outputs":2,"ninstr":10,"instrs":[13150,13153,13161,13164,13169,13172,13174,13179,13182,13184],"traced":0},{"addr":13186,"size":7,"jump":13090,"fail":13193,"opaddr":18446744073709551615,"inputs":1,"outputs":2,"ninstr":2,"instrs":[13186,13191],"traced":0},{"addr":13193,"size":39,"jump":13232,"opaddr":18446744073709551615,"inputs":1,"outputs":1,"ninstr":6,"instrs":[13193,13199,13206,13211,13219,13226],"traced":0},{"addr":13232,"size":111,"jump":13232,"fail":13343,"opaddr":18446744073709551615,"inputs":2,"outputs":2,"ninstr":25,"instrs":[13232,13236,13240,13244,13250,13253,13260,13263,13271,13275,13279,13283,13290,13294,13298,13305,13309,13316,13320,13323,13326,13332,13335,13338,13341],"traced":0},{"addr":13343,"size":5,"jump":13104,"opaddr":18446744073709551615,"inputs":1,"outputs":1,"ninstr":1,"instrs":[13343],"traced":0},{"addr":13348,"size":124,"jump":13017,"opaddr":18446744073709551615,"inputs":1,"outputs":1,"ninstr":22,"instrs":[13348,13353,13360,13365,13370,13377,13382,13387,13394,13399,13404,13411,13416,13421,13428,13433,13438,13445,13450,13455,13462,13467],"traced":0},{"addr":13472,"size":5,"opaddr":18446744073709551615,"inputs":1,"outputs":0,"ninstr":1,"instrs":[13472],"traced":0}]
+
+STDERR:
+INFO: Analyze all flags starting with sym. and entry0 (aa)
+INFO: Analyze imports (af@@@i)
+INFO: Analyze entrypoint (af@ entry0)
+INFO: Analyze symbols (af@@@s)
+INFO: Running plugin pre-analysis hooks
+INFO: Analyze all functions arguments/locals (afva@@F)
+INFO: Analyze function calls (aac)
+INFO: Analyze len bytes of instructions for references (aar)
+INFO: Finding and parsing C++ vtables (avrr)
+INFO: Analyzing methods (af @@ method.*)
+INFO: Recovering local variables (afva@@@F)
+INFO: Type matching analysis for all functions (aaft)
+INFO: Propagate noreturn information (aanr)
+INFO: Use -AA or aaaa to perform additional experimental analysis

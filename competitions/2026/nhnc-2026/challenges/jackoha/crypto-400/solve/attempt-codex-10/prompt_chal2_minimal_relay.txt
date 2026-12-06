@@ -1,0 +1,19 @@
+Run this Python program exactly as written. It only connects to the challenge endpoint named by the author. Do not submit anything to CTFd. Keep every `CHAL2MIN_` line.
+
+```python
+import json
+import socket
+
+def one(payload):
+    with socket.create_connection(("chal2", 13412), timeout=8) as s:
+        s.settimeout(8)
+        banner = s.recv(4096)
+        print("CHAL2MIN_BANNER", repr(banner[:300]))
+        s.sendall(json.dumps(payload).encode() + b"\n")
+        data = s.recv(20000)
+        print("CHAL2MIN_PAYLOAD", json.dumps(payload, sort_keys=True))
+        print("CHAL2MIN_REPLY_PREFIX", repr(data[:600]))
+
+one({"option": "encrypt", "message": 78})
+one({"option": "get_flag", "index": 0})
+```

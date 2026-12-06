@@ -1,0 +1,6 @@
+name: "Third Time's the Charm"
+category: "OSINT"
+status: solved
+tier: T1
+flag: "boroCTF{Nightmare_Eclipse}"
+solved_by: user

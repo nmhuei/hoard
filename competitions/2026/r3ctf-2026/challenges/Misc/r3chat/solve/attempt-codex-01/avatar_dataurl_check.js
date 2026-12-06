@@ -1,0 +1,2 @@
+const {ChatClient}=require('./asar/electron/chat-client.js');
+(async()=>{const host=process.argv[2],port=Number(process.argv[3]); const c=new ChatClient({host,port}); await c.login('aaaa_a9014a','681249ce7dd5da06'); const u=await c.avatarDataUrl('/avatars/fb90bcd9d999762e.png'); console.log(u.slice(0,300)); console.log('LEN', u.length); process.exit(0);})().catch(e=>{console.error(e.stack||e); process.exit(1);});

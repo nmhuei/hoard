@@ -1,0 +1,49 @@
+WARN: Relocs has not been applied. Please use `-e bin.relocs.apply=true` or `-e bin.cache=true` next time
+INFO: Analyze all flags starting with sym. and entry0 (aa)
+INFO: Analyze imports (af@@@i)
+INFO: Analyze entrypoint (af@ entry0)
+INFO: Analyze symbols (af@@@s)
+INFO: Running plugin pre-analysis hooks
+INFO: Analyze all functions arguments/locals (afva@@F)
+INFO: Analyze function calls (aac)
+INFO: Analyze len bytes of instructions for references (aar)
+INFO: Finding and parsing C++ vtables (avrr)
+INFO: Analyzing methods (af @@ method.*)
+INFO: Recovering local variables (afva@@@F)
+INFO: Type matching analysis for all functions (aaft)
+INFO: Propagate noreturn information (aanr)
+INFO: Use -AA or aaaa to perform additional experimental analysis
+[0m0x000011c0    1     10 sym.imp.getenv[0m
+[0m0x000011d0    1     10 sym.imp.__errno_location[0m
+[0m0x000011e0    1     10 sym.imp.unlink[0m
+[0m0x000011f0    1     10 sym.imp.write[0m
+[0m0x00001200    1     10 sym.imp.getpid[0m
+[0m0x00001210    1     10 sym.imp.fclose[0m
+[0m0x00001220    1     10 sym.imp.__stack_chk_fail[0m
+[0m0x00001230    1     10 sym.imp.mmap[0m
+[0m0x00001240    1     10 sym.imp.lseek[0m
+[0m0x00001250    1     10 sym.imp.close[0m
+[0m0x00001260    1     10 sym.imp.fgets[0m
+[0m0x00001270    1     10 sym.imp.fexecve[0m
+[0m0x00001280    1     10 sym.imp.syscall[0m
+[0m0x00001290    1     10 sym.imp.prctl[0m
+[0m0x000012a0    1     10 sym.imp.time[0m
+[0m0x000012b0    1     10 sym.imp.__isoc23_strtol[0m
+[0m0x000012c0    1     10 sym.imp.mkstemp[0m
+[0m0x000012d0    1     10 sym.imp.munmap[0m
+[0m0x000012e0    1     10 sym.imp.fchmod[0m
+[0m0x000012f0    1     10 sym.imp.madvise[0m
+[0m0x00001300    1     10 sym.imp.mprotect[0m
+[0m0x00001310    1     10 sym.imp.fopen[0m
+[0m0x00001320    1     10 sym.imp.sysconf[0m
+[0m0x00001330    1     10 sym.imp.__ctype_b_loc[0m
+[0m0x00001980    1     37 entry0[0m
+[0m0x00001340   68   1583 main[0m
+[0m0x00001a60    5     60 entry.init0[0m
+[0m0x00001a20    5     54 entry.fini0[0m
+[0m0x000011b0    1     10 fcn.000011b0[0m
+[0m0x000019b0    4     34 fcn.000019b0[0m
+[0m0x00001ab0   22    293 fcn.00001ab0[0m
+[0m0x00001a80    1     46 fcn.00001a80[0m
+[0m0x00001be0    9    100 fcn.00001be0[0m
+[0m0x00001c50    3     61 fcn.00001c50[0m

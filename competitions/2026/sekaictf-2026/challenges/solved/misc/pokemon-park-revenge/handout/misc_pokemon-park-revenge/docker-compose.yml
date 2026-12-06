@@ -1,0 +1,10 @@
+services:
+  pkmn-park:
+    container_name: pkmn-park
+    build: .
+    ports:
+      - "3124:3000"
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp

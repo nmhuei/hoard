@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:orientation="0" android:id="@2131230944" android:layout_width="-2" android:layout_height="-2" android:baselineAligned="false" android:layoutDirection="0"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <include android:id="@2131230953" layout="@layout/material_time_chip" />
-    <include layout="@layout/material_clock_display_divider" />
-    <include android:id="@2131230956" layout="@layout/material_time_chip" />
-</LinearLayout>

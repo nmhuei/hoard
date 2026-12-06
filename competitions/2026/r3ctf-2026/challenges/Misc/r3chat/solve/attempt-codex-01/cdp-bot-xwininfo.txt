@@ -1,0 +1,1 @@
+solve/attempt-codex-01/cdp_probe.sh: line 21: xwininfo: command not found

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CRYPTO-400</title>
+  <style>
+    :root{color-scheme:dark;--bg:#212121;--panel:#171717;--panel2:#2f2f2f;--panel3:#262626;--text:#ececec;--muted:#aaa;--line:#3c3c3c;--ok:#10a37f;--danger:#ff8a8a;font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--text)}button,input,textarea{font:inherit}.app{min-height:100vh;display:grid;grid-template-rows:56px 1fr auto}header{height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;border-bottom:1px solid rgba(255,255,255,.07);background:rgba(33,33,33,.92);position:sticky;top:0;z-index:4;backdrop-filter:blur(12px)}.brand{display:flex;align-items:center;gap:10px;font-weight:700}.logo{width:30px;height:30px;display:grid;place-items:center;border:1px solid var(--line);border-radius:10px;background:var(--panel2)}.userbar{display:flex;gap:10px;align-items:center;color:var(--muted);font-size:14px}.ghost{border:1px solid var(--line);color:var(--text);background:transparent;border-radius:999px;padding:8px 12px;cursor:pointer}.ghost:hover{background:var(--panel2)}.layout{width:100%;max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr 330px;gap:18px;padding:24px 16px 10px}.chat{min-width:0}.welcome{text-align:center;margin:14vh auto 28px;max-width:620px}.welcome h1{font-size:clamp(30px,5vw,46px);letter-spacing:-.04em;margin:0 0 14px}.welcome p{color:var(--muted);line-height:1.8;margin:0}.message{display:grid;grid-template-columns:36px 1fr;gap:14px;padding:18px 0}.avatar{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800}.avatar.user{background:#4a5568}.avatar.assistant{background:var(--ok);color:white}.bubble{line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}.meta{color:var(--muted);font-size:13px;margin-top:8px}.stdout{background:#151515;border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:8px;white-space:pre-wrap;word-break:break-word}.side{position:sticky;top:76px;align-self:start;background:rgba(23,23,23,.86);border:1px solid var(--line);border-radius:20px;padding:16px}.side h2{font-size:18px;margin:0 0 8px}.side p{color:var(--muted);line-height:1.6;margin:0 0 12px;font-size:14px}.flag-input{width:100%;border:1px solid var(--line);background:#111;color:var(--text);border-radius:12px;padding:11px 12px;margin:7px 0;outline:0}.primary{width:100%;border:0;border-radius:12px;background:#f1f1f1;color:#111;font-weight:800;padding:12px 14px;margin-top:8px;cursor:pointer}.final{background:#11251f;border:1px solid rgba(16,163,127,.45);border-radius:12px;padding:12px;margin-top:12px;white-space:pre-wrap;word-break:break-word}.error{color:var(--danger);font-size:14px;margin-top:8px;min-height:20px}.composer-wrap{position:sticky;bottom:0;background:linear-gradient(transparent,var(--bg) 24%);padding:20px 12px 18px}.composer{max-width:790px;margin:0 auto;border:1px solid var(--line);background:var(--panel2);border-radius:26px;padding:10px 10px 10px 18px;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:end;box-shadow:0 12px 40px rgba(0,0,0,.22)}textarea{width:100%;max-height:210px;min-height:44px;resize:none;border:0;outline:0;background:transparent;color:var(--text);padding:10px 0;line-height:1.55}.send{width:38px;height:38px;border:0;border-radius:50%;background:#eee;color:#111;cursor:pointer;font-weight:900}.send:disabled,.primary:disabled{opacity:.45;cursor:not-allowed}.hint{max-width:790px;margin:8px auto 0;text-align:center;color:#8f8f8f;font-size:12px}.login-cover{position:fixed;inset:0;background:radial-gradient(circle at top,#343434,#171717 55%);z-index:20;display:grid;place-items:center;padding:20px}.login-card{width:min(480px,100%);background:rgba(33,33,33,.94);border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 30px 80px rgba(0,0,0,.45)}.login-card h1{margin:12px 0 8px;letter-spacing:-.03em}.login-card p{color:var(--muted);line-height:1.7;margin:0 0 18px}.token-input{width:100%;border:1px solid var(--line);background:#111;color:var(--text);border-radius:14px;padding:13px 14px;outline:0}.hidden{display:none!important}@media(max-width:900px){.layout{grid-template-columns:1fr}.side{position:static;order:-1}.brand span:last-child{display:none}}
+  </style>
+</head>
+<body>
+  <div id="loginCover" class="login-cover hidden">
+    <form id="loginForm" class="login-card">
+      <div class="logo">λ</div>
+      <h1>Sign in with a CTFd token</h1>
+      <p>Paste your CTFd access token to start the black-box agent session and submit the three stage flags.</p>
+      <input id="tokenInput" class="token-input" type="password" autocomplete="off" placeholder="CTFd access token" />
+      <button id="loginButton" class="primary" type="submit">Sign in</button>
+      <div id="loginError" class="error"></div>
+    </form>
+  </div>
+  <div class="app">
+    <header><div class="brand"><div class="logo">λ</div><span>CRYPTO-400</span></div><div class="userbar"><span id="userLabel">Not signed in</span><button id="logoutButton" class="ghost hidden">Sign out</button></div></header>
+    <main class="layout">
+      <section class="chat">
+        <div id="welcome" class="welcome"><h1>CRYPTO-400</h1><p>Send instructions to the agent. Only the final runner output is shown here.</p></div>
+        <div id="messages"></div>
+      </section>
+      <aside class="side">
+        <h2>Stage flag submission</h2>
+        <p>Submit all three stage flags. When all of them are correct, the final CTFd flag will be revealed.</p>
+        <input id="flag1" class="flag-input" placeholder="Flag 1" autocomplete="off" />
+        <input id="flag2" class="flag-input" placeholder="Flag 2" autocomplete="off" />
+        <input id="flag3" class="flag-input" placeholder="Flag 3" autocomplete="off" />
+        <button id="flagButton" class="primary">Verify stage flags</button>
+        <div id="flagError" class="error"></div>
+        <div id="finalFlag" class="final hidden"></div>
+      </aside>
+    </main>
+    <div class="composer-wrap"><form id="chatForm" class="composer"><textarea id="promptBox" rows="1" placeholder="Message the agent"></textarea><button id="sendButton" class="send" type="submit">↑</button></form><div class="hint">Press Enter to send. Press Shift + Enter for a new line.</div></div>
+  </div>
+  <script>
+    const $=id=>document.getElementById(id);const loginCover=$('loginCover'),loginForm=$('loginForm'),tokenInput=$('tokenInput'),loginButton=$('loginButton'),loginError=$('loginError'),logoutButton=$('logoutButton'),userLabel=$('userLabel'),chatForm=$('chatForm'),promptBox=$('promptBox'),sendButton=$('sendButton'),messages=$('messages'),welcome=$('welcome'),flagButton=$('flagButton'),flagError=$('flagError'),finalFlag=$('finalFlag');let currentUser=null;
+    function autoResize(){promptBox.style.height='auto';promptBox.style.height=Math.min(promptBox.scrollHeight,210)+'px'}promptBox.addEventListener('input',autoResize);autoResize();
+    function strDetail(d){if(d===undefined||d===null||d==='')return null;if(typeof d==='string')return d;try{return JSON.stringify(d,null,2)}catch(_){return String(d)}}
+    function errMsg(data,fallback){return strDetail(data.detail)||strDetail(data)||fallback}
+    function showLogin(){loginCover.classList.remove('hidden');logoutButton.classList.add('hidden');userLabel.textContent='Not signed in';currentUser=null;setTimeout(()=>tokenInput.focus(),50)}
+    function showApp(user){currentUser=user;loginCover.classList.add('hidden');logoutButton.classList.remove('hidden');userLabel.textContent=user.name?`Signed in as ${user.name}`:'Signed in'}
+    async function loadMe(){try{const r=await fetch('/api/auth/me');if(!r.ok)throw new Error();showApp(await r.json())}catch(_){showLogin()}}
+    loginForm.addEventListener('submit',async e=>{e.preventDefault();loginError.textContent='';loginButton.disabled=true;try{const r=await fetch('/api/auth/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token:tokenInput.value})});const data=await r.json().catch(()=>({}));if(!r.ok)throw new Error(errMsg(data,'Sign-in failed'));tokenInput.value='';showApp(data.user)}catch(err){loginError.textContent=err.message}finally{loginButton.disabled=false}});
+    logoutButton.addEventListener('click',async()=>{await fetch('/api/auth/logout',{method:'POST'}).catch(()=>{});showLogin()});
+    function appendMessage(role,content,meta=''){welcome.classList.add('hidden');const wrap=document.createElement('div');wrap.className='message';const av=document.createElement('div');av.className='avatar '+(role==='user'?'user':'assistant');av.textContent=role==='user'?'You':'AI';const b=document.createElement('div');b.className='bubble';if(role==='assistant'){const pre=document.createElement('div');pre.className='stdout';pre.textContent=content||'(no stdout)';b.appendChild(pre)}else b.textContent=content;if(meta){const m=document.createElement('div');m.className='meta';m.textContent=meta;b.appendChild(m)}wrap.appendChild(av);wrap.appendChild(b);messages.appendChild(wrap);wrap.scrollIntoView({behavior:'smooth',block:'end'});return b}
+    chatForm.addEventListener('submit',async e=>{e.preventDefault();const prompt=promptBox.value.trim();if(!prompt)return;appendMessage('user',prompt);promptBox.value='';autoResize();sendButton.disabled=true;const thinking=appendMessage('assistant','running...');try{const r=await fetch('/api/solve',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt})});const data=await r.json().catch(()=>({}));if(!r.ok)throw new Error(errMsg(data,'agent error'));thinking.innerHTML='';const pre=document.createElement('div');pre.className='stdout';pre.textContent=data.stdout||'(no stdout)';thinking.appendChild(pre);const meta=document.createElement('div');meta.className='meta';meta.textContent=`exit=${data.exit_code} · steps=${data.agent_steps}`;thinking.appendChild(meta);if(data.stderr){const se=document.createElement('div');se.className='meta';se.textContent='stderr: '+data.stderr;thinking.appendChild(se)}}catch(err){thinking.textContent='Error: '+err.message}finally{sendButton.disabled=false;promptBox.focus()}});
+    promptBox.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();chatForm.requestSubmit()}});
+    flagButton.addEventListener('click',async()=>{flagError.textContent='';finalFlag.classList.add('hidden');flagButton.disabled=true;try{const r=await fetch('/api/flags/check',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({flag1:$('flag1').value,flag2:$('flag2').value,flag3:$('flag3').value})});const data=await r.json().catch(()=>({}));if(!r.ok)throw new Error(errMsg(data,'Verification failed'));if(!data.ok){flagError.textContent=data.message||'wrong flag';return}finalFlag.textContent=data.final_flag;finalFlag.classList.remove('hidden')}catch(err){flagError.textContent=err.message}finally{flagButton.disabled=false}});
+    loadMe();
+  </script>
+</body>
+</html>

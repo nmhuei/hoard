@@ -1,0 +1,250 @@
+                                                              : Qt.rgba(control.palette.accent.r, control.palette.accent.g, control.palette.accent.b, 0.9020)
+                                                              : control.pressed ? Qt.rgba(control.palette.accent.r, control.palette.accent.g, control.palette.accent.b, 0.8)
+                                                              ? Application.styleHints.accessibility.contrastPreference === Qt.HighContrast
+                                                     InputContext.uppercase ? Qt.ShiftModifier : 0)
+                                                : Qt.rgba(control.palette.text.r, control.palette.text.g, control.palette.text.b, 0.7725)
+                                                ? Qt.rgba(control.palette.text.r, control.palette.text.g, control.palette.text.b, 0.62)
+                                         Qt.inputMethod.cursorRectangle.y + (Qt.inputMethod.cursorRectangle.height / 2) > (parent.height / 2) &&
+                                         Qt.inputMethod.cursorRectangle.y + Qt.inputMethod.cursorRectangle.height + (currentItem.height * 2) > parent.height
+                                        : Application.styleHints.accessibility.contrastPreference === Qt.HighContrast
+                                        : Application.styleHints.colorScheme === Qt.Dark ? "black" : "white"
+                                       : Qt.darker(Fusion.tabFrameColor(control.palette), 1.08)
+                                       : Qt.darker(Fusion.tabFrameColor(control.palette), 1.16)
+                                       Qt.lighter(Fusion.outline(control.palette), 1.4), 60)
+                                       qt_binormal,
+                                       qt_cameraPosition,
+                                       qt_cameraPosition[qt_viewIndex],
+                                       qt_heightAmount,
+                                       qt_material_properties4.y,
+                                       qt_material_properties4.z);
+                                       qt_tangent,
+                                       qt_varWorldPos, 
+                                       qt_world_normal,
+                                       || event.key === Qt.Key_A) {
+                                       || event.key === Qt.Key_D) {
+                                      : Application.styleHints.colorScheme === Qt.Light ? "#37000000" : "#28FFFFFF"
+                                      : Application.styleHints.colorScheme === Qt.Light ? "#9C000000" : "#9CFFFFFF"
+                                      : Qt.darker(control.palette.window, 1.5)
+                                      : Qt.lighter(Fusion.outline(control.palette), 1.1)
+                                      : Qt.point(0, 0) // maybe the delegate wasn't loaded yet
+                                      ? Qt.point((tableView.contentX - currentItem.x + tableView.jumpLocationMargin.x) / root.renderScale,
+                                    Qt.openUrlExternally(url)
+                                    if (key && key.functionKey && key.key !== Qt.Key_Context1)
+                                    keyboardInputArea.navigationCursor !== Qt.point(-1, -1))
+                                    wordCandidateView.effectiveLayoutDirection == Qt.LeftToRight ?
+                                   : control.first.pressed ? Qt.rgba(control.palette.accent.r, control.palette.accent.g, control.palette.accent.b, 0.8)
+                                   : control.pressed ? Qt.rgba(control.palette.accent.r, control.palette.accent.g, control.palette.accent.b, 0.8)
+                                   : control.second.pressed ? Qt.rgba(control.palette.accent.r, control.palette.accent.g, control.palette.accent.b, 0.8)
+                                InputContext.inputEngine.virtualKeyClick(key.key, InputContext.uppercase ? key.text.toUpperCase() : key.text, InputContext.uppercase ? Qt.ShiftModifier : 0)
+                                InputContext.inputEngine.virtualKeyPress(key.key, key.uppercased ? key.text.toUpperCase() : key.text, key.uppercased ? Qt.ShiftModifier : 0, key.repeat && !dragSymbolMode)
+                                InputContext.inputEngine.virtualKeyRelease(key.key, key.uppercased ? key.text.toUpperCase() : key.text, key.uppercased ? Qt.ShiftModifier : 0)
+                                Qt.openUrlExternally(url)
+                                const centroidOnPage = Qt.point(centroidInPoints.x * root.renderScale * ratio, centroidInPoints.y * root.renderScale * ratio)
+                                if (key && key.key === Qt.Key_Context1) {
+                                keyboardInputArea.navigationCursor = Qt.point(-1, -1)
+                                navigationCursor = Qt.point(0, height / 2)
+                                navigationCursor = Qt.point(width / 2, 0)
+                                navigationCursor = Qt.point(width / 2, height / 2)
+                                navigationCursor = Qt.point(width / 2, height)
+                                navigationCursor = Qt.point(width, height / 2)
+                               : Application.styleHints.colorScheme === Qt.Light ? "#06000000" : "#19000000"
+                               : control.hovered ? Application.styleHints.colorScheme === Qt.Light ? "#0F000000" : "#0BFFFFFF"
+                               : control.pressed ? Application.styleHints.colorScheme === Qt.Light ? "#18000000" : "#12FFFFFF"
+                               qt_attenuationColor,
+                               qt_attenuationDistance,
+                               qt_clearcoatF0,
+                               qt_clearcoatF90,
+                               qt_clearcoatNormal,
+                               qt_clearcoatRoughness,
+                               qt_customBaseColor,
+                               qt_customShared,
+                               qt_customSpecularAmount,
+                               qt_diffuseColor.rgb,
+                               qt_f0,
+                               qt_f90);
+                               qt_global_clearcoat,
+                               qt_global_transmission,
+                               qt_iOR,
+                               qt_metalnessAmount,
+                               qt_roughnessAmount,
+                               qt_specularAmount,
+                               qt_specularTint,
+                               qt_thicknessFactor,
+                               qt_transmissionFactor,
+                               qt_varWorldPos,
+                               qt_view_vector,
+                               qt_world_normal.xyz,
+                              QtVirtualKeyboard.KeyboardFunctionKeys.Language
+                            Layout.alignment: Qt.AlignLeft | Qt.AlignTop
+                            Layout.alignment: Qt.AlignRight | Qt.AlignTop
+                            color: Qt.rgba(control.color.r,
+                            color: Qt.rgba(control.color.r, control.color.g, control.color.b, 1)
+                            const centroidInPoints = Qt.point(pinch.centroid.position.x / root.renderScale,
+                            if (event.key === Qt.Key_Space) {
+                            if (event.key === Qt.Key_Up) {
+                            if (initialKey.keyType === QtVirtualKeyboard.KeyType.FlickKey) {
+                            if (keyboard.activeKey.keyType === QtVirtualKeyboard.KeyType.FlickKey)
+                            navigationCursor = Qt.point(x, y)
+                            qtest_runBenchmarkFunction(prop, row)
+                            qtest_runFunction(prop, row)
+                            resizableColumns: false // otherwise QTBUG-111013 happens
+                            } else if (event.key === Qt.Key_Down) {
+                            } else if (event.key === Qt.Key_Left
+                            } else if (event.key === Qt.Key_Right
+                            } else if (event.key === Qt.Key_S) {
+                           qtest_results.warn("no data supplied for " + prop + "() by " + datafunc + "()"
+                           qtest_runFunction(prop, null, isBenchmark)
+                           they are properly folded, so that a parser won't
+                          : Qt.rect(0, 0, 0, 0)
+                          ? Qt.rect(0, -root.radius, width, root._paddedTexHeight)
+                          Qt.styleHints.accessibility.contrastPreference === Qt.HighContrast ?
+                          in a short Python int on the box where the pickle
+                        : Qt.rgba(control.palette.buttonText.r, control.palette.buttonText.g, control.palette.buttonText.b, 0.7725))
+                        ? Qt.rgba(1, 1, 1, 0.7) : Qt.rgba(0, 0, 0, 0.5)
+                        ? Qt.rgba(control.palette.buttonText.r, control.palette.buttonText.g, control.palette.buttonText.b, 0.62)
+                        Carp::croak('json text or perl structure exceeds maximum nesting level (max_depth set too low?)');
+                        Qt.openUrlExternally(url)
+                        const centroidOnPage = Qt.point(centroidInPoints.x * root.renderScale * ratio, centroidInPoints.y * root.renderScale * ratio)
+                        if (!keyboard.navigationModeActive || keyboard.navigationCursor === Qt.point(-1, -1)) {
+                        if (wordCandidateView.effectiveLayoutDirection == Qt.LeftToRight &&
+                        qtest_results.dataTag = ""
+                        qtest_results.dataTag = row.tag
+                        qtest_results.skipped = false
+                        scale: Qt.size(paper.pageScale, paper.pageScale)
+                        typeFilter: "QtQuick3D.Texture"
+                        } else if (activeKey && activeKey.keyType === QtVirtualKeyboard.KeyType.FlickKey) {
+                        } else if (wordCandidateView.effectiveLayoutDirection == Qt.RightToLeft &&
+                       Python 3.12 or higher, the default is 'meson'.
+                       Qt.rect(0, 0, width, height)
+                       Qt.rect(keyboard.x,
+                       drag.accept(Qt.LinkAction)
+                      (Qt.styleHints.accessibility.contrastPreference == Qt.HighContrast) ? 1 : 0
+                      Qt.styleHints.accessibility.contrastPreference == Qt.HighContrast ? 1 : 0
+                      Qt.styleHints.accessibility.contrastPreference === Qt.HighContrast ? 1 : 0
+                    # only works with Perl 5.18+
+                    : (Application.styleHints.colorScheme === Qt.Dark ? "black" : "white")
+                    : (Application.styleHints.colorScheme === Qt.Light
+                    : Qt.rect(0, 0, 0, 0)
+                    ? Application.styleHints.colorScheme == Qt.Light
+                    ? Application.styleHints.colorScheme === Qt.Light
+                    ? Qt.rect(-root.radius, 0, root._paddedTexWidth, parent.height)
+                    ? Qt.rgba(1, 1, 1, 0.5302)
+                    Python will use the official U+FFFD REPLACEMENT
+                    Qt.quit()
+                    Qt.rect(0, 0, 0, 0)
+                    Qt.rect(traceInputArea.x + traceInputArea.anchors.leftMargin,
+                    acceptedButtons: Qt.LeftButton
+                    case Qt.ControlModifier:
+                    case Qt.NoModifier:
+                    case Qt.ShiftModifier:
+                    color: !control.checked ? "transparent" : Application.styleHints.colorScheme === Qt.Light ? "#0F000000" : "#12FFFFFF"
+                    color: !control.checked ? "transparent" : Application.styleHints.colorScheme === Qt.Light ? "#29000000" : "#18FFFFFF"
+                    color: Application.styleHints.colorScheme == Qt.Light ? "#9C000000" : "#9AFFFFFF"
+                    color: Application.styleHints.colorScheme === Qt.Light ? "#9C000000" : "#9AFFFFFF"
+                    color: Qt.lighter(Fusion.highlight(control.palette), 1.2)
+                    color: Qt.rgba(0, 0, 0, 0.05)
+                    color: Qt.rgba(76 / 255, 134 / 255, 191 / 255, 0.25)
+                    const centroidInPoints = Qt.point(pinch.centroid.position.x / root.renderScale,
+                    if (!languagePopupListActive && keyboardInputArea.navigationCursor !== Qt.point(-1, -1))
+                    if (keyboardInputArea.navigationCursor !== Qt.point(-1, -1))
+                    inputMethodHints: Qt.ImhFormattedNumbersOnly
+                    languagePopupList.anchors.leftMargin = Qt.binding(function() {
+                    languagePopupList.anchors.leftMargin = Qt.binding(function() {return Math.round((keyboard.width - languagePopupList.width) / 2)})
+                    languagePopupList.anchors.topMargin = Qt.binding(function() {return Math.round((keyboard.height - languagePopupList.height) / 2)})
+                    languagePopupList.anchors.topMargin = Qt.binding(function() {return Math.round(keyboard.mapFromItem(parentItem, 0, -languagePopupList.height).y)})
+                    let caseFuncName = qtest_results.functionsToRun[index]
+                    let success = qtest_runInternal(prop, arg)
+                    let table = qtest_testCaseResult
+                    let tagName = qtest_results.tagsToRun[index]
+                    multiSoundEffect = Qt.createQmlObject('import QtQuick; import QtQuick.VirtualKeyboard; MultiSoundEffect {}', soundEffect)
+                    placeholderText: qsTr("Qt Lightmapper")
+                    property point navigationCursor: Qt.point(-1, -1)
+                    qtest_fail("No id given to TouchEventSequence::move", 1);
+                    qtest_fail("No id given to TouchEventSequence::press", 1);
+                    qtest_fail("No id given to TouchEventSequence::release", 1);
+                    qtest_fail("No id given to TouchEventSequence::stationary", 1);
+                    qtest_results.clearTestTable()
+                    qtest_results.finishTestData()
+                    qtest_results.initTestTable()
+                    qtest_results.nextBenchmark()
+                    qtest_results.startBenchmark(TestResult.RepeatUntilValidMeasurement, qtest_results.dataTag)
+                    qtest_results.startBenchmark(TestResult.RunOnce, qtest_results.dataTag)
+                    qtest_results.stopLogging()
+                    readonly property QtObject background: QtObject {
+                    readonly property QtObject contentItem: QtObject {
+                    readonly property QtObject first_handle: QtObject {
+                    readonly property QtObject groove: QtObject {
+                    readonly property QtObject handle: QtObject {
+                    readonly property QtObject handle_background: QtObject {
+                    readonly property QtObject icon: QtObject {
+                    readonly property QtObject indicator1: QtObject {
+                    readonly property QtObject indicator2: QtObject {
+                    readonly property QtObject indicator: QtObject {
+                    readonly property QtObject indicator_down_background: QtObject {
+                    readonly property QtObject indicator_down_icon: QtObject {
+                    readonly property QtObject indicator_up_background: QtObject {
+                    readonly property QtObject indicator_up_icon: QtObject {
+                    readonly property QtObject label: QtObject {
+                    readonly property QtObject label_background: QtObject {
+                    readonly property QtObject label_contentItem: QtObject {
+                    readonly property QtObject label_text: QtObject {
+                    readonly property QtObject popup_background: QtObject {
+                    readonly property QtObject popup_contentItem: QtObject {
+                    readonly property QtObject second_handle: QtObject {
+                    readonly property QtObject tabButton1: QtObject {
+                    readonly property QtObject tabButton2: QtObject {
+                    readonly property QtObject textInput: QtObject {
+                    readonly property QtObject toolButton1: QtObject {
+                    readonly property QtObject toolButton2: QtObject {
+                    readonly property QtObject track: QtObject {
+                    return Application.styleHints.colorScheme === Qt.Dark ? "black" : "white"
+                    return Qt.tint(control.palette.accent, Color.transparent("white", 0.1))
+                    return Qt.tint(control.palette.accent, Color.transparent("white", 0.2))
+                    scale: Qt.size(image.pageScale, image.pageScale)
+                    scope: "Qt"
+                    source: "qrc:/qt-project.org/imports/QtQuick/Dialogs/quickimpl/images/checkers.png"
+                    typeFilter: "QtQuick3D.BakedLightmap"
+                    typeFilter: "QtQuick3D.Camera"
+                    typeFilter: "QtQuick3D.CubeMapTexture"
+                    typeFilter: "QtQuick3D.DebugSettings"
+                    typeFilter: "QtQuick3D.Effect"
+                    typeFilter: "QtQuick3D.Fog"
+                    typeFilter: "QtQuick3D.Geometry"
+                    typeFilter: "QtQuick3D.Instancing"
+                    typeFilter: "QtQuick3D.Lightmapper"
+                    typeFilter: "QtQuick3D.Material"
+                    typeFilter: "QtQuick3D.MorphTarget"
+                    typeFilter: "QtQuick3D.Node"
+                    typeFilter: "QtQuick3D.Particles3D.EmitBurst3D"
+                    typeFilter: "QtQuick3D.Particles3D.Particle3D"
+                    typeFilter: "QtQuick3D.Particles3D.ParticleSystem3D"
+                    typeFilter: "QtQuick3D.Skeleton"
+                    typeFilter: "QtQuick3D.Skin"
+                    typeFilter: "QtQuick3D.Texture"
+                    typeFilter: "QtQuick3D.View3D"
+                    var index = trace.addPoint(Qt.point(touchPoints[i].x, touchPoints[i].y))
+                    var qv = Qt.vector3d(q.x, q.y, q.z)
+                  'program' | 'block data' | 'type' | 'pythonmodule' |
+                  coercion behavior.  Use PYTHONCOERCECLOCALE=warn to request
+                  on Python memory allocators.  Use PYTHONMALLOC=debug to
+                  qt_binormal,
+                  qt_customAttenuationColor,
+                  qt_customAttenuationDistance
+                  qt_customClearcoatAmount,
+                  qt_customClearcoatFresnelBias
+                  qt_customClearcoatFresnelPower,
+                  qt_customClearcoatFresnelScale,
+                  qt_customClearcoatNormal
+                  qt_customClearcoatRoughness,
+                  qt_customEmissiveColor,
+                  qt_customFresnelBias
+                  qt_customFresnelPower,
+                  qt_customFresnelScale,
+                  qt_customIOR,
+                  qt_customMetalnessAmount,
+                  qt_customOcclusionAmount
+                  qt_customSpecularAmount,
+                  qt_customSpecularRoughness,
+                  qt_customThicknessFactor,
+                  qt_customTransmissionFactor,
+                  qt_tangent,

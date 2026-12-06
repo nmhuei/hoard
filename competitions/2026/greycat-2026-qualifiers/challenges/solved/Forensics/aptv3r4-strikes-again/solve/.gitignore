@@ -1,0 +1,4 @@
+# huge memory-dump artifacts (re-fetch from the live vault via solve.md if ever needed)
+*.dmp
+dump/
+mem_dump.dmp

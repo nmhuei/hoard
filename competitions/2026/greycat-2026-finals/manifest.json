@@ -1,0 +1,231 @@
+{
+  "competition": "greycat-2026-finals",
+  "platform": "ctfd",
+  "source": "https://ctfd.nusgreyhats.org",
+  "challenges": [
+    {
+      "id": 71,
+      "name": "Watchdog KOTH",
+      "category": "KOTH",
+      "points": 0,
+      "solves": 10
+    },
+    {
+      "id": 87,
+      "name": "My Long Snake KOTH",
+      "category": "KOTH",
+      "points": 0,
+      "solves": 13
+    },
+    {
+      "id": 89,
+      "name": "Feedback Form",
+      "category": "Feedback",
+      "points": 0,
+      "solves": 4
+    },
+    {
+      "id": 60,
+      "name": "Blind Devil",
+      "category": "Ai",
+      "points": 1,
+      "solves": 0
+    },
+    {
+      "id": 72,
+      "name": "Welcome to Hardware",
+      "category": "Hardware",
+      "points": 100,
+      "solves": 20
+    },
+    {
+      "id": 82,
+      "name": "If n00bcak could dream",
+      "category": "Web",
+      "points": 100,
+      "solves": 17
+    },
+    {
+      "id": 85,
+      "name": "And Eff See (do you see?)",
+      "category": "Misc",
+      "points": 216,
+      "solves": 15
+    },
+    {
+      "id": 86,
+      "name": "My Long Snake",
+      "category": "Hardware",
+      "points": 216,
+      "solves": 15
+    },
+    {
+      "id": 81,
+      "name": "GreyCTF 2026 Feedback Form",
+      "category": "Web",
+      "points": 324,
+      "solves": 14
+    },
+    {
+      "id": 61,
+      "name": "Efficient DSA Algorithm",
+      "category": "Crypto",
+      "points": 424,
+      "solves": 12
+    },
+    {
+      "id": 68,
+      "name": "Hidden in Plain Sight",
+      "category": "Hardware",
+      "points": 424,
+      "solves": 13
+    },
+    {
+      "id": 66,
+      "name": "Our Drafts Unite",
+      "category": "Forensics",
+      "points": 600,
+      "solves": 11
+    },
+    {
+      "id": 70,
+      "name": "Watchdog",
+      "category": "Hardware",
+      "points": 676,
+      "solves": 10
+    },
+    {
+      "id": 88,
+      "name": "low cortisol gachapon",
+      "category": "Misc",
+      "points": 676,
+      "solves": 10
+    },
+    {
+      "id": 62,
+      "name": "Half Bit Wonder",
+      "category": "Crypto",
+      "points": 744,
+      "solves": 9
+    },
+    {
+      "id": 74,
+      "name": "artifact-11-revenge",
+      "category": "Pwn",
+      "points": 744,
+      "solves": 9
+    },
+    {
+      "id": 64,
+      "name": "random_brainrot",
+      "category": "Crypto",
+      "points": 900,
+      "solves": 6
+    },
+    {
+      "id": 75,
+      "name": "artifact-4-revenge",
+      "category": "Rev",
+      "points": 936,
+      "solves": 4
+    },
+    {
+      "id": 76,
+      "name": "CPP-BBQ",
+      "category": "Pwn",
+      "points": 936,
+      "solves": 5
+    },
+    {
+      "id": 78,
+      "name": "greynote",
+      "category": "Pwn",
+      "points": 964,
+      "solves": 4
+    },
+    {
+      "id": 69,
+      "name": "Music to My Ears",
+      "category": "Hardware",
+      "points": 984,
+      "solves": 3
+    },
+    {
+      "id": 77,
+      "name": "grey-dictionary",
+      "category": "Pwn",
+      "points": 984,
+      "solves": 2
+    },
+    {
+      "id": 79,
+      "name": "Greyhats Link",
+      "category": "Rev",
+      "points": 996,
+      "solves": 2
+    },
+    {
+      "id": 58,
+      "name": "Enshittification Detector",
+      "category": "Ai",
+      "points": 1000,
+      "solves": 0
+    },
+    {
+      "id": 59,
+      "name": "N00bcak's Last Gradient",
+      "category": "Ai",
+      "points": 1000,
+      "solves": 0
+    },
+    {
+      "id": 63,
+      "name": "Long Khipu Braids",
+      "category": "Crypto",
+      "points": 1000,
+      "solves": 1
+    },
+    {
+      "id": 65,
+      "name": "wintertime 2",
+      "category": "Crypto",
+      "points": 1000,
+      "solves": 1
+    },
+    {
+      "id": 67,
+      "name": "Fast Secure Memory",
+      "category": "Hardware",
+      "points": 1000,
+      "solves": 1
+    },
+    {
+      "id": 73,
+      "name": "What's this Thread Connecting Us?",
+      "category": "Hardware",
+      "points": 1000,
+      "solves": 1
+    },
+    {
+      "id": 80,
+      "name": "Zuma Gangster Edition",
+      "category": "Rev",
+      "points": 1000,
+      "solves": 0
+    },
+    {
+      "id": 83,
+      "name": "Lets Go Gambling!",
+      "category": "Web",
+      "points": 1000,
+      "solves": 1
+    },
+    {
+      "id": 84,
+      "name": "Shiny Notes",
+      "category": "Web",
+      "points": 1000,
+      "solves": 1
+    }
+  ]
+}

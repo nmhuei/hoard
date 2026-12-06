@@ -1,0 +1,31 @@
+lut_len=1024 permutation=True
+output_digit=0
+  degree<=1: inconsistent features=6
+  degree<=2: inconsistent features=21
+  degree<=3: inconsistent features=56
+  degree<=4: inconsistent features=126
+  degree<=5: inconsistent features=252
+output_digit=1
+  degree<=1: inconsistent features=6
+  degree<=2: inconsistent features=21
+  degree<=3: inconsistent features=56
+  degree<=4: inconsistent features=126
+  degree<=5: inconsistent features=252
+output_digit=2
+  degree<=1: inconsistent features=6
+  degree<=2: inconsistent features=21
+  degree<=3: inconsistent features=56
+  degree<=4: inconsistent features=126
+  degree<=5: inconsistent features=252
+output_digit=3
+  degree<=1: inconsistent features=6
+  degree<=2: inconsistent features=21
+  degree<=3: inconsistent features=56
+  degree<=4: inconsistent features=126
+  degree<=5: inconsistent features=252
+output_digit=4
+  degree<=1: inconsistent features=6
+  degree<=2: inconsistent features=21
+  degree<=3: inconsistent features=56
+  degree<=4: inconsistent features=126
+  degree<=5: inconsistent features=252

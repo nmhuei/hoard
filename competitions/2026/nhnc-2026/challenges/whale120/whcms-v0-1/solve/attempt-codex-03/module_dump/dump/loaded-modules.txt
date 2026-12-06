@@ -1,0 +1,5 @@
+/snapshot/chal/src/auth.js
+/snapshot/chal/src/config.js
+/snapshot/chal/src/db.js
+/snapshot/chal/src/logger.js
+/snapshot/chal/src/server.js

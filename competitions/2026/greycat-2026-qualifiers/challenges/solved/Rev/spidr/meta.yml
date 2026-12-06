@@ -1,0 +1,6 @@
+name: "spidr"
+category: "Rev"
+status: solved
+tier: T2
+flag: "grey{4022823573008984730}"
+solved_by: user

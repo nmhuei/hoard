@@ -1,0 +1,6 @@
+name: "Not the Flag"
+category: "Crypto"
+status: solved
+tier: T0
+flag: "boroCTF{th1$_is_n0t_not_th3_fl@g}"
+solved_by: user

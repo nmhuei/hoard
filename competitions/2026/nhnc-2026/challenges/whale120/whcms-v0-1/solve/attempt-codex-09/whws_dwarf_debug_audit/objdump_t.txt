@@ -1,0 +1,7 @@
+
+solve/attempt-codex-03/whws_inner/whws_inner.elf:     file format elf64-x86-64
+
+SYMBOL TABLE:
+no symbols
+
+

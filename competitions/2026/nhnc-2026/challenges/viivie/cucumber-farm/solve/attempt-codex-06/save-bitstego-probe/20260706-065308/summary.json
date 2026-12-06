@@ -1,0 +1,1531 @@
+{
+  "sample_count": 6,
+  "samples": [
+    {
+      "idx": 0,
+      "raw_len": 319,
+      "digest": "190f420e9505cc5103e737a3580cd70aab6ce1d1cf8c8c60f0578a43508581f9",
+      "strings": [
+        {
+          "pos": 14,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "cucumbers"
+        },
+        {
+          "pos": 35,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "totalHarvested"
+        },
+        {
+          "pos": 61,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "totalClicks"
+        },
+        {
+          "pos": 77,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "startedAt"
+        },
+        {
+          "pos": 98,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastUpdate"
+        },
+        {
+          "pos": 120,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "owned"
+        },
+        {
+          "pos": 130,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "badges"
+        },
+        {
+          "pos": 141,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "consumables"
+        },
+        {
+          "pos": 157,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "redeemedCodes"
+        },
+        {
+          "pos": 175,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "achievements"
+        },
+        {
+          "pos": 192,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "fatigue"
+        },
+        {
+          "pos": 204,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastFatigueUpdate"
+        },
+        {
+          "pos": 233,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastClickAt"
+        },
+        {
+          "pos": 256,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "activeEvents"
+        },
+        {
+          "pos": 273,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "eventCooldowns"
+        },
+        {
+          "pos": 292,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "nextEventRoll"
+        }
+      ],
+      "ints": [
+        {
+          "pos": 0,
+          "opcode": "PROTO",
+          "value": 5
+        },
+        {
+          "pos": 2,
+          "opcode": "FRAME",
+          "value": 308
+        },
+        {
+          "pos": 75,
+          "opcode": "BININT1",
+          "value": 0
+        },
+        {
+          "pos": 202,
+          "opcode": "BININT1",
+          "value": 0
+        }
+      ],
+      "floats": [
+        {
+          "pos": 26,
+          "payload_hex": "0000000000000000",
+          "value": 0.0
+        },
+        {
+          "pos": 52,
+          "payload_hex": "0000000000000000",
+          "value": 0.0
+        },
+        {
+          "pos": 89,
+          "payload_hex": "41da922fe66005ff",
+          "value": 1783152537.500366
+        },
+        {
+          "pos": 111,
+          "payload_hex": "41da922fe673ca52",
+          "value": 1783152537.8092237
+        },
+        {
+          "pos": 224,
+          "payload_hex": "41da922fe673ca21",
+          "value": 1783152537.809212
+        },
+        {
+          "pos": 247,
+          "payload_hex": "0000000000000000",
+          "value": 0.0
+        },
+        {
+          "pos": 308,
+          "payload_hex": "41da922feb6005ff",
+          "value": 1783152557.500366
+        }
+      ],
+      "opcodes": [
+        "PROTO",
+        "FRAME",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "MARK",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BININT1",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BININT1",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_LIST",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SETITEMS",
+        "STOP"
+      ]
+    },
+    {
+      "idx": 1,
+      "raw_len": 319,
+      "digest": "2dcae77c7a16116319038a02edc56af7a44248f24b9ab63d8298f09d7ac0913b",
+      "strings": [
+        {
+          "pos": 14,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "cucumbers"
+        },
+        {
+          "pos": 35,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "totalHarvested"
+        },
+        {
+          "pos": 61,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "totalClicks"
+        },
+        {
+          "pos": 77,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "startedAt"
+        },
+        {
+          "pos": 98,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastUpdate"
+        },
+        {
+          "pos": 120,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "owned"
+        },
+        {
+          "pos": 130,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "badges"
+        },
+        {
+          "pos": 141,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "consumables"
+        },
+        {
+          "pos": 157,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "redeemedCodes"
+        },
+        {
+          "pos": 175,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "achievements"
+        },
+        {
+          "pos": 192,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "fatigue"
+        },
+        {
+          "pos": 204,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastFatigueUpdate"
+        },
+        {
+          "pos": 233,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastClickAt"
+        },
+        {
+          "pos": 256,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "activeEvents"
+        },
+        {
+          "pos": 273,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "eventCooldowns"
+        },
+        {
+          "pos": 292,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "nextEventRoll"
+        }
+      ],
+      "ints": [
+        {
+          "pos": 0,
+          "opcode": "PROTO",
+          "value": 5
+        },
+        {
+          "pos": 2,
+          "opcode": "FRAME",
+          "value": 308
+        },
+        {
+          "pos": 75,
+          "opcode": "BININT1",
+          "value": 0
+        },
+        {
+          "pos": 202,
+          "opcode": "BININT1",
+          "value": 0
+        }
+      ],
+      "floats": [
+        {
+          "pos": 26,
+          "payload_hex": "0000000000000000",
+          "value": 0.0
+        },
+        {
+          "pos": 52,
+          "payload_hex": "0000000000000000",
+          "value": 0.0
+        },
+        {
+          "pos": 89,
+          "payload_hex": "41da922fe66005ff",
+          "value": 1783152537.500366
+        },
+        {
+          "pos": 111,
+          "payload_hex": "41da922fe6827efd",
+          "value": 1783152538.0390007
+        },
+        {
+          "pos": 224,
+          "payload_hex": "41da922fe6827ed5",
+          "value": 1783152538.0389912
+        },
+        {
+          "pos": 247,
+          "payload_hex": "0000000000000000",
+          "value": 0.0
+        },
+        {
+          "pos": 308,
+          "payload_hex": "41da922feb6005ff",
+          "value": 1783152557.500366
+        }
+      ],
+      "opcodes": [
+        "PROTO",
+        "FRAME",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "MARK",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BININT1",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BININT1",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_LIST",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SETITEMS",
+        "STOP"
+      ]
+    },
+    {
+      "idx": 2,
+      "raw_len": 381,
+      "digest": "e4679ceab59aa5a5cb01372052032bcb55c82a75178884d649dcbdc338ce4ca7",
+      "strings": [
+        {
+          "pos": 14,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "cucumbers"
+        },
+        {
+          "pos": 35,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "totalHarvested"
+        },
+        {
+          "pos": 61,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "totalClicks"
+        },
+        {
+          "pos": 77,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "startedAt"
+        },
+        {
+          "pos": 98,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastUpdate"
+        },
+        {
+          "pos": 120,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "owned"
+        },
+        {
+          "pos": 130,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "badges"
+        },
+        {
+          "pos": 141,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "consumables"
+        },
+        {
+          "pos": 157,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "redeemedCodes"
+        },
+        {
+          "pos": 175,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "WELCOME"
+        },
+        {
+          "pos": 187,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "achievements"
+        },
+        {
+          "pos": 205,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "first"
+        },
+        {
+          "pos": 214,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "hundred"
+        },
+        {
+          "pos": 225,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "thousand"
+        },
+        {
+          "pos": 237,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "ten_thousand"
+        },
+        {
+          "pos": 254,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "fatigue"
+        },
+        {
+          "pos": 266,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastFatigueUpdate"
+        },
+        {
+          "pos": 295,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastClickAt"
+        },
+        {
+          "pos": 318,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "activeEvents"
+        },
+        {
+          "pos": 335,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "eventCooldowns"
+        },
+        {
+          "pos": 354,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "nextEventRoll"
+        }
+      ],
+      "ints": [
+        {
+          "pos": 0,
+          "opcode": "PROTO",
+          "value": 5
+        },
+        {
+          "pos": 2,
+          "opcode": "FRAME",
+          "value": 370
+        },
+        {
+          "pos": 75,
+          "opcode": "BININT1",
+          "value": 0
+        },
+        {
+          "pos": 264,
+          "opcode": "BININT1",
+          "value": 0
+        }
+      ],
+      "floats": [
+        {
+          "pos": 26,
+          "payload_hex": "40c3880000000000",
+          "value": 10000.0
+        },
+        {
+          "pos": 52,
+          "payload_hex": "40c3880000000000",
+          "value": 10000.0
+        },
+        {
+          "pos": 89,
+          "payload_hex": "41da922fe66005ff",
+          "value": 1783152537.500366
+        },
+        {
+          "pos": 111,
+          "payload_hex": "41da922fe696a6d7",
+          "value": 1783152538.353933
+        },
+        {
+          "pos": 286,
+          "payload_hex": "41da922fe696a6ac",
+          "value": 1783152538.3539228
+        },
+        {
+          "pos": 309,
+          "payload_hex": "0000000000000000",
+          "value": 0.0
+        },
+        {
+          "pos": 370,
+          "payload_hex": "41da922feb6005ff",
+          "value": 1783152557.500366
+        }
+      ],
+      "opcodes": [
+        "PROTO",
+        "FRAME",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "MARK",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BININT1",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SETITEM",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "MARK",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SETITEMS",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BININT1",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_LIST",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SETITEMS",
+        "STOP"
+      ]
+    },
+    {
+      "idx": 3,
+      "raw_len": 388,
+      "digest": "2ff0499094f6acb95c1fceee0ff19dae1be0e7a5d7363141afc571e44682f59f",
+      "strings": [
+        {
+          "pos": 14,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "cucumbers"
+        },
+        {
+          "pos": 35,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "totalHarvested"
+        },
+        {
+          "pos": 61,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "totalClicks"
+        },
+        {
+          "pos": 77,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "startedAt"
+        },
+        {
+          "pos": 98,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastUpdate"
+        },
+        {
+          "pos": 120,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "owned"
+        },
+        {
+          "pos": 130,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "badges"
+        },
+        {
+          "pos": 141,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "consumables"
+        },
+        {
+          "pos": 157,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "redeemedCodes"
+        },
+        {
+          "pos": 175,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "WELCOME"
+        },
+        {
+          "pos": 187,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "achievements"
+        },
+        {
+          "pos": 205,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "first"
+        },
+        {
+          "pos": 214,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "hundred"
+        },
+        {
+          "pos": 225,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "thousand"
+        },
+        {
+          "pos": 237,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "ten_thousand"
+        },
+        {
+          "pos": 254,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "fatigue"
+        },
+        {
+          "pos": 273,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastFatigueUpdate"
+        },
+        {
+          "pos": 302,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastClickAt"
+        },
+        {
+          "pos": 325,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "activeEvents"
+        },
+        {
+          "pos": 342,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "eventCooldowns"
+        },
+        {
+          "pos": 361,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "nextEventRoll"
+        }
+      ],
+      "ints": [
+        {
+          "pos": 0,
+          "opcode": "PROTO",
+          "value": 5
+        },
+        {
+          "pos": 2,
+          "opcode": "FRAME",
+          "value": 377
+        },
+        {
+          "pos": 75,
+          "opcode": "BININT1",
+          "value": 1
+        }
+      ],
+      "floats": [
+        {
+          "pos": 26,
+          "payload_hex": "40c3887ff62b6ae8",
+          "value": 10000.9997
+        },
+        {
+          "pos": 52,
+          "payload_hex": "40c3887ff62b6ae8",
+          "value": 10000.9997
+        },
+        {
+          "pos": 89,
+          "payload_hex": "41da922fe66005ff",
+          "value": 1783152537.500366
+        },
+        {
+          "pos": 111,
+          "payload_hex": "41da922fe6ab8372",
+          "value": 1783152538.6798978
+        },
+        {
+          "pos": 264,
+          "payload_hex": "3fa12aa333333334",
+          "value": 0.03352842330932618
+        },
+        {
+          "pos": 293,
+          "payload_hex": "41da922fe6ab834b",
+          "value": 1783152538.6798885
+        },
+        {
+          "pos": 316,
+          "payload_hex": "410211bb4ffabcdb",
+          "value": 148023.414052463
+        },
+        {
+          "pos": 377,
+          "payload_hex": "41da922feb6005ff",
+          "value": 1783152557.500366
+        }
+      ],
+      "opcodes": [
+        "PROTO",
+        "FRAME",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "MARK",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BININT1",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SETITEM",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "MARK",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SETITEMS",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_LIST",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SETITEMS",
+        "STOP"
+      ]
+    },
+    {
+      "idx": 4,
+      "raw_len": 404,
+      "digest": "7b372798e7718f711c44874205fdb7c3da285dc7e47bfc766e00dcaef4ef772a",
+      "strings": [
+        {
+          "pos": 14,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "cucumbers"
+        },
+        {
+          "pos": 35,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "totalHarvested"
+        },
+        {
+          "pos": 61,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "totalClicks"
+        },
+        {
+          "pos": 77,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "startedAt"
+        },
+        {
+          "pos": 98,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastUpdate"
+        },
+        {
+          "pos": 120,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "owned"
+        },
+        {
+          "pos": 130,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "seed-pouch"
+        },
+        {
+          "pos": 146,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "badges"
+        },
+        {
+          "pos": 157,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "consumables"
+        },
+        {
+          "pos": 173,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "redeemedCodes"
+        },
+        {
+          "pos": 191,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "WELCOME"
+        },
+        {
+          "pos": 203,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "achievements"
+        },
+        {
+          "pos": 221,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "first"
+        },
+        {
+          "pos": 230,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "hundred"
+        },
+        {
+          "pos": 241,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "thousand"
+        },
+        {
+          "pos": 253,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "ten_thousand"
+        },
+        {
+          "pos": 270,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "fatigue"
+        },
+        {
+          "pos": 289,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastFatigueUpdate"
+        },
+        {
+          "pos": 318,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastClickAt"
+        },
+        {
+          "pos": 341,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "activeEvents"
+        },
+        {
+          "pos": 358,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "eventCooldowns"
+        },
+        {
+          "pos": 377,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "nextEventRoll"
+        }
+      ],
+      "ints": [
+        {
+          "pos": 0,
+          "opcode": "PROTO",
+          "value": 5
+        },
+        {
+          "pos": 2,
+          "opcode": "FRAME",
+          "value": 393
+        },
+        {
+          "pos": 75,
+          "opcode": "BININT1",
+          "value": 1
+        },
+        {
+          "pos": 143,
+          "opcode": "BININT1",
+          "value": 1
+        }
+      ],
+      "floats": [
+        {
+          "pos": 26,
+          "payload_hex": "40c3847ff62b6ae8",
+          "value": 9992.9997
+        },
+        {
+          "pos": 52,
+          "payload_hex": "40c3887ff62b6ae8",
+          "value": 10000.9997
+        },
+        {
+          "pos": 89,
+          "payload_hex": "41da922fe66005ff",
+          "value": 1783152537.500366
+        },
+        {
+          "pos": 111,
+          "payload_hex": "41da922fe6c0ca6e",
+          "value": 1783152539.0123553
+        },
+        {
+          "pos": 280,
+          "payload_hex": "3f8746599999999e",
+          "value": 0.011364650726318367
+        },
+        {
+          "pos": 309,
+          "payload_hex": "41da922fe6c0ca43",
+          "value": 1783152539.012345
+        },
+        {
+          "pos": 332,
+          "payload_hex": "410211bb4ffabcdb",
+          "value": 148023.414052463
+        },
+        {
+          "pos": 393,
+          "payload_hex": "41da922feb6005ff",
+          "value": 1783152557.500366
+        }
+      ],
+      "opcodes": [
+        "PROTO",
+        "FRAME",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "MARK",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BININT1",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BININT1",
+        "SETITEM",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SETITEM",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "MARK",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SETITEMS",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_LIST",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE"
+      ]
+    },
+    {
+      "idx": 5,
+      "raw_len": 422,
+      "digest": "bdd996f7c6db852dbb08e3eccde83c8c1a8bc003e3ed5aad605e31f9a9b33a50",
+      "strings": [
+        {
+          "pos": 14,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "cucumbers"
+        },
+        {
+          "pos": 35,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "totalHarvested"
+        },
+        {
+          "pos": 61,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "totalClicks"
+        },
+        {
+          "pos": 77,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "startedAt"
+        },
+        {
+          "pos": 98,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastUpdate"
+        },
+        {
+          "pos": 120,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "owned"
+        },
+        {
+          "pos": 130,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "seed-pouch"
+        },
+        {
+          "pos": 146,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "badges"
+        },
+        {
+          "pos": 157,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "consumables"
+        },
+        {
+          "pos": 173,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "redeemedCodes"
+        },
+        {
+          "pos": 191,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "WELCOME"
+        },
+        {
+          "pos": 203,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "achievements"
+        },
+        {
+          "pos": 221,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "first"
+        },
+        {
+          "pos": 230,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "hundred"
+        },
+        {
+          "pos": 241,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "thousand"
+        },
+        {
+          "pos": 253,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "ten_thousand"
+        },
+        {
+          "pos": 270,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "fatigue"
+        },
+        {
+          "pos": 282,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastFatigueUpdate"
+        },
+        {
+          "pos": 311,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "lastClickAt"
+        },
+        {
+          "pos": 334,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "activeEvents"
+        },
+        {
+          "pos": 351,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "eventCooldowns"
+        },
+        {
+          "pos": 370,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "cat-keyboard"
+        },
+        {
+          "pos": 395,
+          "opcode": "SHORT_BINUNICODE",
+          "value": "nextEventRoll"
+        }
+      ],
+      "ints": [
+        {
+          "pos": 0,
+          "opcode": "PROTO",
+          "value": 5
+        },
+        {
+          "pos": 2,
+          "opcode": "FRAME",
+          "value": 411
+        },
+        {
+          "pos": 75,
+          "opcode": "BININT1",
+          "value": 41
+        },
+        {
+          "pos": 143,
+          "opcode": "BININT1",
+          "value": 1
+        },
+        {
+          "pos": 280,
+          "opcode": "BININT1",
+          "value": 0
+        }
+      ],
+      "floats": [
+        {
+          "pos": 26,
+          "payload_hex": "40c3ac7f92e66cf4",
+          "value": 10072.996670535278
+        },
+        {
+          "pos": 52,
+          "payload_hex": "40c3b07f92e66cf4",
+          "value": 10080.996670535278
+        },
+        {
+          "pos": 89,
+          "payload_hex": "41da922fe66005ff",
+          "value": 1783152537.500366
+        },
+        {
+          "pos": 111,
+          "payload_hex": "41da922fe6d7f7ad",
+          "value": 1783152539.374492
+        },
+        {
+          "pos": 302,
+          "payload_hex": "41da922fe6d7f6fa",
+          "value": 1783152539.3744493
+        },
+        {
+          "pos": 325,
+          "payload_hex": "410211bb4ffabcdb",
+          "value": 148023.414052463
+        },
+        {
+          "pos": 385,
+          "payload_hex": "41da923040c5a6e5",
+          "value": 1783152899.0883114
+        },
+        {
+          "pos": 411,
+          "payload_hex": "41da922feb6005ff",
+          "value": 1783152557.500366
+        }
+      ],
+      "opcodes": [
+        "PROTO",
+        "FRAME",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "MARK",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BININT1",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BININT1",
+        "SETITEM",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SETITEM",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "MARK",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "NEWTRUE",
+        "SETITEMS",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BININT1",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "BINFLOAT",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_LIST",
+        "MEMOIZE",
+        "SHORT_BINUNICODE",
+        "MEMOIZE",
+        "EMPTY_DICT",
+        "MEMOIZE",
+        "SHORT_BINUNICODE"
+      ]
+    }
+  ],
+  "flags": [],
+  "ascii_previews": [
+    {
+      "channel": "all_raw",
+      "preview": "�\u0005�4\u0001\u0000\u0000\u0000\u0000\u0000\u0000}�(�\tcucumbers�G\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u000etotalHarvested�G\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u000btotalClicks�K\u0000�\tstartedAt�GAڒ/�`\u0005��\nlastUpdate�GAڒ/�s�R�\u0005owned�}��\u0006badges�}��\u000bconsumables�}��\rredeemedCodes�}��\fachievements�}��\u0007fatigue�K\u0000�\u0011lastFatigueUpdate�GAڒ/�s�!�\u000blastClickAt�G\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\factiveEvents�]��\u000eeventCooldowns�}��\rnextEv",
+      "length": 2233
+    },
+    {
+      "channel": "all_raw_reversed",
+      "preview": ".u�\u0005`�/��AG�lloRtnevEtxen\r�s��@0��AG�draobyek-tac\f��}�snwodlooCtneve\u000e��]�stnevEevitca\f�ۼ�O�\u0011\u0002AG�tAkcilCtsal\u000b�����/��AG�etadpUeugitaFtsal\u0011�\u0000K�eugitaf\u0007�u��dnasuoht_net\f���dnasuoht\b���derdnuh\u0007���tsrif\u0005�(�}�stnemeveihca\f�s��EMOCLEW\u0007��}�sedoCdemeeder\r��}�selbamusnoc\u000b��}�segdab\u0006�s\u0001K�hcuop-dees\n��}�denwo",
+      "length": 2233
+    },
+    {
+      "channel": "all_b64_text",
+      "preview": "gAWVNAEAAAAAAAB9lCiMCWN1Y3VtYmVyc5RHAAAAAAAAAACMDnRvdGFsSGFydmVzdGVklEcAAAAAAAAAAIwLdG90YWxDbGlja3OUSwCMCXN0YXJ0ZWRBdJRHQdqSL+ZgBf+MCmxhc3RVcGRhdGWUR0Haki/mc8pSjAVvd25lZJR9lIwGYmFkZ2VzlH2UjAtjb25zdW1hYmxlc5R9lIwNcmVkZWVtZWRDb2Rlc5R9lIwMYWNoaWV2ZW1lbnRzlH2UjAdmYXRpZ3VllEsAjBFsYXN0RmF0aWd1ZVVwZGF0ZZRH",
+      "length": 2988
+    },
+    {
+      "channel": "all_b64_text_reversed",
+      "preview": "=4Sd/XAYr/ikaH0RUyGbvJFduVmdFRHel5WDMOX5mWMQwIp2BdElkJXYvJWeltWL0F2YMwIl9R5cud3bkx2bvNEduVmdl5AjU2FlzRnblZXRlZXa0NWYMw428q/T7GhABdEl0F0ajlGbDR3chx2CMqv9Xb+LSqdQHRZZ0FGZwVVZ1dWa0FmR0NXYsFBjAsEllV3ZpRXYmdAj1hIlk5WYzV3boR3XuVGdMwIiUSmbhNXdvhGdIwIiUSWZyRmb1h2BMiIl0NncpZWBMiCl9R5c05WZtVmdllGajFGDMOHiUWUT",
+      "length": 2988
+    },
+    {
+      "channel": "all_digest_hex",
+      "preview": "190f420e9505cc5103e737a3580cd70aab6ce1d1cf8c8c60f0578a43508581f92dcae77c7a16116319038a02edc56af7a44248f24b9ab63d8298f09d7ac0913be4679ceab59aa5a5cb01372052032bcb55c82a75178884d649dcbdc338ce4ca72ff0499094f6acb95c1fceee0ff19dae1be0e7a5d7363141afc571e44682f59f7b372798e7718f711c44874205fdb7c3da285dc7e47b",
+      "length": 384
+    },
+    {
+      "channel": "all_digest_hex_reversed",
+      "preview": "05a33b9a9f13e506daa5de3e300cb8a1c8c38edcce3e80bbd258bd6c7f699ddba277fe4feacd00e667cfb74e7cd582ad3c7bdf50247844c117f8177e897273b7f95f28644e175cfa1413637d5a7e0eb1ead91ff0eeecf1c59bca6f4909940ff27ac4ec833cdbcd946d48887157a28c55bcb23025027310bc5a5aa95baec9764eb3190ca7d90f8928d36ba9b42f84244a7fa65cde20a8",
+      "length": 384
+    },
+    {
+      "channel": "float_payloads_bit1_msbpack",
+      "preview": "\u0000\u0000y~\u0000y\u0000\u0000y~~\u0000y@@y~\u0000y^^y�]y^^y{�{]y\\\\y~]by",
+      "length": 45
+    },
+    {
+      "channel": "float_payloads_bit1_msbpack_reversed",
+      "preview": "yb]~y\\\\y]{�{y^^y]�y^^y\u0000~y@@y\u0000~~y\u0000\u0000y\u0000~y\u0000\u0000",
+      "length": 45
+    },
+    {
+      "channel": "float_payloads_bit3_msbpack",
+      "preview": "\u0000\u0000QRR\u0000Y\u0000\u0000QSR\u0000Y  QPQ\u0000Y77QT�U\u001fY\u00177QS�R\u001fY2\u0012QQQ\u001f@Y",
+      "length": 45
+    },
+    {
+      "channel": "float_payloads_bit3_msbpack_reversed",
+      "preview": "Y@\u001fQQQ\u00122Y\u001fR�SQ7\u0017Y\u001fU�TQ77Y\u0000QPQ  Y\u0000RSQ\u0000\u0000Y\u0000RRQ\u0000\u0000",
+      "length": 45
+    },
+    {
+      "channel": "float_payloads_bit7_msbpack",
+      "preview": "\u0000\u0000ijj\u0000i\u0000\u0000imm\u0000i``ioo\u0000iiiinPn\u0017iiiinOn\u0017immioo\u0017gi",
+      "length": 45
+    },
+    {
+      "channel": "float_payloads_bit7_msbpack_reversed",
+      "preview": "ig\u0017ooimmi\u0017nOniiii\u0017nPniiii\u0000ooi``i\u0000mmi\u0000\u0000i\u0000jji\u0000\u0000",
+      "length": 45
+    }
+  ],
+  "channel_count": 361
+}

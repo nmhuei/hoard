@@ -1,0 +1,6 @@
+<!-- repo=2026-denny.li-new-blog path=tsconfig.json sha=8bf91d3bb997dfb0ea4a592b849545656f0fcebe reason=head_or_interesting_path -->
+{
+  "extends": "astro/tsconfigs/strict",
+  "include": [".astro/types.d.ts", "**/*"],
+  "exclude": ["dist"]
+}

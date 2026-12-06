@@ -1,0 +1,21 @@
+<!-- repo=2026-denny.li-new-blog path=package.json sha=9487339496352eb93719801b32053b7a24a1824f reason=head_or_interesting_path -->
+{
+  "name": "mynewweb",
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "post": "node scripts/new-post.mjs",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.2",
+    "astro": "^6.3.5",
+    "astro-compress": "^2.4.1"
+  }
+}

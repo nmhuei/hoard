@@ -1,0 +1,135 @@
+{
+  "blobSet": "whcms-web",
+  "moduleExports": {
+    "token": [
+      "canonicalPayload",
+      "parsePayload",
+      "issueToken",
+      "verifyToken"
+    ],
+    "uov": [
+      "Q",
+      "OIL",
+      "VINEGAR",
+      "N",
+      "QUAD_COUNT",
+      "TARGET_LABEL",
+      "VINEGAR_LABEL",
+      "hashToField",
+      "generateKeyPair",
+      "sign",
+      "verify",
+      "signatureToHex",
+      "signatureFromHex",
+      "writePublicKey",
+      "readPublicKey"
+    ]
+  },
+  "baseline": {
+    "adminPayload": "v1|username=whale|role=admin|exp=1783322579",
+    "memberPayload": "v1|username=reader|role=member|exp=1783322579",
+    "adminSigLen": 80,
+    "memberSigLen": 80
+  },
+  "candidateCount": 61,
+  "accepted": [
+    {
+      "label": "valid_admin",
+      "decoded": "v1|username=whale|role=admin|exp=1783322579",
+      "ret": {
+        "type": "Object",
+        "keys": [
+          "username",
+          "role",
+          "exp"
+        ],
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783322579"
+      }
+    },
+    {
+      "label": "valid_member",
+      "decoded": "v1|username=reader|role=member|exp=1783322579",
+      "ret": {
+        "type": "Object",
+        "keys": [
+          "username",
+          "role",
+          "exp"
+        ],
+        "username": "reader",
+        "role": "member",
+        "exp": "1783322579"
+      }
+    },
+    {
+      "label": "valid_admin_upper_sig",
+      "decoded": "v1|username=whale|role=admin|exp=1783322579",
+      "ret": {
+        "type": "Object",
+        "keys": [
+          "username",
+          "role",
+          "exp"
+        ],
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783322579"
+      }
+    }
+  ],
+  "adminAccepted": [
+    {
+      "label": "valid_admin",
+      "decoded": "v1|username=whale|role=admin|exp=1783322579",
+      "ret": {
+        "type": "Object",
+        "keys": [
+          "username",
+          "role",
+          "exp"
+        ],
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783322579"
+      }
+    },
+    {
+      "label": "valid_admin_upper_sig",
+      "decoded": "v1|username=whale|role=admin|exp=1783322579",
+      "ret": {
+        "type": "Object",
+        "keys": [
+          "username",
+          "role",
+          "exp"
+        ],
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783322579"
+      }
+    }
+  ],
+  "memberSigAcceptedAsAdmin": [],
+  "coordMutationTrials": 280,
+  "acceptedMutations": [
+    {
+      "coord": 13,
+      "val": 250,
+      "accepted": true,
+      "return": {
+        "type": "Object",
+        "keys": [
+          "username",
+          "role",
+          "exp"
+        ],
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783322579"
+      },
+      "error": null
+    }
+  ]
+}

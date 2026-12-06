@@ -1,0 +1,203 @@
+{
+  "approach": "fetch missing CTF-Instancer helper source files by raw-path guesses",
+  "records": [
+    {
+      "path": "models/auth/auth.go",
+      "status": 404,
+      "content_type": "text/plain; charset=utf-8",
+      "symbols": {
+        "functions": [],
+        "vars": [],
+        "mentions": []
+      },
+      "preview": "404: Not Found"
+    },
+    {
+      "path": "models/instance/map.go",
+      "status": 404,
+      "content_type": "text/plain; charset=utf-8",
+      "symbols": {
+        "functions": [],
+        "vars": [],
+        "mentions": []
+      },
+      "preview": "404: Not Found"
+    },
+    {
+      "path": "models/instance/port.go",
+      "status": 404,
+      "content_type": "text/plain; charset=utf-8",
+      "symbols": {
+        "functions": [],
+        "vars": [],
+        "mentions": []
+      },
+      "preview": "404: Not Found"
+    },
+    {
+      "path": "models/instance/subnet.go",
+      "status": 404,
+      "content_type": "text/plain; charset=utf-8",
+      "symbols": {
+        "functions": [],
+        "vars": [],
+        "mentions": []
+      },
+      "preview": "404: Not Found"
+    },
+    {
+      "path": "models/instance/id.go",
+      "status": 404,
+      "content_type": "text/plain; charset=utf-8",
+      "symbols": {
+        "functions": [],
+        "vars": [],
+        "mentions": []
+      },
+      "preview": "404: Not Found"
+    },
+    {
+      "path": "models/instance/random.go",
+      "status": 404,
+      "content_type": "text/plain; charset=utf-8",
+      "symbols": {
+        "functions": [],
+        "vars": [],
+        "mentions": []
+      },
+      "preview": "404: Not Found"
+    },
+    {
+      "path": "models/instance/instance.go",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "symbols": {
+        "functions": [
+          "up",
+          "down",
+          "GetFlag",
+          "expired",
+          "removeDuplicates",
+          "newinstance",
+          "del"
+        ],
+        "vars": [],
+        "mentions": [
+          "genid",
+          "idmap",
+          "usermap"
+        ]
+      },
+      "preview": "package instance\n\nimport (\n    \"fmt\"\n    \"regexp\"\n    \"time\"\n    \"os\"\n    \"os/exec\"\n    \"path\"\n    \"slices\"\n\n    netaddr \"github.com/dspinhirne/netaddr-go\"\n\n    \"github.com/Jimmy01240397/CTF-Instancer/utils/config\"\n)\n\ntype instance struct {\n    ID string\n    User string\n    Flag string\n    Ports []uint16\n    ExpiredAt time.Time\n    SubNets netaddr.IPv4NetList\n}\n\nfunc (c *instance) up() error {\n    cmd := exec.Command(\"docker\", \"compose\", \"-p\", c.ID, \"up\", \"-d\")\n    cmd.Dir = config.ChalDir\n    cmd.Env = append(cmd.Environ(), fmt.Sprintf(\"ID=%s\", c.ID))\n    cmd.Env = append(cmd.Environ(), fmt.Sprintf(\"FLAG=%s\", c.GetFlag()))\n    for i, port := range c.Ports {\n        cmd.Env = append(cmd.Environ(), fmt.Sprintf(\"PORT%d=%d\", i, port))\n    }\n    for i, subnet := range c.SubNets {\n        cmd.Env = append(cmd.Environ(), fmt.Sprintf(\"SUBNET%d=%s\", i, subnet.String()))\n    }\n    err := cmd.Run()\n    if err != nil {\n        c.down()\n        return err\n    }\n    return nil\n}\n\nfunc (c *instance) down() error {\n    cmd := exec.Command(\"docker\", \"compose\", \"-p\", c.ID, \"down\")\n    cmd.Dir = config.ChalDir\n    cmd.Env = append(cmd.Environ(), fmt.Sprintf(\"ID=%s\", c.ID))\n    cmd.Env = append(cmd.E",
+      "saved": "source/models/instance/instance.go"
+    },
+    {
+      "path": "middlewares/proxy/proxy.go",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "symbols": {
+        "functions": [
+          "Proxy"
+        ],
+        "vars": [],
+        "mentions": []
+      },
+      "preview": "package proxy\n\nimport (\n    \"fmt\"\n    \"regexp\"\n    \"net/http/httputil\"\n    \"net/http\"\n\n    \"github.com/gin-gonic/gin\"\n\n    \"github.com/Jimmy01240397/CTF-Instancer/models/instance\"\n    \"github.com/Jimmy01240397/CTF-Instancer/utils/config\"\n)\n\nfunc Proxy(c *gin.Context) {\n    re := regexp.MustCompile(`:[0-9]+$`)\n    for id, ins := range instance.GetIDMap() {\n        for idx, port := range ins.Ports {\n            if config.GetMode(idx) == config.Proxy && c.Request.Host == fmt.Sprintf(\"%s%d.%s%s\", id, idx, config.BaseHost, re.FindString(c.Request.Host)) {\n                proxy := &httputil.ReverseProxy{}\n                proxy.Director = func(req *http.Request) {\n                    req.Header = c.Request.Header\n                    req.Host = c.Request.Host\n                    req.URL.Scheme = \"http\"\n                    req.URL.Host = fmt.Sprintf(\"localhost:%d\", port)\n                    req.URL.Path = c.Request.URL.Path\n                }\n                proxy.ModifyResponse = func(resp *http.Response) error {\n                    return nil\n                }\n                proxy.ServeHTTP(c.Writer, c.Request)\n                c.Abort()\n            }\n        }\n    }\n}\n",
+      "saved": "source/middlewares/proxy/proxy.go"
+    },
+    {
+      "path": "utils/config/env.go",
+      "status": 404,
+      "content_type": "text/plain; charset=utf-8",
+      "symbols": {
+        "functions": [],
+        "vars": [],
+        "mentions": []
+      },
+      "preview": "404: Not Found"
+    },
+    {
+      "path": "utils/config/config.go",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "symbols": {
+        "functions": [
+          "init",
+          "GetMode",
+          "GetCommand"
+        ],
+        "vars": [
+          "Debug",
+          "Port",
+          "ServiceMode",
+          "Secret",
+          "Sessionname",
+          "Token",
+          "Title",
+          "MaxPort",
+          "MinPort",
+          "Validity",
+          "BaseScheme",
+          "BaseHost",
+          "ChalDir",
+          "SubNetPool",
+          "Prefix",
+          "FlagPrefix",
+          "FlagMsg",
+          "CAPTCHA_SRC",
+          "CAPTCHA_CLASS",
+          "CAPTCHA_SITE_KEY",
+          "CAPTCHA_SECRET_KEY",
+          "CAPTCHA_BACKEND",
+          "CAPTCHA_RESPONSE_NAME",
+          "err"
+        ],
+        "mentions": [
+          "Token"
+        ]
+      },
+      "preview": "package config\n\nimport (\n    \"os\"\n    \"strconv\"\n    \"time\"\n    \"crypto/rand\"\n    \"fmt\"\n    \"strings\"\n\n    netaddr \"github.com/dspinhirne/netaddr-go\"\n)\n\nvar Debug bool\nvar Port string\nvar ServiceMode string\nvar Secret []byte\nvar Sessionname string\nvar Token string\nvar Title string\nvar MaxPort uint16\nvar MinPort uint16\nvar Validity time.Duration\nvar BaseScheme string\nvar BaseHost string\nvar ChalDir string\nvar SubNetPool *netaddr.IPv4Net\nvar Prefix uint8\nvar FlagPrefix string\nvar FlagMsg string\nvar CAPTCHA_SRC string\nvar CAPTCHA_CLASS string\nvar CAPTCHA_SITE_KEY string\nvar CAPTCHA_SECRET_KEY string\nvar CAPTCHA_BACKEND string\nvar CAPTCHA_RESPONSE_NAME string\n\nconst (\n    Forward = 0\n    Proxy = 1\n    Command = 2\n)\n\nfunc init() {\n    loadenv()\n    var err error\n    debugstr, exists := os.LookupEnv(\"DEBUG\")\n    if !exists {\n        Debug = false\n    } else {\n        Debug, err = strconv.ParseBool(debugstr)\n        if err != nil {\n            Debug = false\n        }\n    }\n    Port = os.Getenv(\"PORT\")\n    Secret = make([]byte, 12)\n    _, err = rand.Read(Secret)\n    if err != nil {\n        panic(err)\n    }\n    Sessionname = os.Getenv(\"SESSIONNAME\")\n    Title = os.Getenv(\"TITLE\")\n    Token =",
+      "saved": "source/utils/config/config.go"
+    },
+    {
+      "path": "utils/errutil/err.go",
+      "status": 404,
+      "content_type": "text/plain; charset=utf-8",
+      "symbols": {
+        "functions": [],
+        "vars": [],
+        "mentions": []
+      },
+      "preview": "404: Not Found"
+    },
+    {
+      "path": "utils/errutil/error.go",
+      "status": 404,
+      "content_type": "text/plain; charset=utf-8",
+      "symbols": {
+        "functions": [],
+        "vars": [],
+        "mentions": []
+      },
+      "preview": "404: Not Found"
+    },
+    {
+      "path": "go.mod",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "symbols": {
+        "functions": [],
+        "vars": [],
+        "mentions": []
+      },
+      "preview": "module github.com/Jimmy01240397/CTF-Instancer\n\ngo 1.23.0\n\ntoolchain go1.23.9\n\nrequire (\n\tgithub.com/bytedance/sonic v1.13.2 // indirect\n\tgithub.com/bytedance/sonic/loader v0.2.4 // indirect\n\tgithub.com/cloudwego/base64x v0.1.5 // indirect\n\tgithub.com/cloudwego/iasm v0.2.0 // indirect\n\tgithub.com/dspinhirne/netaddr-go v0.0.0-20211008142535-a4c5bccad224 // indirect\n\tgithub.com/gabriel-vasile/mimetype v1.4.8 // indirect\n\tgithub.com/gin-contrib/sessions v1.0.2 // indirect\n\tgithub.com/gin-contrib/sse v1.0.0 // indirect\n\tgithub.com/gin-gonic/gin v1.10.0 // indirect\n\tgithub.com/go-errors/errors v1.5.1 // indirect\n\tgithub.com/go-playground/locales v0.14.1 // indirect\n\tgithub.com/go-playground/universal-translator v0.18.1 // indirect\n\tgithub.com/go-playground/validator/v10 v10.26.0 // indirect\n\tgithub.com/goccy/go-json v0.10.5 // indirect\n\tgithub.com/google/uuid v1.6.0 // indirect\n\tgithub.com/gorilla/context v1.1.2 // indirect\n\tgithub.com/gorilla/securecookie v1.1.2 // indirect\n\tgithub.com/gorilla/sessions v1.2.2 // indirect\n\tgithub.com/joho/godotenv v1.5.1 // indirect\n\tgithub.com/json-iterator/go v1.1.12 // indirect\n\tgithub.com/klauspost/cpuid/v2 v2.2.10 // indirect\n\tgithub.com/leodido/go-",
+      "saved": "source/go.mod"
+    }
+  ],
+  "fetched": [
+    "models/instance/instance.go",
+    "middlewares/proxy/proxy.go",
+    "utils/config/config.go",
+    "go.mod"
+  ]
+}

@@ -1,0 +1,6 @@
+name: "lights-out"
+category: "Rev"
+status: solved
+tier: T4
+flag: "grey{addin_redstone_2_my_rEsumE}"
+solved_by: user

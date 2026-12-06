@@ -1,0 +1,10 @@
+best_old m=0 got0=0 expected0=0 decoded_match=504/512 best_coeff=405 best_dec=3
+best_old m=1 got0=0 expected0=1 decoded_match=504/512 best_coeff=109 best_dec=2
+best_old m=2 got0=0 expected0=2 decoded_match=504/512 best_coeff=302 best_dec=2
+best_old m=3 got0=0 expected0=3 decoded_match=504/512 best_coeff=511 best_dec=2
+best_old m=4 got0=0 expected0=4 decoded_match=504/512 best_coeff=400 best_dec=2
+dual_best m=0 got0=0 expected0=0 decoded_match=504/512 best_coeff=415 best_dec=2
+dual_best m=1 got0=0 expected0=1 decoded_match=504/512 best_coeff=199 best_dec=2
+dual_best m=2 got0=0 expected0=2 decoded_match=504/512 best_coeff=210 best_dec=3
+dual_best m=3 got0=0 expected0=3 decoded_match=504/512 best_coeff=309 best_dec=3
+dual_best m=4 got0=0 expected0=4 decoded_match=504/512 best_coeff=112 best_dec=3

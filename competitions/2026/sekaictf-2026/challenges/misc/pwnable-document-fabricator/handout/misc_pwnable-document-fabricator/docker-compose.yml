@@ -1,0 +1,19 @@
+services:
+  pwnable-document-fabricator:
+    container_name: pwnable-document-fabricator
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      # https://docs.apryse.com/core/guides/get-started/trial-key
+      - LICENSE_KEY=
+    read_only: true
+    tmpfs:
+      - /tmp
+    networks:
+      - no-egress
+    restart: unless-stopped
+
+networks:
+  no-egress:
+    internal: true

@@ -1,0 +1,38 @@
+│       ╎   0x00002959      cmove ebx, eax
+│       ╎   ; CODE XREF from main @ 0x2b1a(x)
+│       ╎   0x0000295c      mov rdi, rbp                               ; int64_t arg1
+│       ╎   0x0000295f      call fcn.00003280
+│       ╎   0x00002964      test eax, eax
+│      ┌──< 0x00002966      jne 0x2aee
+│      │╎   0x0000296c      lea rsi, [0x000031c0]                      ; void *func
+│      │╎   0x00002973      mov edi, 0x11                              ; int sig
+│      │╎   0x00002978      call sym.imp.signal                        ; void signal(int sig, void *func)
+│      │╎   0x0000297d      mov rax, qword [0x00012020]                ; [0x12020:8]=0x9e3779b97f4a7c15
+│      │╎   0x00002984      and eax, 0x3e0
+│      │╎   0x00002989      cmp rax, 0x220
+│     ┌───< 0x0000298f      je 0x2b9b
+│     ││╎   ; CODE XREF from main @ 0x2c12(x)
+│     ││╎   0x00002995      xor edx, edx                               ; int protocol
+│     ││╎   0x00002997      mov esi, 1                                 ; int type
+│     ││╎   0x0000299c      mov edi, 1                                 ; int domain
+│     ││╎   0x000029a1      call sym.imp.socket                        ; int socket(int domain, int type, int protocol)
+│     ││╎   0x000029a6      mov ebp, eax
+│     ││╎   0x000029a8      test eax, eax
+│     ││└─< 0x000029aa      js 0x2870
+│     ││    0x000029b0      lea r12, [s]
+│     ││    0x000029b5      xor eax, eax
+│     ││    0x000029b7      mov ecx, 0x1b
+│     ││    0x000029bc      mov word [rsp], 1
+│     ││    0x000029c2      mov rdi, r12
+│     ││    0x000029c5      rep stosd dword [rdi], eax
+│     ││    0x000029c7      mov rdi, rbx                               ; const char *s
+│     ││    0x000029ca      call sym.imp.strlen                        ; size_t strlen(const char *s)
+│     ││    0x000029cf      cmp rax, 0x6b                              ; 'k'
+│     ││┌─< 0x000029d3      ja 0x2c17
+│     │││   0x000029d9      lea r13, [0x0000d34d]                      ; "%s"
+│     │││   0x000029e0      mov rcx, rbx                               ;  ...
+│     │││   0x000029e3      mov rdi, r12                               ; char *s
+│     │││   0x000029e6      xor eax, eax
+│     │││   0x000029e8      mov rdx, r13                               ; const char *format
+│     │││   0x000029eb      mov esi, 0x6c                              ; 'l' ; size_t size
+│     │││   0x000029f0      call sym.imp.snprintf                      ; int snprintf(char *s, size_t size, const char *format, ...)

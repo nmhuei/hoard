@@ -1,0 +1,21 @@
+base=http://chal3.teagod.tech:34148
+/app.py                    code=404 bytes=10 Content-Type: text/plain; charset=utf-8 body=not found 
+/server.py                 code=404 bytes=10 Content-Type: text/plain; charset=utf-8 body=not found 
+/main.py                   code=404 bytes=10 Content-Type: text/plain; charset=utf-8 body=not found 
+/index.py                  code=404 bytes=10 Content-Type: text/plain; charset=utf-8 body=not found 
+/source                    code=404 bytes=10 Content-Type: text/plain; charset=utf-8 body=not found 
+/source.py                 code=404 bytes=10 Content-Type: text/plain; charset=utf-8 body=not found 
+/src                       code=404 bytes=10 Content-Type: text/plain; charset=utf-8 body=not found 
+/src/                      code=404 bytes=10 Content-Type: text/plain; charset=utf-8 body=not found 
+/.git/HEAD                 code=404 bytes=10 Content-Type: text/plain; charset=utf-8 body=not found 
+/Dockerfile                code=404 bytes=10 Content-Type: text/plain; charset=utf-8 body=not found 
+/docker-compose.yml        code=404 bytes=10 Content-Type: text/plain; charset=utf-8 body=not found 
+/requirements.txt          code=404 bytes=10 Content-Type: text/plain; charset=utf-8 body=not found 
+/pyproject.toml            code=404 bytes=10 Content-Type: text/plain; charset=utf-8 body=not found 
+/README.md                 code=404 bytes=10 Content-Type: text/plain; charset=utf-8 body=not found 
+/assets/app.py             code=404 bytes=16 Content-Type: text/plain; charset=utf-8 body=asset not found 
+/assets/server.py          code=404 bytes=16 Content-Type: text/plain; charset=utf-8 body=asset not found 
+/assets/auth.wasm          code=404 bytes=16 Content-Type: text/plain; charset=utf-8 body=asset not found 
+/assets/auth               code=404 bytes=16 Content-Type: text/plain; charset=utf-8 body=asset not found 
+/assets/ccvm               code=404 bytes=16 Content-Type: text/plain; charset=utf-8 body=asset not found 
+/assets/ccvm.py            code=404 bytes=16 Content-Type: text/plain; charset=utf-8 body=asset not found 

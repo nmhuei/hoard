@@ -1,0 +1,23 @@
+== Assembly-CSharp MonoScripts ==
+123: ChartFalseVault
+252: TimingWindowNode16
+377: ChartRuntimeBootstrap
+546: TimingWindowNode32
+860: TimingWindowNode48
+948: ApproachRingAudit
+1326: ChartLongHashGate
+1750: ITimingWindowNode
+1815: TimingWindowNode00
+2127: ChartLaneMath
+
+== Interesting MonoBehaviours ==
+
+== TextAssets ==
+--- extracted/FunnyGame_Data/resources.assets path=11 name=
+  TextAsset(m_Name='PerformanceTestRunSettings', m_Script='{"MeasurementCount":-1}', m_PathName=None)
+--- extracted/FunnyGame_Data/resources.assets path=12 name=
+  TextAsset(m_Name='PerformanceTestRunInfo', m_Script='{"TestSuite":"","Date":0,"Player":{"Development":false,"ScreenWidth":0,"ScreenHeight":0,"ScreenRefreshRate":0,"Fullscreen":false,"Vsync":0,"AntiAliasing":0,"Batchmode":false,"RenderThread
+--- extracted/FunnyGame_Data/resources.assets path=13 name=
+  TextAsset(m_Name='LineBreaking Leading Characters', m_Script='\ufeff([｛〔〈《「『【〘〖〝‘“｟«$—…‥〳〴〵\\［（{£¥"々〇＄￥￦ #', m_PathName=None)
+--- extracted/FunnyGame_Data/resources.assets path=14 name=
+  TextAsset(m_Name='LineBreaking Following Characters', m_Script='\ufeff)]｝〕〉》」』】〙〗〟’”｠»ヽヾーァィゥェォッャュョヮヵヶぁぃぅぇぉっゃゅょゎゕゖㇰㇱㇲㇳㇴㇵㇶㇷㇸㇹㇺㇻㇼㇽㇾㇿ々〻‐゠–〜?!‼⁇⁈⁉・、%,.:;。！？］）：；＝}¢°"†‡℃〆％，．', m_PathName=None)

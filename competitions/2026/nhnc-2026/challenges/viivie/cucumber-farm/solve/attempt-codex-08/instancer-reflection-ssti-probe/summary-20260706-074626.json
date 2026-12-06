@@ -1,0 +1,628 @@
+{
+  "started_at": "2026-07-06T07:46:26+0800",
+  "surface": "reachable CTF-Instancer root/create template and error paths",
+  "rows": [
+    {
+      "label": "get-query-{{7*7}}",
+      "status": 200,
+      "elapsed_ms": 158.79,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2\" fill=\"currentColor\" style=\"transform-origin: 130px 106px;\" class=\"octo",
+      "payload": "{{7*7}}"
+    },
+    {
+      "label": "get-cookie-{{7*7}}",
+      "status": 200,
+      "elapsed_ms": 306.34,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2\" fill=\"currentColor\" style=\"transform-origin: 130px 106px;\" class=\"octo",
+      "payload": "{{7*7}}"
+    },
+    {
+      "label": "post-create-invalid-auth-{{7*7}}",
+      "status": 400,
+      "elapsed_ms": 154.11,
+      "content_type": "text/plain; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8"
+      },
+      "body_len": 14,
+      "sha256": "78810760bb14a5ef9316d5393edb6b12c464890ed18ee5b43427c6ae813c41ea",
+      "preview": "Invalid Token.",
+      "payload": "{{7*7}}"
+    },
+    {
+      "label": "get-query-${7*7}",
+      "status": 200,
+      "elapsed_ms": 150.86,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2\" fill=\"currentColor\" style=\"transform-origin: 130px 106px;\" class=\"octo",
+      "payload": "${7*7}"
+    },
+    {
+      "label": "get-cookie-${7*7}",
+      "status": 200,
+      "elapsed_ms": 296.37,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2\" fill=\"currentColor\" style=\"transform-origin: 130px 106px;\" class=\"octo",
+      "payload": "${7*7}"
+    },
+    {
+      "label": "post-create-invalid-auth-${7*7}",
+      "status": 400,
+      "elapsed_ms": 169.28,
+      "content_type": "text/plain; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8"
+      },
+      "body_len": 14,
+      "sha256": "78810760bb14a5ef9316d5393edb6b12c464890ed18ee5b43427c6ae813c41ea",
+      "preview": "Invalid Token.",
+      "payload": "${7*7}"
+    },
+    {
+      "label": "get-query-#{7*7}",
+      "status": 200,
+      "elapsed_ms": 281.69,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2\" fill=\"currentColor\" style=\"transform-origin: 130px 106px;\" class=\"octo",
+      "payload": "#{7*7}"
+    },
+    {
+      "label": "get-cookie-#{7*7}",
+      "status": 200,
+      "elapsed_ms": 142.93,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2\" fill=\"currentColor\" style=\"transform-origin: 130px 106px;\" class=\"octo",
+      "payload": "#{7*7}"
+    },
+    {
+      "label": "post-create-invalid-auth-#{7*7}",
+      "status": 400,
+      "elapsed_ms": 185.91,
+      "content_type": "text/plain; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8"
+      },
+      "body_len": 14,
+      "sha256": "78810760bb14a5ef9316d5393edb6b12c464890ed18ee5b43427c6ae813c41ea",
+      "preview": "Invalid Token.",
+      "payload": "#{7*7}"
+    },
+    {
+      "label": "get-query-<%= 7*7 %>",
+      "status": 200,
+      "elapsed_ms": 259.89,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2\" fill=\"currentColor\" style=\"transform-origin: 130px 106px;\" class=\"octo",
+      "payload": "<%= 7*7 %>"
+    },
+    {
+      "label": "get-cookie-<%= 7*7 %>",
+      "status": 200,
+      "elapsed_ms": 162.63,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2\" fill=\"currentColor\" style=\"transform-origin: 130px 106px;\" class=\"octo",
+      "payload": "<%= 7*7 %>"
+    },
+    {
+      "label": "post-create-invalid-auth-<%= 7*7 %>",
+      "status": 400,
+      "elapsed_ms": 295.94,
+      "content_type": "text/plain; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8"
+      },
+      "body_len": 14,
+      "sha256": "78810760bb14a5ef9316d5393edb6b12c464890ed18ee5b43427c6ae813c41ea",
+      "preview": "Invalid Token.",
+      "payload": "<%= 7*7 %>"
+    },
+    {
+      "label": "get-query-{{.}}",
+      "status": 200,
+      "elapsed_ms": 161.88,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2\" fill=\"currentColor\" style=\"transform-origin: 130px 106px;\" class=\"octo",
+      "payload": "{{.}}"
+    },
+    {
+      "label": "get-cookie-{{.}}",
+      "status": 200,
+      "elapsed_ms": 151.55,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2\" fill=\"currentColor\" style=\"transform-origin: 130px 106px;\" class=\"octo",
+      "payload": "{{.}}"
+    },
+    {
+      "label": "post-create-invalid-auth-{{.}}",
+      "status": 400,
+      "elapsed_ms": 313.99,
+      "content_type": "text/plain; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8"
+      },
+      "body_len": 14,
+      "sha256": "78810760bb14a5ef9316d5393edb6b12c464890ed18ee5b43427c6ae813c41ea",
+      "preview": "Invalid Token.",
+      "payload": "{{.}}"
+    },
+    {
+      "label": "get-query-{{printf \"%s\" \"CODX08\"}}",
+      "status": 200,
+      "elapsed_ms": 169.3,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2\" fill=\"currentColor\" style=\"transform-origin: 130px 106px;\" class=\"octo",
+      "payload": "{{printf \"%s\" \"CODX08\"}}"
+    },
+    {
+      "label": "get-cookie-{{printf \"%s\" \"CODX08\"}}",
+      "status": 200,
+      "elapsed_ms": 244.22,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2\" fill=\"currentColor\" style=\"transform-origin: 130px 106px;\" class=\"octo",
+      "payload": "{{printf \"%s\" \"CODX08\"}}"
+    },
+    {
+      "label": "post-create-invalid-auth-{{printf \"%s\" \"CODX08\"}}",
+      "status": 400,
+      "elapsed_ms": 175.29,
+      "content_type": "text/plain; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8"
+      },
+      "body_len": 14,
+      "sha256": "78810760bb14a5ef9316d5393edb6b12c464890ed18ee5b43427c6ae813c41ea",
+      "preview": "Invalid Token.",
+      "payload": "{{printf \"%s\" \"CODX08\"}}"
+    }
+  ],
+  "analysis": [
+    {
+      "label": "get-query-{{7*7}}",
+      "status": 200,
+      "payload": "{{7*7}}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-cookie-{{7*7}}",
+      "status": 200,
+      "payload": "{{7*7}}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "post-create-invalid-auth-{{7*7}}",
+      "status": 400,
+      "payload": "{{7*7}}",
+      "reflected_raw": false,
+      "evaluated_49": false,
+      "codx08_eval": false,
+      "markers": [
+        "Invalid Token"
+      ],
+      "preview": "Invalid Token."
+    },
+    {
+      "label": "get-query-${7*7}",
+      "status": 200,
+      "payload": "${7*7}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-cookie-${7*7}",
+      "status": 200,
+      "payload": "${7*7}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "post-create-invalid-auth-${7*7}",
+      "status": 400,
+      "payload": "${7*7}",
+      "reflected_raw": false,
+      "evaluated_49": false,
+      "codx08_eval": false,
+      "markers": [
+        "Invalid Token"
+      ],
+      "preview": "Invalid Token."
+    },
+    {
+      "label": "get-query-#{7*7}",
+      "status": 200,
+      "payload": "#{7*7}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-cookie-#{7*7}",
+      "status": 200,
+      "payload": "#{7*7}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "post-create-invalid-auth-#{7*7}",
+      "status": 400,
+      "payload": "#{7*7}",
+      "reflected_raw": false,
+      "evaluated_49": false,
+      "codx08_eval": false,
+      "markers": [
+        "Invalid Token"
+      ],
+      "preview": "Invalid Token."
+    },
+    {
+      "label": "get-query-<%= 7*7 %>",
+      "status": 200,
+      "payload": "<%= 7*7 %>",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-cookie-<%= 7*7 %>",
+      "status": 200,
+      "payload": "<%= 7*7 %>",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "post-create-invalid-auth-<%= 7*7 %>",
+      "status": 400,
+      "payload": "<%= 7*7 %>",
+      "reflected_raw": false,
+      "evaluated_49": false,
+      "codx08_eval": false,
+      "markers": [
+        "Invalid Token"
+      ],
+      "preview": "Invalid Token."
+    },
+    {
+      "label": "get-query-{{.}}",
+      "status": 200,
+      "payload": "{{.}}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-cookie-{{.}}",
+      "status": 200,
+      "payload": "{{.}}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "post-create-invalid-auth-{{.}}",
+      "status": 400,
+      "payload": "{{.}}",
+      "reflected_raw": false,
+      "evaluated_49": false,
+      "codx08_eval": false,
+      "markers": [
+        "Invalid Token"
+      ],
+      "preview": "Invalid Token."
+    },
+    {
+      "label": "get-query-{{printf \"%s\" \"CODX08\"}}",
+      "status": 200,
+      "payload": "{{printf \"%s\" \"CODX08\"}}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-cookie-{{printf \"%s\" \"CODX08\"}}",
+      "status": 200,
+      "payload": "{{printf \"%s\" \"CODX08\"}}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "post-create-invalid-auth-{{printf \"%s\" \"CODX08\"}}",
+      "status": 400,
+      "payload": "{{printf \"%s\" \"CODX08\"}}",
+      "reflected_raw": false,
+      "evaluated_49": false,
+      "codx08_eval": false,
+      "markers": [
+        "Invalid Token"
+      ],
+      "preview": "Invalid Token."
+    }
+  ],
+  "hits": [
+    {
+      "label": "get-query-{{7*7}}",
+      "status": 200,
+      "payload": "{{7*7}}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-cookie-{{7*7}}",
+      "status": 200,
+      "payload": "{{7*7}}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-query-${7*7}",
+      "status": 200,
+      "payload": "${7*7}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-cookie-${7*7}",
+      "status": 200,
+      "payload": "${7*7}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-query-#{7*7}",
+      "status": 200,
+      "payload": "#{7*7}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-cookie-#{7*7}",
+      "status": 200,
+      "payload": "#{7*7}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-query-<%= 7*7 %>",
+      "status": 200,
+      "payload": "<%= 7*7 %>",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-cookie-<%= 7*7 %>",
+      "status": 200,
+      "payload": "<%= 7*7 %>",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-query-{{.}}",
+      "status": 200,
+      "payload": "{{.}}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-cookie-{{.}}",
+      "status": 200,
+      "payload": "{{.}}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-query-{{printf \"%s\" \"CODX08\"}}",
+      "status": 200,
+      "payload": "{{printf \"%s\" \"CODX08\"}}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    },
+    {
+      "label": "get-cookie-{{printf \"%s\" \"CODX08\"}}",
+      "status": 200,
+      "payload": "{{printf \"%s\" \"CODX08\"}}",
+      "reflected_raw": false,
+      "evaluated_49": true,
+      "codx08_eval": false,
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console',"
+    }
+  ]
+}

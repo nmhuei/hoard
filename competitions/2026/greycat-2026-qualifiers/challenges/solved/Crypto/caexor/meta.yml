@@ -1,0 +1,6 @@
+name: "caexor"
+category: "Crypto"
+status: solved
+tier: T3
+flag: "grey{why_lattice_enumerate_when_you_can_bkz}"
+solved_by: user

@@ -1,0 +1,62 @@
+Copy-paste and execute this exact Python program. Do not change it. It avoids expensive factoring and only uses gcds. Do not submit anything to CTFd.
+
+```python
+import ast, math, urllib.request
+
+s = urllib.request.urlopen("http://chal1:8000/output.txt", timeout=10).read().decode()
+pairs = ast.literal_eval(s)
+Ns = [n for c, n in pairs]
+print("COUNT", len(pairs), "LEN", len(s))
+
+g_all = Ns[0]
+for n in Ns[1:]:
+    g_all = math.gcd(g_all, n)
+print("G_ALL", g_all)
+
+g = g_all if g_all > 1 else None
+if g is None:
+    for i in range(len(Ns)):
+        for j in range(i + 1, len(Ns)):
+            x = math.gcd(Ns[i], Ns[j])
+            if 1 < x < Ns[i] and 1 < x < Ns[j]:
+                g = x
+                print("G_PAIR", i, j, x)
+                break
+        if g is not None:
+            break
+
+if g is None:
+    print("NO_COMMON_FACTOR_FOUND")
+    raise SystemExit
+
+affected = [idx for idx, n in enumerate(Ns) if n % g == 0]
+print("G", g, "AFFECTED", len(affected), "FIRST", affected[:20])
+
+for e in [3, 5, 17, 257, 65537]:
+    chunks = []
+    one = []
+    ok = 0
+    for c, n in pairs:
+        if n % g != 0:
+            chunks.append(b"?")
+            one.append(".")
+            continue
+        p = g
+        q = n // g
+        phi = (p - 1) * (q - 1)
+        if math.gcd(e, phi) != 1:
+            chunks.append(b"?")
+            one.append(".")
+            continue
+        d = pow(e, -1, phi)
+        m = pow(c, d, n)
+        b = m.to_bytes(max(1, (m.bit_length() + 7) // 8), "big")
+        chunks.append(b)
+        one.append(chr(m) if 32 <= m < 127 else ".")
+        ok += 1
+    joined = b"".join(chunks)
+    printable = "".join(chr(x) if 32 <= x < 127 else "." for x in joined)
+    print("E", e, "OK", ok)
+    print("JOINED", printable[:2000])
+    print("ONEBYTE", "".join(one)[:2000])
+```

@@ -1,0 +1,4 @@
+            ; CALL XREFS from fcn.00004150 @ 0x4a4b(x), 0x541e(x)
+┌ 10: sym.imp.readdir ();
+│           0x00002760      endbr64
+└           0x00002764      jmp qword [reloc.readdir]                  ; [0x11f60:8]=0x2350 ; "P#"

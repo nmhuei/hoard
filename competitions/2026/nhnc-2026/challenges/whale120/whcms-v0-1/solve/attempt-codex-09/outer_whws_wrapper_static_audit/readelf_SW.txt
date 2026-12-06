@@ -1,0 +1,93 @@
+There are 81 section headers, starting at offset 0x3a558:
+
+Section Headers:
+  [Nr] Name              Type            Address          Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            0000000000000000 000000 000000 00      0   0  0
+  [ 1] .interp           PROGBITS        0000000000000318 000318 00001c 00   A  0   0  1
+  [ 2] .gnu.hash         GNU_HASH        0000000000000338 000338 000030 00   A  3   0  8
+  [ 3] .dynsym           DYNSYM          0000000000000368 000368 000300 18   A  4   1  8
+  [ 4] .dynstr           STRTAB          0000000000000668 000668 000174 00   A  0   0  1
+  [ 5] .gnu.version      VERSYM          00000000000007dc 0007dc 000040 02   A  3   0  2
+  [ 6] .gnu.version_r    VERNEED         0000000000000820 000820 000060 00   A  4   1  8
+  [ 7] .rela.dyn         RELA            0000000000000880 000880 0002e8 18   A  3   0  8
+  [ 8] .rela.plt         RELA            0000000000000b68 000b68 000240 18  AI  3  43  8
+  [ 9] .init             PROGBITS        0000000000001000 001000 00001b 00  AX  0   0  4
+  [10] .plt              PROGBITS        0000000000001020 001020 000190 10  AX  0   0 16
+  [11] .plt.got          PROGBITS        00000000000011b0 0011b0 000010 10  AX  0   0 16
+  [12] .plt.sec          PROGBITS        00000000000011c0 0011c0 000180 10  AX  0   0 16
+  [13] .text             PROGBITS        0000000000001340 001340 00094d 00  AX  0   0 64
+  [14] .fini             PROGBITS        0000000000001c90 001c90 00000d 00  AX  0   0  4
+  [15] .rodata           PROGBITS        0000000000002000 002000 000080 00   A  0   0 16
+  [16] .whcms.aiwire     PROGBITS        0000000000002080 002080 00010f 00   A  0   0 32
+  [17] .whcms.shape      PROGBITS        00000000000021a0 0021a0 000028 00   A  0   0 32
+  [18] .whcms.pk.15      PROGBITS        00000000000021e0 0021e0 0005f6 00   A  0   0 32
+  [19] .whcms.pk.14      PROGBITS        00000000000027e0 0027e0 0005f6 00   A  0   0 32
+  [20] .whcms.pk.13      PROGBITS        0000000000002de0 002de0 0005f6 00   A  0   0 32
+  [21] .whcms.pk.12      PROGBITS        00000000000033e0 0033e0 0005f6 00   A  0   0 32
+  [22] .whcms.pk.11      PROGBITS        00000000000039e0 0039e0 0005f6 00   A  0   0 32
+  [23] .whcms.pk.10      PROGBITS        0000000000003fe0 003fe0 0005f6 00   A  0   0 32
+  [24] .whcms.pk.09      PROGBITS        00000000000045e0 0045e0 0005f6 00   A  0   0 32
+  [25] .whcms.pk.08      PROGBITS        0000000000004be0 004be0 0005f6 00   A  0   0 32
+  [26] .whcms.pk.07      PROGBITS        00000000000051e0 0051e0 0005f6 00   A  0   0 32
+  [27] .whcms.pk.06      PROGBITS        00000000000057e0 0057e0 0005f6 00   A  0   0 32
+  [28] .whcms.pk.05      PROGBITS        0000000000005de0 005de0 0005f6 00   A  0   0 32
+  [29] .whcms.pk.04      PROGBITS        00000000000063e0 0063e0 0005f6 00   A  0   0 32
+  [30] .whcms.pk.03      PROGBITS        00000000000069e0 0069e0 0005f6 00   A  0   0 32
+  [31] .whcms.pk.02      PROGBITS        0000000000006fe0 006fe0 0005f6 00   A  0   0 32
+  [32] .whcms.pk.01      PROGBITS        00000000000075e0 0075e0 0005f6 00   A  0   0 32
+  [33] .whcms.pk.00      PROGBITS        0000000000007be0 007be0 0005c8 00   A  0   0 32
+  [34] .eh_frame_hdr     PROGBITS        00000000000081a8 0081a8 00002c 00   A  0   0  4
+  [35] .eh_frame         PROGBITS        00000000000081d8 0081d8 000088 00   A  0   0  8
+  [36] .note.gnu.property NOTE            0000000000008260 008260 000030 00   A  0   0  8
+  [37] .note.ABI-tag     NOTE            0000000000008290 008290 000020 00   A  0   0  4
+  [38] .note.package     NOTE            00000000000082b0 0082b0 000070 00   A  0   0  4
+  [39] .init_array       INIT_ARRAY      0000000000009ab0 008ab0 000008 08  WA  0   0  8
+  [40] .fini_array       FINI_ARRAY      0000000000009ab8 008ab8 000008 08  WA  0   0  8
+  [41] .data.rel.ro      PROGBITS        0000000000009ac0 008ac0 000240 00  WA  0   0 32
+  [42] .dynamic          DYNAMIC         0000000000009d00 008d00 0001f0 10  WA  4   0  8
+  [43] .got              PROGBITS        0000000000009ef0 008ef0 000100 08  WA  0   0  8
+  [44] .data             PROGBITS        000000000000a000 009000 000018 00  WA  0   0  8
+  [45] .bss              NOBITS          000000000000a018 009018 000010 00  WA  0   0  8
+  [46] .comment          PROGBITS        0000000000000000 009018 000026 01  MS  0   0  1
+  [47] .whcms.ai.spread.23 PROGBITS        0000000000000000 00903e 001b64 00      0   0  1
+  [48] .whcms.ai.spread.22 PROGBITS        0000000000000000 00aba2 001a91 00      0   0  1
+  [49] .whcms.ai.spread.21 PROGBITS        0000000000000000 00c633 0019be 00      0   0  1
+  [50] .whcms.ai.spread.20 PROGBITS        0000000000000000 00dff1 0018eb 00      0   0  1
+  [51] .whcms.ai.spread.19 PROGBITS        0000000000000000 00f8dc 001c37 00      0   0  1
+  [52] .whcms.ai.spread.18 PROGBITS        0000000000000000 011513 001b64 00      0   0  1
+  [53] .whcms.ai.spread.17 PROGBITS        0000000000000000 013077 001a91 00      0   0  1
+  [54] .whcms.ai.spread.16 PROGBITS        0000000000000000 014b08 0019be 00      0   0  1
+  [55] .whcms.ai.spread.15 PROGBITS        0000000000000000 0164c6 0018eb 00      0   0  1
+  [56] .whcms.ai.spread.14 PROGBITS        0000000000000000 017db1 001c37 00      0   0  1
+  [57] .whcms.ai.spread.13 PROGBITS        0000000000000000 0199e8 001b64 00      0   0  1
+  [58] .whcms.ai.spread.12 PROGBITS        0000000000000000 01b54c 001a91 00      0   0  1
+  [59] .whcms.ai.spread.11 PROGBITS        0000000000000000 01cfdd 0019be 00      0   0  1
+  [60] .whcms.ai.spread.10 PROGBITS        0000000000000000 01e99b 0018eb 00      0   0  1
+  [61] .whcms.ai.spread.09 PROGBITS        0000000000000000 020286 001c37 00      0   0  1
+  [62] .whcms.ai.spread.08 PROGBITS        0000000000000000 021ebd 001b64 00      0   0  1
+  [63] .whcms.ai.spread.07 PROGBITS        0000000000000000 023a21 001a91 00      0   0  1
+  [64] .whcms.ai.spread.06 PROGBITS        0000000000000000 0254b2 0019be 00      0   0  1
+  [65] .whcms.ai.spread.05 PROGBITS        0000000000000000 026e70 0018eb 00      0   0  1
+  [66] .whcms.ai.spread.04 PROGBITS        0000000000000000 02875b 001c37 00      0   0  1
+  [67] .whcms.ai.spread.03 PROGBITS        0000000000000000 02a392 001b64 00      0   0  1
+  [68] .whcms.ai.spread.02 PROGBITS        0000000000000000 02bef6 001a91 00      0   0  1
+  [69] .whcms.ai.spread.01 PROGBITS        0000000000000000 02d987 0019be 00      0   0  1
+  [70] .whcms.ai.spread.00 PROGBITS        0000000000000000 02f345 0018eb 00      0   0  1
+  [71] .whcms.mem.shell  PROGBITS        0000000000000000 030c30 00100b 00      0   0  1
+  [72] .whcms.aiwire.pad PROGBITS        0000000000000000 031c3b 001458 00      0   0  1
+  [73] .whcms.vm2.pad    PROGBITS        0000000000000000 033093 002015 00      0   0  1
+  [74] .whcms.vm1        PROGBITS        0000000000000000 0350a8 001008 00      0   0  1
+  [75] .whcms.vm0        PROGBITS        0000000000000000 0360b0 001008 00      0   0  1
+  [76] .debug_str        PROGBITS        0000000000000000 0370b8 000c1f 00      0   0  1
+  [77] .debug_line       PROGBITS        0000000000000000 037cd7 00100a 00      0   0  1
+  [78] .debug_abbrev     PROGBITS        0000000000000000 038ce1 00040a 00      0   0  1
+  [79] .debug_info       PROGBITS        0000000000000000 0390eb 001014 00      0   0  1
+  [80] .shstrtab         STRTAB          0000000000000000 03a0ff 000456 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), l (large), p (processor specific)
+
+[stderr]
+readelf: Warning: Corrupt unit length (got 0x7fffffffffffffff expected at most 0x1008) in section .debug_info

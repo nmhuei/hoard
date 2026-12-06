@@ -1,0 +1,59 @@
+### $(id)
+status=400
+blocked by whois input jail: forbidden symbol '$'
+
+
+### $(id).com
+status=400
+blocked by whois input jail: forbidden symbol '$'
+
+
+### $(/flag)
+status=400
+blocked by whois input jail: forbidden symbol '$'
+
+
+### $(/flag).com
+status=400
+blocked by whois input jail: forbidden symbol '$'
+
+
+### `id`
+status=400
+blocked by whois input jail: forbidden symbol '`'
+
+
+### `/flag`
+status=400
+blocked by whois input jail: forbidden symbol '`'
+
+
+### example.com|id
+status=200
+No whois server is known for this kind of object.
+
+
+### example.com|/flag
+status=400
+blocked by whois input jail: forbidden symbol '/'
+
+
+### example.com`id`
+status=400
+blocked by whois input jail: forbidden symbol '`'
+
+
+### example.com$(id)
+status=400
+blocked by whois input jail: forbidden symbol '$'
+
+
+### a.com -h 127.0.0.1 -p 6379 SET x y
+status=200
+-ERR unknown command `a.com`, with args beginning with: `SET`, `x`, `y`, 
+
+
+### a.com -h 127.0.0.1 -p 6379 GET x
+status=200
+-ERR unknown command `a.com`, with args beginning with: `GET`, `x`, 
+

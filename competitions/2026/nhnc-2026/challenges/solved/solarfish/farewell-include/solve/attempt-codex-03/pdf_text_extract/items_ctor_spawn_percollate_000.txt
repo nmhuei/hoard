@@ -1,0 +1,5 @@
+mdpdf race items_ctor_spawn
+BEGIN_items_ctor_spawn
+RCE_PROBE_NHNC{Farewell, my friend, promise me you won't find another 0days next time._>>eb5b29995c05447fa2c08ede0804ff13}
+END_items_ctor_spawn
+

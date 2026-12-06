@@ -1,0 +1,23 @@
+fcn.00004150 0x4679 [CALL:--x] call fcn.000034b0
+fcn.00004150 0x4850 [CALL:--x] call fcn.000034b0
+fcn.00004150 0x499c [CALL:--x] call fcn.000034b0
+fcn.00004150 0x49c1 [CALL:--x] call fcn.000034b0
+fcn.00004150 0x49db [CALL:--x] call fcn.000034b0
+fcn.00004150 0x4e7b [CALL:--x] call fcn.000034b0
+fcn.00004150 0x5824 [CALL:--x] call fcn.000034b0
+
+STDERR:
+INFO: Analyze all flags starting with sym. and entry0 (aa)
+INFO: Analyze imports (af@@@i)
+INFO: Analyze entrypoint (af@ entry0)
+INFO: Analyze symbols (af@@@s)
+INFO: Running plugin pre-analysis hooks
+INFO: Analyze all functions arguments/locals (afva@@F)
+INFO: Analyze function calls (aac)
+INFO: Analyze len bytes of instructions for references (aar)
+INFO: Finding and parsing C++ vtables (avrr)
+INFO: Analyzing methods (af @@ method.*)
+INFO: Recovering local variables (afva@@@F)
+INFO: Type matching analysis for all functions (aaft)
+INFO: Propagate noreturn information (aanr)
+INFO: Use -AA or aaaa to perform additional experimental analysis

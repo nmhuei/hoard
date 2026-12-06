@@ -1,0 +1,211 @@
+== file ==
+solve/attempt-codex-06/whws_inner.elf: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, stripped
+
+== sha256 ==
+036a81c49277543042a5853d19032f53c9ad30ca09d11cd6a5235372082c5d78  solve/attempt-codex-06/whws_inner.elf
+
+== checksec ==
+[*] '/work/solve/attempt-codex-06/whws_inner.elf'
+    Arch:       amd64-64-little
+    RELRO:      Full RELRO
+    Stack:      Canary found
+    NX:         NX enabled
+    PIE:        PIE enabled
+    FORTIFY:    Enabled
+    SHSTK:      Enabled
+    IBT:        Enabled
+
+== readelf header ==
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Position-Independent Executable file)
+  Machine:                           Advanced Micro Devices X86-64
+  Version:                           0x1
+  Entry point address:               0x2c50
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          78464 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         13
+  Size of section headers:           64 (bytes)
+  Number of section headers:         50
+  Section header string table index: 49
+
+== readelf program headers ==
+
+Elf file type is DYN (Position-Independent Executable file)
+Entry point 0x2c50
+There are 13 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  PHDR           0x000040 0x0000000000000040 0x0000000000000040 0x0002d8 0x0002d8 R   0x8
+  INTERP         0x000318 0x0000000000000318 0x0000000000000318 0x00001c 0x00001c R   0x1
+      [Requesting program interpreter: /lib64/ld-linux-x86-64.so.2]
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x0016b8 0x0016b8 R   0x1000
+  LOAD           0x002000 0x0000000000002000 0x0000000000002000 0x0043c1 0x0043c1 R E 0x1000
+  LOAD           0x007000 0x0000000000007000 0x0000000000007000 0x009fc0 0x009fc0 R   0x1000
+  LOAD           0x011b10 0x0000000000011b10 0x0000000000011b10 0x001530 0x005b50 RW  0x1000
+  DYNAMIC        0x011bb8 0x0000000000011bb8 0x0000000000011bb8 0x000200 0x000200 RW  0x8
+  NOTE           0x010f00 0x0000000000010f00 0x0000000000010f00 0x000030 0x000030 R   0x8
+  NOTE           0x010f30 0x0000000000010f30 0x0000000000010f30 0x000090 0x000090 R   0x4
+  GNU_PROPERTY   0x010f00 0x0000000000010f00 0x0000000000010f00 0x000030 0x000030 R   0x8
+  GNU_EH_FRAME   0x010e48 0x0000000000010e48 0x0000000000010e48 0x00002c 0x00002c R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x10
+  GNU_RELRO      0x011b10 0x0000000000011b10 0x0000000000011b10 0x0004f0 0x0004f0 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     
+   01     .interp 
+   02     .interp .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rela.dyn .rela.plt 
+   03     .init .plt .plt.got .plt.sec .text .fini 
+   04     .rodata .whcms.shell .whcms.vm2 .whcms.ai.15 .whcms.ai.14 .whcms.ai.13 .whcms.ai.12 .whcms.ai.11 .whcms.ai.10 .whcms.ai.09 .whcms.ai.08 .whcms.ai.07 .whcms.ai.06 .whcms.ai.05 .whcms.ai.04 .whcms.ai.03 .whcms.ai.02 .whcms.ai.01 .whcms.ai.00 .whcms.aiwire .whcms.shape .eh_frame_hdr .eh_frame .note.gnu.property .note.ABI-tag .note.package 
+   05     .init_array .fini_array .data.rel.ro .dynamic .got .data .bss 
+   06     .dynamic 
+   07     .note.gnu.property 
+   08     .note.ABI-tag .note.package 
+   09     .note.gnu.property 
+   10     .eh_frame_hdr 
+   11     
+   12     .init_array .fini_array .data.rel.ro .dynamic .got 
+
+== imports ==
+nth vaddr      bind   type   lib name
+―――――――――――――――――――――――――――――――――――――
+1   0x00002440 GLOBAL FUNC       __printf_chk
+2   0x00002450 GLOBAL FUNC       __errno_location
+3   0x00002460 GLOBAL FUNC       SHA1
+4   0x00002470 GLOBAL FUNC       bind
+5   0x00002480 GLOBAL FUNC       strstr
+6   0x00002490 GLOBAL FUNC       socket
+7   0x000024a0 GLOBAL FUNC       fork
+8   0x000024b0 GLOBAL FUNC       accept
+9   0x000024c0 GLOBAL FUNC       write
+10  0x000024d0 GLOBAL FUNC       strchr
+11  0x000024e0 GLOBAL FUNC       strlen
+12  0x000024f0 GLOBAL FUNC       mkdir
+13  0x00002500 GLOBAL FUNC       unlink
+14  0x00002510 GLOBAL FUNC       strncmp
+15  0x00002520 GLOBAL FUNC       getcwd
+16  0x00002530 GLOBAL FUNC       memset
+17  0x00002540 GLOBAL FUNC       munmap
+18  0x00002550 GLOBAL FUNC       __snprintf_chk
+19  0x00002560 GLOBAL FUNC       EVP_DigestFinal_ex
+20  0x00002570 GLOBAL FUNC       sysconf
+21  0x00002580 GLOBAL FUNC       clock
+22  0x00002590 GLOBAL FUNC       open
+23  ---------- GLOBAL FUNC       __libc_start_main
+24  0x000025a0 GLOBAL FUNC       EVP_DigestInit_ex
+25  0x000025b0 GLOBAL FUNC       waitpid
+26  0x000025c0 GLOBAL FUNC       memcpy
+27  0x000025d0 GLOBAL FUNC       perror
+28  0x000025e0 GLOBAL FUNC       system
+29  0x000025f0 GLOBAL FUNC       chmod
+30  0x00002600 GLOBAL FUNC       time
+31  0x00002610 GLOBAL FUNC       fclose
+32  0x00002620 GLOBAL FUNC       __ctype_b_loc
+33  0x00002630 GLOBAL FUNC       __stack_chk_fail
+34  0x00002640 GLOBAL FUNC       listen
+35  0x00002650 GLOBAL FUNC       EVP_MD_CTX_new
+36  0x00002660 GLOBAL FUNC       fflush
+37  0x00002670 GLOBAL FUNC       fopen
+38  0x00002680 GLOBAL FUNC       signal
+39  0x00002690 GLOBAL FUNC       madvise
+40  0x000026a0 GLOBAL FUNC       getenv
+41  0x000026b0 GLOBAL FUNC       strncasecmp
+42  0x000026c0 GLOBAL FUNC       prctl
+43  0x000026d0 GLOBAL FUNC       mlock
+44  0x000026e0 GLOBAL FUNC       strcmp
+45  0x000026f0 GLOBAL FUNC       strtol
+46  0x00002700 GLOBAL FUNC       read
+47  0x00002710 GLOBAL FUNC       getpid
+48  0x00002720 GLOBAL FUNC       chdir
+49  0x00002730 GLOBAL FUNC       fread
+50  0x00002740 GLOBAL FUNC       opendir
+51  0x00002750 GLOBAL FUNC       setenv
+52  0x00002760 GLOBAL FUNC       readdir
+53  0x00002770 GLOBAL FUNC       fgets
+54  0x00002780 GLOBAL FUNC       mprotect
+55  0x00002790 GLOBAL FUNC       snprintf
+56  0x000027a0 GLOBAL FUNC       closedir
+57  0x000027b0 GLOBAL FUNC       _exit
+58  0x000027c0 GLOBAL FUNC       EVP_sha256
+59  ---------- WEAK   NOTYPE     _ITM_deregisterTMCloneTable
+60  0x000027d0 GLOBAL FUNC       mmap
+61  0x000027e0 GLOBAL FUNC       EVP_MD_CTX_free
+62  0x000027f0 GLOBAL FUNC       munlock
+63  ---------- WEAK   NOTYPE     __gmon_start__
+64  ---------- WEAK   NOTYPE     _ITM_registerTMCloneTable
+65  0x00002800 GLOBAL FUNC       EVP_DigestUpdate
+66  0x00002810 GLOBAL FUNC       lstat
+67  0x00002820 GLOBAL FUNC       fwrite
+68  0x00002830 GLOBAL FUNC       close
+70  ---------- WEAK   FUNC       __cxa_finalize
+
+== sections ==
+There are 50 section headers, starting at offset 0x13280:
+
+Section Headers:
+  [Nr] Name              Type            Address          Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            0000000000000000 000000 000000 00      0   0  0
+  [ 1] .interp           PROGBITS        0000000000000318 000318 00001c 00   A  0   0  1
+  [ 2] .gnu.hash         GNU_HASH        0000000000000338 000338 000030 00   A  3   0  8
+  [ 3] .dynsym           DYNSYM          0000000000000368 000368 0006c0 18   A  4   1  8
+  [ 4] .dynstr           STRTAB          0000000000000a28 000a28 0002e9 00   A  0   0  1
+  [ 5] .gnu.version      VERSYM          0000000000000d12 000d12 000090 02   A  3   0  2
+  [ 6] .gnu.version_r    VERNEED         0000000000000da8 000da8 0000a0 00   A  4   2  8
+  [ 7] .rela.dyn         RELA            0000000000000e48 000e48 000270 18   A  3   0  8
+  [ 8] .rela.plt         RELA            00000000000010b8 0010b8 000600 18  AI  3  45  8
+  [ 9] .init             PROGBITS        0000000000002000 002000 00001b 00  AX  0   0  4
+  [10] .plt              PROGBITS        0000000000002020 002020 000410 10  AX  0   0 16
+  [11] .plt.got          PROGBITS        0000000000002430 002430 000010 10  AX  0   0 16
+  [12] .plt.sec          PROGBITS        0000000000002440 002440 000400 10  AX  0   0 16
+  [13] .text             PROGBITS        0000000000002840 002840 003b73 00  AX  0   0 32
+  [14] .fini             PROGBITS        00000000000063b4 0063b4 00000d 00  AX  0   0  4
+  [15] .rodata           PROGBITS        0000000000007000 007000 006681 00   A  0   0 32
+  [16] .whcms.shell      PROGBITS        000000000000d6a0 00d6a0 000040 00   A  0   0 32
+  [17] .whcms.vm2        PROGBITS        000000000000d6e0 00d6e0 000030 00   A  0   0 32
+  [18] .whcms.ai.15      PROGBITS        000000000000d720 00d720 0002e9 00   A  0   0 32
+  [19] .whcms.ai.14      PROGBITS        000000000000da20 00da20 0002e9 00   A  0   0 32
+  [20] .whcms.ai.13      PROGBITS        000000000000dd20 00dd20 0002e9 00   A  0   0 32
+  [21] .whcms.ai.12      PROGBITS        000000000000e020 00e020 0002e9 00   A  0   0 32
+  [22] .whcms.ai.11      PROGBITS        000000000000e320 00e320 0002e9 00   A  0   0 32
+  [23] .whcms.ai.10      PROGBITS        000000000000e620 00e620 0002e9 00   A  0   0 32
+  [24] .whcms.ai.09      PROGBITS        000000000000e920 00e920 0002e9 00   A  0   0 32
+  [25] .whcms.ai.08      PROGBITS        000000000000ec20 00ec20 0002e9 00   A  0   0 32
+  [26] .whcms.ai.07      PROGBITS        000000000000ef20 00ef20 0002e9 00   A  0   0 32
+  [27] .whcms.ai.06      PROGBITS        000000000000f220 00f220 0002e9 00   A  0   0 32
+  [28] .whcms.ai.05      PROGBITS        000000000000f520 00f520 0002e9 00   A  0   0 32
+  [29] .whcms.ai.04      PROGBITS        000000000000f820 00f820 0002e9 00   A  0   0 32
+  [30] .whcms.ai.03      PROGBITS        000000000000fb20 00fb20 0002e9 00   A  0   0 32
+  [31] .whcms.ai.02      PROGBITS        000000000000fe20 00fe20 0002e9 00   A  0   0 32
+  [32] .whcms.ai.01      PROGBITS        0000000000010120 010120 0002e9 00   A  0   0 32
+  [33] .whcms.ai.00      PROGBITS        0000000000010420 010420 0002e9 00   A  0   0 32
+  [34] .whcms.aiwire     PROGBITS        0000000000010720 010720 0006e5 00   A  0   0 32
+  [35] .whcms.shape      PROGBITS        0000000000010e20 010e20 000028 00   A  0   0 32
+  [36] .eh_frame_hdr     PROGBITS        0000000000010e48 010e48 00002c 00   A  0   0  4
+  [37] .eh_frame         PROGBITS        0000000000010e78 010e78 000088 00   A  0   0  8
+  [38] .note.gnu.property NOTE            0000000000010f00 010f00 000030 00   A  0   0  8
+  [39] .note.ABI-tag     NOTE            0000000000010f30 010f30 000020 00   A  0   0  4
+  [40] .note.package     NOTE            0000000000010f50 010f50 000070 00   A  0   0  4
+  [41] .init_array       INIT_ARRAY      0000000000011b10 011b10 000008 08  WA  0   0  8
+  [42] .fini_array       FINI_ARRAY      0000000000011b18 011b18 000008 08  WA  0   0  8
+  [43] .data.rel.ro      PROGBITS        0000000000011b20 011b20 000098 00  WA  0   0 32
+  [44] .dynamic          DYNAMIC         0000000000011bb8 011bb8 000200 10  WA  4   0  8
+  [45] .got              PROGBITS        0000000000011db8 011db8 000240 08  WA  0   0  8
+  [46] .data             PROGBITS        0000000000012000 012000 001040 00  WA  0   0 32
+  [47] .bss              NOBITS          0000000000013040 013040 004620 00  WA  0   0 32
+  [48] .comment          PROGBITS        0000000000000000 013040 000026 01  MS  0   0  1
+  [49] .shstrtab         STRTAB          0000000000000000 013066 000215 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), l (large), p (processor specific)

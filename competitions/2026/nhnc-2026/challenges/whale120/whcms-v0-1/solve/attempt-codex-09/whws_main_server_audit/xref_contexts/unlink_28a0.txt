@@ -1,0 +1,44 @@
+│           ; CODE XREF from main @ 0x2a32(x)
+│           0x00002858      lea rdi, str.listen                        ; 0xd4ea ; "listen" ; const char *s
+│           0x0000285f      call sym.imp.perror                        ; void perror(const char *s)
+│           0x00002864      mov edi, ebp                               ; int fildes
+│           0x00002866      call sym.imp.close                         ; int close(int fildes)
+│       ┌─< 0x0000286b      jmp 0x2b0b
+│       │   ; CODE XREF from main @ 0x29aa(x)
+│       │   0x00002870      lea rdi, str.socket                        ; 0xd4c8 ; "socket" ; const char *s
+│       │   0x00002877      call sym.imp.perror                        ; void perror(const char *s)
+│      ┌──< 0x0000287c      jmp 0x2b0b
+│      ││   ; CODE XREF from main @ 0x2ab2(x)
+│      ││   0x00002881      lea rdi, str.accept                        ; 0xd50c ; "accept" ; const char *s
+│      ││   0x00002888      call sym.imp.perror                        ; void perror(const char *s)
+│      ││   0x0000288d      mov edi, ebp                               ; int fildes
+│      ││   0x0000288f      call sym.imp.close                         ; int close(int fildes)
+│      ││   0x00002894      cmp byte [0x00013080], 0                   ; [0x13080:1]=0
+│     ┌───< 0x0000289b      je 0x28aa
+│     │││   0x0000289d      mov rdi, r13                               ; const char *path
+│     │││   0x000028a0      call sym.imp.unlink                        ; int unlink(const char *path)
+│    ┌────< 0x000028a5      jmp 0x2aca
+│    ││││   ; CODE XREF from main @ 0x289b(x)
+│   ┌─└───> 0x000028aa      jmp 0x2aca
+    ││ ││   0x000028af      nop
+    ││ ││   ; DATA XREF from entry0 @ 0x2c68(r)
+┌ 1023: int main (int argc, char **argv, char **envp);
+│ afv: vars(2:sp[0x30..0xa6])
+│   ││ ││   0x000028b0      endbr64
+│   ││ ││   0x000028b4      push r14
+│   ││ ││   0x000028b6      push r13
+│   ││ ││   0x000028b8      push r12
+│   ││ ││   0x000028ba      push rbp
+│   ││ ││   0x000028bb      push rbx
+│   ││ ││   0x000028bc      add rsp, 0xffffffffffffff80
+│   ││ ││   0x000028c0      mov rax, qword fs:[0x28]
+│   ││ ││   0x000028c9      mov qword [var_78h], rax
+│   ││ ││   0x000028ce      mov rax, qword [0x00012020]                ; [0x12020:8]=0x9e3779b97f4a7c15
+│   ││ ││   0x000028d5      and eax, 0x7c0
+│   ││ ││   0x000028da      cmp rax, 0x440
+│   ││┌───< 0x000028e0      je 0x2b1f
+│   │││││   ; CODE XREF from main @ 0x2b96(x)
+│   │││││   0x000028e6      call fcn.00005e10
+│   │││││   0x000028eb      lea rdi, str.PUBLIC_KEY_PATH               ; 0xd483 ; "PUBLIC_KEY_PATH" ; const char *name
+│   │││││   0x000028f2      call sym.imp.getenv                        ; char *getenv(const char *name)
+│   │││││   0x000028f7      lea rdi, str.UPLOAD_DIR                    ; 0xd493 ; "UPLOAD_DIR" ; const char *name

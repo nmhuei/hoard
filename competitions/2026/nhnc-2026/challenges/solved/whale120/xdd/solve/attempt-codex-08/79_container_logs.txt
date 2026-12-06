@@ -1,0 +1,195 @@
+2026-07-05 13:13:27,814 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2026-07-05 13:13:27,815 INFO supervisord started with pid 1
+2026-07-05 13:13:28,822 INFO spawned: 'archive' with pid 7
+2026-07-05 13:13:28,825 INFO spawned: 'review' with pid 8
+2026-07-05 13:13:28,826 INFO spawned: 'site' with pid 9
+[Sun Jul 05 13:13:29.147588 2026] [mpm_prefork:notice] [pid 9:tid 9] AH00163: Apache/2.4.67 (Debian) configured -- resuming normal operations
+[Sun Jul 05 13:13:29.148424 2026] [core:notice] [pid 9:tid 9] AH00094: Command line: '/usr/sbin/apache2 -D FOREGROUND'
+172.17.0.1 - - [05/Jul/2026:13:13:29 +0000] "GET / HTTP/1.1" 200 1324 "-" "curl/8.7.1"
+172.17.0.1 - - [05/Jul/2026:13:13:29 +0000] "GET / HTTP/1.1" 200 1343 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:29 +0000] "POST /draft.php HTTP/1.1" 303 229 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:29 +0000] "GET /view.php?id=040d5bc5d0c873b2936af1bea67583a4&slot=codex79-0&carry=CARRY79 HTTP/1.1" 200 1202 "-" "codex79-raw"
+172.17.0.1 - - [05/Jul/2026:13:13:29 +0000] "POST /draft.php HTTP/1.1" 303 229 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:29 +0000] "GET /view.php?id=921e2400b20fcec7cd43913087643869&slot=codex79-1&carry=CARRY79 HTTP/1.1" 200 1204 "-" "codex79-raw"
+2026-07-05 13:13:29,938 INFO success: archive entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-07-05 13:13:29,938 INFO success: review entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-07-05 13:13:29,938 INFO success: site entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+172.17.0.1 - - [05/Jul/2026:13:13:30 +0000] "POST /draft.php HTTP/1.1" 303 229 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:30 +0000] "POST /draft.php HTTP/1.1" 303 229 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:31 +0000] "POST /draft.php HTTP/1.1" 303 229 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:31.149575 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 22 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:31.149771 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 24 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:31 +0000] "POST /draft.php HTTP/1.1" 303 229 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:31 +0000] "POST /draft.php HTTP/1.1" 303 229 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:32.150635 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 20 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:32.150677 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 21 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:32.150693 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 23 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:32 +0000] "POST /draft.php HTTP/1.1" 303 229 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:32 +0000] "POST /draft.php HTTP/1.1" 303 229 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:33 +0000] "POST /draft.php HTTP/1.1" 303 229 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:33.153052 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 116 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:33.153090 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 164 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:33 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:33 +0000] "GET /view.php?id=8a5dfa3e61fb673f0b2adb0b2bac13cb&slot=codex79-10&carry=CARRY79 HTTP/1.1" 200 1203 "-" "codex79-raw"
+172.17.0.1 - - [05/Jul/2026:13:13:33 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:34 +0000] "GET /view.php?id=bd344584227ce4500fa87e39cb302255&slot=codex79-11&carry=CARRY79 HTTP/1.1" 200 1205 "-" "codex79-raw"
+[Sun Jul 05 13:13:34.156592 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 163 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:34 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:34 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:35 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:35.157092 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 217 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:35.157131 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 219 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:35 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:36 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:36.158220 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 265 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:36.158259 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 269 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:36 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:36 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:37.161122 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 218 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:37.161189 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 268 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:37.161201 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 270 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:37 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:37 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:37 +0000] "GET /view.php?id=dcead85d5fdc1cb4b3962b04cf64f671&slot=codex79-20&carry=CARRY79 HTTP/1.1" 200 1204 "-" "codex79-raw"
+172.17.0.1 - - [05/Jul/2026:13:13:38 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:38.162786 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 266 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:38 +0000] "GET /view.php?id=7d1c39a44feda6c102362404d87664ba&slot=codex79-21&carry=CARRY79 HTTP/1.1" 200 1206 "-" "codex79-raw"
+172.17.0.1 - - [05/Jul/2026:13:13:38 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:38 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:39.164704 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 264 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:39.164749 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 468 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:39 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:39 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:40 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:40.167787 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 267 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:40.167835 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 512 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:40 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:40 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:41.172457 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 263 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:41.172491 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 513 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:41.172500 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 571 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:41 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:41 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:41 +0000] "GET /view.php?id=0deeae889651dd220e308605edf4dc09&slot=codex79-30&carry=CARRY79 HTTP/1.1" 200 1205 "-" "codex79-raw"
+[Sun Jul 05 13:13:42.174272 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 572 exit signal Segmentation fault (11)
+127.0.0.1 - - [05/Jul/2026:13:13:42 +0000] "OPTIONS * HTTP/1.0" 200 110 "-" "Apache/2.4.67 (Debian) (internal dummy connection)"
+rosetta error: futex(FUTEX_LOCK_PI_PRIVATE) failure: 35
+172.17.0.1 - - [05/Jul/2026:13:13:42 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:42 +0000] "GET /view.php?id=0add8338339d07c4bd15df586a5badf1&slot=codex79-31&carry=CARRY79 HTTP/1.1" 200 1207 "-" "codex79-raw"
+172.17.0.1 - - [05/Jul/2026:13:13:42 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:43 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+ [Sun Jul 05 13:13:43.174893 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 620 exit signal Trace/BPT trap (5)
+[Sun Jul 05 13:13:43.174930 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 622 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:43 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:43 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:44.175521 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 570 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:44.175558 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 573 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:44.175572 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 624 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:44 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:44 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:45 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:45.176322 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 621 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:45.176363 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 623 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:45 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:45 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:45 +0000] "GET /view.php?id=e98d3fc9baf3d69c57eb940fb2b8ebe2&slot=codex79-40&carry=CARRY79 HTTP/1.1" 200 1206 "-" "codex79-raw"
+[Sun Jul 05 13:13:46.182782 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 216 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:46.182837 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 618 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:46 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:46 +0000] "GET /view.php?id=a1043ce6d46430d84d876ba4734dda4b&slot=codex79-41&carry=CARRY79 HTTP/1.1" 200 1208 "-" "codex79-raw"
+172.17.0.1 - - [05/Jul/2026:13:13:46 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:47 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:47.185350 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 867 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:47 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:47 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:48.185885 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 619 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:48.185922 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 823 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:48.185933 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 926 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:48 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:48 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:49.188132 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 625 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:49.188196 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 928 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:49 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:49 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:50 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:50.189601 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 927 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:50.189640 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1018 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:50 +0000] "GET /view.php?id=33f25601a34fcd9b45beeaee149e81f6&slot=codex79-50&carry=CARRY79 HTTP/1.1" 200 1207 "-" "codex79-raw"
+172.17.0.1 - - [05/Jul/2026:13:13:50 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:50 +0000] "GET /view.php?id=bdfc97c38ab2172cc12f0ca8a4d0f99b&slot=codex79-51&carry=CARRY79 HTTP/1.1" 200 1209 "-" "codex79-raw"
+172.17.0.1 - - [05/Jul/2026:13:13:50 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:51.194253 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 929 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:51 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:51 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:52 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:52.195395 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1069 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:52.195440 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1116 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:52 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:52 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:53.199692 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 868 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:53.199734 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1117 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:53.199742 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1119 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:53 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:53 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:54 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:54.200729 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1070 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:54.200774 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1118 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:54 +0000] "GET /view.php?id=efd78972c082db339b48bc17ae84af8a&slot=codex79-60&carry=CARRY79 HTTP/1.1" 200 1208 "-" "codex79-raw"
+172.17.0.1 - - [05/Jul/2026:13:13:54 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:54 +0000] "GET /view.php?id=a1c7a2960d36e7e090d4d69d03bac8b7&slot=codex79-61&carry=CARRY79 HTTP/1.1" 200 1210 "-" "codex79-raw"
+172.17.0.1 - - [05/Jul/2026:13:13:55 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:55.202556 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1271 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:55 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:55 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:56.206327 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1220 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:56.206362 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1324 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:56 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:56 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:57 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:57.208066 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1323 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:57.208099 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1326 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:57 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:57 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:13:58.208889 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1376 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:58.208925 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1378 exit signal Segmentation fault (11)
+[Sun Jul 05 13:13:58.208934 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1380 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:13:58 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:58 +0000] "GET /view.php?id=a0f120a331b38dd4617192385ec671d8&slot=codex79-70&carry=CARRY79 HTTP/1.1" 200 1209 "-" "codex79-raw"
+172.17.0.1 - - [05/Jul/2026:13:13:58 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:58 +0000] "GET /view.php?id=f788e87ffc3c115f418b9c3858243e2b&slot=codex79-71&carry=CARRY79 HTTP/1.1" 200 1211 "-" "codex79-raw"
+172.17.0.1 - - [05/Jul/2026:13:13:59 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:59 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:13:59 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:14:00.211548 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1325 exit signal Segmentation fault (11)
+[Sun Jul 05 13:14:00.211584 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1377 exit signal Segmentation fault (11)
+[Sun Jul 05 13:14:00.211593 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1381 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:14:00 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:14:00 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:14:01 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:14:01.213809 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1375 exit signal Segmentation fault (11)
+[Sun Jul 05 13:14:01.213850 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1382 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:14:01 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:14:01 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:14:02.216433 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1272 exit signal Segmentation fault (11)
+[Sun Jul 05 13:14:02.216515 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1576 exit signal Segmentation fault (11)
+[Sun Jul 05 13:14:02.216525 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1638 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:14:02 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:14:02 +0000] "GET /view.php?id=fb3e932e78b26bb351cb2dce1cc817ed&slot=codex79-80&carry=CARRY79 HTTP/1.1" 200 1210 "-" "codex79-raw"
+172.17.0.1 - - [05/Jul/2026:13:14:02 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:14:02 +0000] "GET /view.php?id=dc9d0d1837ecd87bebc35449cdc13b8b&slot=codex79-81&carry=CARRY79 HTTP/1.1" 200 1212 "-" "codex79-raw"
+172.17.0.1 - - [05/Jul/2026:13:14:03 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:14:03 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:14:03 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:14:04.219669 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1637 exit signal Segmentation fault (11)
+[Sun Jul 05 13:14:04.219714 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1686 exit signal Segmentation fault (11)
+[Sun Jul 05 13:14:04.219724 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1688 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:14:04 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:14:04 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:14:05 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:14:05.220887 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1379 exit signal Segmentation fault (11)
+[Sun Jul 05 13:14:05.220923 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1784 exit signal Segmentation fault (11)
+172.17.0.1 - - [05/Jul/2026:13:14:05 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+172.17.0.1 - - [05/Jul/2026:13:14:05 +0000] "POST /draft.php HTTP/1.1" 303 230 "-" "Python-urllib/3.9"
+[Sun Jul 05 13:14:06.223224 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1685 exit signal Segmentation fault (11)
+[Sun Jul 05 13:14:06.223265 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1687 exit signal Segmentation fault (11)
+[Sun Jul 05 13:14:06.223274 2026] [core:notice] [pid 9:tid 9] AH00052: child pid 1845 exit signal Segmentation fault (11)

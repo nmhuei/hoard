@@ -1,0 +1,448 @@
+== tree ==
+extracted/D3D12/D3D12Core.dll
+extracted/FunnyGame.exe
+extracted/FunnyGame_Data/Plugins/x86_64/audio_core.dll
+extracted/FunnyGame_Data/Plugins/x86_64/lib_burst_generated.dll
+extracted/FunnyGame_Data/Plugins/x86_64/libonigwrap.dll
+extracted/FunnyGame_Data/Resources/unity default resources
+extracted/FunnyGame_Data/Resources/unity_builtin_extra
+extracted/FunnyGame_Data/RuntimeInitializeOnLoads.json
+extracted/FunnyGame_Data/ScriptingAssemblies.json
+extracted/FunnyGame_Data/app.info
+extracted/FunnyGame_Data/boot.config
+extracted/FunnyGame_Data/globalgamemanagers
+extracted/FunnyGame_Data/globalgamemanagers.assets
+extracted/FunnyGame_Data/globalgamemanagers.assets.resS
+extracted/FunnyGame_Data/il2cpp_data/Metadata/global-metadata.dat
+extracted/FunnyGame_Data/il2cpp_data/Resources/mscorlib.dll-resources.dat
+extracted/FunnyGame_Data/level0
+extracted/FunnyGame_Data/resources.assets
+extracted/FunnyGame_Data/resources.assets.resS
+extracted/FunnyGame_Data/sharedassets0.assets
+extracted/FunnyGame_Data/sharedassets0.assets.resS
+extracted/GameAssembly.dll
+extracted/UnityCrashHandler64.exe
+extracted/UnityPlayer.dll
+extracted/baselib.dll
+extracted/dstorage.dll
+extracted/dstoragecore.dll
+
+== file types ==
+extracted/FunnyGame.exe:                                           PE32+ executable (GUI) x86-64, for MS Windows
+extracted/GameAssembly.dll:                                        PE32+ executable (DLL) (GUI) x86-64, for MS Windows
+extracted/FunnyGame_Data/il2cpp_data/Metadata/global-metadata.dat: data
+
+== app info ==
+DefaultCompany
+FunnyGame
+== boot config ==
+gfx-enable-gfx-jobs=1
+gfx-threading-mode=6
+wait-for-native-debugger=0
+hdr-display-enabled=0
+gc-max-time-slice=3
+build-guid=4ea83292d5394e5fad8cf9e0e519e65e
+
+== scripting assemblies ==
+{"names":["UnityEngine.dll","Unity.Scripting.dll","UnityEngine.AIModule.dll","UnityEngine.AMDModule.dll","UnityEngine.ARModule.dll","UnityEngine.AccessibilityModule.dll","UnityEngine.AdaptivePerformanceModule.dll","UnityEngine.AndroidJNIModule.dll","UnityEngine.AnimationModule.dll","UnityEngine.AssetBundleModule.dll","UnityEngine.AudioModule.dll","UnityEngine.ClothModule.dll","UnityEngine.ClusterInputModule.dll","UnityEngine.ClusterRendererModule.dll","UnityEngine.ContentLoadModule.dll","UnityEngine.CoreModule.dll","UnityEngine.CrashReportingModule.dll","UnityEngine.DSPGraphModule.dll","UnityEngine.DirectorModule.dll","UnityEngine.GIModule.dll","UnityEngine.GameCenterModule.dll","UnityEngine.GraphicsStateCollectionSerializerModule.dll","UnityEngine.GridModule.dll","UnityEngine.HierarchyModule.dll","UnityEngine.HierarchyCoreModule.dll","UnityEngine.HotReloadModule.dll","UnityEngine.IMGUIModule.dll","UnityEngine.IdentifiersModule.dll","UnityEngine.ImageConversionModule.dll","UnityEngine.InputModule.dll","UnityEngine.InputForUIModule.dll","UnityEngine.InputLegacyModule.dll","UnityEngine.InsightsModule.dll","UnityEngine.JSONSerializeModule.dll","UnityEngine.LocalizationModule.dll","UnityEngine.MarshallingModule.dll","UnityEngine.MultiplayerModule.dll","UnityEngine.NVIDIAModule.dll","UnityEngine.ParticleSystemModule.dll","UnityEngine.PerformanceReportingModule.dll","UnityEngine.PhysicsModule.dll","UnityEngine.Physics2DModule.dll","UnityEngine.PhysicsBackendPhysXModule.dll","UnityEngine.PropertiesModule.dll","UnityEngine.RenderAs2DModule.dll","UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll","UnityEngine.ScreenCaptureModule.dll","UnityEngine.ScriptingModule.dll","UnityEngine.ShaderVariantAnalyticsModule.dll","UnityEngine.SharedInternalsModule.dll","UnityEngine.SpriteMaskModule.dll","UnityEngine.SpriteShapeModule.dll","UnityEngine.StreamingModule.dll","UnityEngine.SubstanceModule.dll","UnityEngine.SubsystemsModule.dll","UnityEngine.TLSModule.dll","UnityEngine.TerrainModule.dll","UnityEngine.TerrainPhysicsModule.dll","UnityEngine.TextCoreFontEngineModule.dll","UnityEngine.TextCoreTextEngineModule.dll","UnityEngine.TextRenderingModule.dll","UnityEngine.TilemapModule.dll","UnityEngine.UIModule.dll","UnityEngine.UIElementsModule.dll","UnityEngine.UmbraModule.dll","UnityEngine.UnityAnalyticsModule.dll","UnityEngine.UnityAnalyticsCommonModule.dll","UnityEngine.UnityConnectModule.dll","UnityEngine.UnityConsentModule.dll","UnityEngine.UnityCurlModule.dll","UnityEngine.UnityWebRequestModule.dll","UnityEngine.UnityWebRequestAssetBundleModule.dll","UnityEngine.UnityWebRequestAudioModule.dll","UnityEngine.UnityWebRequestTextureModule.dll","UnityEngine.UnityWebRequestWWWModule.dll","UnityEngine.VFXModule.dll","UnityEngine.VRModule.dll","UnityEngine.VectorGraphicsModule.dll","UnityEngine.VehiclesModule.dll","UnityEngine.VideoModule.dll","UnityEngine.VirtualTexturingModule.dll","UnityEngine.WindModule.dll","UnityEngine.XRModule.dll","Assembly-CSharp.dll","Unity.2D.Animation.Runtime.dll","Unity.2D.Common.Runtime.dll","Unity.2D.IK.Runtime.dll","Unity.2D.SpriteShape.Runtime.dll","Unity.2D.Tilemap.Extras.dll","Unity.Burst.dll","Unity.Collections.dll","Unity.InputSystem.dll","Unity.InputSystem.ForUI.dll","Unity.InternalAPIEngineBridge.001.dll","Unity.InternalAPIEngineBridge.004.dll","Unity.InternalAPIEngineBridge.RenderPipelines.Core.Runtime.Shared.dll","Unity.Mathematics.dll","Unity.Multiplayer.Center.Common.dll","Unity.PathTracing.Runtime.dll","Unity.RenderPipeline.Universal.ShaderLibrary.dll","Unity.RenderPipelines.Core.Runtime.dll","Unity.RenderPipelines.Core.Runtime.Shared.dll","Unity.RenderPipelines.Core.ShaderLibrary.dll","Unity.RenderPipelines.GPUDriven.Runtime.dll","Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll","Unity.RenderPipelines.Universal.2D.Runtime.dll","Unity.RenderPipelines.Universal.Config.Runtime.dll","Unity.RenderPipelines.Universal.Runtime.dll","Unity.RenderPipelines.Universal.Shaders.dll","Unity.SurfaceCache.Runtime.dll","Unity.TextMeshPro.dll","Unity.Timeline.dll","Unity.UnifiedRayTracing.Runtime.dll","Unity.VisualScripting.Core.dll","Unity.VisualScripting.DocCodeExamples.dll","Unity.VisualScripting.Flow.dll","Unity.VisualScripting.State.dll","UnityEngine.UI.dll","Unity.Collections.LowLevel.ILSupport.dll","System.IO.Hashing.dll","Unity.VisualScripting.Antlr3.Runtime.dll","Unity.Burst.Unsafe.dll","System.Runtime.CompilerServices.Unsafe.dll"],"types":[2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16,16]}
+== suspicious strings ==
+                    "devicePath": "<Gamepad>",
+                    "devicePath": "<Keyboard>",
+                    "groups": ";Gamepad",
+                    "groups": ";Keyboard&Mouse",
+                    "groups": ";Keyboard&Mouse;Touch",
+                    "groups": "Keyboard&Mouse",
+                    "groups": "Keyboard&Mouse;Gamepad;Touch;Joystick;XR",
+                    "name": "Gamepad",
+                    "name": "Keyboard",
+                    "path": "<Gamepad>/dpad",
+                    "path": "<Gamepad>/leftStick",
+                    "path": "<Gamepad>/leftStick/down",
+                    "path": "<Gamepad>/leftStick/left",
+                    "path": "<Gamepad>/leftStick/right",
+                    "path": "<Gamepad>/leftStick/up",
+                    "path": "<Gamepad>/rightStick",
+                    "path": "<Gamepad>/rightStick/down",
+                    "path": "<Gamepad>/rightStick/left",
+                    "path": "<Gamepad>/rightStick/right",
+                    "path": "<Gamepad>/rightStick/up",
+                    "path": "<Gamepad>/rightTrigger",
+                    "path": "<Keyboard>/a",
+                    "path": "<Keyboard>/d",
+                    "path": "<Keyboard>/downArrow",
+                    "path": "<Keyboard>/leftArrow",
+                    "path": "<Keyboard>/rightArrow",
+                    "path": "<Keyboard>/s",
+                    "path": "<Keyboard>/upArrow",
+                    "path": "<Keyboard>/w",
+            "bindingGroup": "Gamepad",
+            "bindingGroup": "Keyboard&Mouse",
+            "name": "Gamepad",
+            "name": "Keyboard&Mouse",
+            "name": "Player",
+      -   W:    Character:   KeyCode:   Modifiers:   Offset | Bytes  | Name     Layout: {0}   {0, 6} | {1, 6} | {2}  at  &  ( (0x (Instance) (Obsolete) (Optional) (Required) (all control schemes are already paired to matching devices) (at  (attr  (disabled) (forced on via ForceOcclusion) (forced on via MaintainContext) (forced on via commandline) (id= (index= (main) (source= ({0}) - Neither depth nor color render targets are correctly set up. - RenderPass was not provided with an execute function. - Setting multiple render textures (MRTs) without a depth buffer is not supported. - TPD - Position - TPD - Rotation - TPD - Tracking State - The values of the enum are duplicated, this might lead to a errors displaying the enum - {0} bytes processed by {1}
+ --->  ->  ... : ' < <0x{0:x5} + 0x{1:x5}> <c# proxy java object> <{0}, {1}> =  ==== Also make sure to disable sprite packing for this sprite. Atlas Material ByRef FontAsset is invalid. Please assign a Source Font File. GPU= Input Caret Instance Little Cores:  Margins:  Medium Cores:  Please refer URP documentation to change maximum number of visible lights or reduce the number of lights to maximum allowed additional lights. Render Graph Resources == V [ [0x{0:x5}] already exists in the profile list already registered are using  are using the renderer  as a regular texture, the pass needs to break. as fallback. assigned to  at  attempts to blit from a color texture to a depth texture. This is not allowed. attempts to blit too many mips. The pass will be skipped. attempts to blit too many mips. There are not enough mips in the destination texture. The pass will be skipped. attempts to blit too many mips. There are not enough mips in the source texture. The pass will be skipped. attempts to blit too many slices. The pass will be skipped. attempts to blit too many slices. There are not enough slices in the destination array. The pass will be skipped. attempts to blit too many slices. There are not enough slices in the source array. The pass will be skipped. attempts to use a null material. attribute is required because Type.ContainsGenericParameters is true. bits hash key, the calling method doesn't support this key size, please use the appropriate API but got  camera overlay can only be executed on the main thread
+ UnityEngine.InputSystem|Keyboard
+ cannot be unmarshalled component contains a null parameter; please make sure all parameters are initialized to a default value. Until this is fixed the null parameters will not be considered by the system. conversion failed. could not be found could not convert from '<b>null ( could not convert from '<b>null</b>' to '<b> could not convert from type '<b> depends on unknown subsystem  destination needs to be a valid texture handle. does not have a valid constructor does not have an implementation of the RecordRenderGraph method. Please implement this method, or consider turning on Compatibility Mode (RenderGraph disabled) in the menu Edit > Project Settings > Graphics > URP. Otherwise the render pass will have no effect. For more information, refer to https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@latest/index.html?subfolder=/manual/customizing-urp.html. does not implement interface  doesn't have _ColorMask property doesn't have _Stencil property doesn't have _StencilComp property doesn't have _StencilOp property doesn't have _StencilReadMask property doesn't have _StencilWriteMask property dsp:{0} due to hash clash ev: finger:{0} tilt:({1:f1},{2:f1}) twist:{3} pressure:{4} for light blend style index  gameobject. h:  has already been created. has multiple entries with the same display name, this prevents selection in EnumPopup. has no node has not been created yet. implementing interface ITextEdition is missing the implementation for autoCorrection. Assigning a value to ITextEdition.autoCorrection will not update its value. implementing interface ITextEdition is missing the implementation for autoCorrection. Calling ITextEdition.autoCorrection of this type will always return false. implementing interface ITextEdition is missing the implementation for hideMobileInput. Assigning a value to ITextEdition.hideMobileInput will not update its value. implementing interface ITextEdition is missing the implementation for hideMobileInput. Calling ITextEdition.hideMobileInput of this type will always return false. implementing interface ITextEdition is missing the implementation for hideSoftKeyboard. Assigning a value to ITextEdition.hideSoftKeyboard will not update its value. implementing interface ITextEdition is missing the implementation for hideSoftKeyboard. Calling ITextEdition.hideSoftKeyboard of this type will always return false. implementing interface ITextEdition is missing the implementation for keyboardType. Assigning a value to ITextEdition.keyboardType will not update its value. implementing interface ITextEdition is missing the implementation for keyboardType. Calling ITextEdition.keyboardType of this type will always return Default. implementing interface ITextEdition is missing the implementation for touchScreenKeyboard. Calling ITextEdition.touchScreenKeyboard of this type will always return null. in file:line:column  in ratio parsing in the atlas  in {0}:{1}  instead instead. internal data binding error. Please report this using the '<b>Help/Report a bug...</b>' menu item. into this native pass.
+ is either invalid or unsupported by the current pipeline is invalid. The valid range is 0 through   is missing, falling back to Default Renderer  is missing. is not a valid channel type is not allowed to be client activated is not an array type. is not supported on this platform, falling back to Default is not supported on this platform. is not supported. is trying to use GPU deformation, but the platform does not support it. Switching the renderer over to CPU deformation. is undefined for lights of type  is using a renderer of type  is using a shader ' light called ' loaded. mode= more than once ms (Current =  ms) no longer exists and will be removed from the camera stack. not allowed in this context not found in  of type ' or  output is sampled by  reads a texture that  references left. renamed to  render pass will not be added. scaler profile is already loaded. scaler. scenario  scope  should be decorated with [UnmanagedFunctionPointer(CallingConvention.Cdecl)] to ensure runtime interoperabilty between managed code and Burst-compiled code. source depth render texture is MSAA but doesn't have the bindTextureMS flag set to true, this is not supported. This is not allowed. source needs to be a valid texture handle. targets to, the pass needs to break. the data source cannot be a primitive, a string or an enum. the data source is missing a property bag. the path from the data source to the target is either invalid or contains a null value. the path from the source to the target is either invalid or contains a null value. the path is either invalid or contains a null value. the path is read-only. the source cannot be a primitive, a string or an enum. the source is missing a property bag. the type ' thermal warn= tilt:({0:f1},{1:f1}) az:{2:f2} al:{3:f2} twist:{4} pressure:{5} isInverted:{6} to  to the fallbacks. uses a different depth buffer than  uses a different shading rate image than  uses different shading rate states than  uses multisampled shader resolve and so can't have any more passes merged into it. w:  was already registered was not found was not provided with an execute function. which does not support Overlay cameras in it's current state. which is not an InputControl with value type  while executing ' while executing 'InputSystem.onDeviceCommand' callbacks while executing 'InputSystem.onFindLayoutForDevice' callbacks while executing 'InputUser.onChange' callbacks while executing 'InputUser.onUnpairedDeviceUsed' callbacks will be upgraded to a UniversalRendererData. with GPU Occlusion Culling with ID  with given parameters with name ' world rect:  y:  yields a control of type  zzz {
+!\Assets\TimingWindowNodes00_15.cs
+!\Assets\TimingWindowNodes16_31.cs
+!\Assets\TimingWindowNodes32_47.cs
+!\Assets\TimingWindowNodes48_63.cs
+"GetKeyboardStatus
+"Unity.Collections|xxHashDefaultKey
+"UnityEngine.Rendering|DrawInstance
+#UnityEngine.InputSystem|PlayerInput
+$-#$0.$1 $1-$2$BurstManaged$HOME/$__BindingManager--ClearAllBindings$is_native_api_available$request_set_protocol_version_editor$set_protocol_version_burst$unload_burst_natives%% #% #-% -#%#%#-%-#%20%2C%3D&'' ' (isReadable is false; Read/Write must be enabled in import settings)' (mentioned in '' (missing action name after '/')' (obj = ' (should be 'enabled' or 'disabled')' (should be 'ignore' or 'update')' (while trying to apply parameter)' - overwriting previous entry.' / '' <''> expression.' already contains a control scheme called '' already exists in the asset' and may affect performance. The callback should be used only in debugging scenario and won't work outside development builds' as it allow nested transitions and the queue is not empty.' as it is already active with the given activation context.' as it is already active.' as it is not active currently with the provided activation context.' as it is not active currently.' as not all required outer scopes are active.' at ' because there is no data source.' before '' but got '' but got device of type '' but is of type '' but we are not.' but we are.' callbacks' cannot be deactivate due to active nested scopes.' cannot be loaded.' component' could not be created: ' did not produce a device of that type; layout probably has been overridden' does not exist.' does not implement a static GetInstance method that takes a single string parameter and returns an ICustomMarshaler.' due to active nested scope '' due to exiting scope '' due to required outer scope '' has a light cookie which will not be visible.' has an invalid type' has been added to system!' has been registered' has no data.' has no size set and has no children to compute size from' has no size set!' has not been baked.' has not been registered as a control layout' implements multiple static GetInstance methods that take a single string parameter.' in '' in skin '' instead' instead!' is a '' is being used although it has been disposed.' is invalid' is invalid: failed to calculate selector specificity.' is invalid: the selector contains recursive parts.' is invalid: the selector contains unknown parts.' is invalid: the selector could not be parsed.' is missing a property bag.' is not active.' is not an InputBindingComposite' is not an InputControl' is not constructable.' is not supported (in '' is not valid in system.remoting.configuration section' is trying to bind a texture on the command buffer that is already set as a fragment attachment (SetRenderAttachment/SetRenderAttachmentDepth). A texture cannot be used as both in one pass, please fix its usage in the pass builder.' is trying to bind a texture on the command buffer that is not registered by its builder. Please indicate to the pass builder how the texture is used (UseTexture/CreateTransientTexture).' is trying to read a texture on the command buffer that is not registered by its builder. Please indicate to the pass builder that the texture is read (UseTexture/CreateTransientTexture).' is trying to write a texture on the command buffer that is not registered by its builder. Please indicate to the pass builder that the texture is written (UseTexture/CreateTransientTexture).' is trying to write to a built-in texture. This is not allowed built-in textures are small default resources like `white` or `black` that cannot be written to.' is using the legacy rendergraph API. You cannot use legacy passes with the Native Render Pass Compiler. The APIs that are compatible with the Native Render Pass Compiler are AddUnsafePass, AddComputePass and AddRasterRenderPass.' not found' not found in type '' not found.' of '' on device of type '' referenced by component '' registered as '' returned null, which is not allowed.' suddenly changed optimization state due to either format ' to a UXML asset of type '' to be of type '' to control of type '' to server type '' to set '' to type '' used by layout '' used for '' used in ' used in '' which is already redirected.' with layout '' without GPU deformation support. Switching the renderer over to CPU deformation.'!' multiplier in syntax expression is not supported') has been registered') has no public field called '') is not an '). PostProcessing render passes will not execute.'). PostProcessing render passes will not execute. Check for missing reference in the Renderer and/or PostProcessData resources.', '-''-' is not allowed at head of a sequence in STD3 mode, found at {0}'-' is not allowed at tail of a sequence in STD3 mode, found at {0}'--' is not allowed inside comment markup.'.'. Expected '. Please make sure that this property is animatable.': UXML objects can only contain other UXML objects.': target property path is empty.'; falling back to using InputDevice'; input is not enabled'; no actions set on PlayerInput'; trailing '{''FFFFFFF'InputUpdateType.None' is not a valid update mask'{0}''{0}' cannot be greater than {1}.'{0}' demands texture to be square and have power-of-two dimensions'{0}' demands texture to have power-of-two dimensions'{0}' is not a supported encoding name. For information on defining a custom encoding, see the documentation for the Encoding.RegisterProvider method.'{0}' is not supported on this platform. Decompressing texture. Use 'SystemInfo.SupportsTextureFormat' C# API to check format support.'{0}' is not supported. RenderTexture::GetTemporary fallbacks to {1} format on this platform. Use 'SystemInfo.IsFormatSupported' C# API to check format support.'{0}' must be greater than zero.'{0}' must be non-negative.'{0}' updates are not enabled; InputSystem.settings.updateMode is set to '{1}'((# $)(#$)(#)($ #)($#)((Tracking Reference)|(^(Oculus Rift [a-zA-Z0-9]* \(Camera)))()()Ljava/lang/Class;()Ljava/lang/String;()V(?({0}) ) malformed.(?({0}) ) reference to undefined group.(?<=\b=")[^"]*(?<=\b=')[^']*(?<id>#[-]?\w[\w-]*)|(?<class>\.[\w-]+)|(?<pseudoclass>:[\w-]+(\((?<param>.+)\))?)|(?<type>([^\-]\w+|\w+))|(?<wildcard>\*)|\s+(I)Ljava/lang/Integer;(Inner Exception #{0}) (Internal)Expected an Exception or an IEnumerable<Exception>(JZ)Ljava/lang/Object;(Layout Rebuilder for) (Lcom/unity3d/player/UnityPlayer;JLjava/lang/Class;)Ljava/lang/Object;(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Constructor;(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/reflect/Field;(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/reflect/Method;(Ljava/lang/Object;)I(Ljava/lang/Throwable;)Ljava/lang/String;(Ljava/lang/reflect/Field;)Ljava/lang/String;(UnityUpgradable) -> (Windows Mixed Reality HMD)|(Microsoft HoloLens)|(^(WindowsMR Headset))(Z)Ljava/lang/Boolean;([#$\w\[\]]+)(<=|<|>=|>|<|=|:)(.*)([a-z](?=[A-Z])|[A-Z](?=[A-Z][a-z]))(\P{Ll})(\P{Ll}\p{Ll})(\p{Ll})(\P{Ll})(^(Hand -))(^(Oculus Touch Controller))|(^(Oculus Quest Controller))(^(Spatial Controller))|(^(OpenVR Controller\(WindowsMR))(attr={0} fmt={1} dim={2} stream={3})(normal:{0}, distance:{1})(sizeType:{0} x:{1}, y:{2})(topo={0} indices={1},{2} vertices={3},{4} basevtx={5} bounds={6})(type:{0} x:{1})(unnamed)(x:{0}, y:{1})(x:{0}, y:{1}, width:{2}, height:{3})({0})({0})({1})({0})null({0}, {1})({0}, {1}, {2})({0}, {1}, {2}, {3})({0}:{1}({1}){0})) )   Max () at index ) baked with an older incompatible version of APV. Please rebake your data.) for atlas: ) might skip light cookie rendering.) must be in range [0;1].) reached. Some visible lights () that was already released or not yet created. Make sure you declare it for reading in your pass or you don't read it before it's been written to at least once.) that was never created. Check that there is at least one pass writing to it first.) thermal level=) was called and will return empty method catalog.) was called and will return empty method list.), previously set at (pass ).). Resource was probably declared for writing more than once in the same pass.): )</b>' to '<b>)V)])` without setting the "property" attribute is not supported (** ColorMode, Gamut: {0}* ColorMode, Hdr: {0}* DensityDpi: {0}* FontScale: {0}* FontWeightAdj: {0}* Keyboard Hidden, Hard: {0}* Keyboard Hidden, Normal: {0}* Keyboard: {0}* Locale[{0}] {1}-{2}* Locales ({0}):* Mcc: {0}* Mnc: {0}* Navigation: {0}* NavigationHidden: {0}* Orientation: {0}* ScreenHeightDp: {0}* ScreenLayout, Direction: {0}* ScreenLayout, Long: {0}* ScreenLayout, Round: {0}* ScreenLayout, Size: {0}* ScreenWidthDp: {0}* SmallestScreenWidthDp: {0}* TouchScreen: {0}* UiMode, Night: {0}* UiMode, Type: {0}**++#;-#;0,,
+$Input/Player Input
+$UnityEngine.InputSystem|FastKeyboard
+$Windows MR Headset
+%Unity.Collections.|KeyValueEnumerator
+%Unity.Collections|RewindableAllocator
+%UnityEngine.Rendering|KeyframeUtility
+%UnityEngine.XR.WindowsMR.Input|WMRHMD
+&Automatic Game Mode
+&GetPlayerSettings()U
+&Unity.Collections|NativeKeyValueArrays
+&UnityEngine.Rendering|IndirectDrawInfo
+&_MAIN_LIGHT_SHADOWS6_MAIN_LIGHT_SHADOWS_CASCADE4_MAIN_LIGHT_SHADOWS_SCREEN<_CASTING_PUNCTUAL_LIGHT_SHADOW2_ADDITIONAL_LIGHTS_VERTEX$_ADDITIONAL_LIGHTS&_CLUSTER_LIGHT_LOOP2_ADDITIONAL_LIGHT_SHADOWS@_REFLECTION_PROBE_BOX_PROJECTION4_REFLECTION_PROBE_BLENDING._REFLECTION_PROBE_ATLAS2REFLECTION_PROBE_ROTATION
+'. Tried the following entry points: 
+'. Tried the load the following dynamic libraries: 
+(Screen Space Shadows
+(UnityEngine.Rendering.STP|ShaderKeywords
+)UnityEngine.Rendering.DebugUI|ObjectField
+)UnityEngine.Rendering|CPUDrawInstanceData
+*Runtime/Misc/Player.h
+*Unity.Collections.LowLevel.Unsafe|KeyValue
+*UnityEngine.InputSystem|PlayerInputManager
+*UnityEngine.Rendering|FindDrawInstancesJob
+*Windows MR Controller
+*keywords::GetKeywords
+*struct ContactFilter;
++UnityEngine.InputSystem.Controls|KeyControl
++UnityEngine.XR.WindowsMR.Input|HololensHand
+, , Culture=, DestinationType = , GPU Boost Mode , H: , PublicKeyToken=, PublicKeyToken=null, Retargetable=Yes, ThermalTrend , UI will not render properly, UnityEngine, UnityEngine., Version=, assembly , blue: , but the base camera: , do not match, green: , message = , modifiers = , name = , pass , should have 0 <= id < , should have 0 <= index < , unitType = , valueType = , {0},{0}={1}-- #- Pass Culling Disabled -
+, ContentType=WindowsRuntime
+, Culture=neutral, PublicKeyToken=
+, PublicKeyToken=
+,IMESelectedObsoleteKey
+,Unity.Collections|DoubleRewindableAllocators
+,UnityEngine.Rendering|CPUSharedInstanceFlags
+,UnityEngine.Rendering|SpeedTreeWindShaderDef
+,UnityEngine.WindModule
+,s.s0s6s<sBsJsQsWs]sbsisrsxs
+-Infinity-_.!~*'()-bar-container-handle-image-inf-infinity-item-label-ring-underline-unity-background-image-tint-color-unity-background-scale-mode-unity-editor-text-rendering-mode-unity-font-unity-font-definition-unity-font-style-unity-material-unity-overflow-clip-box-unity-paragraph-spacing-unity-slice-bottom-unity-slice-left-unity-slice-right-unity-slice-scale-unity-slice-top-unity-slice-type-unity-text-align-unity-text-auto-size-unity-text-generator-unity-text-outline-unity-text-outline-color-unity-text-outline-width-unity-text-overflow-position.. Cannot load scenario data.. Cannot load shared data.. Could not find all bones required by the Sprite: . Disabled: . Final Point Size: . No receiver for uri . Please commit the newly serialized value.. Returned values may be incorrect.. There are . Will skip rendering.'......AddRenderPasses(): Missing material. .ExecutePanelChangeReceiverCallback.Experimental.UIElements.GetElementType() returned null..PrepareRepaint.Render.TickScheduledActions.TickScheduledActionsPostLayout.TickScheduledActionsPreLayout.Transient resource are always assumed to be both read and written..UIElements.UXML.ValidateLayout.\Library\PackageCache\com.unity.render-pipelines.core@d0f56ad6832a\Runtime\GPUDriven\InstanceCuller.cs.\Library\PackageCache\com.unity.render-pipelines.core@d0f56ad6832a\Runtime\GPUDriven\OcclusionCullingCommon.cs.\Library\PackageCache\com.unity.render-pipelines.core@d0f56ad6832a\Runtime\Lighting\ProbeVolume\ProbeReferenceVolume.Debug.cs.\Library\PackageCache\com.unity.render-pipelines.core@d0f56ad6832a\Runtime\STP\STP.cs.\Library\PackageCache\com.unity.render-pipelines.core@d0f56ad6832a\Runtime\Vrs\Vrs.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\2D\Rendergraph\CopyCameraSortingLayerPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\2D\Rendergraph\DrawLight2DPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\2D\Rendergraph\DrawNormal2DPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\2D\Rendergraph\DrawRenderer2DPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\2D\Rendergraph\DrawShadow2DPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\2D\Rendergraph\GlobalPropertiesPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\2D\Rendergraph\Renderer2DRendergraph.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\2D\Rendergraph\UpscalePass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Debug\DebugHandler.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Decal\DBuffer\DBufferRenderPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Decal\DBuffer\DecalForwardEmissivePass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Decal\DecalPreviewPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Decal\ScreenSpace\DecalGBufferRenderPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Decal\ScreenSpace\DecalScreenSpaceRenderPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\DeferredLights.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\ForwardLights.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\AdditionalLightsShadowCasterPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\CapturePass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\ColorGradingLutPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\CopyColorPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\CopyDepthPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\DeferredPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\DepthNormalOnlyPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\DepthOnlyPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\DrawObjectsPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\DrawScreenSpaceUIPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\DrawSkyboxPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\FinalBlitPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\GBufferPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\HDRDebugViewPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\InvokeOnRenderObjectCallbackPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\MainLightShadowCasterPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\MotionVectorRenderPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\PostProcess\BloomPostProcessPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\PostProcess\DepthOfFieldBokehProcessPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\PostProcess\DepthOfFieldGaussianPostProcessPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\PostProcess\FinalPostProcessPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\PostProcess\Fsr1UpscalePostProcessPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\PostProcess\LensFlareDataDrivenPostProcessPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\PostProcess\LensFlareScreenSpacePostProcessPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\PostProcess\MotionBlurPostProcessPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\PostProcess\PaniniProjectionPostProcessPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\PostProcess\ScalingSetupPostProcessPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\PostProcess\SmaaPostProcessPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\PostProcess\StopNanPostProcessPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\PostProcess\UberPostProcessPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\PostProcess\UpscalerPostProcessPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\ProbeVolumeDebugPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\RenderObjectsPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\ScreenSpaceAmbientOcclusionPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\StencilCrossFadeRenderPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\XRDepthMotionPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\Passes\XROcclusionMeshPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\RendererFeatures\FullScreenPassRendererFeature.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\RendererFeatures\OnTilePostProcessPass.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\RendererFeatures\ScreenSpaceShadows.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\ScriptableRenderer.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\TemporalAA.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\UniversalRendererDebug.cs.\Library\PackageCache\com.unity.render-pipelines.universal@5e27d3932650\Runtime\UniversalRendererRenderGraph.cs.bytes.cctor.config.ctor.dll.fonts.html.local.rem.{8}//*{</Applications/angularVelocity/configuration/system.runtime.remoting/down/etc/terminfo/isTracked/left/lib/terminfo/manual//position/right/rotation/system/lib/liblog.so/system/lib64/liblog.so/trackingState/up/usr/lib/terminfo/usr/share/usr/share/templates/usr/share/terminfo/velocity/x/y00.9.2342.19200300.100.1.2500000000000000000000000000001234567890123456789-0123456789-*/+%^()cosintaqrtelfundxvRL,=pPI#0123456789.-0123456789ABCDEF0123456789abcdefABCDEF0:0:A[_`a{
+-TMPro.TMP_InputField|TouchScreenKeyboardEvent
+-UnityEngine.InputSystem.LowLevel|GamepadState
+-UnityEngine.Rendering.Universal|ShadowShape2D
+-UnityEngine.Rendering|InstanceCullerViewStats
+.MeshUpdateFlags.Default
+.This pass is reading or writing a transient resource. Transient resources are always assumed to be both read and written using 'AccessFlags.ReadWrite'.
+.Unity.Burst.Intrinsics|BurstTargetCpuAttribute
+.UnityEngine.InputSystem.Controls|AnyKeyControl
+.UnityEngine.InputSystem.LowLevel|KeyboardState
+.UnityEngine.PathTracing.Core.World|InstanceKey
+.UnityEngine.Rendering.Universal|DrawSkyboxPass
+.UnityEngine.Rendering|DisallowSmallMeshCulling
+.\Library\PackageCache\com.unity.render-pipelines.core@d0f56ad6832a\Runtime\GPUDriven\InstanceData\InstanceWindDataUpdateDefs.cs
+/UnityEngine.InputSystem.PlayerInput|ActionEvent
+/UnityEngine.Rendering.Universal|DecalDrawSystem
+/UnityEngine.Rendering.Universal|ShadowSliceData
+/UnityEngine.Rendering|PrefixSumDrawInstancesJob
+0ENABLE_ONSCREEN_KEYBOARD
+0GameObjectBindings::Find
+0UnityEngine.Rendering.CoreUnsafeUtils|IKeyGetter
+0UnityEngine.Rendering.Universal|DrawShadow2DPass
+0UnityEngine.Rendering|PrefixSumDrawsAndInstances
+0Use WSAPlayerARM instead
+0Use WSAPlayerX64 instead
+0Use WSAPlayerX86 instead
+0m_ShadowIntensityEnabled
+0s6s<sBsJsQsWs]sbsisrsxs
+0xWs
+1.19.0xhttps://docs.unity3d.com/Packages/com.unity.inputsystem@1.19
+13.1bhttps://docs.unity3d.com/Packages/{0}@{1}/manual/xhttps://docs.unity3d.com/Packages/{0}@{1}/manual/{2}.html{3}
+1UnityEngine.InputSystem.UI|MultiplayerEventSystem
+2.5.29.14,Subject Key Identifier
+2GetSpeedTreeWindManager()U
+2Runtime/Misc/PlayerLoop.h
+2Unity.WindowsMRAutomation
+2UnityEngine.InputSystem.DualShock|DualShockGamepad
+2UnityEngine.Rendering.Universal|ScreenSpaceShadows
+2UnityEngine.Rendering|FindMaterialDrawInstancesJob
+2UnityEngine.XR.WSA.WebCam
+2keywords::GetKeywordCount
+2keywords::GetKeywordNames
+3UnityEngine.InputSystem.PlayerInput|DeviceLostEvent
+3UnityEngine.InputSystem|RemoteInputPlayerConnection
+3UnityEngine.Rendering.CoreUnsafeUtils|UintKeyGetter
+3UnityEngine.Rendering.HDROutputUtils|ShaderKeywords
+3UnityEngine.XR.WindowsMR.Input|WMRSpatialController
+4Input/Player Input Manager
+4Unity.Multiplayer.Playmode
+4UnityEngine.InputSystem.LowLevel|QueryKeyNameCommand
+4UnityEngine.Rendering.CoreUnsafeUtils|UlongKeyGetter
+4UnityEngine.Rendering.Universal|ShaderGlobalKeywords
+4UnityEngine.Rendering.Universal|ShaderKeywordStrings
+4keywords::IsKeywordEnabled
+5Unity.Collections.LowLevel.Unsafe.|KeyValueEnumerator
+5UnityEngine.Experimental.Rendering|SinglepassKeywords
+5UnityEngine.InputSystem.DualShock|DualSenseGamepadHID
+5UnityEngine.Rendering.Universal|DrawScreenSpaceUIPass
+5UnityEngine.Rendering.Universal|ShadowShape2DProvider
+6TouchScreenKeyboard_Destroy
+6UnityEngine.InputSystem.DualShock|DualShock3GamepadHID
+6UnityEngine.InputSystem.DualShock|DualShock4GamepadHID
+6UnityEngine.InputSystem.XInput|XInputControllerWindows
+6UnityEngine.Rendering.CoreUnsafeUtils|DefaultKeyGetter
+7UnityEngine.InputSystem.PlayerInput|DeviceRegainedEvent
+7UnityEngine.Rendering.Universal.DrawSkyboxPass|PassData
+8GameObjectBindings::GetScene
+8Key = {Key}, Value = {Value}
+8UnityEngine.GameCenterModule
+8UnityEngine.InputSystem.PlayerInput|ControlsChangedEvent
+8keywords::GetEnabledKeywords
+9UnityEngine.InputSystem.DefaultInputActions|PlayerActions
+9UnityEngine.Rendering.UI|DebugUIHandlerIndirectFloatField
+9UnityEngine.Rendering.Universal.DrawShadow2DPass|PassData
+9UnityEngine.Rendering.Universal.TemporalAA|ShaderKeywords
+9UnityEngine.Rendering.Universal|ShadowsMidtonesHighlights
+: : Modifying global state from this command buffer is not allowed. Please ensure your render graph pass allows modifying global state.: Only squared texture are allowed in this atlas.: Using raster commands from a pass with no active render target is not allowed as it will use an undefined render target state. Please set up pass render targets using SetRenderAttachments.:.:/://:///:/?#[]@!$&'()*+,;=:::;A[_`a{
+:Runtime/Misc/PlayerSettings.h
+:The color to use for shadows.
+:UnityEditor.MultiplayerModule
+:UnityEngine.InputSystem.DefaultInputActions|IPlayerActions
+:UnityEngine.InputSystem.PlayerInputManager|PlayerLeftEvent
+:UnityEngine.MultiplayerModule
+:UnityEngine.Rendering.Universal|DecalDrawScreenSpaceSystem
+:UnityEngine.Rendering.Universal|ScreenSpaceShadowsSettings
+:UnityEngine.Rendering|InstanceOcclusionTestSubviewSettings
+:{0:00}:{0}:{1};;/?:@&=+$,;AnyKey;Button;Axis;Key;DiscreteButton;Keyboard;action.interactions<< 0<'width'><---</b></b> is missing for camera <b></b>' to type '<b></b>'.</b>': no path was provided.</b>, falling back to Default Renderer. <b></nobr></noparse></style></u><0x{0:x5} + 0x{1:x5}> <unknown method><=<B>Pointer:</b> <Empty Device Description><Gamepad>/a<Gamepad>/b<Gamepad>/dpad<Gamepad>/dpad/down<Gamepad>/dpad/left<Gamepad>/dpad/right<Gamepad>/dpad/up<Gamepad>/leftShoulder<Gamepad>/leftStick<Gamepad>/leftStickPress<Gamepad>/leftshoulder<Gamepad>/rightShoulder<Gamepad>/rightStick<Gamepad>/rightStickPress<Gamepad>/rightshoulder<Gamepad>/x<Gamepad>/y<INVALID><Invalid><Invalid> (id: {0})<Keyboard>/a<Keyboard>/backspace<Keyboard>/d<Keyboard>/downArrow<Keyboard>/e<Keyboard>/end<Keyboard>/enter<Keyboard>/escape<Keyboard>/home<Keyboard>/leftAlt<Keyboard>/leftArrow<Keyboard>/leftCtrl<Keyboard>/leftShift<Keyboard>/pageDown<Keyboard>/pageUp<Keyboard>/q<Keyboard>/rightArrow<Keyboard>/rightShift<Keyboard>/s<Keyboard>/tab<Keyboard>/upArrow<Keyboard>/w<Mouse>/clickCount<Mouse>/delta<Mouse>/leftButton<Mouse>/position<Multiple><None><Path discovery permission to the specified directory was denied.><Pen>/position<Pen>/tip<Pointer>/delta<Pointer>/position<Touchscreen>/touch*/delta<Touchscreen>/touch*/position<Touchscreen>/touch*/press<Unknown><Unnamed Action Map><Unnamed><XRController>/trigger<b><b>Current Raycast:</b><b>Display Index:</b><b>Pointer Input Module of type: </b><b>Position</b>: <b>Press Raycast:</b><b>Selected:</b><b>Use Drag Threshold</b>: <b>altitudeAngle</b>: <b>azimuthAngle</b>: <b>delta</b>: <b>eligibleForClick</b>: <b>lastPointerPress</b>: <b>penStatus</b>: <b>pointerDrag</b>: <b>pointerEnter</b>: <b>pointerPress</b>: <b>pressure</b>: <b>radius</b>: <b>radiusVariance</b>: <b>tangentialPressure</b>: <b>tilt</b>: <b>twist</b>: <called outside OnGUI><color><color>{1,4}<easing-function>#<empty><filename unknown><font=<gradient<init><integer><length-percentage><length-percentage> | auto<length-percentage> | none<length><length> | <percentage><length> || <color><length>{1,4}<length>{2,3} && <color>?<no name><nobr><none><null><number [0,
+;UnityEngine.InputSystem.LowLevel|QueryKeyboardLayoutCommand
+<0>__ShaderKeywordComparer
+<101>__ConvertTranslateToStyleKeyword
+<103>__ConvertStyleKeywordToStyleTranslate
+<105>__ConvertEditorTextRenderingModeToStyleKeyword
+<107>__ConvertStyleKeywordToStyleEditorTextRenderingModeEnum
+<109>__ConvertFontToStyleKeyword
+<111>__ConvertStyleKeywordToStyleFont
+<113>__ConvertFontDefinitionToStyleKeyword
+<115>__ConvertStyleKeywordToStyleFontDefinition
+<117>__ConvertFontStyleToStyleKeyword
+<119>__ConvertStyleKeywordToStyleFontStyleEnum
+<11>__ConvertStyleKeywordToStyleColor
+<121>__ConvertMaterialDefinitionToStyleKeyword
+<123>__ConvertStyleKeywordToStyleMaterialDefinition
+<125>__ConvertOverflowClipBoxToStyleKeyword
+<127>__ConvertStyleKeywordToStyleOverflowClipBoxEnum
+<129>__ConvertIntToStyleKeyword
+<131>__ConvertStyleKeywordToStyleInt
+<133>__ConvertSliceTypeToStyleKeyword
+<135>__ConvertStyleKeywordToStyleSliceTypeEnum
+<137>__ConvertTextAnchorToStyleKeyword
+<139>__ConvertStyleKeywordToStyleTextAnchorEnum
+<13>__ConvertBackgroundToStyleKeyword
+<141>__ConvertTextAutoSizeToStyleKeyword
+<143>__ConvertStyleKeywordToStyleTextAutoSize
+<145>__ConvertTextGeneratorTypeToStyleKeyword
+<147>__ConvertStyleKeywordToStyleTextGeneratorTypeEnum
+<149>__ConvertTextOverflowPositionToStyleKeyword
+<151>__ConvertStyleKeywordToStyleTextOverflowPositionEnum
+<153>__ConvertVisibilityToStyleKeyword
+<155>__ConvertStyleKeywordToStyleVisibilityEnum
+<157>__ConvertWhiteSpaceToStyleKeyword
+<159>__ConvertStyleKeywordToStyleWhiteSpaceEnum
+<15>__ConvertStyleKeywordToStyleBackground
+<160>__ConvertOverflowInternalToOverflow
+<161>__ConvertOverflowInternalToStyleOverflow
+<162>__ConvertOverflowToOverflowInternal
+<163>__ConvertStyleOverflowToOverflowInternal
+<17>__ConvertBackgroundPositionToStyleKeyword
+<19>__ConvertStyleKeywordToStyleBackgroundPosition
+<1>__ConvertAlignToStyleKeyword
+<21>__ConvertBackgroundRepeatToStyleKeyword
+<23>__ConvertStyleKeywordToStyleBackgroundRepeat
+<25>__ConvertBackgroundSizeToStyleKeyword
+<27>__ConvertStyleKeywordToStyleBackgroundSize
+<29>__ConvertLengthToStyleKeyword
+<31>__ConvertStyleKeywordToStyleLength
+<33>__ConvertFloatToStyleKeyword
+<35>__ConvertStyleKeywordToStyleFloat
+<37>__ConvertCursorToStyleKeyword
+<39>__ConvertStyleKeywordToStyleCursor
+<3>__ConvertStyleKeywordToStyleAlignEnum
+<41>__ConvertDisplayStyleToStyleKeyword
+<43>__ConvertStyleKeywordToStyleDisplayStyleEnum
+<45>__ConvertFilterFunctionListToStyleKeyword
+<47>__ConvertStyleKeywordToStyleFilterFunctionList
+<49>__ConvertFlexDirectionToStyleKeyword
+<51>__ConvertStyleKeywordToStyleFlexDirectionEnum
+<53>__ConvertWrapToStyleKeyword
+<55>__ConvertStyleKeywordToStyleWrapEnum
+<57>__ConvertJustifyToStyleKeyword
+<59>__ConvertStyleKeywordToStyleJustifyEnum
+<5>__ConvertRatioToStyleKeyword
+<61>__ConvertOverflowToStyleKeyword
+<63>__ConvertStyleKeywordToStyleOverflowEnum
+<65>__ConvertPositionToStyleKeyword
+<67>__ConvertStyleKeywordToStylePositionEnum
+<69>__ConvertRotateToStyleKeyword
+<71>__ConvertStyleKeywordToStyleRotate
+<73>__ConvertScaleToStyleKeyword
+<75>__ConvertStyleKeywordToStyleScale
+<77>__ConvertTextOverflowToStyleKeyword
+<79>__ConvertStyleKeywordToStyleTextOverflowEnum
+<7>__ConvertStyleKeywordToStyleRatio
+<81>__ConvertTextShadowToStyleKeyword
+<83>__ConvertStyleKeywordToStyleTextShadow
+<85>__ConvertTransformOriginToStyleKeyword
+<87>__ConvertStyleKeywordToStyleTransformOrigin
+<89>__ConvertTimeValueListToStyleKeyword
+<91>__ConvertStyleKeywordToStyleTimeValueList
+<93>__ConvertStylePropertyNameListToStyleKeyword
+<95>__ConvertStyleKeywordToStyleStylePropertyNameList
+<97>__ConvertEasingFunctionListToStyleKeyword
+<99>__ConvertStyleKeywordToStyleEasingFunctionList
+<9>__ConvertColorToStyleKeyword
+<AnimationCurveBindings::GetKey
+<ChangeFlags>k__BackingField
+<CompileBackgroundPosition>g__SwapKeyword|16_0
+<ConstructFromPath>g__ReadNext|36_1
+<ConstructFromPath>g__TrimStart|36_0
+<CreateAdditionalWireframeShaderViews>b__0
+<CreateAdditionalWireframeShaderViews>b__1
+<CreateAdditionalWireframeShaderViews>b__2
+<CreateAdditionalWireframeShaderViews>b__3
+<CreateAdditionalWireframeShaderViews>b__3_4
+<CreateMipMapShowStatusCodeToggle>b__0
+<CreateMipMapShowStatusCodeToggle>b__1
+<CreateMipMapShowStatusCodeToggle>b__2
+<CreatePanelGameObject>b__0
+<CreateStpDebugViews>b__0
+<CreateStpDebugViews>b__1
+<CreateStpDebugViews>b__2
+<CreateStpDebugViews>b__3
+<CreateStpDebugViews>b__4
+<CurrentCpuFrameTime>k__BackingField
+<CurrentCpuLevel>k__BackingField
+<FindTabByKey>b__0
+<Flags>k__BackingField
+<GetSystemTimeZonesWinRTFallback>b__49_0
+<IsKeywordLightCookieEnabled>k__BackingField
+<Key>k__BackingField
+<KeyFile>k__BackingField
+<OnKeyDown>g__GetOperation|4_0
+<ProcessKeyEvent>b__11_0
+<ProcessKeyEvent>b__11_1
+<Runtime/GameCode/CloneObject.h
+<ScopeKey>k__BackingField
+<ShaderScripting::EnableKeyword
+<ThrowsException>k__BackingField
+<TimeZoneKeyName>e__FixedBuffer
+<UnityEngine.InputSystem.PlayerInputManager|PlayerJoinedEvent
+<Windows MR Controller (OpenVR)
+<WrapNonExceptionThrows>k__BackingField
+<accelerationStructureBuildFlags>k__BackingField
+<accelerationStructureBuildFlagsOverride>k__BackingField
+<activeTouchScreenKeyboard>k__BackingField
+<allowsDirectInteraction>k__BackingField
+<altKey>k__BackingField
+<anyKey>k__BackingField
+<buildFlags>k__BackingField
+<buildFlagsDynamicGeometries>k__BackingField
+<buildFlagsStaticGeometries>k__BackingField
+<closeOnParentResize>k__BackingField
+<ctrlKey>k__BackingField
+<drawInCameras>k__BackingField
+<drawStats>k__BackingField
+<extendedFeatureFlags>k__BackingField
+<flags>k__BackingField
+<hardKeyboardHidden>k__BackingField
+<imguiKeyboardControl>k__BackingField
+<isClosedCaptioningEnabled>k__BackingField
+<key>k__BackingField
+<keyCode>k__BackingField
+<keyboard>k__BackingField
+<keyboardHidden>k__BackingField
+<keys>e__FixedBuffer
+<lightingFeatureFlags>k__BackingField
+<percentageFlags>e__FixedBuffer
+<playerId>k__BackingField
+<public_key_token>e__FixedBuffer
+<receiveShadows>k__BackingField
+<scrollViewStates>k__BackingField
+<shadowSamplingMode>k__BackingField
+<shiftKey>k__BackingField
+<showInfoForAllSlots>k__BackingField
+<stpDebugViewIndex>k__BackingField
+<stripShadowsOffVariants>k__BackingField
+<wantsMouseEnterLeaveWindow>k__BackingField
+=LWS
+>AnimationCurveBindings::MoveKey
+>RUN_PLAYER_UPDATES_IN_EDIT_MODE8DISABLE_UNITY_REMOTE_SUPPORT,USE_OPTIMIZED_CONTROLS,USE_READ_VALUE_CACHINGDPARANOID_READ_VALUE_CACHING_CHECKS6USE_IMGUI_EDITOR_FOR_ASSETS
+>Runtime/Graphics/WindowLayout.h
+>ShaderScripting::DisableKeyword
+>TouchScreenKeyboardType.Default
+>UnityEngine.InputSystem.RemoteInputPlayerConnection|Subscriber
+>UnityEngine.Rendering.Universal.DrawScreenSpaceUIPass|PassData
+?Baselib_DynamicLibrary_Close@il2cpp_baselib@@YAXUBaselib_DynamicLibrary_Handle@1@@Z
+@GameObjectBindings::GetTransform
+@GetPlayerSettingsRunInBackground
+@MaterialScripting::EnableKeyword
+@Runtime/Input/KeyboardOnScreen.h
+@Runtime/Misc/GameObjectUtility.h
+@ShaderScripting::GetKeywordCount
+@ShaderScripting::GetKeywordIndex
+@UnityEngine.Rendering.Universal|ShadowShape2DProvider_Collider2D
+@UnityEngine.Rendering.Universal|ShadowShape2DProvider_SpriteSkin
+A parameterless constructor is required for type 'Microsoft.Win32.SafeHandles.SafeWaitHandle'.
+AUnityEngine.Input::GetKeyInt(UnityEngine.KeyCode)
+AUnityEngine.Rendering.Universal|ShadowShape2DProvider_SpriteShape
+AccessFlags
+ActionFlags
+AddCloseButton
+AddGameObject
+AddKey
+AddKey_Injected
+AddKey_Internal
+AddKey_Internal_Injected
+AddWinding
+AdditionalLightShadows
+AdditionalLightsShadowCasterPass.m_AdditionalShadowsBufferId was deprecated. Shadow slice matrix is now passed to the GPU using an entry in buffer m_AdditionalLightsWorldToShadow_SSBO #from(2021.1) #breakingFrom(2023.1)
+AdditionalLightsShadowCasterPass.m_AdditionalShadowsIndicesId was deprecated. Shadow slice index is now passed to the GPU using last member of an entry in buffer m_AdditionalShadowParams_SSBO #from(2021.1) #breakingFrom(2023.1)
+AdditionalShadowsConstantBuffer
+AdditionalShadowsTexture
+AdjustSpriteWinding
+AfterRenderingShadows
+AllContactFriction
+AllDeviceInputAlwaysGoesToGameView
+AllDevicesRespectGameViewFocus
+AllocationFlags
+AllowInnerWhite
+AllowInvoke
+AllowSmallMeshCulling
+AllowSmallMeshCullingRecursively
+AlwaysMatchFlags
+AnalyticsCoreStatsUpdate
+AndroidHardwareKeyboardHidden
+AndroidKeyboard
+AndroidKeyboardHidden
+Any Key
+AnyAdditionalLightHasMixedShadows
+AnyKey
+AnyKeyControl
+AppendNewInstance
+ApplyGlobalKeyword
+AreExtendedFeatureFlagsCompatible
+Arg_RegKeyDelHive
+Arg_RegKeyStrLenBug
+Arg_RegSubKeyAbsent
+Arg_RegSubKeyValueAbsent
+Argument_InvalidRegistryKeyPermissionCheck
+AssemblyKeyFileAttribute
+AssemblyNameFlags
+Asset 'AssetSeal.TimingSeal.23AssetSeal.TimingSeal.47AssignDefaultActionsAssigned GameObject for Adaptive Performance Management loading is invalid. No Adaptive Performance Providers will be automatically loaded.Async: AsyncGPUReadback cannot use Temp memory as input since the result may only become available at an unspecified point in the future.AsyncReadBack failedAt least one element in the specified array was null.At least one object must implement IComparable.At least one of initScopeHandler or cleanupScopeHandler must be providedAtlas clear color allocation failed unexpectedlyAtlas full opacity allocation failed unexpectedlyAtlas identity transform allocation failed unexpectedlyAtlas infinite clip rect allocation failed unexpectedlyAtlas is full, consider enabling multi-atlas textures in the Font Asset: Atlas text setting allocation failed unexpectedlyAttachmentIndexArray - index must be in range of [0, {0}[AttachmentIndexArray - numAttachments must be in range of [0, {0}[Attempt to access the method failed.Attempt to access the type failed.Attempt to read or write from array index {0}, which is out of bounds. Array capacity is {1}. Attempt to redirect activation of type 'Attempt to serialize a null TypeInfo.Attempt to unload the AppDomain failed.Attempted to Seek before the beginning of the streamAttempted to access a field that is not accessible by the caller.Attempted to access a missing member.Attempted to access a missing method.Attempted to access a non-existing field.Attempted to access a path that is not on the disk.Attempted to access an element as a type incompatible with the array.Attempted to access an unloaded AppDomain.Attempted to add multiple callbacks to a delegate that does not support multicast.Attempted to divide by zero.Attempted to get a texture (index={0}) that is not allocated.Attempted to get an invalid texture (index={0}).Attempted to operate on an array with the incorrect number of dimensions.Attempted to operate on {0} bytes of memory: negative sizeAttempted to operate on {0} bytes of memory: size too bigAttempted to perform an unauthorized operation.Attempted to read past the end of the stream.Attempted to release a texture (index={0}) that is not allocated.Attempted to release an invalid texture (index={0}).Attempted to set property InputSystem.actions during Play-mode which is not supported. Assigning this property is only allowed in Edit-mode.Attempted to update a dynamic texture (index={0}) that is not allocated.Attempted to update a texture (index={0}) that is not dynamic.Attempted to update an invalid dynamic texture (index={0}).Attempting to add an entry with {0} vertices. The maximum number of vertices per entry is {1}.Attempting to add an entry without indices.Attempting to add an entry without vertices.Attempting to allocate {0} vertices which exceeds the limit of {1}.Attempting to call WaitOnAsyncGPUFence on a fence that is not of GraphicsFenceType.AsyncQueueSynchronizationAttempting to create a LockBufferForWrite capable buffer that can be copied into. LockBufferForWrite buffers are read-only on the GPU.Attempting to create a compute buffer with a negative or null strideAttempting to create a graphics buffer that requires compute shader support, but compute shaders are not supported on this platform. Target: Attempting to create a graphics buffer with a negative or null strideAttempting to create a zero length compute bufferAttempting to create a zero length graphics bufferAttempting to create an index buffer with an invalid stride: Attempting to deserialize an empty stream.Attempting to register an invalid texture handle as a globalAttempting to select Attempting to use a stencil mask with depth > 8Attempting to use invalid audio handleAttitudeSensorAttributeOverridesAudioFingerprint.TimingSeal.12AudioFingerprint.TimingSeal.36AudioFingerprint.TimingSeal.60AudioFingerprint/62A7AugAugustAuto Display ProbesAuto Perf Level: cannot raise performance level, current temperature level ({0}) exceeds {1}Auto Perf Level: lower CPU level to {0}Auto Perf Level: lower GPU level to {0}Auto Perf Level: raise CPU level to {0}Auto Perf Level: raise GPU level to {0}Auto Performance ControlAuto Performance Mode ControlAuto Size Iteration Count: AutoStaticsCleanup ERROR: while {0} {1}, cleanup class {2} failed with exception {3}AutoWindowSpace;Touch;Vector2;Delta;Analog;TouchPress;Button;Axis;Integer;TouchPhase;Double;Touchscreen;PointerAutoWindowSpace;Vector2;Delta;Button;Axis;Digital;Integer;Mouse;PointerAutomatic HDR TonemappingAvailable: {0}/{1}   Parent: {2}/{3}   MeasureMode: {4}/{5},   Computed: {6}/{7}Average CPU frametimeAverage GPU frametimeAverage frametimeAvgAvg frametimeAwaitable is in detached stateAxesAxisAxisDeadzoneAxisDeadzone(min={0},max={1})BBEVEL_ONBILLBOARD_FACE_CAMERA_POSBLIT_DECODE_HDRBLIT_SINGLE_SLICEBackBackbufferBackbuffer colorBackbuffer depthBackgroundBackspaceBad indices/count argument (managedBufferStartIndex:{0} computeBufferStartIndex:{1} count:{2})Bad indices/count arguments (bufferStartIndex:{0} count:{1} elementSize:{2}, this.count:{3}, this.stride{4})Bad indices/count arguments (countWritten:{0})Bad indices/count arguments (managedBufferStartIndex:{0} graphicsBufferStartIndex:{1} count:{2})Bad indices/count arguments (nativeBufferStartIndex:{0} computeBufferStartIndex:{1} count:{2})Bad indices/count arguments (nativeBufferStartIndex:{0} graphicsBufferStartIndex:{1} count:{2})Bad start/count arguments (dataStart:{0} meshBufferStart:{1} count:{2})Bad type def, can't handle 'BadImageFormat_FileNameBadImageFormat_FusionLogBadly encoded extension.Bake error: invalid SpriteSkinBaked data for scenario 'BalancedBase ScalerBaseDeformationSystem.BoneTransformsChangeDetectionBaseDeformationSystem.GetSpriteSkinBatchDataBaseDeformationSystem.ScheduleJobsBaseDeformationSystem.SetBatchBoneTransformIndexAndLocalAABBBaseDeformationSystem.SetBatchDeformableBufferAndLocalAABBBaseDeformationSystem.TransformAccessJobBaseTreeViewController.ExpandItemByIndexBaseUtcOffsetBaseUtcOffsetDeltaBaseVerticalCollectionView.RebuildBaseVerticalCollectionView.RefreshItemsBasic ConstraintsBasic providerBasicAdaptivePerformanceSubsystemBatteryStrengthBegin XR RenderingBegin can only be called when there is no target set. Did you forget to call End?BeginGroupBeginProfileBeginXRRenderingBehaviorBestFit is only supported for dynamic fonts. Font '{0}' is not dynamic.BestFitMappingBig5Big5-HKSCSBilinearDebugDrawBinary SumBinary format of the specified custom attribute was invalid.Binary stream '{0}' does not contain a valid BinaryHeader. Possible causes are invalid stream or object version change between serialization and deserialization.BinaryGroupSumLeftBinaryObjectMapBinaryReader encountered an invalid string length of {0} characters.Binding '{0}' is marked as being part of a composite but the preceding binding is not a compositeBinding '{0}' that is part of composite '{1}' is missing a nameBinding accessor is not validBinding accessor must point to composite or part bindingBinding count cannot exceed ushort.MaxValueBinding index {0} is out of range for action '{1}' with {2} bindingsBinding index {0} is out of range on action '{1}' with {2} bindingsBinding path cannot be nullBinding type `BindingSyntax accessor is not validBindings.PollElementsWithBindingsBindings.RequestsBindings.UpdateBitArray invalid argument: begin {0} (must be 0-{1}).BitArray invalid argument: count {0} (must be 0-{1}).BitArray invalid argument: numBits {0} (must be greater than 0).BitArray invalid arguments: Out of bounds - destination position {0}, numBits {1}, destination bit array Length {2}.BitArray invalid arguments: Out of bounds - source position {0}, numBits {1}, source bit array Length {2}.BitArray invalid arguments: Out of bounds pos {0}, numBits {1}, Length {2}.BitArray invalid arguments: numBits {0} (must be 1-64).BitArray invalid arguments: pos {0} (must be 0-{1}), numBits {2} (must be greater than 0).BitArray invalid arguments: sizeInBytes {0} (must be multiple of 8-bytes, sizeInBytes: {1}).BitField32 invalid arguments: pos {0} (must be 0-31), numBits {1} (must be 1-32).BitField32 invalid arguments: pos {0} (must be 0-63), numBits {1} (must be 1-64).BitHistogramBitmap Rendering specified and screenRect.height is not rounded:{0}Bitmap Rendering specified and screenRect.width is not rounded:{0}Bitmap Rendering specified and screenRect.x is not rounded:{0}Bitmap Rendering specified and screenRect.y is not rounded:{0}Black Acrylic PaintBlack TextureBlack Texture2DArrayBlack Texture3DBlack UInt TextureBlack UInt Texture ArrayBlend between lighting scenarios by adjusting this slider.BlendScenariosBlit Bloom MipmapsBlit Bloom Mipmaps (Dual)Blit Bloom Mipmaps (Kawase)Blit Color Full ScreenBlit Color LUTBlit FSR UpscalingBlit Final Post ProcessingBlit HDR Debug DataBlit HDR DebugViewBlit HDR DebugView CIExyBlit Lens Flare Screen SpaceBlit Pass Utility w. MaterialBlit Post ProcessingBlit SSAOBlit Screen Space ShadowsBlitCubemapBlitGrayScaleCookieBlitOccupancyBlitPass: Blitter is already initialized. Please only initialize the blitter once or you will leak engine resources. If you need to re-initialize the blitter with different shaders destroy & recreate it.Block index {0} is a null pointer.Block index {0} must be less than number of blocks {1}.BlockReducePartBlockScanAddBlockerBlue SkyBlue color (BlueNoise256TexturesBlur SSAO (Low)Blur SSAO Final (High)Blur SSAO Final (Medium)Blur SSAO Horizontal (High)Blur SSAO Horizontal (Medium)Blur SSAO Vertical (High)Body in LambdaExpression must be a MemberExpression (x.name) but was a BodyEvent: transform={0}, body={1}, fellAsleep={2}BoneBooleanBoth arrays must be of the same length, but are {0} and {1}BottleneckBottleneck BottlenecksBoxBoxFilteringBroadcastChannelBuffer cannot be null.Buffer too small (expected: {0}, actual: {1}Buffer too small. numBytes/offset wrong.BuildBuild UVAccelerationStructureBuild UVFallbackBufferBuildConservativeLightGridBuildRegirLightGridBuildTreeBottomUpBurstBurst cannot compile the function pointer `{0}` because the `[BurstCompile]` attribute is missingBurst does not support multicast delegates, please use a regular delegate for `{0}'Burst failed to compile the function pointer `{0}`Burst.Compiler.IL.Tests.TestCompilerAttributeBurstScopeButtonButton (Legacy)Button {0}Button.onClickButtonGridButtonWithOneModifierButtonWithTwoModifiersBy disabling mip caching, the data on GPU accurately reflects what the TextureStreamer calculates. While this can significantly increase CPU-to-GPU traffic, it can be an invaluable tool to validate that the Streamer behaves as expected.Byref qualifier must be the last one of a typeByteByte array for GUID must be exactly {0} bytes long.BytesCC.E.CACASESENSITIVETESTCCSID00858CCSID00924CCSID01140CCSID01141CCSID01142CCSID01143CCSID01144CCSID01145CCSID01146CCSID01147CCSID01148CCSID01149CDATACLR_SafeSerializationManager_RealTypeCMS3DESwrapCMSRC2wrapCNCN-GBCP00858CP00924CP01140CP01141CP01142CP01143CP01144CP01145CP01146CP01147CP01148CP01149CP1026CP273CP278CP280CP284CP285CP500CP870CP871CP905CPSCPUCPU Boost Mode CPU Main Thread FrameCPU Present WaitCPU Render Thread FrameCPU avg frametimeCPU frametimeCPU performance levelCPUInlineCacheCount: {0}
+AssignPlayerIndex
+AttributeFlagSuffix
+AutoWindowSpace;Touch;Vector2;Delta;Analog;TouchPress;Button;Axis;Integer;TouchPhase;Double;Touchscreen;Pointer
+AutoWindowSpace;Vector2;Delta;Button;Axis;Digital;Integer;Mouse;Pointer

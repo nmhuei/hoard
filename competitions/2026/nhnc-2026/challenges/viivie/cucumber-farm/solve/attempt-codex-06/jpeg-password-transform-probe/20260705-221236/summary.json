@@ -1,0 +1,37 @@
+{
+  "flags": [],
+  "hit_count": 2,
+  "hits": [
+    {
+      "flags": [],
+      "label": "full",
+      "length": 43559,
+      "texts": [
+        "itsneversun"
+      ]
+    },
+    {
+      "flags": [],
+      "label": "segment_01_ffed",
+      "length": 78,
+      "texts": [
+        "itsneversun"
+      ]
+    }
+  ],
+  "image": "/work/handout/captured-live/Mutsumi.ico",
+  "keys": [
+    "itsneversun",
+    "ItsNeverSun",
+    "ITSNEVERSUN"
+  ],
+  "surface_lengths": {
+    "entropy_scan": 43020,
+    "full": 43559,
+    "segment_00_ffe0": 14,
+    "segment_01_ffed": 78,
+    "segment_02_ffdb": 195,
+    "segment_03_ffc2": 15,
+    "segment_04_ffc4": 211
+  }
+}

@@ -1,0 +1,19 @@
+            ; CALL XREFS from main @ 0x1452(x), 0x147e(x), 0x188b(x)
+┌ 46: fcn.00001a80 (int64_t arg1);
+│ `- args(rdi)
+│           0x00001a80      89f8           mov eax, edi                ; arg1
+│           0x00001a82      c1e810         shr eax, 0x10
+│           0x00001a85      31f8           xor eax, edi                ; arg1
+│           0x00001a87      69c02d35eb7f   imul eax, eax, 0x7feb352d
+│           0x00001a8d      89c2           mov edx, eax
+│           0x00001a8f      c1ea0f         shr edx, 0xf
+│           0x00001a92      31c2           xor edx, eax
+│           0x00001a94      69d28ba66c84   imul edx, edx, 0x846ca68b
+│           0x00001a9a      89d1           mov ecx, edx
+│           0x00001a9c      c1e910         shr ecx, 0x10
+│           0x00001a9f      89c8           mov eax, ecx
+│           0x00001aa1      31d0           xor eax, edx
+│           0x00001aa3      39d1           cmp ecx, edx
+│           0x00001aa5      baf45d594d     mov edx, 0x4d595df4
+│           0x00001aaa      0f44c2         cmove eax, edx
+└           0x00001aad      c3             ret

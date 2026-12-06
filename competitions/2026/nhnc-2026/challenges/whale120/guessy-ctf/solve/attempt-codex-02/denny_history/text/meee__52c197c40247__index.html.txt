@@ -1,0 +1,120 @@
+<!-- repo=meee path=index.html sha=52c197c402478454b1bc47f23259a3ba14082f4a reason=head_or_interesting_path -->
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>關於Denny</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+            animation: fadeIn 1s ease-in; /* 加入淡入動畫 */
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h1 {
+            color: #333;
+        }
+        img {
+            width: 150px; /* 調整圖片大小 */
+            height: auto;
+            border-radius: 50%; /* 圓形圖片 */
+            animation: zoomIn 1s ease-in; /* 加入縮放動畫 */
+        }
+        @keyframes zoomIn {
+            from { transform: scale(0); }
+            to { transform: scale(1); }
+        }
+        section {
+            margin-bottom: 20px;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        a {
+            color: #007BFF;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .social-icons {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        .social-icons li {
+            margin: 0 10px;
+        }
+        .social-icons i {
+            font-size: 24px;
+            color: #333;
+        }
+    </style>
+</head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5MRSGP7NTK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5MRSGP7NTK');
+</script>
+
+<body>
+
+<header>
+    <img src="me.jpg" alt="我的照片"> 
+    <h1>Hi! I'm Denny(吳典哲)</h1>
+    <p>I love programming</p>
+</header>
+
+<section>
+    <h2>About me!</h2>
+    <p>I am currently 16 years old from Taiwan. I like information technology and programming. I have studied programming for 2 years. I am studying web design and information security research.</p>
+</section>
+
+<section>
+    <h2>what do i want to do</h2>
+    <p>I hope to use my skills to help companies build websites or serve as a consultant, as well as help find information security vulnerabilities and become a bounty hunter!</p>
+</section>
+
+<section>
+    <h2>what do i want to learn</h2>
+    <p>I hope I can learn C# and C++ to develop applications and hardware drivers</p>
+</section>
+
+<section>
+    <h2>go to my blog</h2>
+    <p><a href="https://wix.denny.work" target="_blank">Go to denny's blog</a></p>
+</section>
+
+<section>
+    <h2>contact me</h2>
+    <p>You can find me here：</p>
+    <ul class="social-icons">
+        <li><a href="https://www.facebook.com/profile.php?id=100023221712198&locale=zh_TW" target="_blank"><i class="fab fa-facebook"></i></a></li>
+        <li><a href="https://www.instagram.com/denny_web/" target="_blank"><i class="fab fa-instagram"></i></a></li>
+        <li><a href="https://github.com/denny200897" target="_blank"><i class="fab fa-github"></i></a></li>
+    </ul>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+name: "Grep'n it"
+category: "Forensics"
+status: solved
+tier: T0
+flag: "boroCTF{G63p_G0d}"
+solved_by: user

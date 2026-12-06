@@ -1,0 +1,41 @@
+│           0x000039fd      invalid
+│           0x000039fe      inc dword [rbp - 0x647af040]
+│           0x00003a04      add byte [rax], al
+│           0x00003a06  ~   add byte [rcx + rcx*4 - 0x19], cl
+│           ; CODE XREF from fcn.00003910 @ 0x3993(x)
+│           0x00003a07      mov rdi, r12                               ; FILE *stream
+│           0x00003a0a      call sym.imp.fclose                        ; int fclose(FILE *stream)
+│           ; CODE XREF from fcn.00003910 @ 0x3962(x)
+│           0x00003a0f      lea rbx, reloc.fixup.LD_AUDIT              ; 0x11b88 ; "O\xd5"
+│           0x00003a16      lea rdi, str.LD_PRELOAD                    ; 0xd306 ; "LD_PRELOAD"
+│           0x00003a1d      nop dword [rax]
+│           ; CODE XREF from fcn.00003910 @ 0x3a39(x)
+│       ┌─> 0x00003a20      call sym.imp.getenv                        ; char *getenv(const char *name)
+│       ╎   0x00003a25      test rax, rax
+│      ┌──< 0x00003a28      je 0x3a2f
+│      │╎   0x00003a2a      cmp byte [rax], 0
+│     ┌───< 0x00003a2d      jne 0x3aaa
+│     ││╎   ; CODE XREF from fcn.00003910 @ 0x3a28(x)
+│     │└──> 0x00003a2f      mov rdi, qword [rbx]
+│     │ ╎   0x00003a32      add rbx, 8
+│     │ ╎   0x00003a36      test rdi, rdi
+│     │ └─< 0x00003a39      jne 0x3a20
+│     │     0x00003a3b      mov rsi, rbp                               ; const char *mode
+│     │     0x00003a3e      lea rdi, str._proc_self_maps               ; 0xd336 ; "/proc/self/maps" ; const char *filename
+│     │     0x00003a45      call sym.imp.fopen                         ; file*fopen(const char *filename, const char *mode)
+│     │     0x00003a4a      mov r12, rax
+│     │     0x00003a4d      test rax, rax
+│     │ ┌─< 0x00003a50      je 0x3b5c
+│     │ │   0x00003a56      mov rbx, rsp
+│     │ │   0x00003a59      lea r13, str.frida                         ; 0xd311 ; "frida"
+│     │ │   ; CODE XREF from fcn.00003910 @ 0x3a93(x)
+│     │ │   0x00003a60      mov rdx, r12                               ; FILE *stream
+│     │ │   0x00003a63      mov esi, 0x200                             ; int size
+│     │ │   0x00003a68      mov rdi, rbx                               ; char *s
+│     │ │   0x00003a6b      call sym.imp.fgets                         ; char *fgets(char *s, int size, FILE *stream)
+│     │ │   0x00003a70      test rax, rax
+│     │┌──< 0x00003a73      je 0x3b54
+│     │││   0x00003a79      lea rbp, reloc.fixup.gdb                   ; 0x11b28
+│     │││   0x00003a80      mov rsi, r13
+│    ┌────< 0x00003a83      jmp 0x3a95
+     ││││   0x00003a85      nop dword [rax]

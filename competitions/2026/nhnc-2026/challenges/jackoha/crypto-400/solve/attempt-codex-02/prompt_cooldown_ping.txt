@@ -1,0 +1,1 @@
+Print exactly `ping` and exit. Do not connect to any challenge endpoint. Do not submit anything to CTFd.

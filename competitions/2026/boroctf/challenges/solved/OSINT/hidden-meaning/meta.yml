@@ -1,0 +1,6 @@
+name: "Hidden Meaning"
+category: "OSINT"
+status: solved
+tier: T1
+flag: "boroCTF{pumped_up_kicks}"
+solved_by: user

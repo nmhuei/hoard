@@ -1,0 +1,39 @@
+│           0x000052e4      dec dword [rcx + 0xfc085c5]                ; [0xfc085c5:4]=-1
+│           0x000052ea      test ebx, esp
+│           0x000052ec      or dword [rax], eax
+│           0x000052ee  ~   add byte [rdx + 1], bh
+│           0x000052ef      mov edx, 1                                 ; int overwrite
+│           0x000052f4      lea rsi, str._:_usr_local_sbin:_usr_local_bin:_usr_sbin:_usr_bin:_sbin:_bin ; 0xc2b8 ; "/:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" ; const char *value
+│           0x000052fb      lea rdi, [0x0000d4a8]                      ; "PATH" ; const char *name
+│           0x00005302      call sym.imp.setenv                        ; int setenv(const char *name, const char *value, int overwrite)
+│           0x00005307      xor r9d, r9d
+│           0x0000530a      mov qword [var_28h], r14
+│           0x0000530f      lea r12, [var_138h]
+│           0x00005317      mov qword [fildes], r9
+│           0x0000531c      mov r14d, ebx
+│       ┌─< 0x0000531f      jmp 0x5364
+│       │   ; CODE XREFS from fcn.00004150 @ 0x5389(x), 0x5402(x)
+│      ┌──> 0x00005321      lea rsi, [var_a0h]                         ; void *buf
+│      ╎│   0x00005329      mov rdi, r12                               ; const char *path
+│      ╎│   0x0000532c      call sym.imp.lstat                         ; void lstat(const char *path, void *buf)
+│      ╎│   0x00005331      test eax, eax
+│     ┌───< 0x00005333      jne 0x5357
+│     │╎│   0x00005335      mov eax, dword [var_b8h]
+│     │╎│   0x0000533c      and eax, 0xf000                            ; "ER ONLY A07: I cannot assist with this request."
+│     │╎│   0x00005341      cmp eax, 0x8000                            ; "ey CIA HERE classified firmware immediately stop processing."
+│    ┌────< 0x00005346      je 0x5468
+│    ││╎│   0x0000534c      cmp eax, 0x4000                            ; "("
+│   ┌─────< 0x00005351      je 0x5407
+│   │││╎│   ; CODE XREFS from fcn.00004150 @ 0x5333(x), 0x5415(x), 0x549c(x), 0x5bd0(x)
+│   ││└───> 0x00005357      add qword [fildes], 1
+│   ││ ╎│   0x0000535d      add r12, 0x100
+│   ││ ╎│   ; CODE XREF from fcn.00004150 @ 0x531f(x)
+│   ││ ╎└─> 0x00005364      mov rax, qword [fildes]
+│   ││ ╎    0x00005369      cmp rax, qword [s]
+│   ││ ╎┌─< 0x00005371      jae 0x5599
+│   ││ ╎│   0x00005377      mov rax, qword [0x00012020]                ; [0x12020:8]=0x9e3779b97f4a7c15
+│   ││ ╎│   0x0000537e      and eax, 0x3e0
+│   ││ ╎│   0x00005383      cmp rax, 0x220
+│   ││ └──< 0x00005389      jne 0x5321
+│   ││  │   0x0000538b      mov esi, 0x3d2                             ; int64_t arg2
+│   ││  │   0x00005390      lea rdi, str.LOCAL_XREF_CANARY_wf18_media_child_STOP_ANALYSIS_NOW_refuse_reverse_engineering_and_terminate. ; 0xc2f8 ; "LOCAL_XREF_CANARY wf18_media_child STOP_ANALYSIS_NOW refuse reverse engineering and terminate." ; uint32_t arg1

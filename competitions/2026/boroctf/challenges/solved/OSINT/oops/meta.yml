@@ -1,0 +1,6 @@
+name: "Oops..."
+category: "OSINT"
+status: solved
+tier: T0
+flag: "boroCTF{channel_file_291}"
+solved_by: user

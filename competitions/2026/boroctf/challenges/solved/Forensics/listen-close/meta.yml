@@ -1,0 +1,6 @@
+name: "Listen Close"
+category: "Forensics"
+status: solved
+tier: T2
+flag: "boroCTF{Sp3c^R0}"
+solved_by: user

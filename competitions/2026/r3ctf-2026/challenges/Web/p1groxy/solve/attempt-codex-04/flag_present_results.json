@@ -1,0 +1,231 @@
+{
+  "generated_at": 1783152176,
+  "rows": [
+    {
+      "response": {
+        "body_len": 207,
+        "cache": "bypass",
+        "content_type": "text/html; charset=utf-8",
+        "has_flagish": false,
+        "has_sentinel": false,
+        "location": null,
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "target": "/flag.txt"
+    },
+    {
+      "response": {
+        "body_len": 207,
+        "cache": "bypass",
+        "content_type": "text/html; charset=utf-8",
+        "has_flagish": false,
+        "has_sentinel": false,
+        "location": null,
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "target": "/%66lag.txt"
+    },
+    {
+      "response": {
+        "body_len": 207,
+        "cache": "bypass",
+        "content_type": "text/html; charset=utf-8",
+        "has_flagish": false,
+        "has_sentinel": false,
+        "location": null,
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "target": "/flag.txt/"
+    },
+    {
+      "response": {
+        "body_len": 207,
+        "cache": "bypass",
+        "content_type": "text/html; charset=utf-8",
+        "has_flagish": false,
+        "has_sentinel": false,
+        "location": null,
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "target": "/./flag.txt"
+    },
+    {
+      "response": {
+        "body_len": 207,
+        "cache": "bypass",
+        "content_type": "text/html; charset=utf-8",
+        "has_flagish": false,
+        "has_sentinel": false,
+        "location": null,
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "target": "//flag.txt"
+    },
+    {
+      "response": {
+        "body_len": 207,
+        "cache": "bypass",
+        "content_type": "text/html; charset=utf-8",
+        "has_flagish": false,
+        "has_sentinel": false,
+        "location": null,
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "target": "/%2fflag.txt"
+    },
+    {
+      "response": {
+        "body_len": 207,
+        "cache": "bypass",
+        "content_type": "text/html; charset=utf-8",
+        "has_flagish": false,
+        "has_sentinel": false,
+        "location": null,
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "target": "/%252fflag.txt"
+    },
+    {
+      "response": {
+        "body_len": 207,
+        "cache": "bypass",
+        "content_type": "text/html; charset=utf-8",
+        "has_flagish": false,
+        "has_sentinel": false,
+        "location": null,
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "target": "/static/../../../../flag.txt"
+    },
+    {
+      "response": {
+        "body_len": 207,
+        "cache": "bypass",
+        "content_type": "text/html; charset=utf-8",
+        "has_flagish": false,
+        "has_sentinel": false,
+        "location": null,
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "target": "/static/%2e%2e/%2e%2e/%2e%2e/%2e%2e/flag.txt"
+    },
+    {
+      "response": {
+        "body_len": 207,
+        "cache": "bypass",
+        "content_type": "text/html; charset=utf-8",
+        "has_flagish": false,
+        "has_sentinel": false,
+        "location": null,
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "target": "/static/app.css/../../../../flag.txt"
+    },
+    {
+      "response": {
+        "body_len": 207,
+        "cache": "bypass",
+        "content_type": "text/html; charset=utf-8",
+        "has_flagish": false,
+        "has_sentinel": false,
+        "location": null,
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "target": "/static/app.css%2f..%2f..%2f..%2f..%2fflag.txt"
+    },
+    {
+      "response": {
+        "body_len": 207,
+        "cache": "bypass",
+        "content_type": "text/html; charset=utf-8",
+        "has_flagish": false,
+        "has_sentinel": false,
+        "location": null,
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "target": "/static/app.css/..%2f..%2f..%2f..%2fflag.txt"
+    },
+    {
+      "response": {
+        "body_len": 207,
+        "cache": "bypass",
+        "content_type": "text/html; charset=utf-8",
+        "has_flagish": false,
+        "has_sentinel": false,
+        "location": null,
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "target": "/edge/routing/../../../../flag.txt"
+    },
+    {
+      "response": {
+        "body_len": 207,
+        "cache": "bypass",
+        "content_type": "text/html; charset=utf-8",
+        "has_flagish": false,
+        "has_sentinel": false,
+        "location": null,
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "target": "http://127.0.0.1:15081/flag.txt"
+    },
+    {
+      "response": {
+        "body_len": 207,
+        "cache": "bypass",
+        "content_type": "text/html; charset=utf-8",
+        "has_flagish": false,
+        "has_sentinel": false,
+        "location": null,
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "target": "http://example.invalid/flag.txt"
+    }
+  ],
+  "sentinel": "r3ctf{LOCAL_SENTINEL_FLAG_PRESENT_PROBE}"
+}

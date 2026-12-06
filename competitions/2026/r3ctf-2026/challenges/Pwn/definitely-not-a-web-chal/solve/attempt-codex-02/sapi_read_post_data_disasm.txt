@@ -1,0 +1,87 @@
+
+solve/attempt-codex-01/build/php-src/sapi/fpm/php-fpm:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000538610 <sapi_read_post_data>:
+  538640:      	add	eax, dword ptr [rax]
+  538642:      	mov	byte ptr [rsp + 0xf], 0x0
+  538647:      	mov	r15, rax
+  53864a:      	add	rax, r12
+  53864d:      	mov	rbx, r15
+  538650:      	cmp	r15, rax
+  538653:      	jae	0x538692 <sapi_read_post_data+0x82>
+  538655:      	movabs	r13, 0x800100100000000
+  53865f:      	nop
+  538660:      	movsx	rbp, byte ptr [rbx]
+  538664:      	cmp	bpl, 0x3b
+  538668:      	ja	0x538674 <sapi_read_post_data+0x64>
+  53866a:      	bt	r13, rbp
+  53866e:      	jb	0x5386f8 <sapi_read_post_data+0xe8>
+  538674:      	call	0x203d30 <.plt.sec+0xd80>
+  538679:      	mov	rax, qword ptr [rax]
+  53867c:      	movzx	eax, byte ptr [rax + 4*rbp]
+  538680:      	mov	r12d, r14d
+  538683:      	mov	byte ptr [rbx], al
+  538685:      	add	rbx, 0x1
+  538689:      	lea	rax, [r15 + r12]
+  53868d:      	cmp	rbx, rax
+  538690:      	jb	0x538660 <sapi_read_post_data+0x50>
+  538692:      	mov	rdx, r12
+  538695:      	mov	rsi, r15
+  538698:      	lea	rdi, [rip + 0x12e4ce1]  # 0x181d380 <sapi_globals+0x1c0>
+  53869f:      	call	0x5b7190 <zend_hash_str_find>
+  5386a4:      	test	rax, rax
+  5386a7:      	je	0x538730 <sapi_read_post_data+0x120>
+  5386ad:      	mov	rax, qword ptr [rax]
+  5386b0:      	test	rax, rax
+  5386b3:      	je	0x538730 <sapi_read_post_data+0x120>
+  5386b5:      	cmp	byte ptr [rsp + 0xf], 0x0
+  5386ba:      	mov	qword ptr [rip + 0x12e4b4f], rax # 0x181d210 <sapi_globals+0x50>
+  5386c1:      	mov	rax, qword ptr [rax + 0x10]
+  5386c5:      	jne	0x538710 <sapi_read_post_data+0x100>
+  5386c7:      	mov	qword ptr [rip + 0x12e4b4a], r15 # 0x181d218 <sapi_globals+0x58>
+  5386ce:      	test	rax, rax
+  5386d1:      	je	0x5386d5 <sapi_read_post_data+0xc5>
+  5386d3:      	call	rax
+  5386d5:      	mov	rax, qword ptr [rip + 0x12e4a6c] # 0x181d148 <sapi_module+0xa8>
+  5386dc:      	test	rax, rax
+  5386df:      	je	0x538720 <sapi_read_post_data+0x110>
+  5386e1:      	add	rsp, 0x18
+  5386e5:      	pop	rbx
+  5386e6:      	pop	rbp
+  5386e7:      	pop	r12
+  5386e9:      	pop	r13
+  5386eb:      	pop	r14
+  5386ed:      	pop	r15
+  5386ef:      	jmp	rax
+  5386f1:      	nop	dword ptr [rax]
+  5386f8:      	mov	r14d, ebx
+  5386fb:      	mov	byte ptr [rsp + 0xf], bpl
+  538700:      	xor	eax, eax
+  538702:      	sub	r14d, r15d
+  538705:      	jmp	0x538680 <sapi_read_post_data+0x70>
+  53870a:      	nop	word ptr [rax + rax]
+  538710:      	movzx	ecx, byte ptr [rsp + 0xf]
+  538715:      	mov	byte ptr [rbx - 0x1], cl
+  538718:      	jmp	0x5386c7 <sapi_read_post_data+0xb7>
+  53871a:      	nop	word ptr [rax + rax]
+  538720:      	add	rsp, 0x18
+  538724:      	pop	rbx
+  538725:      	pop	rbp
+  538726:      	pop	r12
+  538728:      	pop	r13
+  53872a:      	pop	r14
+  53872c:      	pop	r15
+  53872e:      	ret
+  53872f:      	nop
+  538730:      	mov	rax, qword ptr [rip + 0x12e4a11] # 0x181d148 <sapi_module+0xa8>
+  538737:      	mov	qword ptr [rip + 0x12e4ace], 0x0 # 0x181d210 <sapi_globals+0x50>
+  538742:      	test	rax, rax
+  538745:      	je	0x53876d <sapi_read_post_data+0x15d>
+  538747:      	cmp	byte ptr [rsp + 0xf], 0x0
+  53874c:      	je	0x538756 <sapi_read_post_data+0x146>
+  53874e:      	movzx	edx, byte ptr [rsp + 0xf]
+  538753:      	mov	byte ptr [rbx - 0x1], dl
+  538756:      	mov	qword ptr [rip + 0x12e4abb], r15 # 0x181d218 <sapi_globals+0x58>
+  53875d:      	add	rsp, 0x18

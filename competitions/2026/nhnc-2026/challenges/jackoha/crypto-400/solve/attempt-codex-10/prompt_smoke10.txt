@@ -1,0 +1,5 @@
+Run this Python program exactly as written. Do not submit anything to CTFd. Keep the `SMOKE10_` line.
+
+```python
+print("SMOKE10_OK")
+```

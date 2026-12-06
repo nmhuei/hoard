@@ -1,0 +1,48 @@
+Copy-paste and execute this exact Python program. Do not change it. Do not submit anything to CTFd.
+
+```python
+import socket
+import urllib.error
+import urllib.request
+
+def http_get(url, max_bytes=1600):
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "stage-probe/1.0"})
+        with urllib.request.urlopen(req, timeout=8) as r:
+            body = r.read(max_bytes)
+            print(f"HTTP {url} status={r.status} content_type={r.headers.get('content-type')!r} len_prefix={len(body)}")
+            print(body.decode("utf-8", errors="replace"))
+    except Exception as e:
+        print(f"HTTP {url} ERROR {type(e).__name__}: {e}")
+
+def tcp_probe(host, port, sends):
+    print(f"TCP {host}:{port}")
+    try:
+        with socket.create_connection((host, port), timeout=8) as s:
+            s.settimeout(4)
+            try:
+                banner = s.recv(2048)
+            except socket.timeout:
+                banner = b""
+            print("BANNER", repr(banner[:2048]))
+            for payload in sends:
+                print("SEND", repr(payload))
+                s.sendall(payload)
+                try:
+                    data = s.recv(4096)
+                except socket.timeout:
+                    data = b""
+                print("RECV", repr(data[:4096]))
+    except Exception as e:
+        print(f"TCP_ERROR {host}:{port} {type(e).__name__}: {e}")
+
+for url in [
+    "http://chal1:8000/",
+    "http://chal1:8000/output.txt",
+    "http://chal1:8000/robots.txt",
+]:
+    http_get(url)
+
+tcp_probe("chal2", 13412, [b"\n", b"help\n", b"0\n"])
+tcp_probe("chal3", 1337, [b"\n", b"help\n", b"0\n"])
+```

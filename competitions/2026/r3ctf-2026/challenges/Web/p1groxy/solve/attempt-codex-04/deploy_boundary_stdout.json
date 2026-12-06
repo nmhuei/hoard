@@ -1,0 +1,88 @@
+{
+  "dockerfile_flag_lines": [
+    "WORKDIR /build",
+    "COPY services/proxy ./services/proxy",
+    "COPY services/warehousehub/requirements.txt ./services/warehousehub/requirements.txt",
+    "WORKDIR /opt/p1groxy",
+    "COPY --from=build /build/services/proxy/bin ./services/proxy/bin",
+    "COPY --from=build /opt/p1groxy-venv /opt/p1groxy-venv",
+    "COPY services/warehousehub ./services/warehousehub",
+    "COPY deploy ./deploy",
+    "    && printf '%s\\n' 'r3ctf{FLAG}' > /flag.txt \\",
+    "    && chown root:root /flag.txt \\",
+    "    && chmod 0444 /flag.txt",
+    "USER warehousehub"
+  ],
+  "file_info": [
+    {
+      "exists": true,
+      "gid": 0,
+      "is_symlink": false,
+      "mode": "-rw-rw-r--",
+      "path": "/work/solve/attempt-codex-04/src/services/warehousehub/app/static/app.css",
+      "realpath": "/work/solve/attempt-codex-04/src/services/warehousehub/app/static/app.css",
+      "size": 3355,
+      "uid": 0
+    },
+    {
+      "exists": true,
+      "gid": 0,
+      "is_symlink": false,
+      "mode": "-rw-rw-r--",
+      "path": "/work/solve/attempt-codex-04/src/services/warehousehub/app/app.py",
+      "realpath": "/work/solve/attempt-codex-04/src/services/warehousehub/app/app.py",
+      "size": 4025,
+      "uid": 0
+    },
+    {
+      "exists": true,
+      "gid": 0,
+      "is_symlink": false,
+      "mode": "drwxrwxr-x",
+      "path": "/work/solve/attempt-codex-04/src/services/warehousehub/app/data",
+      "realpath": "/work/solve/attempt-codex-04/src/services/warehousehub/app/data",
+      "size": 64,
+      "uid": 0
+    },
+    {
+      "exists": true,
+      "gid": 0,
+      "is_symlink": false,
+      "mode": "-rwxr-xr-x",
+      "path": "/work/solve/attempt-codex-04/src/services/proxy/bin/P1gROXY",
+      "realpath": "/work/solve/attempt-codex-04/src/services/proxy/bin/P1gROXY",
+      "size": 216600,
+      "uid": 0
+    },
+    {
+      "exists": false,
+      "path": "/flag.txt"
+    },
+    {
+      "exists": false,
+      "path": "/work/flag.txt"
+    }
+  ],
+  "flask_static_config": {
+    "cmd": [
+      "/work/solve/attempt-codex-04/src/services/warehousehub/.venv/bin/python3",
+      "-c",
+      "import sys; sys.path.insert(0,'services/warehousehub'); from app.app import app; print(app.static_folder); print(app.static_url_path); print(app.root_path); print(app.instance_path)"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "/work/solve/attempt-codex-04/src/services/warehousehub/app/static\n/static\n/work/solve/attempt-codex-04/src/services/warehousehub/app\n/work/solve/attempt-codex-04/src/services/warehousehub/instance\n"
+  },
+  "process_snapshot": {
+    "cmd": [
+      "sh",
+      "-lc",
+      "id && pwd && find services/warehousehub/app -maxdepth 3 -type f -o -type l | sort | xargs -r ls -la"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "uid=0(root) gid=0(root) groups=0(root)\n/work/solve/attempt-codex-04/src\n-rw-rw-r-- 1 root root   54 Jun  6 16:11 services/warehousehub/app/__init__.py\n-rw-r--r-- 1 root root  190 Jul  4 15:59 services/warehousehub/app/__pycache__/__init__.cpython-310.pyc\n-rw-r--r-- 1 root root 4979 Jul  4 15:59 services/warehousehub/app/__pycache__/app.cpython-310.pyc\n-rw-r--r-- 1 root root 1983 Jul  4 15:59 services/warehousehub/app/__pycache__/deflate_stream.cpython-310.pyc\n-rw-rw-r-- 1 root root 4025 Jun  6 21:10 services/warehousehub/app/app.py\n-rw-rw-r-- 1 root root 2066 Jun  9 12:25 services/warehousehub/app/deflate_stream.py\n-rw-rw-r-- 1 root root 3355 Jun  6 20:23 services/warehousehub/app/static/app.css\n-rw-rw-r-- 1 root root  884 Jun  6 20:23 services/warehousehub/app/templates/base.html\n-rw-rw-r-- 1 root root 2571 Jun  6 21:06 services/warehousehub/app/templates/index.html\n-rw-rw-r-- 1 root root  839 Jun  6 20:23 services/warehousehub/app/templates/status.html\n"
+  },
+  "run_container": "#!/usr/bin/env sh\nset -u\n\nexport P1GROXY_LISTEN_HOST=\"${P1GROXY_LISTEN_HOST:-0.0.0.0}\"\nexport P1GROXY_LISTEN_PORT=\"${P1GROXY_LISTEN_PORT:-8080}\"\nexport P1GROXY_UPSTREAM_HOST=\"${P1GROXY_UPSTREAM_HOST:-127.0.0.1}\"\nexport P1GROXY_UPSTREAM_PORT=\"${P1GROXY_UPSTREAM_PORT:-15081}\"\nexport P1GROXY_CACHE_CAPACITY_BYTES=\"${P1GROXY_CACHE_CAPACITY_BYTES:-65536}\"\nexport WAREHOUSEHUB_WORKERS=\"${WAREHOUSEHUB_WORKERS:-1}\"\nexport MALLOC_CHECK_=\"${MALLOC_CHECK_:-0}\"\n\ngunicorn \\\n  --chdir /opt/p1groxy/services/warehousehub \\\n  --bind \"127.0.0.1:${P1GROXY_UPSTREAM_PORT}\" \\\n  --workers \"${WAREHOUSEHUB_WORKERS}\" \\\n  --access-logfile - \\\n  \"app.app:app\" &\nWEB_PID=$!\nPROXY_PID=\"\"\n\ncleanup() {\n  kill \"$WEB_PID\" ${PROXY_PID:+\"$PROXY_PID\"} 2>/dev/null || true\n}\ntrap 'cleanup; exit 0' INT TERM EXIT\n\nsleep 1\ncd /tmp || exit 1\n\nwhile :; do\n  /opt/p1groxy/services/proxy/bin/P1gROXY &\n  PROXY_PID=$!\n  wait \"$PROXY_PID\" || true\n  sleep 0.2\ndone\n",
+  "run_local": "#!/usr/bin/env sh\nset -eu\n\nROOT=\"$(CDPATH= cd -- \"$(dirname -- \"$0\")/..\" && pwd)\"\ncd \"$ROOT\"\n\nload_defaults() {\n  file=\"$1\"\n  [ -f \"$file\" ] || return 0\n  while IFS='=' read -r key value; do\n    case \"$key\" in\n      ''|\\#*) continue ;;\n    esac\n    current=\"$(eval \"printf '%s' \\\"\\${$key:-}\\\"\")\"\n    if [ -z \"$current\" ]; then\n      export \"$key=$value\"\n    fi\n  done < \"$file\"\n}\n\nload_defaults deploy/p1groxy.env\nload_defaults deploy/warehousehub.env\n\nif [ ! -x services/proxy/bin/P1gROXY ]; then\n  make\nfi\n\nif [ -d services/warehousehub/.venv ]; then\n  # shellcheck disable=SC1091\n  . services/warehousehub/.venv/bin/activate\nfi\n\nif command -v gunicorn >/dev/null 2>&1; then\n  gunicorn \\\n    --chdir services/warehousehub \\\n    --bind \"${WAREHOUSEHUB_BIND:-127.0.0.1:15081}\" \\\n    --workers \"${WAREHOUSEHUB_WORKERS:-2}\" \\\n    --access-logfile - \\\n    \"app.app:app\" &\nelse\n  WAREHOUSEHUB_PORT=\"${WAREHOUSEHUB_BIND##*:}\"\n  PYTHONPATH=services/warehousehub python3 -m flask --app app.app:app run --host 127.0.0.1 --port \"$WAREHOUSEHUB_PORT\" &\nfi\nWEB_PID=$!\n\ncleanup() {\n  kill \"$WEB_PID\" 2>/dev/null || true\n}\ntrap cleanup INT TERM EXIT\n\nsleep 1\nexec services/proxy/bin/P1gROXY\n"
+}

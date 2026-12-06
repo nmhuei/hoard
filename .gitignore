@@ -1,93 +1,102 @@
-# ==========================================================
-# Comprehensive GitIgnore for CTF Workspace
-# Excludes virtual environments, third-party caches,
-# forensic raw images (>50MB), VM disks, and giant archives.
-# ==========================================================
+# CTF tooling, agent harnesses & solver state
+.ctf/
+.ctf-bot/
+.ctf-solver/
+.solver_results/
+.solver_log.md
+.solver_state.json
+challenges.json
+.submit-gate-*.lock
+scheduled_tasks.lock
+.agents/
+.claude/
+.codex/
+.grok/
+AGENTS.md
+CLAUDE.md
+CONTEXT.md
+SUMMARY.md
+.resteer-prompt.*
 
-# Virtual environments & packages
-**/.venv/
-**/venv/
-**/env/
-**/gdown_venv/
-**/forensic_venv/
-**/.venv311/
-**/node_modules/
-**/__pycache__/
+# Secrets & credentials
+auth.json
+cookies.json
+storage_state.json
+*.ovpn
+.env
+.env.*
+!.env.example
+
+# Python, Node & caches
+__pycache__/
 *.py[cod]
 *$py.class
+.venv/
+venv/
+node_modules/
+.wheels/
+.pipcache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# Standalone virtualenv binaries inside challenges
-sekai/crypto/iihash/bin/
-sekai/crypto/iihash/include/
-sekai/crypto/iihash/lib/
-sekai/crypto/iihash/lib64/
-sekai/crypto/iihash/pyvenv.cfg
-sekai/rev/chibile/bin/
-sekai/rev/chibile/include/
-sekai/rev/chibile/lib/
-sekai/rev/chibile/lib64/
-sekai/rev/chibile/pyvenv.cfg
-**/qemu/build/
-
-# OS and Editor artifacts
+# OS, editor & temp/scratch artifacts
 .DS_Store
 Thumbs.db
+__MACOSX/
+.idea/
+.vscode/
+tmp/
+scratch/
+*.tmp
 *.swp
 *.swo
 *~
-.idea/
-.vscode/
 
-# Build artifacts & compiled objects
+# Reverse-engineering & decompiler caches
+*.idb
+*.i64
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.gpr
+*.rep/
+Ghidra/
+xortool_out/
+apktool_out/
+siqs.dat
+msieve.dat
+
+# Compiled objects & build artifacts
 *.o
+*.obj
 *.a
-*.so
+*.out
 *.dylib
 *.dll
-
-# Heavy disk images, memory dumps, VM disks & raw dumps (>50MB)
-*.raw
-*.raw.xz
-*.vhdx
-*.vmdk
-*.qcow2
-*.img
-*.iso
 core
 core.*
 
-# LLM model weights & giant binaries (>50MB)
+# Huge forensic, VM, memory & disk dumps / model weights
+*.raw
+*.raw.xz
+*.vmdk
+*.vhdx
+*.vhd
+*.vdi
+*.qcow2
+*.img
+*.iso
+*.dmg
+*.dd
+*.mem
+*.dmp
+*.pcap
+*.pcapng
+*.evtx
+*.apk
+*.ipa
 *.gguf
-*.bin
-*.dec
-*.tmp
-
-# Migration and temporary backups
-.migration_backup_*
-
-# Oversized challenge archives (>50MB - exceeds or nears GitHub 100MB hard limit)
-**/chall.zip
-**/leftovers.tar.gz
-**/leftover-leftovers.tar.gz
-**/rev_nevm.tar.gz
-**/forensics_baked-in.7z.tmp
-**/funnygame.zip
-**/game_minions-in-16k.tar.gz
-**/client.exe
-**/client_linux
-**/pwn_3in1.tar.gz
-**/initramfs.cpio
-**/qemu-system-x86_64
-**/rootfs.ext2
-**/public.7z
-**/base.apk
-**/split_config.x86_64.apk
-**/Sideband_Surgery_*.txz
-**/challenge.raw
-**/Silent_Carrier_*.txz
-**/recycled-bits.img
-**/Triage.vhdx
-**/triage.raw
-**/SOFTWARE
-**/embedded_encryptor.7z
-Ghidra/
+*.safetensors

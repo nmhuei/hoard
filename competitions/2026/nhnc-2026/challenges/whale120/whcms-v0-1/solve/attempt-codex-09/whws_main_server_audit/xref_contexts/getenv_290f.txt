@@ -1,0 +1,39 @@
+│           0x000028c7      add byte [rax], al
+│           0x000028c9      mov qword [var_78h], rax
+│           0x000028ce      mov rax, qword [0x00012020]                ; [0x12020:8]=0x9e3779b97f4a7c15
+│           0x000028d5      and eax, 0x7c0
+│           0x000028da      cmp rax, 0x440
+│       ┌─< 0x000028e0      je 0x2b1f
+│       │   ; CODE XREF from main @ 0x2b96(x)
+│       │   0x000028e6      call fcn.00005e10
+│       │   0x000028eb      lea rdi, str.PUBLIC_KEY_PATH               ; 0xd483 ; "PUBLIC_KEY_PATH" ; const char *name
+│       │   0x000028f2      call sym.imp.getenv                        ; char *getenv(const char *name)
+│       │   0x000028f7      lea rdi, str.UPLOAD_DIR                    ; 0xd493 ; "UPLOAD_DIR" ; const char *name
+│       │   0x000028fe      test rax, rax
+│       │   0x00002901      mov rbp, rax
+│       │   0x00002904      lea rax, str._app_config_uov_public.bin    ; 0xd453 ; "/app/config/uov_public.bin"
+│       │   0x0000290b      cmove rbp, rax
+│       │   0x0000290f      call sym.imp.getenv                        ; char *getenv(const char *name)
+│       │   0x00002914      test rax, rax
+│      ┌──< 0x00002917      je 0x2936
+│      ││   0x00002919      mov rcx, rax                               ;  ...
+│      ││   0x0000291c      lea rdx, [0x0000d34d]                      ; "%s" ; const char *format
+│      ││   0x00002923      mov esi, 0x1000                            ; size_t size
+│      ││   0x00002928      xor eax, eax
+│      ││   0x0000292a      lea rdi, str._app_uploads                  ; 0x12040 ; "/app/uploads" ; char *s
+│      ││   0x00002931      call sym.imp.snprintf                      ; int snprintf(char *s, size_t size, const char *format, ...)
+│      ││   ; CODE XREF from main @ 0x2917(x)
+│      └──> 0x00002936      lea rdi, str.WS_SOCKET_PATH                ; 0xd49e ; "WS_SOCKET_PATH" ; const char *name
+│       │   0x0000293d      call sym.imp.getenv                        ; char *getenv(const char *name)
+│       │   0x00002942      mov rbx, rax
+│       │   0x00002945      test rax, rax
+│      ┌──< 0x00002948      je 0x2b13
+│      ││   0x0000294e      cmp byte [rax], 0
+│      ││   0x00002951      lea rax, str._tmp_whcms_whws.sock          ; 0xd46e ; "/tmp/whcms/whws.sock"
+│      ││   0x00002958      cmove rbx, rax
+│      ││   ; CODE XREF from main @ 0x2b1a(x)
+│      ││   0x0000295c      mov rdi, rbp                               ; int64_t arg1
+│      ││   0x0000295f      call fcn.00003280
+│      ││   0x00002964      test eax, eax
+│     ┌───< 0x00002966      jne 0x2aee
+│     │││   0x0000296c      lea rsi, [0x000031c0]                      ; void *func

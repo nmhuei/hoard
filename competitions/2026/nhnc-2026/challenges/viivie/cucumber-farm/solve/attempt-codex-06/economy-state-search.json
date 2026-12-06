@@ -1,0 +1,4252 @@
+{
+  "catalog": "/work/handout/captured-live/api_state.json",
+  "flag_cost": 1e+20,
+  "assumption": "optimistic documented-endpoint loop: WELCOME once, repeated cat-keyboard plus boom/rain wait, save/load reset, best-payback purchases",
+  "results": [
+    {
+      "wait_seconds": 0.0,
+      "cycles_requested": 250000,
+      "hit": null,
+      "final": {
+        "cucumbers": 2869534381.730921,
+        "totalHarvested": 984854690320.0,
+        "totalClicks": 10000000,
+        "perClick": 171546.5,
+        "cps": 2842571.0,
+        "totalUpgrades": 1118,
+        "totalBadgeLevels": 212,
+        "top_upgrades": [
+          [
+            "seed-pouch",
+            150
+          ],
+          [
+            "gloves",
+            132
+          ],
+          [
+            "basket",
+            115
+          ],
+          [
+            "compost",
+            104
+          ],
+          [
+            "sprinkler",
+            97
+          ],
+          [
+            "bee-box",
+            88
+          ],
+          [
+            "greenhouse",
+            81
+          ],
+          [
+            "farmhands",
+            73
+          ],
+          [
+            "pickle-lab",
+            64
+          ],
+          [
+            "drone-irrigation",
+            54
+          ],
+          [
+            "market-contract",
+            46
+          ],
+          [
+            "hydroponic-rack",
+            32
+          ]
+        ],
+        "top_badges": [
+          [
+            "water-badge",
+            28
+          ],
+          [
+            "pollination-badge",
+            27
+          ],
+          [
+            "greenhouse-badge",
+            25
+          ],
+          [
+            "crew-badge",
+            24
+          ],
+          [
+            "lab-badge",
+            22
+          ],
+          [
+            "drone-badge",
+            20
+          ],
+          [
+            "market-badge",
+            17
+          ],
+          [
+            "hydro-badge",
+            13
+          ],
+          [
+            "press-badge",
+            11
+          ],
+          [
+            "ferment-badge",
+            9
+          ],
+          [
+            "seedbank-badge",
+            7
+          ],
+          [
+            "weather-badge",
+            5
+          ]
+        ]
+      },
+      "checkpoints": [
+        {
+          "cycle": 0,
+          "cucumbers": 16.70008533536027,
+          "totalHarvested": 10000.0,
+          "totalClicks": 0,
+          "perClick": 122.0,
+          "cps": 1.2,
+          "totalUpgrades": 57,
+          "totalBadgeLevels": 0,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              25
+            ],
+            [
+              "gloves",
+              18
+            ],
+            [
+              "compost",
+              12
+            ],
+            [
+              "basket",
+              2
+            ]
+          ],
+          "top_badges": []
+        },
+        {
+          "cycle": 50000,
+          "cucumbers": 59697142.475275874,
+          "totalHarvested": 66070035700.0,
+          "totalClicks": 2000000,
+          "perClick": 55724.0,
+          "cps": 634532.4,
+          "totalUpgrades": 910,
+          "totalBadgeLevels": 165,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              132
+            ],
+            [
+              "gloves",
+              114
+            ],
+            [
+              "basket",
+              99
+            ],
+            [
+              "compost",
+              89
+            ],
+            [
+              "sprinkler",
+              83
+            ],
+            [
+              "bee-box",
+              75
+            ],
+            [
+              "greenhouse",
+              67
+            ],
+            [
+              "farmhands",
+              60
+            ],
+            [
+              "pickle-lab",
+              52
+            ],
+            [
+              "drone-irrigation",
+              43
+            ],
+            [
+              "market-contract",
+              36
+            ],
+            [
+              "hydroponic-rack",
+              22
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              24
+            ],
+            [
+              "pollination-badge",
+              23
+            ],
+            [
+              "greenhouse-badge",
+              21
+            ],
+            [
+              "crew-badge",
+              20
+            ],
+            [
+              "lab-badge",
+              18
+            ],
+            [
+              "drone-badge",
+              16
+            ],
+            [
+              "market-badge",
+              14
+            ],
+            [
+              "hydro-badge",
+              9
+            ],
+            [
+              "press-badge",
+              8
+            ],
+            [
+              "ferment-badge",
+              6
+            ],
+            [
+              "seedbank-badge",
+              4
+            ],
+            [
+              "weather-badge",
+              2
+            ]
+          ]
+        },
+        {
+          "cycle": 100000,
+          "cucumbers": 2057516096.8149981,
+          "totalHarvested": 203276881520.0,
+          "totalClicks": 4000000,
+          "perClick": 84493.0,
+          "cps": 1163124.5,
+          "totalUpgrades": 994,
+          "totalBadgeLevels": 184,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              139
+            ],
+            [
+              "gloves",
+              121
+            ],
+            [
+              "basket",
+              105
+            ],
+            [
+              "compost",
+              96
+            ],
+            [
+              "sprinkler",
+              89
+            ],
+            [
+              "bee-box",
+              80
+            ],
+            [
+              "greenhouse",
+              73
+            ],
+            [
+              "farmhands",
+              65
+            ],
+            [
+              "pickle-lab",
+              57
+            ],
+            [
+              "drone-irrigation",
+              48
+            ],
+            [
+              "market-contract",
+              40
+            ],
+            [
+              "hydroponic-rack",
+              26
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              26
+            ],
+            [
+              "pollination-badge",
+              25
+            ],
+            [
+              "greenhouse-badge",
+              23
+            ],
+            [
+              "crew-badge",
+              21
+            ],
+            [
+              "lab-badge",
+              20
+            ],
+            [
+              "drone-badge",
+              18
+            ],
+            [
+              "market-badge",
+              15
+            ],
+            [
+              "hydro-badge",
+              11
+            ],
+            [
+              "press-badge",
+              9
+            ],
+            [
+              "ferment-badge",
+              7
+            ],
+            [
+              "seedbank-badge",
+              5
+            ],
+            [
+              "weather-badge",
+              3
+            ]
+          ]
+        },
+        {
+          "cycle": 150000,
+          "cucumbers": 2374594315.34232,
+          "totalHarvested": 405710043500.0,
+          "totalClicks": 6000000,
+          "perClick": 117208.0,
+          "cps": 1693119.0,
+          "totalUpgrades": 1047,
+          "totalBadgeLevels": 197,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              144
+            ],
+            [
+              "gloves",
+              126
+            ],
+            [
+              "basket",
+              110
+            ],
+            [
+              "compost",
+              99
+            ],
+            [
+              "sprinkler",
+              92
+            ],
+            [
+              "bee-box",
+              84
+            ],
+            [
+              "greenhouse",
+              76
+            ],
+            [
+              "farmhands",
+              69
+            ],
+            [
+              "pickle-lab",
+              60
+            ],
+            [
+              "drone-irrigation",
+              51
+            ],
+            [
+              "market-contract",
+              43
+            ],
+            [
+              "hydroponic-rack",
+              28
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              27
+            ],
+            [
+              "pollination-badge",
+              26
+            ],
+            [
+              "greenhouse-badge",
+              24
+            ],
+            [
+              "crew-badge",
+              22
+            ],
+            [
+              "lab-badge",
+              21
+            ],
+            [
+              "drone-badge",
+              19
+            ],
+            [
+              "market-badge",
+              16
+            ],
+            [
+              "hydro-badge",
+              12
+            ],
+            [
+              "press-badge",
+              10
+            ],
+            [
+              "ferment-badge",
+              8
+            ],
+            [
+              "seedbank-badge",
+              6
+            ],
+            [
+              "weather-badge",
+              4
+            ]
+          ]
+        },
+        {
+          "cycle": 200000,
+          "cucumbers": 5848395524.092288,
+          "totalHarvested": 665893860200.0,
+          "totalClicks": 8000000,
+          "perClick": 146979.0,
+          "cps": 2200399.7,
+          "totalUpgrades": 1085,
+          "totalBadgeLevels": 206,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              147
+            ],
+            [
+              "gloves",
+              129
+            ],
+            [
+              "basket",
+              112
+            ],
+            [
+              "compost",
+              102
+            ],
+            [
+              "sprinkler",
+              95
+            ],
+            [
+              "bee-box",
+              86
+            ],
+            [
+              "greenhouse",
+              79
+            ],
+            [
+              "farmhands",
+              71
+            ],
+            [
+              "pickle-lab",
+              62
+            ],
+            [
+              "drone-irrigation",
+              53
+            ],
+            [
+              "market-contract",
+              45
+            ],
+            [
+              "hydroponic-rack",
+              30
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              28
+            ],
+            [
+              "pollination-badge",
+              26
+            ],
+            [
+              "greenhouse-badge",
+              25
+            ],
+            [
+              "crew-badge",
+              23
+            ],
+            [
+              "lab-badge",
+              21
+            ],
+            [
+              "drone-badge",
+              19
+            ],
+            [
+              "market-badge",
+              17
+            ],
+            [
+              "hydro-badge",
+              12
+            ],
+            [
+              "press-badge",
+              11
+            ],
+            [
+              "ferment-badge",
+              9
+            ],
+            [
+              "seedbank-badge",
+              7
+            ],
+            [
+              "weather-badge",
+              5
+            ]
+          ]
+        },
+        {
+          "cycle": 250000,
+          "cucumbers": 2869534381.730921,
+          "totalHarvested": 984854690320.0,
+          "totalClicks": 10000000,
+          "perClick": 171546.5,
+          "cps": 2842571.0,
+          "totalUpgrades": 1118,
+          "totalBadgeLevels": 212,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              150
+            ],
+            [
+              "gloves",
+              132
+            ],
+            [
+              "basket",
+              115
+            ],
+            [
+              "compost",
+              104
+            ],
+            [
+              "sprinkler",
+              97
+            ],
+            [
+              "bee-box",
+              88
+            ],
+            [
+              "greenhouse",
+              81
+            ],
+            [
+              "farmhands",
+              73
+            ],
+            [
+              "pickle-lab",
+              64
+            ],
+            [
+              "drone-irrigation",
+              54
+            ],
+            [
+              "market-contract",
+              46
+            ],
+            [
+              "hydroponic-rack",
+              32
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              28
+            ],
+            [
+              "pollination-badge",
+              27
+            ],
+            [
+              "greenhouse-badge",
+              25
+            ],
+            [
+              "crew-badge",
+              24
+            ],
+            [
+              "lab-badge",
+              22
+            ],
+            [
+              "drone-badge",
+              20
+            ],
+            [
+              "market-badge",
+              17
+            ],
+            [
+              "hydro-badge",
+              13
+            ],
+            [
+              "press-badge",
+              11
+            ],
+            [
+              "ferment-badge",
+              9
+            ],
+            [
+              "seedbank-badge",
+              7
+            ],
+            [
+              "weather-badge",
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "wait_seconds": 0.05,
+      "cycles_requested": 250000,
+      "hit": null,
+      "final": {
+        "cucumbers": 1265529634.4175038,
+        "totalHarvested": 1645918634548.3347,
+        "totalClicks": 10000000,
+        "perClick": 207249.0,
+        "cps": 3779257.3,
+        "totalUpgrades": 1157,
+        "totalBadgeLevels": 224,
+        "top_upgrades": [
+          [
+            "seed-pouch",
+            154
+          ],
+          [
+            "gloves",
+            135
+          ],
+          [
+            "basket",
+            118
+          ],
+          [
+            "compost",
+            107
+          ],
+          [
+            "sprinkler",
+            100
+          ],
+          [
+            "bee-box",
+            91
+          ],
+          [
+            "greenhouse",
+            83
+          ],
+          [
+            "farmhands",
+            75
+          ],
+          [
+            "pickle-lab",
+            66
+          ],
+          [
+            "drone-irrigation",
+            57
+          ],
+          [
+            "market-contract",
+            48
+          ],
+          [
+            "hydroponic-rack",
+            33
+          ]
+        ],
+        "top_badges": [
+          [
+            "water-badge",
+            29
+          ],
+          [
+            "pollination-badge",
+            28
+          ],
+          [
+            "greenhouse-badge",
+            26
+          ],
+          [
+            "crew-badge",
+            24
+          ],
+          [
+            "lab-badge",
+            23
+          ],
+          [
+            "drone-badge",
+            21
+          ],
+          [
+            "market-badge",
+            18
+          ],
+          [
+            "hydro-badge",
+            13
+          ],
+          [
+            "press-badge",
+            12
+          ],
+          [
+            "ferment-badge",
+            10
+          ],
+          [
+            "seedbank-badge",
+            8
+          ],
+          [
+            "weather-badge",
+            6
+          ]
+        ]
+      },
+      "checkpoints": [
+        {
+          "cycle": 0,
+          "cucumbers": 16.70008533536027,
+          "totalHarvested": 10000.0,
+          "totalClicks": 0,
+          "perClick": 122.0,
+          "cps": 1.2,
+          "totalUpgrades": 57,
+          "totalBadgeLevels": 0,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              25
+            ],
+            [
+              "gloves",
+              18
+            ],
+            [
+              "compost",
+              12
+            ],
+            [
+              "basket",
+              2
+            ]
+          ],
+          "top_badges": []
+        },
+        {
+          "cycle": 50000,
+          "cucumbers": 514723937.29885757,
+          "totalHarvested": 96255554420.97096,
+          "totalClicks": 2000000,
+          "perClick": 63518.0,
+          "cps": 748024.85,
+          "totalUpgrades": 939,
+          "totalBadgeLevels": 170,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              134
+            ],
+            [
+              "gloves",
+              116
+            ],
+            [
+              "basket",
+              101
+            ],
+            [
+              "compost",
+              92
+            ],
+            [
+              "sprinkler",
+              85
+            ],
+            [
+              "bee-box",
+              77
+            ],
+            [
+              "greenhouse",
+              69
+            ],
+            [
+              "farmhands",
+              62
+            ],
+            [
+              "pickle-lab",
+              54
+            ],
+            [
+              "drone-irrigation",
+              45
+            ],
+            [
+              "market-contract",
+              37
+            ],
+            [
+              "hydroponic-rack",
+              23
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              25
+            ],
+            [
+              "pollination-badge",
+              23
+            ],
+            [
+              "greenhouse-badge",
+              22
+            ],
+            [
+              "crew-badge",
+              20
+            ],
+            [
+              "lab-badge",
+              19
+            ],
+            [
+              "drone-badge",
+              17
+            ],
+            [
+              "market-badge",
+              14
+            ],
+            [
+              "hydro-badge",
+              10
+            ],
+            [
+              "press-badge",
+              8
+            ],
+            [
+              "ferment-badge",
+              6
+            ],
+            [
+              "seedbank-badge",
+              4
+            ],
+            [
+              "weather-badge",
+              2
+            ]
+          ]
+        },
+        {
+          "cycle": 100000,
+          "cucumbers": 2247526071.1167884,
+          "totalHarvested": 313704479942.6193,
+          "totalClicks": 4000000,
+          "perClick": 105841.0,
+          "cps": 1480077.55,
+          "totalUpgrades": 1026,
+          "totalBadgeLevels": 193,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              142
+            ],
+            [
+              "gloves",
+              124
+            ],
+            [
+              "basket",
+              108
+            ],
+            [
+              "compost",
+              98
+            ],
+            [
+              "sprinkler",
+              91
+            ],
+            [
+              "bee-box",
+              82
+            ],
+            [
+              "greenhouse",
+              75
+            ],
+            [
+              "farmhands",
+              67
+            ],
+            [
+              "pickle-lab",
+              59
+            ],
+            [
+              "drone-irrigation",
+              50
+            ],
+            [
+              "market-contract",
+              42
+            ],
+            [
+              "hydroponic-rack",
+              27
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              27
+            ],
+            [
+              "pollination-badge",
+              25
+            ],
+            [
+              "greenhouse-badge",
+              24
+            ],
+            [
+              "crew-badge",
+              22
+            ],
+            [
+              "lab-badge",
+              20
+            ],
+            [
+              "drone-badge",
+              18
+            ],
+            [
+              "market-badge",
+              16
+            ],
+            [
+              "hydro-badge",
+              11
+            ],
+            [
+              "press-badge",
+              10
+            ],
+            [
+              "ferment-badge",
+              8
+            ],
+            [
+              "seedbank-badge",
+              6
+            ],
+            [
+              "weather-badge",
+              4
+            ]
+          ]
+        },
+        {
+          "cycle": 150000,
+          "cucumbers": 4859684813.716178,
+          "totalHarvested": 651548227049.8856,
+          "totalClicks": 6000000,
+          "perClick": 144791.5,
+          "cps": 2133649.7,
+          "totalUpgrades": 1084,
+          "totalBadgeLevels": 205,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              147
+            ],
+            [
+              "gloves",
+              129
+            ],
+            [
+              "basket",
+              112
+            ],
+            [
+              "compost",
+              102
+            ],
+            [
+              "sprinkler",
+              95
+            ],
+            [
+              "bee-box",
+              86
+            ],
+            [
+              "greenhouse",
+              79
+            ],
+            [
+              "farmhands",
+              71
+            ],
+            [
+              "pickle-lab",
+              62
+            ],
+            [
+              "drone-irrigation",
+              53
+            ],
+            [
+              "market-contract",
+              45
+            ],
+            [
+              "hydroponic-rack",
+              30
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              28
+            ],
+            [
+              "pollination-badge",
+              26
+            ],
+            [
+              "greenhouse-badge",
+              25
+            ],
+            [
+              "crew-badge",
+              23
+            ],
+            [
+              "lab-badge",
+              21
+            ],
+            [
+              "drone-badge",
+              19
+            ],
+            [
+              "market-badge",
+              17
+            ],
+            [
+              "hydro-badge",
+              12
+            ],
+            [
+              "press-badge",
+              10
+            ],
+            [
+              "ferment-badge",
+              9
+            ],
+            [
+              "seedbank-badge",
+              7
+            ],
+            [
+              "weather-badge",
+              5
+            ]
+          ]
+        },
+        {
+          "cycle": 200000,
+          "cucumbers": 567083010.0367903,
+          "totalHarvested": 1099563533647.7822,
+          "totalClicks": 8000000,
+          "perClick": 173031.5,
+          "cps": 2851494.1,
+          "totalUpgrades": 1127,
+          "totalBadgeLevels": 214,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              151
+            ],
+            [
+              "gloves",
+              133
+            ],
+            [
+              "basket",
+              116
+            ],
+            [
+              "compost",
+              105
+            ],
+            [
+              "sprinkler",
+              98
+            ],
+            [
+              "bee-box",
+              89
+            ],
+            [
+              "greenhouse",
+              81
+            ],
+            [
+              "farmhands",
+              73
+            ],
+            [
+              "pickle-lab",
+              65
+            ],
+            [
+              "drone-irrigation",
+              55
+            ],
+            [
+              "market-contract",
+              47
+            ],
+            [
+              "hydroponic-rack",
+              32
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              28
+            ],
+            [
+              "pollination-badge",
+              27
+            ],
+            [
+              "greenhouse-badge",
+              26
+            ],
+            [
+              "crew-badge",
+              24
+            ],
+            [
+              "lab-badge",
+              22
+            ],
+            [
+              "drone-badge",
+              20
+            ],
+            [
+              "market-badge",
+              18
+            ],
+            [
+              "hydro-badge",
+              13
+            ],
+            [
+              "press-badge",
+              11
+            ],
+            [
+              "ferment-badge",
+              9
+            ],
+            [
+              "seedbank-badge",
+              7
+            ],
+            [
+              "weather-badge",
+              5
+            ]
+          ]
+        },
+        {
+          "cycle": 250000,
+          "cucumbers": 1265529634.4175038,
+          "totalHarvested": 1645918634548.3347,
+          "totalClicks": 10000000,
+          "perClick": 207249.0,
+          "cps": 3779257.3,
+          "totalUpgrades": 1157,
+          "totalBadgeLevels": 224,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              154
+            ],
+            [
+              "gloves",
+              135
+            ],
+            [
+              "basket",
+              118
+            ],
+            [
+              "compost",
+              107
+            ],
+            [
+              "sprinkler",
+              100
+            ],
+            [
+              "bee-box",
+              91
+            ],
+            [
+              "greenhouse",
+              83
+            ],
+            [
+              "farmhands",
+              75
+            ],
+            [
+              "pickle-lab",
+              66
+            ],
+            [
+              "drone-irrigation",
+              57
+            ],
+            [
+              "market-contract",
+              48
+            ],
+            [
+              "hydroponic-rack",
+              33
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              29
+            ],
+            [
+              "pollination-badge",
+              28
+            ],
+            [
+              "greenhouse-badge",
+              26
+            ],
+            [
+              "crew-badge",
+              24
+            ],
+            [
+              "lab-badge",
+              23
+            ],
+            [
+              "drone-badge",
+              21
+            ],
+            [
+              "market-badge",
+              18
+            ],
+            [
+              "hydro-badge",
+              13
+            ],
+            [
+              "press-badge",
+              12
+            ],
+            [
+              "ferment-badge",
+              10
+            ],
+            [
+              "seedbank-badge",
+              8
+            ],
+            [
+              "weather-badge",
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "wait_seconds": 0.25,
+      "cycles_requested": 250000,
+      "hit": null,
+      "final": {
+        "cucumbers": 2592338853.9541016,
+        "totalHarvested": 6704423971537.5,
+        "totalClicks": 10000000,
+        "perClick": 356909.0,
+        "cps": 8168024.6,
+        "totalUpgrades": 1271,
+        "totalBadgeLevels": 252,
+        "top_upgrades": [
+          [
+            "seed-pouch",
+            164
+          ],
+          [
+            "gloves",
+            144
+          ],
+          [
+            "basket",
+            126
+          ],
+          [
+            "compost",
+            115
+          ],
+          [
+            "sprinkler",
+            108
+          ],
+          [
+            "bee-box",
+            98
+          ],
+          [
+            "greenhouse",
+            90
+          ],
+          [
+            "farmhands",
+            82
+          ],
+          [
+            "pickle-lab",
+            72
+          ],
+          [
+            "drone-irrigation",
+            62
+          ],
+          [
+            "market-contract",
+            54
+          ],
+          [
+            "hydroponic-rack",
+            38
+          ]
+        ],
+        "top_badges": [
+          [
+            "water-badge",
+            31
+          ],
+          [
+            "pollination-badge",
+            30
+          ],
+          [
+            "greenhouse-badge",
+            28
+          ],
+          [
+            "crew-badge",
+            26
+          ],
+          [
+            "lab-badge",
+            25
+          ],
+          [
+            "drone-badge",
+            23
+          ],
+          [
+            "market-badge",
+            20
+          ],
+          [
+            "hydro-badge",
+            15
+          ],
+          [
+            "press-badge",
+            14
+          ],
+          [
+            "ferment-badge",
+            12
+          ],
+          [
+            "seedbank-badge",
+            10
+          ],
+          [
+            "weather-badge",
+            8
+          ]
+        ]
+      },
+      "checkpoints": [
+        {
+          "cycle": 0,
+          "cucumbers": 16.70008533536027,
+          "totalHarvested": 10000.0,
+          "totalClicks": 0,
+          "perClick": 122.0,
+          "cps": 1.2,
+          "totalUpgrades": 57,
+          "totalBadgeLevels": 0,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              25
+            ],
+            [
+              "gloves",
+              18
+            ],
+            [
+              "compost",
+              12
+            ],
+            [
+              "basket",
+              2
+            ]
+          ],
+          "top_badges": []
+        },
+        {
+          "cycle": 50000,
+          "cucumbers": 672994696.8140583,
+          "totalHarvested": 284518506017.25,
+          "totalClicks": 2000000,
+          "perClick": 102176.0,
+          "cps": 1449999.3,
+          "totalUpgrades": 1020,
+          "totalBadgeLevels": 190,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              142
+            ],
+            [
+              "gloves",
+              123
+            ],
+            [
+              "basket",
+              108
+            ],
+            [
+              "compost",
+              97
+            ],
+            [
+              "sprinkler",
+              91
+            ],
+            [
+              "bee-box",
+              82
+            ],
+            [
+              "greenhouse",
+              75
+            ],
+            [
+              "farmhands",
+              67
+            ],
+            [
+              "pickle-lab",
+              58
+            ],
+            [
+              "drone-irrigation",
+              49
+            ],
+            [
+              "market-contract",
+              41
+            ],
+            [
+              "hydroponic-rack",
+              27
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              26
+            ],
+            [
+              "pollination-badge",
+              25
+            ],
+            [
+              "greenhouse-badge",
+              24
+            ],
+            [
+              "crew-badge",
+              22
+            ],
+            [
+              "lab-badge",
+              20
+            ],
+            [
+              "drone-badge",
+              18
+            ],
+            [
+              "market-badge",
+              16
+            ],
+            [
+              "hydro-badge",
+              11
+            ],
+            [
+              "press-badge",
+              9
+            ],
+            [
+              "ferment-badge",
+              7
+            ],
+            [
+              "seedbank-badge",
+              6
+            ],
+            [
+              "weather-badge",
+              4
+            ]
+          ]
+        },
+        {
+          "cycle": 100000,
+          "cucumbers": 334468659.9907913,
+          "totalHarvested": 1087860657537.5,
+          "totalClicks": 4000000,
+          "perClick": 172914.5,
+          "cps": 2851201.6,
+          "totalUpgrades": 1126,
+          "totalBadgeLevels": 214,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              151
+            ],
+            [
+              "gloves",
+              133
+            ],
+            [
+              "basket",
+              116
+            ],
+            [
+              "compost",
+              105
+            ],
+            [
+              "sprinkler",
+              98
+            ],
+            [
+              "bee-box",
+              89
+            ],
+            [
+              "greenhouse",
+              81
+            ],
+            [
+              "farmhands",
+              73
+            ],
+            [
+              "pickle-lab",
+              64
+            ],
+            [
+              "drone-irrigation",
+              55
+            ],
+            [
+              "market-contract",
+              47
+            ],
+            [
+              "hydroponic-rack",
+              32
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              28
+            ],
+            [
+              "pollination-badge",
+              27
+            ],
+            [
+              "greenhouse-badge",
+              26
+            ],
+            [
+              "crew-badge",
+              24
+            ],
+            [
+              "lab-badge",
+              22
+            ],
+            [
+              "drone-badge",
+              20
+            ],
+            [
+              "market-badge",
+              18
+            ],
+            [
+              "hydro-badge",
+              13
+            ],
+            [
+              "press-badge",
+              11
+            ],
+            [
+              "ferment-badge",
+              9
+            ],
+            [
+              "seedbank-badge",
+              7
+            ],
+            [
+              "weather-badge",
+              5
+            ]
+          ]
+        },
+        {
+          "cycle": 150000,
+          "cucumbers": 14115005038.869553,
+          "totalHarvested": 2441001898654.0,
+          "totalClicks": 6000000,
+          "perClick": 225995.5,
+          "cps": 4466434.0,
+          "totalUpgrades": 1191,
+          "totalBadgeLevels": 229,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              157
+            ],
+            [
+              "gloves",
+              138
+            ],
+            [
+              "basket",
+              120
+            ],
+            [
+              "compost",
+              110
+            ],
+            [
+              "sprinkler",
+              102
+            ],
+            [
+              "bee-box",
+              93
+            ],
+            [
+              "greenhouse",
+              85
+            ],
+            [
+              "farmhands",
+              77
+            ],
+            [
+              "pickle-lab",
+              68
+            ],
+            [
+              "drone-irrigation",
+              58
+            ],
+            [
+              "market-contract",
+              50
+            ],
+            [
+              "hydroponic-rack",
+              35
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              30
+            ],
+            [
+              "pollination-badge",
+              28
+            ],
+            [
+              "greenhouse-badge",
+              27
+            ],
+            [
+              "crew-badge",
+              25
+            ],
+            [
+              "lab-badge",
+              23
+            ],
+            [
+              "drone-badge",
+              21
+            ],
+            [
+              "market-badge",
+              19
+            ],
+            [
+              "hydro-badge",
+              14
+            ],
+            [
+              "press-badge",
+              12
+            ],
+            [
+              "ferment-badge",
+              10
+            ],
+            [
+              "seedbank-badge",
+              8
+            ],
+            [
+              "weather-badge",
+              6
+            ]
+          ]
+        },
+        {
+          "cycle": 200000,
+          "cucumbers": 27534155689.73736,
+          "totalHarvested": 4333815511441.25,
+          "totalClicks": 8000000,
+          "perClick": 279349.0,
+          "cps": 6212810.05,
+          "totalUpgrades": 1235,
+          "totalBadgeLevels": 243,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              161
+            ],
+            [
+              "gloves",
+              141
+            ],
+            [
+              "basket",
+              123
+            ],
+            [
+              "compost",
+              113
+            ],
+            [
+              "sprinkler",
+              105
+            ],
+            [
+              "bee-box",
+              96
+            ],
+            [
+              "greenhouse",
+              88
+            ],
+            [
+              "farmhands",
+              80
+            ],
+            [
+              "pickle-lab",
+              70
+            ],
+            [
+              "drone-irrigation",
+              60
+            ],
+            [
+              "market-contract",
+              52
+            ],
+            [
+              "hydroponic-rack",
+              37
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              31
+            ],
+            [
+              "pollination-badge",
+              29
+            ],
+            [
+              "greenhouse-badge",
+              28
+            ],
+            [
+              "crew-badge",
+              26
+            ],
+            [
+              "lab-badge",
+              24
+            ],
+            [
+              "drone-badge",
+              22
+            ],
+            [
+              "market-badge",
+              19
+            ],
+            [
+              "hydro-badge",
+              15
+            ],
+            [
+              "press-badge",
+              13
+            ],
+            [
+              "ferment-badge",
+              11
+            ],
+            [
+              "seedbank-badge",
+              9
+            ],
+            [
+              "weather-badge",
+              7
+            ]
+          ]
+        },
+        {
+          "cycle": 250000,
+          "cucumbers": 2592338853.9541016,
+          "totalHarvested": 6704423971537.5,
+          "totalClicks": 10000000,
+          "perClick": 356909.0,
+          "cps": 8168024.6,
+          "totalUpgrades": 1271,
+          "totalBadgeLevels": 252,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              164
+            ],
+            [
+              "gloves",
+              144
+            ],
+            [
+              "basket",
+              126
+            ],
+            [
+              "compost",
+              115
+            ],
+            [
+              "sprinkler",
+              108
+            ],
+            [
+              "bee-box",
+              98
+            ],
+            [
+              "greenhouse",
+              90
+            ],
+            [
+              "farmhands",
+              82
+            ],
+            [
+              "pickle-lab",
+              72
+            ],
+            [
+              "drone-irrigation",
+              62
+            ],
+            [
+              "market-contract",
+              54
+            ],
+            [
+              "hydroponic-rack",
+              38
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              31
+            ],
+            [
+              "pollination-badge",
+              30
+            ],
+            [
+              "greenhouse-badge",
+              28
+            ],
+            [
+              "crew-badge",
+              26
+            ],
+            [
+              "lab-badge",
+              25
+            ],
+            [
+              "drone-badge",
+              23
+            ],
+            [
+              "market-badge",
+              20
+            ],
+            [
+              "hydro-badge",
+              15
+            ],
+            [
+              "press-badge",
+              14
+            ],
+            [
+              "ferment-badge",
+              12
+            ],
+            [
+              "seedbank-badge",
+              10
+            ],
+            [
+              "weather-badge",
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "wait_seconds": 1.0,
+      "cycles_requested": 250000,
+      "hit": null,
+      "final": {
+        "cucumbers": 581627673667.9822,
+        "totalHarvested": 76358160913847.0,
+        "totalClicks": 10000000,
+        "perClick": 877489.5,
+        "cps": 31468809.0,
+        "totalUpgrades": 1476,
+        "totalBadgeLevels": 304,
+        "top_upgrades": [
+          [
+            "seed-pouch",
+            181
+          ],
+          [
+            "gloves",
+            160
+          ],
+          [
+            "basket",
+            140
+          ],
+          [
+            "compost",
+            129
+          ],
+          [
+            "sprinkler",
+            120
+          ],
+          [
+            "bee-box",
+            111
+          ],
+          [
+            "greenhouse",
+            102
+          ],
+          [
+            "farmhands",
+            93
+          ],
+          [
+            "pickle-lab",
+            83
+          ],
+          [
+            "drone-irrigation",
+            72
+          ],
+          [
+            "market-contract",
+            64
+          ],
+          [
+            "hydroponic-rack",
+            47
+          ]
+        ],
+        "top_badges": [
+          [
+            "water-badge",
+            35
+          ],
+          [
+            "pollination-badge",
+            34
+          ],
+          [
+            "greenhouse-badge",
+            32
+          ],
+          [
+            "crew-badge",
+            30
+          ],
+          [
+            "lab-badge",
+            28
+          ],
+          [
+            "drone-badge",
+            26
+          ],
+          [
+            "market-badge",
+            23
+          ],
+          [
+            "hydro-badge",
+            19
+          ],
+          [
+            "press-badge",
+            17
+          ],
+          [
+            "ferment-badge",
+            15
+          ],
+          [
+            "seedbank-badge",
+            13
+          ],
+          [
+            "weather-badge",
+            11
+          ]
+        ]
+      },
+      "checkpoints": [
+        {
+          "cycle": 0,
+          "cucumbers": 31.721591518221715,
+          "totalHarvested": 10000.0,
+          "totalClicks": 0,
+          "perClick": 95.0,
+          "cps": 14.35,
+          "totalUpgrades": 47,
+          "totalBadgeLevels": 4,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              21
+            ],
+            [
+              "gloves",
+              14
+            ],
+            [
+              "compost",
+              9
+            ],
+            [
+              "basket",
+              1
+            ],
+            [
+              "bee-box",
+              1
+            ],
+            [
+              "sprinkler",
+              1
+            ]
+          ],
+          "top_badges": [
+            [
+              "crew-badge",
+              1
+            ],
+            [
+              "greenhouse-badge",
+              1
+            ],
+            [
+              "pollination-badge",
+              1
+            ],
+            [
+              "water-badge",
+              1
+            ]
+          ]
+        },
+        {
+          "cycle": 50000,
+          "cucumbers": 12235469680.09383,
+          "totalHarvested": 2321537746258.0,
+          "totalClicks": 2000000,
+          "perClick": 224587.5,
+          "cps": 4394034.0,
+          "totalUpgrades": 1186,
+          "totalBadgeLevels": 229,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              156
+            ],
+            [
+              "gloves",
+              137
+            ],
+            [
+              "basket",
+              120
+            ],
+            [
+              "compost",
+              109
+            ],
+            [
+              "sprinkler",
+              102
+            ],
+            [
+              "bee-box",
+              93
+            ],
+            [
+              "greenhouse",
+              85
+            ],
+            [
+              "farmhands",
+              77
+            ],
+            [
+              "pickle-lab",
+              68
+            ],
+            [
+              "drone-irrigation",
+              58
+            ],
+            [
+              "market-contract",
+              50
+            ],
+            [
+              "hydroponic-rack",
+              35
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              30
+            ],
+            [
+              "pollination-badge",
+              28
+            ],
+            [
+              "greenhouse-badge",
+              27
+            ],
+            [
+              "crew-badge",
+              25
+            ],
+            [
+              "lab-badge",
+              23
+            ],
+            [
+              "drone-badge",
+              21
+            ],
+            [
+              "market-badge",
+              19
+            ],
+            [
+              "hydro-badge",
+              14
+            ],
+            [
+              "press-badge",
+              12
+            ],
+            [
+              "ferment-badge",
+              10
+            ],
+            [
+              "seedbank-badge",
+              8
+            ],
+            [
+              "weather-badge",
+              6
+            ]
+          ]
+        },
+        {
+          "cycle": 100000,
+          "cucumbers": 67826622129.75365,
+          "totalHarvested": 10278002804124.0,
+          "totalClicks": 4000000,
+          "perClick": 413460.0,
+          "cps": 10682025.9,
+          "totalUpgrades": 1308,
+          "totalBadgeLevels": 259,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              167
+            ],
+            [
+              "gloves",
+              147
+            ],
+            [
+              "basket",
+              129
+            ],
+            [
+              "compost",
+              117
+            ],
+            [
+              "sprinkler",
+              110
+            ],
+            [
+              "bee-box",
+              100
+            ],
+            [
+              "greenhouse",
+              92
+            ],
+            [
+              "farmhands",
+              84
+            ],
+            [
+              "pickle-lab",
+              74
+            ],
+            [
+              "drone-irrigation",
+              64
+            ],
+            [
+              "market-contract",
+              56
+            ],
+            [
+              "hydroponic-rack",
+              40
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              32
+            ],
+            [
+              "pollination-badge",
+              30
+            ],
+            [
+              "greenhouse-badge",
+              29
+            ],
+            [
+              "crew-badge",
+              27
+            ],
+            [
+              "lab-badge",
+              25
+            ],
+            [
+              "drone-badge",
+              23
+            ],
+            [
+              "market-badge",
+              21
+            ],
+            [
+              "hydro-badge",
+              16
+            ],
+            [
+              "press-badge",
+              14
+            ],
+            [
+              "ferment-badge",
+              12
+            ],
+            [
+              "seedbank-badge",
+              10
+            ],
+            [
+              "weather-badge",
+              8
+            ]
+          ]
+        },
+        {
+          "cycle": 150000,
+          "cucumbers": 25012743331.18622,
+          "totalHarvested": 25019812598594.0,
+          "totalClicks": 6000000,
+          "perClick": 609055.0,
+          "cps": 16578918.15,
+          "totalUpgrades": 1384,
+          "totalBadgeLevels": 277,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              173
+            ],
+            [
+              "gloves",
+              153
+            ],
+            [
+              "basket",
+              134
+            ],
+            [
+              "compost",
+              123
+            ],
+            [
+              "sprinkler",
+              115
+            ],
+            [
+              "bee-box",
+              105
+            ],
+            [
+              "greenhouse",
+              96
+            ],
+            [
+              "farmhands",
+              88
+            ],
+            [
+              "pickle-lab",
+              78
+            ],
+            [
+              "drone-irrigation",
+              68
+            ],
+            [
+              "market-contract",
+              59
+            ],
+            [
+              "hydroponic-rack",
+              43
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              33
+            ],
+            [
+              "pollination-badge",
+              32
+            ],
+            [
+              "greenhouse-badge",
+              30
+            ],
+            [
+              "crew-badge",
+              28
+            ],
+            [
+              "lab-badge",
+              27
+            ],
+            [
+              "drone-badge",
+              24
+            ],
+            [
+              "market-badge",
+              22
+            ],
+            [
+              "hydro-badge",
+              17
+            ],
+            [
+              "press-badge",
+              15
+            ],
+            [
+              "ferment-badge",
+              13
+            ],
+            [
+              "seedbank-badge",
+              11
+            ],
+            [
+              "weather-badge",
+              9
+            ]
+          ]
+        },
+        {
+          "cycle": 200000,
+          "cucumbers": 127506529544.1344,
+          "totalHarvested": 46046007866037.0,
+          "totalClicks": 8000000,
+          "perClick": 777170.5,
+          "cps": 24697851.2,
+          "totalUpgrades": 1434,
+          "totalBadgeLevels": 292,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              177
+            ],
+            [
+              "gloves",
+              157
+            ],
+            [
+              "basket",
+              137
+            ],
+            [
+              "compost",
+              126
+            ],
+            [
+              "sprinkler",
+              118
+            ],
+            [
+              "bee-box",
+              108
+            ],
+            [
+              "greenhouse",
+              99
+            ],
+            [
+              "farmhands",
+              91
+            ],
+            [
+              "pickle-lab",
+              81
+            ],
+            [
+              "drone-irrigation",
+              70
+            ],
+            [
+              "market-contract",
+              62
+            ],
+            [
+              "hydroponic-rack",
+              45
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              34
+            ],
+            [
+              "pollination-badge",
+              33
+            ],
+            [
+              "greenhouse-badge",
+              31
+            ],
+            [
+              "crew-badge",
+              29
+            ],
+            [
+              "lab-badge",
+              28
+            ],
+            [
+              "drone-badge",
+              25
+            ],
+            [
+              "market-badge",
+              23
+            ],
+            [
+              "hydro-badge",
+              18
+            ],
+            [
+              "press-badge",
+              16
+            ],
+            [
+              "ferment-badge",
+              14
+            ],
+            [
+              "seedbank-badge",
+              12
+            ],
+            [
+              "weather-badge",
+              10
+            ]
+          ]
+        },
+        {
+          "cycle": 250000,
+          "cucumbers": 581627673667.9822,
+          "totalHarvested": 76358160913847.0,
+          "totalClicks": 10000000,
+          "perClick": 877489.5,
+          "cps": 31468809.0,
+          "totalUpgrades": 1476,
+          "totalBadgeLevels": 304,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              181
+            ],
+            [
+              "gloves",
+              160
+            ],
+            [
+              "basket",
+              140
+            ],
+            [
+              "compost",
+              129
+            ],
+            [
+              "sprinkler",
+              120
+            ],
+            [
+              "bee-box",
+              111
+            ],
+            [
+              "greenhouse",
+              102
+            ],
+            [
+              "farmhands",
+              93
+            ],
+            [
+              "pickle-lab",
+              83
+            ],
+            [
+              "drone-irrigation",
+              72
+            ],
+            [
+              "market-contract",
+              64
+            ],
+            [
+              "hydroponic-rack",
+              47
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              35
+            ],
+            [
+              "pollination-badge",
+              34
+            ],
+            [
+              "greenhouse-badge",
+              32
+            ],
+            [
+              "crew-badge",
+              30
+            ],
+            [
+              "lab-badge",
+              28
+            ],
+            [
+              "drone-badge",
+              26
+            ],
+            [
+              "market-badge",
+              23
+            ],
+            [
+              "hydro-badge",
+              19
+            ],
+            [
+              "press-badge",
+              17
+            ],
+            [
+              "ferment-badge",
+              15
+            ],
+            [
+              "seedbank-badge",
+              13
+            ],
+            [
+              "weather-badge",
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "wait_seconds": 5.0,
+      "cycles_requested": 250000,
+      "hit": null,
+      "final": {
+        "cucumbers": 2800980379571.5156,
+        "totalHarvested": 2748989928380560.0,
+        "totalClicks": 10000000,
+        "perClick": 3612614.0,
+        "cps": 247402278.7,
+        "totalUpgrades": 1798,
+        "totalBadgeLevels": 384,
+        "top_upgrades": [
+          [
+            "seed-pouch",
+            206
+          ],
+          [
+            "gloves",
+            184
+          ],
+          [
+            "basket",
+            162
+          ],
+          [
+            "compost",
+            149
+          ],
+          [
+            "sprinkler",
+            140
+          ],
+          [
+            "bee-box",
+            129
+          ],
+          [
+            "greenhouse",
+            120
+          ],
+          [
+            "farmhands",
+            110
+          ],
+          [
+            "pickle-lab",
+            99
+          ],
+          [
+            "drone-irrigation",
+            87
+          ],
+          [
+            "market-contract",
+            78
+          ],
+          [
+            "hydroponic-rack",
+            60
+          ]
+        ],
+        "top_badges": [
+          [
+            "water-badge",
+            40
+          ],
+          [
+            "pollination-badge",
+            39
+          ],
+          [
+            "greenhouse-badge",
+            37
+          ],
+          [
+            "crew-badge",
+            35
+          ],
+          [
+            "lab-badge",
+            34
+          ],
+          [
+            "drone-badge",
+            31
+          ],
+          [
+            "market-badge",
+            29
+          ],
+          [
+            "hydro-badge",
+            23
+          ],
+          [
+            "press-badge",
+            22
+          ],
+          [
+            "ferment-badge",
+            19
+          ],
+          [
+            "seedbank-badge",
+            17
+          ],
+          [
+            "weather-badge",
+            15
+          ]
+        ]
+      },
+      "checkpoints": [
+        {
+          "cycle": 0,
+          "cucumbers": 0.5670932830506175,
+          "totalHarvested": 10000.0,
+          "totalClicks": 0,
+          "perClick": 38.0,
+          "cps": 78.1,
+          "totalUpgrades": 30,
+          "totalBadgeLevels": 4,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              13
+            ],
+            [
+              "gloves",
+              7
+            ],
+            [
+              "bee-box",
+              3
+            ],
+            [
+              "compost",
+              2
+            ],
+            [
+              "greenhouse",
+              2
+            ],
+            [
+              "sprinkler",
+              2
+            ],
+            [
+              "basket",
+              1
+            ]
+          ],
+          "top_badges": [
+            [
+              "crew-badge",
+              1
+            ],
+            [
+              "greenhouse-badge",
+              1
+            ],
+            [
+              "pollination-badge",
+              1
+            ],
+            [
+              "water-badge",
+              1
+            ]
+          ]
+        },
+        {
+          "cycle": 50000,
+          "cucumbers": 380986253568.4939,
+          "totalHarvested": 66446344595625.0,
+          "totalClicks": 2000000,
+          "perClick": 852996.5,
+          "cps": 30307277.0,
+          "totalUpgrades": 1465,
+          "totalBadgeLevels": 300,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              180
+            ],
+            [
+              "gloves",
+              159
+            ],
+            [
+              "basket",
+              140
+            ],
+            [
+              "compost",
+              128
+            ],
+            [
+              "sprinkler",
+              120
+            ],
+            [
+              "bee-box",
+              110
+            ],
+            [
+              "greenhouse",
+              101
+            ],
+            [
+              "farmhands",
+              92
+            ],
+            [
+              "pickle-lab",
+              82
+            ],
+            [
+              "drone-irrigation",
+              72
+            ],
+            [
+              "market-contract",
+              63
+            ],
+            [
+              "hydroponic-rack",
+              46
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              35
+            ],
+            [
+              "pollination-badge",
+              33
+            ],
+            [
+              "greenhouse-badge",
+              32
+            ],
+            [
+              "crew-badge",
+              30
+            ],
+            [
+              "lab-badge",
+              28
+            ],
+            [
+              "drone-badge",
+              26
+            ],
+            [
+              "market-badge",
+              23
+            ],
+            [
+              "hydro-badge",
+              18
+            ],
+            [
+              "press-badge",
+              17
+            ],
+            [
+              "ferment-badge",
+              15
+            ],
+            [
+              "seedbank-badge",
+              13
+            ],
+            [
+              "weather-badge",
+              10
+            ]
+          ]
+        },
+        {
+          "cycle": 100000,
+          "cucumbers": 293543568415.47754,
+          "totalHarvested": 316443971859775.0,
+          "totalClicks": 4000000,
+          "perClick": 1437329.0,
+          "cps": 77712625.9,
+          "totalUpgrades": 1602,
+          "totalBadgeLevels": 335,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              191
+            ],
+            [
+              "gloves",
+              170
+            ],
+            [
+              "basket",
+              149
+            ],
+            [
+              "compost",
+              137
+            ],
+            [
+              "sprinkler",
+              128
+            ],
+            [
+              "bee-box",
+              118
+            ],
+            [
+              "greenhouse",
+              109
+            ],
+            [
+              "farmhands",
+              100
+            ],
+            [
+              "pickle-lab",
+              89
+            ],
+            [
+              "drone-irrigation",
+              78
+            ],
+            [
+              "market-contract",
+              69
+            ],
+            [
+              "hydroponic-rack",
+              52
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              37
+            ],
+            [
+              "pollination-badge",
+              36
+            ],
+            [
+              "greenhouse-badge",
+              34
+            ],
+            [
+              "crew-badge",
+              32
+            ],
+            [
+              "lab-badge",
+              30
+            ],
+            [
+              "drone-badge",
+              28
+            ],
+            [
+              "market-badge",
+              25
+            ],
+            [
+              "hydro-badge",
+              21
+            ],
+            [
+              "press-badge",
+              19
+            ],
+            [
+              "ferment-badge",
+              17
+            ],
+            [
+              "seedbank-badge",
+              15
+            ],
+            [
+              "weather-badge",
+              12
+            ]
+          ]
+        },
+        {
+          "cycle": 150000,
+          "cucumbers": 772732927261.5254,
+          "totalHarvested": 840435634965120.0,
+          "totalClicks": 6000000,
+          "perClick": 2132914.5,
+          "cps": 132522322.25,
+          "totalUpgrades": 1689,
+          "totalBadgeLevels": 358,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              198
+            ],
+            [
+              "gloves",
+              176
+            ],
+            [
+              "basket",
+              155
+            ],
+            [
+              "compost",
+              142
+            ],
+            [
+              "sprinkler",
+              133
+            ],
+            [
+              "bee-box",
+              123
+            ],
+            [
+              "greenhouse",
+              114
+            ],
+            [
+              "farmhands",
+              105
+            ],
+            [
+              "pickle-lab",
+              93
+            ],
+            [
+              "drone-irrigation",
+              82
+            ],
+            [
+              "market-contract",
+              73
+            ],
+            [
+              "hydroponic-rack",
+              55
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              39
+            ],
+            [
+              "pollination-badge",
+              37
+            ],
+            [
+              "greenhouse-badge",
+              35
+            ],
+            [
+              "crew-badge",
+              33
+            ],
+            [
+              "lab-badge",
+              32
+            ],
+            [
+              "drone-badge",
+              30
+            ],
+            [
+              "market-badge",
+              27
+            ],
+            [
+              "hydro-badge",
+              22
+            ],
+            [
+              "press-badge",
+              20
+            ],
+            [
+              "ferment-badge",
+              18
+            ],
+            [
+              "seedbank-badge",
+              16
+            ],
+            [
+              "weather-badge",
+              14
+            ]
+          ]
+        },
+        {
+          "cycle": 200000,
+          "cucumbers": 2524413843445.7676,
+          "totalHarvested": 1669152521749985.0,
+          "totalClicks": 8000000,
+          "perClick": 2810825.0,
+          "cps": 190678249.4,
+          "totalUpgrades": 1750,
+          "totalBadgeLevels": 375,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              202
+            ],
+            [
+              "gloves",
+              181
+            ],
+            [
+              "basket",
+              159
+            ],
+            [
+              "compost",
+              146
+            ],
+            [
+              "sprinkler",
+              137
+            ],
+            [
+              "bee-box",
+              127
+            ],
+            [
+              "greenhouse",
+              117
+            ],
+            [
+              "farmhands",
+              108
+            ],
+            [
+              "pickle-lab",
+              96
+            ],
+            [
+              "drone-irrigation",
+              85
+            ],
+            [
+              "market-contract",
+              76
+            ],
+            [
+              "hydroponic-rack",
+              58
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              40
+            ],
+            [
+              "pollination-badge",
+              38
+            ],
+            [
+              "greenhouse-badge",
+              37
+            ],
+            [
+              "crew-badge",
+              34
+            ],
+            [
+              "lab-badge",
+              33
+            ],
+            [
+              "drone-badge",
+              31
+            ],
+            [
+              "market-badge",
+              28
+            ],
+            [
+              "hydro-badge",
+              23
+            ],
+            [
+              "press-badge",
+              21
+            ],
+            [
+              "ferment-badge",
+              19
+            ],
+            [
+              "seedbank-badge",
+              17
+            ],
+            [
+              "weather-badge",
+              15
+            ]
+          ]
+        },
+        {
+          "cycle": 250000,
+          "cucumbers": 2800980379571.5156,
+          "totalHarvested": 2748989928380560.0,
+          "totalClicks": 10000000,
+          "perClick": 3612614.0,
+          "cps": 247402278.7,
+          "totalUpgrades": 1798,
+          "totalBadgeLevels": 384,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              206
+            ],
+            [
+              "gloves",
+              184
+            ],
+            [
+              "basket",
+              162
+            ],
+            [
+              "compost",
+              149
+            ],
+            [
+              "sprinkler",
+              140
+            ],
+            [
+              "bee-box",
+              129
+            ],
+            [
+              "greenhouse",
+              120
+            ],
+            [
+              "farmhands",
+              110
+            ],
+            [
+              "pickle-lab",
+              99
+            ],
+            [
+              "drone-irrigation",
+              87
+            ],
+            [
+              "market-contract",
+              78
+            ],
+            [
+              "hydroponic-rack",
+              60
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              40
+            ],
+            [
+              "pollination-badge",
+              39
+            ],
+            [
+              "greenhouse-badge",
+              37
+            ],
+            [
+              "crew-badge",
+              35
+            ],
+            [
+              "lab-badge",
+              34
+            ],
+            [
+              "drone-badge",
+              31
+            ],
+            [
+              "market-badge",
+              29
+            ],
+            [
+              "hydro-badge",
+              23
+            ],
+            [
+              "press-badge",
+              22
+            ],
+            [
+              "ferment-badge",
+              19
+            ],
+            [
+              "seedbank-badge",
+              17
+            ],
+            [
+              "weather-badge",
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "wait_seconds": 30.0,
+      "cycles_requested": 250000,
+      "hit": null,
+      "final": {
+        "cucumbers": 41072330821244.5,
+        "totalHarvested": 6.4653816848262904e+16,
+        "totalClicks": 10000000,
+        "perClick": 8743213.0,
+        "cps": 665399697.85,
+        "totalUpgrades": 2084,
+        "totalBadgeLevels": 460,
+        "top_upgrades": [
+          [
+            "seed-pouch",
+            229
+          ],
+          [
+            "gloves",
+            205
+          ],
+          [
+            "basket",
+            181
+          ],
+          [
+            "compost",
+            167
+          ],
+          [
+            "sprinkler",
+            157
+          ],
+          [
+            "bee-box",
+            146
+          ],
+          [
+            "greenhouse",
+            136
+          ],
+          [
+            "farmhands",
+            126
+          ],
+          [
+            "pickle-lab",
+            113
+          ],
+          [
+            "drone-irrigation",
+            100
+          ],
+          [
+            "market-contract",
+            91
+          ],
+          [
+            "hydroponic-rack",
+            71
+          ]
+        ],
+        "top_badges": [
+          [
+            "water-badge",
+            45
+          ],
+          [
+            "pollination-badge",
+            44
+          ],
+          [
+            "greenhouse-badge",
+            42
+          ],
+          [
+            "crew-badge",
+            40
+          ],
+          [
+            "lab-badge",
+            38
+          ],
+          [
+            "drone-badge",
+            36
+          ],
+          [
+            "market-badge",
+            33
+          ],
+          [
+            "hydro-badge",
+            28
+          ],
+          [
+            "press-badge",
+            26
+          ],
+          [
+            "ferment-badge",
+            24
+          ],
+          [
+            "seedbank-badge",
+            22
+          ],
+          [
+            "weather-badge",
+            19
+          ]
+        ]
+      },
+      "checkpoints": [
+        {
+          "cycle": 0,
+          "cucumbers": 3.8020800000003874,
+          "totalHarvested": 10000.0,
+          "totalClicks": 0,
+          "perClick": 4.0,
+          "cps": 87.4,
+          "totalUpgrades": 16,
+          "totalBadgeLevels": 4,
+          "top_upgrades": [
+            [
+              "basket",
+              4
+            ],
+            [
+              "sprinkler",
+              4
+            ],
+            [
+              "bee-box",
+              3
+            ],
+            [
+              "seed-pouch",
+              3
+            ],
+            [
+              "greenhouse",
+              2
+            ]
+          ],
+          "top_badges": [
+            [
+              "crew-badge",
+              1
+            ],
+            [
+              "greenhouse-badge",
+              1
+            ],
+            [
+              "pollination-badge",
+              1
+            ],
+            [
+              "water-badge",
+              1
+            ]
+          ]
+        },
+        {
+          "cycle": 50000,
+          "cucumbers": 14392654756715.48,
+          "totalHarvested": 4034614383132370.0,
+          "totalClicks": 2000000,
+          "perClick": 3976224.0,
+          "cps": 279658669.9,
+          "totalUpgrades": 1831,
+          "totalBadgeLevels": 395,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              209
+            ],
+            [
+              "gloves",
+              187
+            ],
+            [
+              "basket",
+              164
+            ],
+            [
+              "compost",
+              151
+            ],
+            [
+              "sprinkler",
+              142
+            ],
+            [
+              "bee-box",
+              131
+            ],
+            [
+              "greenhouse",
+              122
+            ],
+            [
+              "farmhands",
+              112
+            ],
+            [
+              "pickle-lab",
+              100
+            ],
+            [
+              "drone-irrigation",
+              89
+            ],
+            [
+              "market-contract",
+              79
+            ],
+            [
+              "hydroponic-rack",
+              61
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              41
+            ],
+            [
+              "pollination-badge",
+              40
+            ],
+            [
+              "greenhouse-badge",
+              38
+            ],
+            [
+              "crew-badge",
+              36
+            ],
+            [
+              "lab-badge",
+              34
+            ],
+            [
+              "drone-badge",
+              32
+            ],
+            [
+              "market-badge",
+              29
+            ],
+            [
+              "hydro-badge",
+              24
+            ],
+            [
+              "press-badge",
+              22
+            ],
+            [
+              "ferment-badge",
+              20
+            ],
+            [
+              "seedbank-badge",
+              18
+            ],
+            [
+              "weather-badge",
+              16
+            ]
+          ]
+        },
+        {
+          "cycle": 100000,
+          "cucumbers": 8651809693324.484,
+          "totalHarvested": 1.491817512877617e+16,
+          "totalClicks": 4000000,
+          "perClick": 5805018.0,
+          "cps": 425905042.45,
+          "totalUpgrades": 1950,
+          "totalBadgeLevels": 426,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              218
+            ],
+            [
+              "gloves",
+              195
+            ],
+            [
+              "basket",
+              172
+            ],
+            [
+              "compost",
+              159
+            ],
+            [
+              "sprinkler",
+              149
+            ],
+            [
+              "bee-box",
+              138
+            ],
+            [
+              "greenhouse",
+              128
+            ],
+            [
+              "farmhands",
+              118
+            ],
+            [
+              "pickle-lab",
+              106
+            ],
+            [
+              "drone-irrigation",
+              94
+            ],
+            [
+              "market-contract",
+              85
+            ],
+            [
+              "hydroponic-rack",
+              66
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              43
+            ],
+            [
+              "pollination-badge",
+              42
+            ],
+            [
+              "greenhouse-badge",
+              40
+            ],
+            [
+              "crew-badge",
+              38
+            ],
+            [
+              "lab-badge",
+              36
+            ],
+            [
+              "drone-badge",
+              34
+            ],
+            [
+              "market-badge",
+              31
+            ],
+            [
+              "hydro-badge",
+              26
+            ],
+            [
+              "press-badge",
+              24
+            ],
+            [
+              "ferment-badge",
+              22
+            ],
+            [
+              "seedbank-badge",
+              20
+            ],
+            [
+              "weather-badge",
+              17
+            ]
+          ]
+        },
+        {
+          "cycle": 150000,
+          "cucumbers": 104715535050502.5,
+          "totalHarvested": 2.930107885067119e+16,
+          "totalClicks": 6000000,
+          "perClick": 7006383.5,
+          "cps": 527019986.85,
+          "totalUpgrades": 2011,
+          "totalBadgeLevels": 442,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              223
+            ],
+            [
+              "gloves",
+              200
+            ],
+            [
+              "basket",
+              176
+            ],
+            [
+              "compost",
+              163
+            ],
+            [
+              "sprinkler",
+              153
+            ],
+            [
+              "bee-box",
+              141
+            ],
+            [
+              "greenhouse",
+              131
+            ],
+            [
+              "farmhands",
+              122
+            ],
+            [
+              "pickle-lab",
+              109
+            ],
+            [
+              "drone-irrigation",
+              97
+            ],
+            [
+              "market-contract",
+              87
+            ],
+            [
+              "hydroponic-rack",
+              68
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              44
+            ],
+            [
+              "pollination-badge",
+              43
+            ],
+            [
+              "greenhouse-badge",
+              41
+            ],
+            [
+              "crew-badge",
+              39
+            ],
+            [
+              "lab-badge",
+              37
+            ],
+            [
+              "drone-badge",
+              35
+            ],
+            [
+              "market-badge",
+              32
+            ],
+            [
+              "hydro-badge",
+              27
+            ],
+            [
+              "press-badge",
+              25
+            ],
+            [
+              "ferment-badge",
+              23
+            ],
+            [
+              "seedbank-badge",
+              20
+            ],
+            [
+              "weather-badge",
+              18
+            ]
+          ]
+        },
+        {
+          "cycle": 200000,
+          "cucumbers": 206716263254283.3,
+          "totalHarvested": 4.6221129605565544e+16,
+          "totalClicks": 8000000,
+          "perClick": 7806136.0,
+          "cps": 594848914.15,
+          "totalUpgrades": 2053,
+          "totalBadgeLevels": 452,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              226
+            ],
+            [
+              "gloves",
+              203
+            ],
+            [
+              "basket",
+              179
+            ],
+            [
+              "compost",
+              166
+            ],
+            [
+              "sprinkler",
+              155
+            ],
+            [
+              "bee-box",
+              144
+            ],
+            [
+              "greenhouse",
+              134
+            ],
+            [
+              "farmhands",
+              124
+            ],
+            [
+              "pickle-lab",
+              111
+            ],
+            [
+              "drone-irrigation",
+              99
+            ],
+            [
+              "market-contract",
+              89
+            ],
+            [
+              "hydroponic-rack",
+              70
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              45
+            ],
+            [
+              "pollination-badge",
+              44
+            ],
+            [
+              "greenhouse-badge",
+              42
+            ],
+            [
+              "crew-badge",
+              40
+            ],
+            [
+              "lab-badge",
+              38
+            ],
+            [
+              "drone-badge",
+              35
+            ],
+            [
+              "market-badge",
+              33
+            ],
+            [
+              "hydro-badge",
+              27
+            ],
+            [
+              "press-badge",
+              25
+            ],
+            [
+              "ferment-badge",
+              23
+            ],
+            [
+              "seedbank-badge",
+              21
+            ],
+            [
+              "weather-badge",
+              19
+            ]
+          ]
+        },
+        {
+          "cycle": 250000,
+          "cucumbers": 41072330821244.5,
+          "totalHarvested": 6.4653816848262904e+16,
+          "totalClicks": 10000000,
+          "perClick": 8743213.0,
+          "cps": 665399697.85,
+          "totalUpgrades": 2084,
+          "totalBadgeLevels": 460,
+          "top_upgrades": [
+            [
+              "seed-pouch",
+              229
+            ],
+            [
+              "gloves",
+              205
+            ],
+            [
+              "basket",
+              181
+            ],
+            [
+              "compost",
+              167
+            ],
+            [
+              "sprinkler",
+              157
+            ],
+            [
+              "bee-box",
+              146
+            ],
+            [
+              "greenhouse",
+              136
+            ],
+            [
+              "farmhands",
+              126
+            ],
+            [
+              "pickle-lab",
+              113
+            ],
+            [
+              "drone-irrigation",
+              100
+            ],
+            [
+              "market-contract",
+              91
+            ],
+            [
+              "hydroponic-rack",
+              71
+            ]
+          ],
+          "top_badges": [
+            [
+              "water-badge",
+              45
+            ],
+            [
+              "pollination-badge",
+              44
+            ],
+            [
+              "greenhouse-badge",
+              42
+            ],
+            [
+              "crew-badge",
+              40
+            ],
+            [
+              "lab-badge",
+              38
+            ],
+            [
+              "drone-badge",
+              36
+            ],
+            [
+              "market-badge",
+              33
+            ],
+            [
+              "hydro-badge",
+              28
+            ],
+            [
+              "press-badge",
+              26
+            ],
+            [
+              "ferment-badge",
+              24
+            ],
+            [
+              "seedbank-badge",
+              22
+            ],
+            [
+              "weather-badge",
+              19
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

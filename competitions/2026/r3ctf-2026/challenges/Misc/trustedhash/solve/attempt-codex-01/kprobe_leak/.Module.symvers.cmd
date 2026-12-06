@@ -1,0 +1,1 @@
+savedcmd_Module.symvers :=  /nix/store/n734lcvhfg5h8r8460z196jkll0fag6m-linux-7.0.14-dev/lib/modules/7.0.14/build/scripts/mod/modpost -M          -o Module.symvers -T modules.order -i /nix/store/n734lcvhfg5h8r8460z196jkll0fag6m-linux-7.0.14-dev/lib/modules/7.0.14/build/Module.symvers -e 

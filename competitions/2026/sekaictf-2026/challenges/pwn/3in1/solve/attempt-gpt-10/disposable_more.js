@@ -1,0 +1,6 @@
+function run(name, f){ try{ console.log('---',name); f(); console.log('OK'); }catch(e){ console.log('ERR',e.name,e.message,e.stack); } }
+run('dispose self move in defer',()=>{let s=new DisposableStack(); s.defer(()=>{console.log('cb1'); try{console.log('move',s.move())}catch(e){console.log('moveerr',e.name,e.message)} }); s.defer(()=>{console.log('cb2')}); s.dispose();});
+run('dispose self dispose in defer',()=>{let s=new DisposableStack(); s.defer(()=>{console.log('cb1'); s.dispose();}); s.defer(()=>console.log('cb2')); s.dispose();});
+run('defer adds during dispose',()=>{let s=new DisposableStack(); s.defer(()=>{console.log('cb1'); try{s.defer(()=>console.log('new'))}catch(e){console.log('adderr',e.name,e.message)}}); s.dispose();});
+run('resource dispose moves stack',()=>{let s=new DisposableStack(); let o={ [Symbol.dispose](){ console.log('odisp'); try{s.move()}catch(e){console.log('merr',e.name,e.message)} } }; s.use(o); s.dispose();});
+run('async dispose self',()=>{let s=new AsyncDisposableStack(); s.defer(()=>{console.log('acb'); try{s.move()}catch(e){console.log('amerr',e.name,e.message)} }); let p=s.disposeAsync(); p.then(()=>console.log('done'),e=>console.log('perr',e.name,e.message));});

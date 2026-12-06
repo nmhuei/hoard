@@ -1,0 +1,90 @@
+            ; CALL XREF from main @ 0x1389(x)
+┌ 293: fcn.00001ab0 ();
+│ afv: vars(2:sp[0x20..0x11e])
+│           0x00001ab0      4154           push r12
+│           0x00001ab2      488d3d5805..   lea rdi, str._proc_self_status ; 0x2011 ; "/proc/self/status" ; const char *filename
+│           0x00001ab9      55             push rbp
+│           0x00001aba      53             push rbx
+│           0x00001abb      4881ec1001..   sub rsp, 0x110
+│           0x00001ac2      64488b3425..   mov rsi, qword fs:[0x28]
+│           0x00001acb      4889b42408..   mov qword [var_108h], rsi
+│           0x00001ad3      488d353505..   lea rsi, [0x0000200f]       ; "r" ; const char *mode
+│           0x00001ada      e831f8ffff     call sym.imp.fopen          ; file*fopen(const char *filename, const char *mode)
+│           0x00001adf      4885c0         test rax, rax
+│       ┌─< 0x00001ae2      0f8483000000   je 0x1b6b
+│       │   0x00001ae8      49bc547261..   movabs r12, 0x6950726563617254 ; 'TracerPi'
+│       │   0x00001af2      4889c5         mov rbp, rax
+│       │   0x00001af5      4889e3         mov rbx, rsp
+│       │   0x00001af8      0f1f840000..   nop dword [rax + rax]
+│       │   ; CODE XREFS from fcn.00001ab0 @ 0x1b18(x), 0x1b20(x)
+│     ┌┌──> 0x00001b00      4889ea         mov rdx, rbp                ; FILE *stream
+│     ╎╎│   0x00001b03      be00010000     mov esi, 0x100              ; int size
+│     ╎╎│   0x00001b08      4889df         mov rdi, rbx                ; char *s
+│     ╎╎│   0x00001b0b      e850f7ffff     call sym.imp.fgets          ; char *fgets(char *s, int size, FILE *stream)
+│     ╎╎│   0x00001b10      4885c0         test rax, rax
+│    ┌────< 0x00001b13      744e           je 0x1b63
+│    │╎╎│   0x00001b15      4c3923         cmp qword [rbx], r12
+│    │└───< 0x00001b18      75e6           jne 0x1b00
+│    │ ╎│   0x00001b1a      66817b08643a   cmp word [rbx + 8], 0x3a64  ; 'd:'
+│    │ └──< 0x00001b20      75de           jne 0x1b00
+│    │  │   0x00001b22      0fb65c240a     movzx ebx, byte [var_ah]
+│    │  │   0x00001b27      84db           test bl, bl
+│    │ ┌──< 0x00001b29      0f849c000000   je 0x1bcb
+│    │ ││   0x00001b2f      e8fcf7ffff     call sym.imp.__ctype_b_loc
+│    │ ││   0x00001b34      488d7c240a     lea rdi, [var_ah]
+│    │ ││   0x00001b39      488b00         mov rax, qword [rax]
+│    │┌───< 0x00001b3c      eb0e           jmp 0x1b4c
+..
+│    ││││   ; CODE XREF from fcn.00001ab0 @ 0x1b51(x)
+│   ┌─────> 0x00001b40      0fb65f01       movzx ebx, byte [rdi + 1]
+│   ╎││││   0x00001b44      4883c701       add rdi, 1
+│   ╎││││   0x00001b48      84db           test bl, bl
+│  ┌──────< 0x00001b4a      7407           je 0x1b53
+│  │╎││││   ; CODE XREF from fcn.00001ab0 @ 0x1b3c(x)
+│  │╎│└───> 0x00001b4c      f644580120     test byte [rax + rbx*2 + 1], 0x20
+│  │└─────< 0x00001b51      75ed           jne 0x1b40
+│  │ │ ││   ; CODE XREFS from fcn.00001ab0 @ 0x1b4a(x), 0x1bd0(x)
+│  └──┌───> 0x00001b53      31f6           xor esi, esi
+│    │╎││   0x00001b55      ba0a000000     mov edx, 0xa
+│    │╎││   0x00001b5a      e851f7ffff     call sym.imp.__isoc23_strtol
+│    │╎││   0x00001b5f      85c0           test eax, eax
+│   ┌─────< 0x00001b61      7559           jne 0x1bbc
+│   ││╎││   ; CODE XREF from fcn.00001ab0 @ 0x1b13(x)
+│   │└────> 0x00001b63      4889ef         mov rdi, rbp                ; FILE *stream
+│   │ ╎││   0x00001b66      e8a5f6ffff     call sym.imp.fclose         ; int fclose(FILE *stream)
+│   │ ╎││   ; CODE XREF from fcn.00001ab0 @ 0x1ae2(x)
+│   │ ╎│└─> 0x00001b6b      488d1d567f..   lea rbx, reloc.fixup.LD_AUDIT ; 0x9ac8 ; "3 "
+│   │ ╎│    0x00001b72      488d3d8b04..   lea rdi, str.LD_PRELOAD     ; 0x2004 ; "LD_PRELOAD"
+│   │ ╎│    0x00001b79      0f1f800000..   nop dword [rax]
+│   │ ╎│    ; CODE XREF from fcn.00001ab0 @ 0x1b99(x)
+│   │ ╎│┌─> 0x00001b80      e83bf6ffff     call sym.imp.getenv         ; char *getenv(const char *name)
+│   │ ╎│╎   0x00001b85      4885c0         test rax, rax
+│   │┌────< 0x00001b88      7405           je 0x1b8f
+│   ││╎│╎   0x00001b8a      803800         cmp byte [rax], 0
+│  ┌──────< 0x00001b8d      7535           jne 0x1bc4
+│  │││╎│╎   ; CODE XREF from fcn.00001ab0 @ 0x1b88(x)
+│  ││└────> 0x00001b8f      488b3b         mov rdi, qword [rbx]
+│  ││ ╎│╎   0x00001b92      4883c308       add rbx, 8
+│  ││ ╎│╎   0x00001b96      4885ff         test rdi, rdi
+│  ││ ╎│└─< 0x00001b99      75e5           jne 0x1b80
+│  ││ ╎│    0x00001b9b      31c0           xor eax, eax
+│  ││ ╎│    ; CODE XREF from fcn.00001ab0 @ 0x1bc9(x)
+│  ││ ╎│┌─> 0x00001b9d      488b942408..   mov rdx, qword [var_108h]
+│  ││ ╎│╎   0x00001ba5      64482b1425..   sub rdx, qword fs:[0x28]
+│  ││┌────< 0x00001bae      7522           jne 0x1bd2
+│  │││╎│╎   0x00001bb0      4881c41001..   add rsp, 0x110
+│  │││╎│╎   0x00001bb7      5b             pop rbx
+│  │││╎│╎   0x00001bb8      5d             pop rbp
+│  │││╎│╎   0x00001bb9      415c           pop r12
+│  │││╎│╎   0x00001bbb      c3             ret
+│  │││╎│╎   ; CODE XREF from fcn.00001ab0 @ 0x1b61(x)
+│  │└─────> 0x00001bbc      4889ef         mov rdi, rbp                ; FILE *stream
+│  │ │╎│╎   0x00001bbf      e84cf6ffff     call sym.imp.fclose         ; int fclose(FILE *stream)
+│  │ │╎│╎   ; CODE XREF from fcn.00001ab0 @ 0x1b8d(x)
+│  └──────> 0x00001bc4      b801000000     mov eax, 1
+│    │╎│└─< 0x00001bc9      ebd2           jmp 0x1b9d
+│    │╎│    ; CODE XREF from fcn.00001ab0 @ 0x1b29(x)
+│    │╎└──> 0x00001bcb      488d7c240a     lea rdi, [var_ah]
+│    │└───< 0x00001bd0      eb81           jmp 0x1b53
+│    │      ; CODE XREF from fcn.00001ab0 @ 0x1bae(x)
+└    └────> 0x00001bd2      e849f6ffff     call sym.imp.__stack_chk_fail ; void stack_chk_fail(void)

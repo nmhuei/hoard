@@ -1,0 +1,14 @@
+{
+  "name": "pwnable-document-fabricator",
+  "private": true,
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "@pdftron/pdfnet-node": "11.13.0",
+    "express": "^4.22.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}

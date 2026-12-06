@@ -1,0 +1,12 @@
+#!/usr/bin/expect -f
+set timeout 120
+set src [lindex $argv 0]
+set dst [lindex $argv 1]
+set pw [exec python3 -c "import json;print(json.load(open('solve/attempt-codex-01/start_vm.json')).get('credentials').get('root_password'))"]
+spawn scp -O -P 30976 -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null $src root@challenge.ctf2026.r3kapig.com:$dst
+expect {
+  -re "Password:|password:" { send -- "$pw\r" }
+  timeout { exit 124 }
+}
+expect eof
+exit [lindex [wait] 3]

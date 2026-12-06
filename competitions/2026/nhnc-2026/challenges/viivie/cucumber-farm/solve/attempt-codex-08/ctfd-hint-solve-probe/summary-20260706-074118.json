@@ -1,0 +1,264 @@
+{
+  "started_at": "2026-07-06T07:41:18+0800",
+  "token_source": "/work/.token <redacted:69>",
+  "entries": [
+    {
+      "path": "/api/v1/challenges/17",
+      "status": 200,
+      "elapsed_ms": 333.96,
+      "content_type": "application/json",
+      "body_len": 11706,
+      "sha256": "2c639bbc26535b69e79f99508b24c2185636f28a36a0f1e38fb6fdf1dc69ab17",
+      "json": {
+        "success": true,
+        "data": {
+          "id": 17,
+          "name": "cucumber farm",
+          "value": 500,
+          "description": "I love Mutsumi, and she likes eating cucumbers, so I built a cucumber farm for her ❤️!![](https://truth.bahamut.com.tw/s01/202501/forum/47099/6a10a59affc2898f06f6fff7943c6091.GIF)",
+          "attribution": null,
+          "connection_info": "http://chal3.teagod.tech:8001/",
+          "next_id": null,
+          "category": "viivie",
+          "state": "visible",
+          "max_attempts": 0,
+          "position": 0,
+          "logic": "any",
+          "initial": 500,
+          "decay": 110,
+          "minimum": 100,
+          "function": "logarithmic",
+          "type": "dynamic",
+          "type_data": {
+            "id": "dynamic",
+            "name": "dynamic",
+            "templates": {
+              "create": "/plugins/dynamic_challenges/assets/create.html",
+              "update": "/plugins/dynamic_challenges/assets/update.html",
+              "view": "/plugins/dynamic_challenges/assets/view.html"
+            },
+            "scripts": {
+              "create": "/plugins/dynamic_challenges/assets/create.js",
+              "update": "/plugins/dynamic_challenges/assets/update.js",
+              "view": "/plugins/dynamic_challenges/assets/view.js"
+            }
+          },
+          "solves": 3,
+          "solved_by_me": false,
+          "attempts": 1,
+          "files": [],
+          "tags": [],
+          "hints": [],
+          "rating": null,
+          "ratings": {
+            "up": 0,
+            "down": 0,
+            "count": 0
+          },
+          "solution_id": null,
+          "solution_state": "hidden",
+          "view": "<div :class=\"getStyles()\" role=\"document\" x-data=\"Challenge\" x-init='id = 17; max_attempts = 0; attempts = 1; ratingValue = null; ratingReview = null;'>\n  <div class=\"modal-content\">\n    <div class=\"modal-body py-4 px-4 px-sm-5\">\n\n      <div>\n        <button type=\"button\" class=\"btn-close float-end\" data-bs-dismiss=\"modal\" aria-label=\"Close\"></button>\n\n        <ul class=\"nav nav-tabs\">\n          <li class=\"nav-item\">\n            <button class=\"nav-link active\" data-bs-target=\"#challenge\" @click=\"showChallenge()\">\n              Challenge\n            </button>\n          </li>\n\n          \n            \n          \n\n          \n            <li class=\"nav-item\" x-show=\"getSolutionId()\">\n              <button class=\"nav-link challenge-solution\" data-bs-target=\"#solution\" @click=\"showSolution()\">\n                Solution\n              </button>\n            </li>\n          \n\n          \n            \n            <li class=\"nav-item\">\n              <button class=\"nav-link challenge-solves\" data-bs-target=\"#solves\" @click=\"showSolves()\">\n                  3 Solves\n              </button>\n            </li>\n            \n          \n        </ul>\n      </div>\n\n      <div>\n        <div class=\"tab-content\">\n          <div role=\"tabpanel\" class=\"tab-pane fade show active\" id=\"challenge\">\n            <h2 class=\"challenge-name text-center pt-3\">\n              cucumber farm\n            </h2>\n            <h3 class=\"challenge-value text-center\">\n              500\n            </h3>\n\n\n            \n\n            <small class=\"challenge-attribution text-center text-muted\">\n              \n            </small>\n\n            \n            <small class=\"challenge-ratings text-center text-muted d-block\">\n              \n                \n                  <span><i class=\"fa-solid fa-thumbs-up\"></i> 0</span>\n                  <span class=\"text-center px-2\">\n                    \n                  </span>\n                  <span><i class=\"fa-solid fa-thumbs-down\"></i> 0</span>\n                \n              \n            </small>\n            \n\n            <span class=\"challenge-desc\"><p>I love Mutsumi, and she likes eating cucumbers, so I built a cucumber farm for her ❤️!<img src=\"https://truth.bahamut.com.tw/s01/202501/forum/47099/6a10a59affc2898f06f6fff7943c6091.GIF\" alt=\"\" /></p>\n</span>\n\n            \n              <div class=\"mb-2\">\n                <span class=\"challenge-connection-info\">\n                  \n                    \n                    \n                      <a href=\"http://chal3.teagod.tech:8001/\" rel=\"noopener\" target=\"_blank\">http://chal3.teagod.tech:8001/</a>\n                    \n                  \n                </span>\n              </div>\n            \n\n            \n\n            \n\n            <template x-if=\"max_attempts > 0\">\n              <p class=\"text-center\">\n                <span x-text=\"attempts\"></span>/<span x-text=\"max_attempts\"></span> attempts\n              </p>\n            </template>\n\n            <div class=\"row submit-row\">\n              <div class=\"col-12 col-sm-8\">\n                \n                  <input\n                      id=\"challenge-id\" class=\"challenge-id\" type=\"hidden\"\n                      value=\"17\"\n                  >\n                  <input\n                      id=\"challenge-input\" class=\"challenge-input form-control\"\n                      type=\"text\" name=\"submission\"\n                      @keyup.enter=\"submitChallenge()\"\n                      placeholder=\"Flag\" x-model=\"submission\"\n                  >\n                \n              </div>\n\n              <div class=\"col-12 col-sm-4 mt-3 mt-sm-0 key-submit\">\n                \n                  <button\n                      id=\"challenge-submit\"\n                      class=\"challenge-submit btn btn-outline-secondary w-100 h-100\" type=\"submit\"\n                      @click.debounce.500ms=\"submitChallenge()\"\n                  >\n                    Submit\n                  </button>\n                \n              </div>\n            </div>\n\n            <div class=\"row notification-row\">\n              <div class=\"col-12\">\n                <template x-if=\"response\">\n                  \n                  <div class=\"alert text-center w-100 mt-3\"\n                      :class=\"{\n                        'alert-success': response.data.status == 'correct',\n                        'alert-info': response.data.status == 'already_solved',\n                        'alert-danger': response.data.status == 'incorrect',\n                        'alert-warning': response.data.status == 'paused',\n                      }\" role=\"alert\"\n                  >\n                    <strong x-text=\"response.data.message\"></strong>\n                    <div x-show=\"(response.data.status == 'correct' || response.data.status == 'already_solved')\">\n                      <div x-show=\"getNextId()\">\n                        <button @click=\"nextChallenge()\" class=\"btn btn-info mt-3\">\n                          Next Challenge\n                        </button>\n                      </div>\n\n                      \n\n                      \n                      <div class=\"mt-3\">\n                        <hr>\n                        <div class=\"text-center\">\n                          <p class=\"mb-2\">Rate this challenge:</p>\n                          <div class=\"rating-buttons mb-2\" x-init=\"selectedRating = ratingValue || 0;\">\n                            <button \n                              class=\"btn btn-outline-success me-2\" \n                              :class=\"{ 'active': selectedRating === 1 }\"\n                              @click=\"selectedRating = 1\"\n                            >\n                              <i class=\"fa-solid fa-thumbs-up\"></i>\n                            </button>\n                            <button \n                              class=\"btn btn-outline-danger\" \n                              :class=\"{ 'active': selectedRating === -1 }\"\n                              @click=\"selectedRating = -1\"\n                            >\n                              <i class=\"fa-solid fa-thumbs-down\"></i>\n                            </button>\n                          </div>\n                          <div class=\"mt-3\">\n                            <textarea \n                              class=\"form-control\" \n                              rows=\"2\" \n                              x-model=\"ratingReview\"\n                              placeholder=\"Write a review (optional)\"\n                              maxlength=\"2000\"\n                            ></textarea>\n                          </div>\n                          <div class=\"mt-3\">\n                            <button \n                              @click=\"submitRating()\"\n                              class=\"btn btn-primary\"\n                              :disabled=\"!selectedRating\"\n                            >\n                              Submit\n                            </button>\n                          </div>\n                          <div x-show=\"ratingSubmitted\" class=\"text-success mt-2\">\n                            <small>Thank you for your rating!</small>\n                          </div>\n                        </div>\n                      </div>\n                      \n                    </div>\n                  </div>\n                </template>\n              </div>\n            </div>\n          </div>\n\n          <div role=\"tabpanel\" class=\"tab-pane fade\" id=\"submissions\">\n            <div class=\"row\">\n              <div class=\"col-md-12\">\n                <table class=\"table table-striped align-middle text-center\">\n                  <thead>\n                  <tr>\n                    <th>Submission</th>\n                    <th>Type</th>\n                    <th>Date</th>\n                  </tr>\n                  </thead>\n                  <tbody id=\"challenge-submission-names\">\n                  <template x-for=\"submission in submissions\">\n                    <tr>\n                      <td x-data=\"{ truncate: true }\">\n                        <code x-text=\"truncate ? '*'.repeat(submission.provided.length) : submission.provided\"></code>\n                        <button class=\"btn btn-link p-0 pl-1\" @click=\"truncate = !truncate\">\n                          <i :class=\"truncate ? 'fas fa-eye' : 'fas fa-eye-slash'\"></i>\n                        </button>\n                      </td>\n                      <td x-text=\"submission.type\"></td>\n                      <td x-text=\"submission.date\"></td>\n                    </tr>\n                  </template>\n                  </tbody>\n                </table>\n              </div>\n            </div>\n          </div>\n\n          <div role=\"tabpanel\" class=\"tab-pane fade\" id=\"solves\">\n            <div class=\"row\">\n              <div class=\"col-md-12\">\n                <table class=\"table table-striped align-middle text-center\">\n                  <thead>\n                  <tr>\n                    <th>Name</th>\n                    <th>Date</th>\n                  </tr>\n                  </thead>\n                  <tbody id=\"challenge-solves-names\">\n                  <template x-for=\"solve in solves\">\n                    <tr>\n                      <td>\n                        <a :href=\"solve.account_url\" x-text=\"solve.name\"></a>\n                      </td>\n                      <td x-text=\"solve.date\"></td>\n                    </tr>\n                  </template>\n                  </tbody>\n                </table>\n              </div>\n            </div>\n          </div>\n\n          <div role=\"tabpanel\" class=\"tab-pane fade\" id=\"solution\">\n            <div class=\"row\">\n              <div class=\"col-md-12\">\n                <div class=\"challenge-solution-content pt-3\">\n                  <template x-if=\"solution\">\n                    <div x-html=\"solution\" style=\"white-space: pre-wrap;\">\n                    </div>\n                  </template>\n                </div>\n              </div>\n            </div>\n          </div>\n\n        </div>\n      </div>\n    </div>\n  </div>\n</div>"
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"id\": 17, \"name\": \"cucumber farm\", \"value\": 500, \"description\": \"I love Mutsumi, and she likes eating cucumbers, so I built a cucumber farm for her \\u2764\\ufe0f!![](https://truth.bahamut.com.tw/s01/202501/forum/47099/6a10a59affc2898f06f6fff7943c6091.GIF)\", \"attribution\": null, \"connection_info\": \"http://chal3.teagod.tech:8001/\", \"next_id\": null, \"category\": \"viivie\", \"state\": \"visible\", \"max_attempts\": 0, \"position\": 0, \"logic\": \"any\", \"initial\": 500, \"decay\": 110, \"minimum\": 100, \"function\": \"logarithmic\", \"type\": \"dynamic\", \"type_data\": {\"id\": \"dynamic\", \"name\": \"dynamic\", \"templates\": {\"create\": \"/plugins/dynamic_challenges/assets/create.html\", \"update\": \"/plugins/dynamic_challenges/assets/update.html\", \"view\": \"/plugins/dynamic_challenges/assets/view.html\"}, \"scripts\": {\"create\": \"/plugins/dynamic_challenges/assets/create.js\", \"update\": \"/plugins/dynamic_challenges/assets/update.js\", \"view\": \"/plugins/dynamic_challenges/assets/view.js\"}}, \"solves\": 3, \"so"
+    },
+    {
+      "path": "/api/v1/challenges/17/solves",
+      "status": 200,
+      "elapsed_ms": 168.81,
+      "content_type": "application/json",
+      "body_len": 346,
+      "sha256": "cb6f72469eccb1e4fb2d56bee26ac086bdd75de4ffabf23d73f2b4d025d25913",
+      "json": {
+        "success": true,
+        "data": [
+          {
+            "account_id": 488,
+            "name": "W4llz",
+            "date": "2026-07-04T09:59:14.657362Z",
+            "account_url": "/teams/488"
+          },
+          {
+            "account_id": 339,
+            "name": "VinSOC",
+            "date": "2026-07-05T06:45:44.531418Z",
+            "account_url": "/teams/339"
+          },
+          {
+            "account_id": 153,
+            "name": "KR-X",
+            "date": "2026-07-05T14:37:19.220886Z",
+            "account_url": "/teams/153"
+          }
+        ]
+      },
+      "preview": "{\"success\": true, \"data\": [{\"account_id\": 488, \"name\": \"W4llz\", \"date\": \"2026-07-04T09:59:14.657362Z\", \"account_url\": \"/teams/488\"}, {\"account_id\": 339, \"name\": \"VinSOC\", \"date\": \"2026-07-05T06:45:44.531418Z\", \"account_url\": \"/teams/339\"}, {\"account_id\": 153, \"name\": \"KR-X\", \"date\": \"2026-07-05T14:37:19.220886Z\", \"account_url\": \"/teams/153\"}]}\n"
+    },
+    {
+      "path": "/api/v1/challenges/17/hints",
+      "status": 403,
+      "elapsed_ms": 217.1,
+      "content_type": "application/json",
+      "body_len": 138,
+      "sha256": "f0fa5c1ec6deec9473eb3c381b91e5628f5b7d2f0df7de69d0e9948c5d3461f6",
+      "json": {
+        "message": "You don't have the permission to access the requested resource. It is either read-protected or not readable by the server."
+      },
+      "preview": "{\"message\": \"You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.\"}\n"
+    },
+    {
+      "path": "/api/v1/hints?challenge_id=17",
+      "status": 403,
+      "elapsed_ms": 140.15,
+      "content_type": "application/json",
+      "body_len": 138,
+      "sha256": "f0fa5c1ec6deec9473eb3c381b91e5628f5b7d2f0df7de69d0e9948c5d3461f6",
+      "json": {
+        "message": "You don't have the permission to access the requested resource. It is either read-protected or not readable by the server."
+      },
+      "preview": "{\"message\": \"You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.\"}\n"
+    },
+    {
+      "path": "/api/v1/hints/17",
+      "status": 404,
+      "elapsed_ms": 141.86,
+      "content_type": "application/json",
+      "body_len": 268,
+      "sha256": "dcdc54ef7e7352b7b2a3fc31e4ba3e2184d3b563a2fb679e6692cf539f3d44e3",
+      "json": {
+        "message": "The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. You have requested this URI [/api/v1/hints/17] but did you mean /api/v1/hints/<hint_id> or /api/v1/hints or /api/v1/tags/<tag_id> ?"
+      },
+      "preview": "{\"message\": \"The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. You have requested this URI [/api/v1/hints/17] but did you mean /api/v1/hints/<hint_id> or /api/v1/hints or /api/v1/tags/<tag_id> ?\"}\n"
+    },
+    {
+      "path": "/api/v1/unlocks?target=17&type=hints",
+      "status": 403,
+      "elapsed_ms": 145.69,
+      "content_type": "application/json",
+      "body_len": 138,
+      "sha256": "f0fa5c1ec6deec9473eb3c381b91e5628f5b7d2f0df7de69d0e9948c5d3461f6",
+      "json": {
+        "message": "You don't have the permission to access the requested resource. It is either read-protected or not readable by the server."
+      },
+      "preview": "{\"message\": \"You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.\"}\n"
+    },
+    {
+      "path": "/api/v1/submissions?challenge_id=17",
+      "status": 403,
+      "elapsed_ms": 817.13,
+      "content_type": "application/json",
+      "body_len": 138,
+      "sha256": "f0fa5c1ec6deec9473eb3c381b91e5628f5b7d2f0df7de69d0e9948c5d3461f6",
+      "json": {
+        "message": "You don't have the permission to access the requested resource. It is either read-protected or not readable by the server."
+      },
+      "preview": "{\"message\": \"You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.\"}\n"
+    }
+  ],
+  "compact": [
+    {
+      "path": "/api/v1/challenges/17",
+      "status": 200,
+      "error": null,
+      "content_type": "application/json",
+      "body_len": 11706,
+      "json_type": "dict",
+      "focus": {
+        "id": 17,
+        "name": "cucumber farm",
+        "category": "viivie",
+        "value": 500,
+        "connection_info": "http://chal3.teagod.tech:8001/",
+        "description": "I love Mutsumi, and she likes eating cucumbers, so I built a cucumber farm for her ❤️!![](https://truth.bahamut.com.tw/s01/202501/forum/47099/6a10a59affc2898f06f6fff7943c6091.GIF)",
+        "files": [],
+        "hints": [],
+        "solves": 3,
+        "solved_by_me": false,
+        "state": "visible",
+        "next_id": null,
+        "tags": [],
+        "attribution": null
+      },
+      "preview": "{\"success\": true, \"data\": {\"id\": 17, \"name\": \"cucumber farm\", \"value\": 500, \"description\": \"I love Mutsumi, and she likes eating cucumbers, so I built a cucumber farm for her \\u2764\\ufe0f!![](https://truth.bahamut.com.tw/s01/202501/forum/47099/6a10a59affc2898f06f6fff7943c6091.GIF)\", \"attribution\": null, \"connection_info\": \"http://chal3.teagod.tech:"
+    },
+    {
+      "path": "/api/v1/challenges/17/solves",
+      "status": 200,
+      "error": null,
+      "content_type": "application/json",
+      "body_len": 346,
+      "json_type": "dict",
+      "focus": [
+        {
+          "account_id": 488,
+          "name": "W4llz",
+          "date": "2026-07-04T09:59:14.657362Z",
+          "account_url": "/teams/488"
+        },
+        {
+          "account_id": 339,
+          "name": "VinSOC",
+          "date": "2026-07-05T06:45:44.531418Z",
+          "account_url": "/teams/339"
+        },
+        {
+          "account_id": 153,
+          "name": "KR-X",
+          "date": "2026-07-05T14:37:19.220886Z",
+          "account_url": "/teams/153"
+        }
+      ],
+      "preview": "{\"success\": true, \"data\": [{\"account_id\": 488, \"name\": \"W4llz\", \"date\": \"2026-07-04T09:59:14.657362Z\", \"account_url\": \"/teams/488\"}, {\"account_id\": 339, \"name\": \"VinSOC\", \"date\": \"2026-07-05T06:45:44.531418Z\", \"account_url\": \"/teams/339\"}, {\"account_id\": 153, \"name\": \"KR-X\", \"date\": \"2026-07-05T14:37:19.220886Z\", \"account_url\": \"/teams/153\"}]}\n"
+    },
+    {
+      "path": "/api/v1/challenges/17/hints",
+      "status": 403,
+      "error": null,
+      "content_type": "application/json",
+      "body_len": 138,
+      "json_type": "dict",
+      "focus": null,
+      "preview": "{\"message\": \"You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.\"}\n"
+    },
+    {
+      "path": "/api/v1/hints?challenge_id=17",
+      "status": 403,
+      "error": null,
+      "content_type": "application/json",
+      "body_len": 138,
+      "json_type": "dict",
+      "focus": null,
+      "preview": "{\"message\": \"You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.\"}\n"
+    },
+    {
+      "path": "/api/v1/hints/17",
+      "status": 404,
+      "error": null,
+      "content_type": "application/json",
+      "body_len": 268,
+      "json_type": "dict",
+      "focus": null,
+      "preview": "{\"message\": \"The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again. You have requested this URI [/api/v1/hints/17] but did you mean /api/v1/hints/<hint_id> or /api/v1/hints or /api/v1/tags/<tag_id> ?\"}\n"
+    },
+    {
+      "path": "/api/v1/unlocks?target=17&type=hints",
+      "status": 403,
+      "error": null,
+      "content_type": "application/json",
+      "body_len": 138,
+      "json_type": "dict",
+      "focus": null,
+      "preview": "{\"message\": \"You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.\"}\n"
+    },
+    {
+      "path": "/api/v1/submissions?challenge_id=17",
+      "status": 403,
+      "error": null,
+      "content_type": "application/json",
+      "body_len": 138,
+      "json_type": "dict",
+      "focus": null,
+      "preview": "{\"message\": \"You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.\"}\n"
+    }
+  ]
+}

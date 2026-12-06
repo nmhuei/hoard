@@ -1,0 +1,1273 @@
+11
+11 boro
+11 colonials
+11 fg
+11 field goal
+11 fieldgoal
+11 freehold
+11 game day
+11 gameday
+11 glory
+11 goal
+11 kick
+11 oldglory
+11 points
+11-boro
+11-colonials
+11-fg
+11-field goal
+11-fieldgoal
+11-freehold
+11-game day
+11-gameday
+11-glory
+11-goal
+11-kick
+11-oldglory
+11-points
+11_boro
+11_colonials
+11_fg
+11_field goal
+11_fieldgoal
+11_freehold
+11_game day
+11_gameday
+11_glory
+11_goal
+11_kick
+11_oldglory
+11_points
+11boro
+11colonials
+11fg
+11field goal
+11fieldgoal
+11freehold
+11game day
+11gameday
+11glory
+11goal
+11kick
+11oldglory
+11points
+18
+18 boro
+18 colonials
+18 fg
+18 field goal
+18 fieldgoal
+18 freehold
+18 game day
+18 gameday
+18 glory
+18 goal
+18 kick
+18 oldglory
+18 points
+18-boro
+18-colonials
+18-fg
+18-field goal
+18-fieldgoal
+18-freehold
+18-game day
+18-gameday
+18-glory
+18-goal
+18-kick
+18-oldglory
+18-points
+18_boro
+18_colonials
+18_fg
+18_field goal
+18_fieldgoal
+18_freehold
+18_game day
+18_gameday
+18_glory
+18_goal
+18_kick
+18_oldglory
+18_points
+18boro
+18colonials
+18fg
+18field goal
+18fieldgoal
+18freehold
+18game day
+18gameday
+18glory
+18goal
+18kick
+18oldglory
+18points
+3
+3 boro
+3 colonials
+3 fg
+3 field goal
+3 fieldgoal
+3 freehold
+3 game day
+3 gameday
+3 glory
+3 goal
+3 kick
+3 oldglory
+3 points
+3-boro
+3-colonials
+3-fg
+3-field goal
+3-fieldgoal
+3-freehold
+3-game day
+3-gameday
+3-glory
+3-goal
+3-kick
+3-oldglory
+3-points
+33
+33 boro
+33 colonials
+33 fg
+33 field goal
+33 fieldgoal
+33 freehold
+33 game day
+33 gameday
+33 glory
+33 goal
+33 kick
+33 oldglory
+33 points
+33-boro
+33-colonials
+33-fg
+33-field goal
+33-fieldgoal
+33-freehold
+33-game day
+33-gameday
+33-glory
+33-goal
+33-kick
+33-oldglory
+33-points
+33_boro
+33_colonials
+33_fg
+33_field goal
+33_fieldgoal
+33_freehold
+33_game day
+33_gameday
+33_glory
+33_goal
+33_kick
+33_oldglory
+33_points
+33boro
+33colonials
+33fg
+33field goal
+33fieldgoal
+33freehold
+33game day
+33gameday
+33glory
+33goal
+33kick
+33oldglory
+33points
+3_boro
+3_colonials
+3_fg
+3_field goal
+3_fieldgoal
+3_freehold
+3_game day
+3_gameday
+3_glory
+3_goal
+3_kick
+3_oldglory
+3_points
+3boro
+3colonials
+3fg
+3field goal
+3fieldgoal
+3freehold
+3game day
+3gameday
+3glory
+3goal
+3kick
+3oldglory
+3points
+52
+52 boro
+52 colonials
+52 fg
+52 field goal
+52 fieldgoal
+52 freehold
+52 game day
+52 gameday
+52 glory
+52 goal
+52 kick
+52 oldglory
+52 points
+52-boro
+52-colonials
+52-fg
+52-field goal
+52-fieldgoal
+52-freehold
+52-game day
+52-gameday
+52-glory
+52-goal
+52-kick
+52-oldglory
+52-points
+52_boro
+52_colonials
+52_fg
+52_field goal
+52_fieldgoal
+52_freehold
+52_game day
+52_gameday
+52_glory
+52_goal
+52_kick
+52_oldglory
+52_points
+52boro
+52colonials
+52fg
+52field goal
+52fieldgoal
+52freehold
+52game day
+52gameday
+52glory
+52goal
+52kick
+52oldglory
+52points
+56
+56 boro
+56 colonials
+56 fg
+56 field goal
+56 fieldgoal
+56 freehold
+56 game day
+56 gameday
+56 glory
+56 goal
+56 kick
+56 oldglory
+56 points
+56-boro
+56-colonials
+56-fg
+56-field goal
+56-fieldgoal
+56-freehold
+56-game day
+56-gameday
+56-glory
+56-goal
+56-kick
+56-oldglory
+56-points
+56_boro
+56_colonials
+56_fg
+56_field goal
+56_fieldgoal
+56_freehold
+56_game day
+56_gameday
+56_glory
+56_goal
+56_kick
+56_oldglory
+56_points
+56boro
+56colonials
+56fg
+56field goal
+56fieldgoal
+56freehold
+56game day
+56gameday
+56glory
+56goal
+56kick
+56oldglory
+56points
+7
+7 boro
+7 colonials
+7 fg
+7 field goal
+7 fieldgoal
+7 freehold
+7 game day
+7 gameday
+7 glory
+7 goal
+7 kick
+7 oldglory
+7 points
+7-boro
+7-colonials
+7-fg
+7-field goal
+7-fieldgoal
+7-freehold
+7-game day
+7-gameday
+7-glory
+7-goal
+7-kick
+7-oldglory
+7-points
+72
+72 boro
+72 colonials
+72 fg
+72 field goal
+72 fieldgoal
+72 freehold
+72 game day
+72 gameday
+72 glory
+72 goal
+72 kick
+72 oldglory
+72 points
+72-boro
+72-colonials
+72-fg
+72-field goal
+72-fieldgoal
+72-freehold
+72-game day
+72-gameday
+72-glory
+72-goal
+72-kick
+72-oldglory
+72-points
+72_boro
+72_colonials
+72_fg
+72_field goal
+72_fieldgoal
+72_freehold
+72_game day
+72_gameday
+72_glory
+72_goal
+72_kick
+72_oldglory
+72_points
+72boro
+72colonials
+72fg
+72field goal
+72fieldgoal
+72freehold
+72game day
+72gameday
+72glory
+72goal
+72kick
+72oldglory
+72points
+73
+73 boro
+73 colonials
+73 fg
+73 field goal
+73 fieldgoal
+73 freehold
+73 game day
+73 gameday
+73 glory
+73 goal
+73 kick
+73 oldglory
+73 points
+73-boro
+73-colonials
+73-fg
+73-field goal
+73-fieldgoal
+73-freehold
+73-game day
+73-gameday
+73-glory
+73-goal
+73-kick
+73-oldglory
+73-points
+73_boro
+73_colonials
+73_fg
+73_field goal
+73_fieldgoal
+73_freehold
+73_game day
+73_gameday
+73_glory
+73_goal
+73_kick
+73_oldglory
+73_points
+73boro
+73colonials
+73fg
+73field goal
+73fieldgoal
+73freehold
+73game day
+73gameday
+73glory
+73goal
+73kick
+73oldglory
+73points
+75
+75 boro
+75 colonials
+75 fg
+75 field goal
+75 fieldgoal
+75 freehold
+75 game day
+75 gameday
+75 glory
+75 goal
+75 kick
+75 oldglory
+75 points
+75-boro
+75-colonials
+75-fg
+75-field goal
+75-fieldgoal
+75-freehold
+75-game day
+75-gameday
+75-glory
+75-goal
+75-kick
+75-oldglory
+75-points
+75_boro
+75_colonials
+75_fg
+75_field goal
+75_fieldgoal
+75_freehold
+75_game day
+75_gameday
+75_glory
+75_goal
+75_kick
+75_oldglory
+75_points
+75boro
+75colonials
+75fg
+75field goal
+75fieldgoal
+75freehold
+75game day
+75gameday
+75glory
+75goal
+75kick
+75oldglory
+75points
+7_boro
+7_colonials
+7_fg
+7_field goal
+7_fieldgoal
+7_freehold
+7_game day
+7_gameday
+7_glory
+7_goal
+7_kick
+7_oldglory
+7_points
+7boro
+7colonials
+7fg
+7field goal
+7fieldgoal
+7freehold
+7game day
+7gameday
+7glory
+7goal
+7kick
+7oldglory
+7points
+8
+8 boro
+8 colonials
+8 fg
+8 field goal
+8 fieldgoal
+8 freehold
+8 game day
+8 gameday
+8 glory
+8 goal
+8 kick
+8 oldglory
+8 points
+8-boro
+8-colonials
+8-fg
+8-field goal
+8-fieldgoal
+8-freehold
+8-game day
+8-gameday
+8-glory
+8-goal
+8-kick
+8-oldglory
+8-points
+88
+88 boro
+88 colonials
+88 fg
+88 field goal
+88 fieldgoal
+88 freehold
+88 game day
+88 gameday
+88 glory
+88 goal
+88 kick
+88 oldglory
+88 points
+88-boro
+88-colonials
+88-fg
+88-field goal
+88-fieldgoal
+88-freehold
+88-game day
+88-gameday
+88-glory
+88-goal
+88-kick
+88-oldglory
+88-points
+88_boro
+88_colonials
+88_fg
+88_field goal
+88_fieldgoal
+88_freehold
+88_game day
+88_gameday
+88_glory
+88_goal
+88_kick
+88_oldglory
+88_points
+88boro
+88colonials
+88fg
+88field goal
+88fieldgoal
+88freehold
+88game day
+88gameday
+88glory
+88goal
+88kick
+88oldglory
+88points
+8_boro
+8_colonials
+8_fg
+8_field goal
+8_fieldgoal
+8_freehold
+8_game day
+8_gameday
+8_glory
+8_goal
+8_kick
+8_oldglory
+8_points
+8boro
+8colonials
+8fg
+8field goal
+8fieldgoal
+8freehold
+8game day
+8gameday
+8glory
+8goal
+8kick
+8oldglory
+8points
+boro
+boro 11
+boro 18
+boro 3
+boro 33
+boro 52
+boro 56
+boro 7
+boro 72
+boro 73
+boro 75
+boro 8
+boro 88
+boro-11
+boro-18
+boro-3
+boro-33
+boro-52
+boro-56
+boro-7
+boro-72
+boro-73
+boro-75
+boro-8
+boro-88
+boro11
+boro18
+boro3
+boro33
+boro52
+boro56
+boro7
+boro72
+boro73
+boro75
+boro8
+boro88
+boro_11
+boro_18
+boro_3
+boro_33
+boro_52
+boro_56
+boro_7
+boro_72
+boro_73
+boro_75
+boro_8
+boro_88
+colonials
+colonials 11
+colonials 18
+colonials 3
+colonials 33
+colonials 52
+colonials 56
+colonials 7
+colonials 72
+colonials 73
+colonials 75
+colonials 8
+colonials 88
+colonials-11
+colonials-18
+colonials-3
+colonials-33
+colonials-52
+colonials-56
+colonials-7
+colonials-72
+colonials-73
+colonials-75
+colonials-8
+colonials-88
+colonials11
+colonials18
+colonials3
+colonials33
+colonials52
+colonials56
+colonials7
+colonials72
+colonials73
+colonials75
+colonials8
+colonials88
+colonials_11
+colonials_18
+colonials_3
+colonials_33
+colonials_52
+colonials_56
+colonials_7
+colonials_72
+colonials_73
+colonials_75
+colonials_8
+colonials_88
+fg
+fg 11
+fg 18
+fg 3
+fg 33
+fg 52
+fg 56
+fg 7
+fg 72
+fg 73
+fg 75
+fg 8
+fg 88
+fg-11
+fg-18
+fg-3
+fg-33
+fg-52
+fg-56
+fg-7
+fg-72
+fg-73
+fg-75
+fg-8
+fg-88
+fg11
+fg18
+fg3
+fg33
+fg52
+fg56
+fg7
+fg72
+fg73
+fg75
+fg8
+fg88
+fg_11
+fg_18
+fg_3
+fg_33
+fg_52
+fg_56
+fg_7
+fg_72
+fg_73
+fg_75
+fg_8
+fg_88
+field goal
+field goal 11
+field goal 18
+field goal 3
+field goal 33
+field goal 52
+field goal 56
+field goal 7
+field goal 72
+field goal 73
+field goal 75
+field goal 8
+field goal 88
+field goal-11
+field goal-18
+field goal-3
+field goal-33
+field goal-52
+field goal-56
+field goal-7
+field goal-72
+field goal-73
+field goal-75
+field goal-8
+field goal-88
+field goal11
+field goal18
+field goal3
+field goal33
+field goal52
+field goal56
+field goal7
+field goal72
+field goal73
+field goal75
+field goal8
+field goal88
+field goal_11
+field goal_18
+field goal_3
+field goal_33
+field goal_52
+field goal_56
+field goal_7
+field goal_72
+field goal_73
+field goal_75
+field goal_8
+field goal_88
+fieldgoal
+fieldgoal 11
+fieldgoal 18
+fieldgoal 3
+fieldgoal 33
+fieldgoal 52
+fieldgoal 56
+fieldgoal 7
+fieldgoal 72
+fieldgoal 73
+fieldgoal 75
+fieldgoal 8
+fieldgoal 88
+fieldgoal-11
+fieldgoal-18
+fieldgoal-3
+fieldgoal-33
+fieldgoal-52
+fieldgoal-56
+fieldgoal-7
+fieldgoal-72
+fieldgoal-73
+fieldgoal-75
+fieldgoal-8
+fieldgoal-88
+fieldgoal11
+fieldgoal18
+fieldgoal3
+fieldgoal33
+fieldgoal52
+fieldgoal56
+fieldgoal7
+fieldgoal72
+fieldgoal73
+fieldgoal75
+fieldgoal8
+fieldgoal88
+fieldgoal_11
+fieldgoal_18
+fieldgoal_3
+fieldgoal_33
+fieldgoal_52
+fieldgoal_56
+fieldgoal_7
+fieldgoal_72
+fieldgoal_73
+fieldgoal_75
+fieldgoal_8
+fieldgoal_88
+freehold
+freehold 11
+freehold 18
+freehold 3
+freehold 33
+freehold 52
+freehold 56
+freehold 7
+freehold 72
+freehold 73
+freehold 75
+freehold 8
+freehold 88
+freehold-11
+freehold-18
+freehold-3
+freehold-33
+freehold-52
+freehold-56
+freehold-7
+freehold-72
+freehold-73
+freehold-75
+freehold-8
+freehold-88
+freehold11
+freehold18
+freehold3
+freehold33
+freehold52
+freehold56
+freehold7
+freehold72
+freehold73
+freehold75
+freehold8
+freehold88
+freehold_11
+freehold_18
+freehold_3
+freehold_33
+freehold_52
+freehold_56
+freehold_7
+freehold_72
+freehold_73
+freehold_75
+freehold_8
+freehold_88
+game day
+game day 11
+game day 18
+game day 3
+game day 33
+game day 52
+game day 56
+game day 7
+game day 72
+game day 73
+game day 75
+game day 8
+game day 88
+game day-11
+game day-18
+game day-3
+game day-33
+game day-52
+game day-56
+game day-7
+game day-72
+game day-73
+game day-75
+game day-8
+game day-88
+game day11
+game day18
+game day3
+game day33
+game day52
+game day56
+game day7
+game day72
+game day73
+game day75
+game day8
+game day88
+game day_11
+game day_18
+game day_3
+game day_33
+game day_52
+game day_56
+game day_7
+game day_72
+game day_73
+game day_75
+game day_8
+game day_88
+gameday
+gameday 11
+gameday 18
+gameday 3
+gameday 33
+gameday 52
+gameday 56
+gameday 7
+gameday 72
+gameday 73
+gameday 75
+gameday 8
+gameday 88
+gameday-11
+gameday-18
+gameday-3
+gameday-33
+gameday-52
+gameday-56
+gameday-7
+gameday-72
+gameday-73
+gameday-75
+gameday-8
+gameday-88
+gameday11
+gameday18
+gameday3
+gameday33
+gameday52
+gameday56
+gameday7
+gameday72
+gameday73
+gameday75
+gameday8
+gameday88
+gameday_11
+gameday_18
+gameday_3
+gameday_33
+gameday_52
+gameday_56
+gameday_7
+gameday_72
+gameday_73
+gameday_75
+gameday_8
+gameday_88
+glory
+glory 11
+glory 18
+glory 3
+glory 33
+glory 52
+glory 56
+glory 7
+glory 72
+glory 73
+glory 75
+glory 8
+glory 88
+glory-11
+glory-18
+glory-3
+glory-33
+glory-52
+glory-56
+glory-7
+glory-72
+glory-73
+glory-75
+glory-8
+glory-88
+glory11
+glory18
+glory3
+glory33
+glory52
+glory56
+glory7
+glory72
+glory73
+glory75
+glory8
+glory88
+glory_11
+glory_18
+glory_3
+glory_33
+glory_52
+glory_56
+glory_7
+glory_72
+glory_73
+glory_75
+glory_8
+glory_88
+goal
+goal 11
+goal 18
+goal 3
+goal 33
+goal 52
+goal 56
+goal 7
+goal 72
+goal 73
+goal 75
+goal 8
+goal 88
+goal-11
+goal-18
+goal-3
+goal-33
+goal-52
+goal-56
+goal-7
+goal-72
+goal-73
+goal-75
+goal-8
+goal-88
+goal11
+goal18
+goal3
+goal33
+goal52
+goal56
+goal7
+goal72
+goal73
+goal75
+goal8
+goal88
+goal_11
+goal_18
+goal_3
+goal_33
+goal_52
+goal_56
+goal_7
+goal_72
+goal_73
+goal_75
+goal_8
+goal_88
+kick
+kick 11
+kick 18
+kick 3
+kick 33
+kick 52
+kick 56
+kick 7
+kick 72
+kick 73
+kick 75
+kick 8
+kick 88
+kick-11
+kick-18
+kick-3
+kick-33
+kick-52
+kick-56
+kick-7
+kick-72
+kick-73
+kick-75
+kick-8
+kick-88
+kick11
+kick18
+kick3
+kick33
+kick52
+kick56
+kick7
+kick72
+kick73
+kick75
+kick8
+kick88
+kick_11
+kick_18
+kick_3
+kick_33
+kick_52
+kick_56
+kick_7
+kick_72
+kick_73
+kick_75
+kick_8
+kick_88
+oldglory
+oldglory 11
+oldglory 18
+oldglory 3
+oldglory 33
+oldglory 52
+oldglory 56
+oldglory 7
+oldglory 72
+oldglory 73
+oldglory 75
+oldglory 8
+oldglory 88
+oldglory-11
+oldglory-18
+oldglory-3
+oldglory-33
+oldglory-52
+oldglory-56
+oldglory-7
+oldglory-72
+oldglory-73
+oldglory-75
+oldglory-8
+oldglory-88
+oldglory11
+oldglory18
+oldglory3
+oldglory33
+oldglory52
+oldglory56
+oldglory7
+oldglory72
+oldglory73
+oldglory75
+oldglory8
+oldglory88
+oldglory_11
+oldglory_18
+oldglory_3
+oldglory_33
+oldglory_52
+oldglory_56
+oldglory_7
+oldglory_72
+oldglory_73
+oldglory_75
+oldglory_8
+oldglory_88
+points
+points 11
+points 18
+points 3
+points 33
+points 52
+points 56
+points 7
+points 72
+points 73
+points 75
+points 8
+points 88
+points-11
+points-18
+points-3
+points-33
+points-52
+points-56
+points-7
+points-72
+points-73
+points-75
+points-8
+points-88
+points11
+points18
+points3
+points33
+points52
+points56
+points7
+points72
+points73
+points75
+points8
+points88
+points_11
+points_18
+points_3
+points_33
+points_52
+points_56
+points_7
+points_72
+points_73
+points_75
+points_8
+points_88

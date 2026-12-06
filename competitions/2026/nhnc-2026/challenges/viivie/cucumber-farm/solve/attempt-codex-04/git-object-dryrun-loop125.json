@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-git-object-payloads/20260706-044519/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP125_GITOBJECT"
+  ],
+  "first": [
+    {
+      "body_len": 554,
+      "body_sha256": "119ab1c3279e3013ddac19302899e78b1990a7a5edacb243883ddf39a210cdb1",
+      "container_kind": "tree_duplicate_names",
+      "fieldset": "save_digest",
+      "inner_git_object_rank": 1,
+      "inner_git_object_score": 671,
+      "inner_len": 277,
+      "label": "62379_git_object_git_duplicate_fields_valid_then_rce_save_digest_tree_duplicate_names_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_git_object",
+      "note": "valid signed sample and RCE material are embedded in Git DIRC index paths, tree names, loose zlib objects, and pack-like blobs to target Git parser selection bugs",
+      "pattern": "git_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-git-object-payloads/20260706-044519/payloads/62379_git_object_git_duplicate_fields_valid_then_rce_save_digest_tree_duplicate_names_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 554,
+      "body_sha256": "9ec095b29182da84cbab95d0c79f38e97eb5d0dde4c3ee7f43d7df6352389865",
+      "container_kind": "tree_duplicate_names",
+      "fieldset": "payload_sig",
+      "inner_git_object_rank": 2,
+      "inner_git_object_score": 671,
+      "inner_len": 277,
+      "label": "62384_git_object_git_duplicate_fields_valid_then_rce_payload_sig_tree_duplicate_names_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_git_object",
+      "note": "valid signed sample and RCE material are embedded in Git DIRC index paths, tree names, loose zlib objects, and pack-like blobs to target Git parser selection bugs",
+      "pattern": "git_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-git-object-payloads/20260706-044519/payloads/62384_git_object_git_duplicate_fields_valid_then_rce_payload_sig_tree_duplicate_names_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 554,
+      "body_sha256": "86cbced37316fbf1220f5f3c970b37fa77081c6bc11b43dabef7c859818fc6f6",
+      "container_kind": "tree_duplicate_names",
+      "fieldset": "data_hash",
+      "inner_git_object_rank": 3,
+      "inner_git_object_score": 671,
+      "inner_len": 277,
+      "label": "62389_git_object_git_duplicate_fields_valid_then_rce_data_hash_tree_duplicate_names_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_git_object",
+      "note": "valid signed sample and RCE material are embedded in Git DIRC index paths, tree names, loose zlib objects, and pack-like blobs to target Git parser selection bugs",
+      "pattern": "git_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-git-object-payloads/20260706-044519/payloads/62389_git_object_git_duplicate_fields_valid_then_rce_data_hash_tree_duplicate_names_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 554,
+      "body_sha256": "0fd4755b2a1be87ac3670b22fe04120165cdad71abc43684c8de6fff6694de4d",
+      "container_kind": "tree_duplicate_names",
+      "fieldset": "inner",
+      "inner_git_object_rank": 4,
+      "inner_git_object_score": 671,
+      "inner_len": 277,
+      "label": "62393_git_object_git_full_inner_duplicate_valid_then_rce_inner_tree_duplicate_names_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_git_object",
+      "note": "valid signed sample and RCE material are embedded in Git DIRC index paths, tree names, loose zlib objects, and pack-like blobs to target Git parser selection bugs",
+      "pattern": "git_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-git-object-payloads/20260706-044519/payloads/62393_git_object_git_full_inner_duplicate_valid_then_rce_inner_tree_duplicate_names_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 554,
+      "body_sha256": "d9d546f848680a0fbf3599f455682cb865f507a662cf984afced0e9348402aa2",
+      "container_kind": "tree_duplicate_names",
+      "fieldset": "save_digest",
+      "inner_git_object_rank": 5,
+      "inner_git_object_score": 671,
+      "inner_len": 277,
+      "label": "62398_git_object_git_duplicate_fields_valid_then_rce_save_digest_tree_duplicate_names_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_git_object",
+      "note": "valid signed sample and RCE material are embedded in Git DIRC index paths, tree names, loose zlib objects, and pack-like blobs to target Git parser selection bugs",
+      "pattern": "git_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-git-object-payloads/20260706-044519/payloads/62398_git_object_git_duplicate_fields_valid_then_rce_save_digest_tree_duplicate_names_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    }
+  ]
+}

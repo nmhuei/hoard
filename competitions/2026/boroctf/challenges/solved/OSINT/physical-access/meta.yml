@@ -1,0 +1,6 @@
+name: "Physical Access >>"
+category: "OSINT"
+status: solved
+tier: T0
+flag: "boroCTF{sethc.exe}"
+solved_by: user

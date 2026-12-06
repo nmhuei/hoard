@@ -1,0 +1,40 @@
+
+Elf file type is DYN (Position-Independent Executable file)
+Entry point 0x1980
+There are 13 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  PHDR           0x000040 0x0000000000000040 0x0000000000000040 0x0002d8 0x0002d8 R   0x8
+  INTERP         0x000318 0x0000000000000318 0x0000000000000318 0x00001c 0x00001c R   0x1
+      [Requesting program interpreter: /lib64/ld-linux-x86-64.so.2]
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x000da8 0x000da8 R   0x1000
+  LOAD           0x001000 0x0000000000001000 0x0000000000001000 0x000c9d 0x000c9d R E 0x1000
+  LOAD           0x002000 0x0000000000002000 0x0000000000002000 0x006320 0x006320 R   0x1000
+  LOAD           0x008ab0 0x0000000000009ab0 0x0000000000009ab0 0x000568 0x000578 RW  0x1000
+  DYNAMIC        0x008d00 0x0000000000009d00 0x0000000000009d00 0x0001f0 0x0001f0 RW  0x8
+  NOTE           0x008260 0x0000000000008260 0x0000000000008260 0x000030 0x000030 R   0x8
+  NOTE           0x008290 0x0000000000008290 0x0000000000008290 0x000090 0x000090 R   0x4
+  GNU_PROPERTY   0x008260 0x0000000000008260 0x0000000000008260 0x000030 0x000030 R   0x8
+  GNU_EH_FRAME   0x0081a8 0x00000000000081a8 0x00000000000081a8 0x00002c 0x00002c R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x10
+  GNU_RELRO      0x008ab0 0x0000000000009ab0 0x0000000000009ab0 0x000550 0x000550 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     
+   01     .interp 
+   02     .interp .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rela.dyn .rela.plt 
+   03     .init .plt .plt.got .plt.sec .text .fini 
+   04     .rodata .whcms.aiwire .whcms.shape .whcms.pk.15 .whcms.pk.14 .whcms.pk.13 .whcms.pk.12 .whcms.pk.11 .whcms.pk.10 .whcms.pk.09 .whcms.pk.08 .whcms.pk.07 .whcms.pk.06 .whcms.pk.05 .whcms.pk.04 .whcms.pk.03 .whcms.pk.02 .whcms.pk.01 .whcms.pk.00 .eh_frame_hdr .eh_frame .note.gnu.property .note.ABI-tag .note.package 
+   05     .init_array .fini_array .data.rel.ro .dynamic .got .data .bss 
+   06     .dynamic 
+   07     .note.gnu.property 
+   08     .note.ABI-tag .note.package 
+   09     .note.gnu.property 
+   10     .eh_frame_hdr 
+   11     
+   12     .init_array .fini_array .data.rel.ro .dynamic .got 
+
+[stderr]
+readelf: Warning: Corrupt unit length (got 0x7fffffffffffffff expected at most 0x1008) in section .debug_info

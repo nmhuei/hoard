@@ -1,0 +1,8 @@
+component-nameconfused-component-auth
+wit-packageconfused:component-vault/auth@1.0.0
+memory
+verify
+cwit-component/v2
+package=confused:component-vault/auth@1.0.0
+export=verify(payload, proof) -> bool
+CCVM1@

@@ -1,0 +1,31 @@
+# Gopher's Adventure! — static cipher constants extracted from main.wasm
+# source: /Users/jeromequeck/CTF/competitions/greycat-2026-qualifiers/challenges/solved/teammate/gophers-adventure/handout/main.wasm
+
+## targets (magic X coords, []uint64)
+slice_header_addr = 7395440
+data_ptr          = 0x6601c0  len = 4
+values            = 0x100, 0x5555, 0x1234567, 0x67676767
+hex               = 0001000000000000555500000000000067452301000000006767676700000000
+
+## seed_key ([]byte)
+slice_header_addr = 7395472
+data_ptr          = 0x65f060  len = 16
+hex               = 9af46be32fff6e29a8fd3687274288b3
+
+## ciphertext ([]byte)
+slice_header_addr = 7395504
+data_ptr          = 0x660880  len = 39
+hex               = c561e742fc4411794c28ba19943a5628fd7ccc64b34d7e3d603bdb28877f412e834bc67fc3475c
+
+## sbox_A ([]byte)
+slice_header_addr = 7395568
+data_ptr          = 0x665860  len = 256
+hex               = 82cd3caee8e1ee00c1ab02a5110d4d77ff62cc398b657bb48ad61ce46df3bcd272ecc9199c24e30f942314b80ca9f401879812c827b7f2a6484b346147e06f20cad9ead8a1b34aa7b99ae24f844ea43728763ef7785193d5ac79cb5f741a7dc2758e05f5adfd9b405e86febd69ebd08d13681df610c76e832cdafc56d430fae7db3ae9bea86a707e5c3b882d4209e5c43f1f9f800a587f911715661636b27c9559ef1835f16b2bdd8fb1e6ba9660075ba2639ddf3d2e38b650262a97bbc0f021bf22b0fbedd74ccfdc5504de459e5489aa6c85b564464941995d067371a3d3921ec31ba053337a812f5acef9d132310b254303670852aff88c0e29c6449057c5
+is_permutation    = True
+
+## sbox_B ([]byte)
+slice_header_addr = 7395600
+data_ptr          = 0x665960  len = 256
+hex               = 072f0af2ca62daaef48d94ef2c0df927740c32702a999b98a2235de21a72e0913fbfc12925f0b93450fabaa6788bb5e87deeede53aa39c4fb613818902b4529067d78cf1fcccd53c38d64639c60e4d4bb855f5e4cec97bfe95a0e9af88d9685bad3b11b1d4159af3716c85a5d11c763e86dc20db5c60510f5459e6169e5e879693e700774cd269308acf1814f86f61a8fd97df56289facbb31d8496624b2cd92e344b0dd4e0b3747842dd009586403f6c2a99d4517d3b7352b48abbc1e6b83c0bd085fe18ffffb753322405a1201eac76eec1fde7c5719c543417980c8a7cbb33d054a261b8eaa7f0482426d21c406a1bea4361d2e637353f7eb7ec37a656a10
+is_permutation    = True
+

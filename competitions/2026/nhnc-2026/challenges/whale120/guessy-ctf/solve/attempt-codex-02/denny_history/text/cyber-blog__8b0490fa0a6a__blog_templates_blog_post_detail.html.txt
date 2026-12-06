@@ -1,0 +1,207 @@
+<!-- repo=cyber-blog path=blog/templates/blog/post_detail.html sha=8b0490fa0a6a6340824198aa11496556e88ba818 reason=head_or_interesting_path -->
+{% load static %} <!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ post.title }}</title>
+    <link rel="stylesheet" href="{% static 'blog/css/style.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-okaidia.min.css" rel="stylesheet" />
+    
+    <style>
+        /* 針對 Markdown 產生的內容做賽博風格的微調 */
+        .post-content h2, .post-content h3 {
+            color: var(--cp-yellow);
+            margin-top: 30px;
+            border-bottom: 1px dashed #333;
+            padding-bottom: 5px;
+        }
+        .post-content p { color: #ddd; }
+        .post-content a {
+            color: var(--cp-cyan);
+            text-decoration: none;
+            border-bottom: 1px solid var(--cp-cyan);
+        }
+        .post-content a:hover {
+            background: var(--cp-cyan);
+            color: #000;
+        }
+        /* 程式碼區塊外框 */
+        .post-content pre {
+            border: 1px solid #333 !important;
+            border-left: 3px solid var(--cp-magenta) !important;
+            border-radius: 0 !important;
+            background: #0d0d0d !important;
+        }
+
+        /* --- 燈箱專屬 CSS 開始 --- */
+        .cyber-lightbox {
+            display: none; 
+            position: fixed;
+            z-index: 9999;
+            padding-top: 50px;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.85); 
+            backdrop-filter: blur(5px); 
+        }
+
+        .lightbox-content {
+            margin: auto;
+            display: block;
+            max-width: 85%;
+            max-height: 85vh; 
+            border: 2px solid #0ff; 
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.6); 
+            animation: zoomIn 0.3s ease; 
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 40px;
+            color: #f0f; 
+            font-size: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .lightbox-close:hover {
+            color: #0ff;
+            text-shadow: 0 0 15px #0ff;
+        }
+
+        @keyframes zoomIn {
+            from {transform: scale(0.8); opacity: 0;}
+            to {transform: scale(1); opacity: 1;}
+        }
+
+        /* 讓所有文章內的圖片都可以被點擊 */
+        main img {
+            cursor: zoom-in;
+            transition: 0.3s;
+        }
+        main img:hover {
+            opacity: 0.8;
+            box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+        }
+        /* --- 燈箱專屬 CSS 結束 --- */
+    </style>
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cyber-dashboard">
+        <aside class="sidebar">
+            <div class="cyber-box links-box">
+                <a href="{% url 'post_list' %}" class="cyber-link yellow">
+                    <i class="ri-arrow-left-line"></i> RETURN_HOME
+                </a>
+            </div>
+        </aside>
+
+       <main class="main-feed">
+            <section class="cyber-box">
+                <div class="top-hud">
+                    <h1 class="cyan-text">{{ post.title }}</h1>
+                </div>
+                
+                <div style="margin: 20px 0; color: #888; font-size: 0.9rem;">
+                    <span class="tag cyan-border">{{ post.get_category_display }}</span> | 
+                    <span>>> DATE: {{ post.created_at|date:"Y-m-d H:i" }}</span>
+                    <span>| >> VIEWS: {{ post.views }}</span>
+                </div>
+
+                {% if post.image %}
+                <div style="width: 100%; margin-bottom: 30px; border: 1px solid #333; background: #050505; display: flex; justify-content: center; align-items: center; overflow: hidden;">
+                    <img src="{{ post.image.url }}" style="max-width: 100%; max-height: 500px; object-fit: contain;" alt="{{ post.title }}">
+                </div>
+                {% endif %}
+
+                <div class="post-content" id="rendered-content" style="line-height: 1.8; font-size: 1.1rem;">
+                    >> DECRYPTING_DATA...
+                </div>
+
+                {% if post.images.all %}
+                <div style="margin-top: 50px; border-top: 2px dashed #333; padding-top: 20px;">
+                    <h3 style="color: var(--cp-magenta); font-family: 'Rajdhani'; margin-bottom: 20px;">>> ATTACHED_DATA [附圖]</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px;">
+                        {% for img in post.images.all %}
+                        <div class="cyber-box" style="padding: 10px; border-color: #222; background: #0a0a0a;">
+                            <img src="{{ img.image.url }}" alt="{{ img.caption }}" style="width: 100%; height: auto; border: 1px solid #333; display: block;">
+                            {% if img.caption %}
+                                <div style="color: var(--cp-yellow); font-size: 0.85rem; margin-top: 10px; font-family: 'Rajdhani'; border-left: 2px solid var(--cp-yellow); padding-left: 8px;">
+                                    > {{ img.caption }}
+                                </div>
+                            {% endif %}
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+                {% endif %}
+
+            </section>
+        </main>
+    </div>
+    
+    <div id="cyberLightbox" class="cyber-lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="enlargedImg">
+    </div>
+
+    <script src="{% static 'blog/js/script.js' %}"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-css.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. 安全地從 Django 取得最原始的 Markdown 文字
+            const rawText = "{{ post.content|escapejs }}";
+            
+            // 2. 用 marked.js 解析它，並塞進畫面裡
+            const contentDiv = document.getElementById('rendered-content');
+            contentDiv.innerHTML = marked.parse(rawText);
+            
+            // 3. 呼叫 Prism.js，強迫它給程式碼上色
+            Prism.highlightAll();
+
+            // ==========================================
+            // 4. 啟動 Cyberpunk 圖片燈箱 (放在這裡才能抓到解析後的圖片)
+            // ==========================================
+            const lightbox = document.getElementById("cyberLightbox");
+            const enlargedImg = document.getElementById("enlargedImg");
+            const closeBtn = document.querySelector(".lightbox-close");
+
+            // 抓取主要內容區內的所有圖片 (包含主圖、Markdown內的圖、附圖)
+            const images = document.querySelectorAll("main img"); 
+
+            images.forEach(img => {
+                img.onclick = function() {
+                    lightbox.style.display = "flex"; // 使用 flex 置中
+                    enlargedImg.src = this.src;      // 複製圖片網址
+                }
+            });
+
+            // 關閉按鈕
+            closeBtn.onclick = function() {
+                lightbox.style.display = "none";
+            }
+
+            // 點擊黑底也能關閉
+            lightbox.onclick = function(event) {
+                if (event.target !== enlargedImg) {
+                    lightbox.style.display = "none";
+                }
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-pdf-metadata-payloads/20260706-031213/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP105_PDFMETA"
+  ],
+  "first": [
+    {
+      "body_len": 2634,
+      "body_sha256": "e695da9bdd8a57c2534390e188bdce15b570b49276a0e69102be92703054cf89",
+      "fieldset": "inner",
+      "inner_len": 1317,
+      "inner_pdf_metadata_rank": 1,
+      "inner_pdf_metadata_score": 668,
+      "label": "43734_pdf_meta_pdf_full_inner_valid_then_rce_groups_inner_flate_metadata_stream_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pdf_metadata",
+      "note": "valid signed sample and RCE material are embedded in PDF Info/XMP/metadata streams to target object parser selection bugs",
+      "pattern": "pdf_full_inner_valid_then_rce_groups",
+      "pdf_kind": "flate_metadata_stream",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pdf-metadata-payloads/20260706-031213/payloads/43734_pdf_meta_pdf_full_inner_valid_then_rce_groups_inner_flate_metadata_stream_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2642,
+      "body_sha256": "332c7b0f0fe09f1bbf3bc84e4c3e55634ca476aa71eca04bd32e8a44c12da32c",
+      "fieldset": "data_hash",
+      "inner_len": 1321,
+      "inner_pdf_metadata_rank": 2,
+      "inner_pdf_metadata_score": 668,
+      "label": "43731_pdf_meta_pdf_duplicate_fields_valid_then_rce_data_hash_flate_metadata_stream_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pdf_metadata",
+      "note": "valid signed sample and RCE material are embedded in PDF Info/XMP/metadata streams to target object parser selection bugs",
+      "pattern": "pdf_duplicate_fields_valid_then_rce",
+      "pdf_kind": "flate_metadata_stream",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pdf-metadata-payloads/20260706-031213/payloads/43731_pdf_meta_pdf_duplicate_fields_valid_then_rce_data_hash_flate_metadata_stream_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2644,
+      "body_sha256": "9891992810d27b9af723416576ebdf441f5c17e5ad25d32f4998aece9f23f637",
+      "fieldset": "payload_sig",
+      "inner_len": 1322,
+      "inner_pdf_metadata_rank": 3,
+      "inner_pdf_metadata_score": 668,
+      "label": "43726_pdf_meta_pdf_duplicate_fields_valid_then_rce_payload_sig_flate_metadata_stream_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pdf_metadata",
+      "note": "valid signed sample and RCE material are embedded in PDF Info/XMP/metadata streams to target object parser selection bugs",
+      "pattern": "pdf_duplicate_fields_valid_then_rce",
+      "pdf_kind": "flate_metadata_stream",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pdf-metadata-payloads/20260706-031213/payloads/43726_pdf_meta_pdf_duplicate_fields_valid_then_rce_payload_sig_flate_metadata_stream_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2646,
+      "body_sha256": "8a3ed601305db274bd4c7edc1034e001c2a2313416e9e596af8a44e5b4fa67e0",
+      "fieldset": "save_digest",
+      "inner_len": 1323,
+      "inner_pdf_metadata_rank": 4,
+      "inner_pdf_metadata_score": 668,
+      "label": "43721_pdf_meta_pdf_duplicate_fields_valid_then_rce_save_digest_flate_metadata_stream_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pdf_metadata",
+      "note": "valid signed sample and RCE material are embedded in PDF Info/XMP/metadata streams to target object parser selection bugs",
+      "pattern": "pdf_duplicate_fields_valid_then_rce",
+      "pdf_kind": "flate_metadata_stream",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pdf-metadata-payloads/20260706-031213/payloads/43721_pdf_meta_pdf_duplicate_fields_valid_then_rce_save_digest_flate_metadata_stream_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2646,
+      "body_sha256": "36a682ffc15fe55cf36ffafa7fc2c4243aed2110152d7f68077a403eb40124b0",
+      "fieldset": "inner",
+      "inner_len": 1323,
+      "inner_pdf_metadata_rank": 5,
+      "inner_pdf_metadata_score": 668,
+      "label": "43772_pdf_meta_pdf_full_inner_valid_then_rce_groups_inner_flate_metadata_stream_xml_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pdf_metadata",
+      "note": "valid signed sample and RCE material are embedded in PDF Info/XMP/metadata streams to target object parser selection bugs",
+      "pattern": "pdf_full_inner_valid_then_rce_groups",
+      "pdf_kind": "flate_metadata_stream",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pdf-metadata-payloads/20260706-031213/payloads/43772_pdf_meta_pdf_full_inner_valid_then_rce_groups_inner_flate_metadata_stream_xml_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "xml"
+    }
+  ]
+}

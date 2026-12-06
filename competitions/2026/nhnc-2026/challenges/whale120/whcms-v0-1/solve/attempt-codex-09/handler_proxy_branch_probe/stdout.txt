@@ -1,0 +1,535 @@
+{
+  "loadError": null,
+  "routeSummary": [
+    {
+      "path": "/",
+      "methods": {
+        "get": true
+      },
+      "stack": 1
+    },
+    {
+      "path": "/post/:id",
+      "methods": {
+        "get": true
+      },
+      "stack": 1
+    },
+    {
+      "path": "/login",
+      "methods": {
+        "get": true
+      },
+      "stack": 1
+    },
+    {
+      "path": "/logout",
+      "methods": {
+        "get": true
+      },
+      "stack": 1
+    },
+    {
+      "path": "/dashboard",
+      "methods": {
+        "get": true
+      },
+      "stack": 2
+    },
+    {
+      "path": "/upload",
+      "methods": {
+        "post": true
+      },
+      "stack": 3
+    },
+    {
+      "path": "/dashboard/posts",
+      "methods": {
+        "post": true
+      },
+      "stack": 2
+    },
+    {
+      "path": "/public-key",
+      "methods": {
+        "get": true
+      },
+      "stack": 1
+    }
+  ],
+  "handlerSourceKinds": [
+    {
+      "path": "/",
+      "name": "",
+      "strHead": "function () { [native code] }"
+    },
+    {
+      "path": "/post/:id",
+      "name": "",
+      "strHead": "function () { [native code] }"
+    },
+    {
+      "path": "/login",
+      "name": "",
+      "strHead": "function () { [native code] }"
+    },
+    {
+      "path": "/logout",
+      "name": "",
+      "strHead": "function () { [native code] }"
+    },
+    {
+      "path": "/dashboard",
+      "name": "requireLogin",
+      "strHead": "function requireLogin() { [native code] }"
+    },
+    {
+      "path": "/dashboard",
+      "name": "",
+      "strHead": "function () { [native code] }"
+    },
+    {
+      "path": "/upload",
+      "name": "requireLogin",
+      "strHead": "function requireLogin() { [native code] }"
+    },
+    {
+      "path": "/upload",
+      "name": "multerMiddleware",
+      "strHead": "function multerMiddleware() { [native code] }"
+    },
+    {
+      "path": "/upload",
+      "name": "",
+      "strHead": "function () { [native code] }"
+    },
+    {
+      "path": "/dashboard/posts",
+      "name": "requireLogin",
+      "strHead": "function requireLogin() { [native code] }"
+    },
+    {
+      "path": "/dashboard/posts",
+      "name": "",
+      "strHead": "function () { [native code] }"
+    },
+    {
+      "path": "/public-key",
+      "name": "",
+      "strHead": "function () { [native code] }"
+    }
+  ],
+  "directRunLabels": [
+    {
+      "label": "root direct magic",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: Cannot read properties of undefined (reading 'slice')\n    at /snapshot/chal/src/server.js\n    at Array.map (<anonymous>)\n    at /snapshot/chal/src/server.js\n    at async next (/work/solve/attempt-codex-09/handler_proxy_branch_probe/generated_proxy_harness.js:345:50)\n    at async invokeRoute (/work/solve/attempt-codex-09/handler_proxy_branch_probe/generated_proxy_harness.js:350:3)\n    at async /work/solve/attempt-codex-09/handler_proxy_branch_probe/generated_proxy_harness.js:499:21"
+        ]
+      ]
+    },
+    {
+      "label": "post direct magic",
+      "statusCode": 200,
+      "events": [
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>hello - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/\">Announcements</a><a href=\"/login\">Sign in</a></nav>\n  </header>\n  <main class=\"shell\">\n      <article class=\"panel article\">\n        <p class=\"muted\">undefined by reader</p>\n        <h1>hello</h1>\n        <p>body</p>\n      </article></main>\n</body>\n</html>"
+        ]
+      ]
+    },
+    {
+      "label": "login direct magic",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/server.js\n    at next (/work/solve/attempt-codex-09/handler_proxy_branch_probe/generated_proxy_harness.js:344:19)\n    at invokeRoute (/work/solve/attempt-codex-09/handler_proxy_branch_probe/generated_proxy_harness.js:350:9)\n    at /work/solve/attempt-codex-09/handler_proxy_branch_probe/generated_proxy_harness.js:499:27"
+        ]
+      ]
+    },
+    {
+      "label": "public-key direct magic",
+      "statusCode": 200,
+      "events": [
+        [
+          "sendFile",
+          "/app/config/uov_public.bin"
+        ]
+      ]
+    },
+    {
+      "label": "dashboard unauth magic",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/login"
+        ]
+      ]
+    },
+    {
+      "label": "upload unauth magic",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/login"
+        ]
+      ]
+    },
+    {
+      "label": "posts unauth magic",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/login"
+        ]
+      ]
+    }
+  ],
+  "appRunLabels": [
+    {
+      "label": "app root magic",
+      "statusCode": 500,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "status",
+          500
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Error - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/\">Announcements</a><a href=\"/login\">Sign in</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Server error</h1></section></main>\n</body>\n</html>"
+        ],
+        [
+          "timeout"
+        ]
+      ]
+    },
+    {
+      "label": "app post magic",
+      "statusCode": 200,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>hello - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/\">Announcements</a><a href=\"/login\">Sign in</a></nav>\n  </header>\n  <main class=\"shell\">\n      <article class=\"panel article\">\n        <p class=\"muted\">undefined by reader</p>\n        <h1>hello</h1>\n        <p>body</p>\n      </article></main>\n</body>\n</html>"
+        ],
+        [
+          "timeout"
+        ]
+      ]
+    },
+    {
+      "label": "app login magic",
+      "statusCode": 200,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "setHeader",
+          "Content-Type",
+          "text/html; charset=utf-8"
+        ],
+        [
+          "send",
+          "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Sign in - WhCMS</title><link rel=\"stylesheet\" href=\"/assets/style.css\"></head><body><header class=\"topbar\"><a class=\"brand\" href=\"/\">WhCMS</a><nav><a href=\"/\">Announcements</a><a href=\"/login\">Sign in</a></nav></header><main class=\"shell auth-shell\"><section class=\"panel auth-panel\"><h1>Sign in</h1><p class=\"error\">Invalid username or password.</p><form class=\"form\" action=\"/login\"><label>Username</label> <input name=\"username\" value=\"whale\" autocomplete=\"username\" required> <label>Password</label> <input type=\"password\" name=\"password\" autocomplete=\"current-password\" required> <button type=\"submit\">Sign in</button></form></section></main></body></html>"
+        ],
+        [
+          "timeout"
+        ]
+      ]
+    },
+    {
+      "label": "app public-key magic",
+      "statusCode": 200,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "sendFile",
+          "/app/config/uov_public.bin"
+        ],
+        [
+          "timeout"
+        ]
+      ]
+    },
+    {
+      "label": "app dashboard unauth magic",
+      "statusCode": 200,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "redirect",
+          "/login"
+        ],
+        [
+          "timeout"
+        ]
+      ]
+    },
+    {
+      "label": "app upload unauth magic",
+      "statusCode": 200,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "redirect",
+          "/login"
+        ],
+        [
+          "timeout"
+        ]
+      ]
+    }
+  ],
+  "dbSql": [
+    "openDb",
+    "SELECT id, title, body, created_at FROM posts WHERE public = 1 ORDER BY id DESC",
+    "close",
+    "openDb",
+    "SELECT id, title, body, author, created_at FROM posts WHERE id = ? AND public = 1",
+    "close",
+    "openDb",
+    "SELECT id, title, body, created_at FROM posts WHERE public = 1 ORDER BY id DESC",
+    "close",
+    "openDb",
+    "SELECT id, title, body, author, created_at FROM posts WHERE id = ? AND public = 1",
+    "close",
+    "openDb",
+    "SELECT id, username, role, password_hash FROM users WHERE username = ?",
+    "close"
+  ],
+  "fsOps": [
+    {
+      "op": "realpathSync",
+      "file": "/app/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/app"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/app/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/app/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/app/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/app"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/app/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/app/views/login.html"
+    }
+  ],
+  "fetchLog": [],
+  "childProcessLog": [],
+  "accessedProps": [
+    "post:params.id",
+    "app-root:headers.transfer-encoding",
+    "app-root:headers.content-type",
+    "app-root:cookies.sid",
+    "app-post:headers.transfer-encoding",
+    "app-post:headers.content-type",
+    "app-post:cookies.sid",
+    "app-login:headers.transfer-encoding",
+    "app-login:headers.content-type",
+    "app-login:cookies.sid",
+    "app-pubkey:headers.transfer-encoding",
+    "app-pubkey:headers.content-type",
+    "app-pubkey:cookies.sid",
+    "app-dash:headers.transfer-encoding",
+    "app-dash:headers.content-type",
+    "app-upload:headers.transfer-encoding",
+    "app-upload:headers.content-type",
+    "app-root:cookies.toJSON",
+    "app-root:cookies:ownKeys.",
+    "app-root:cookies.debug",
+    "app-root:cookies.dev",
+    "app-root:cookies.test",
+    "app-root:cookies.admin",
+    "app-root:cookies.preview",
+    "app-root:cookies.raw",
+    "app-root:cookies.download",
+    "app-root:cookies.render",
+    "app-root:cookies.file",
+    "app-root:cookies.filename",
+    "app-root:cookies.path",
+    "app-root:cookies.filepath",
+    "app-root:cookies.name",
+    "app-root:cookies.folder",
+    "app-root:cookies.dir",
+    "app-root:cookies.url",
+    "app-root:cookies.uri",
+    "app-root:cookies.target",
+    "app-root:cookies.cmd",
+    "app-root:cookies.command",
+    "app-root:cookies.exec",
+    "app-root:cookies.shell",
+    "app-root:cookies.username",
+    "app-root:cookies.user",
+    "app-root:cookies.role",
+    "app-root:cookies.password",
+    "app-root:cookies.public",
+    "app-root:cookies.id",
+    "app-root:cookies.post",
+    "app-root:cookies.key",
+    "app-root:cookies.token",
+    "app-root:cookies.signer",
+    "app-post:cookies.toJSON",
+    "app-post:cookies:ownKeys.",
+    "app-post:cookies.debug",
+    "app-post:cookies.dev",
+    "app-post:cookies.test",
+    "app-post:cookies.admin",
+    "app-post:cookies.preview",
+    "app-post:cookies.raw",
+    "app-post:cookies.download",
+    "app-post:cookies.render",
+    "app-post:cookies.file",
+    "app-post:cookies.filename",
+    "app-post:cookies.path",
+    "app-post:cookies.filepath",
+    "app-post:cookies.name",
+    "app-post:cookies.folder",
+    "app-post:cookies.dir",
+    "app-post:cookies.url",
+    "app-post:cookies.uri",
+    "app-post:cookies.target",
+    "app-post:cookies.cmd",
+    "app-post:cookies.command",
+    "app-post:cookies.exec",
+    "app-post:cookies.shell",
+    "app-post:cookies.username",
+    "app-post:cookies.user",
+    "app-post:cookies.role",
+    "app-post:cookies.password",
+    "app-post:cookies.public",
+    "app-post:cookies.id",
+    "app-post:cookies.post",
+    "app-post:cookies.key",
+    "app-post:cookies.token",
+    "app-post:cookies.signer",
+    "app-login:cookies.toJSON",
+    "app-login:cookies:ownKeys.",
+    "app-login:cookies.debug",
+    "app-login:cookies.dev",
+    "app-login:cookies.test",
+    "app-login:cookies.admin",
+    "app-login:cookies.preview",
+    "app-login:cookies.raw",
+    "app-login:cookies.download",
+    "app-login:cookies.render",
+    "app-login:cookies.file",
+    "app-login:cookies.filename",
+    "app-login:cookies.path",
+    "app-login:cookies.filepath",
+    "app-login:cookies.name",
+    "app-login:cookies.folder",
+    "app-login:cookies.dir",
+    "app-login:cookies.url",
+    "app-login:cookies.uri",
+    "app-login:cookies.target",
+    "app-login:cookies.cmd",
+    "app-login:cookies.command",
+    "app-login:cookies.exec",
+    "app-login:cookies.shell",
+    "app-login:cookies.username",
+    "app-login:cookies.user",
+    "app-login:cookies.role",
+    "app-login:cookies.password",
+    "app-login:cookies.public",
+    "app-login:cookies.id",
+    "app-login:cookies.post",
+    "app-login:cookies.key",
+    "app-login:cookies.token",
+    "app-login:cookies.signer",
+    "app-pubkey:cookies.toJSON",
+    "app-pubkey:cookies:ownKeys.",
+    "app-pubkey:cookies.debug",
+    "app-pubkey:cookies.dev",
+    "app-pubkey:cookies.test",
+    "app-pubkey:cookies.admin",
+    "app-pubkey:cookies.preview",
+    "app-pubkey:cookies.raw",
+    "app-pubkey:cookies.download",
+    "app-pubkey:cookies.render",
+    "app-pubkey:cookies.file",
+    "app-pubkey:cookies.filename",
+    "app-pubkey:cookies.path",
+    "app-pubkey:cookies.filepath",
+    "app-pubkey:cookies.name",
+    "app-pubkey:cookies.folder",
+    "app-pubkey:cookies.dir",
+    "app-pubkey:cookies.url",
+    "app-pubkey:cookies.uri",
+    "app-pubkey:cookies.target",
+    "app-pubkey:cookies.cmd",
+    "app-pubkey:cookies.command",
+    "app-pubkey:cookies.exec",
+    "app-pubkey:cookies.shell",
+    "app-pubkey:cookies.username",
+    "app-pubkey:cookies.user",
+    "app-pubkey:cookies.role",
+    "app-pubkey:cookies.password",
+    "app-pubkey:cookies.public",
+    "app-pubkey:cookies.id",
+    "app-pubkey:cookies.post",
+    "app-pubkey:cookies.key",
+    "app-pubkey:cookies.token",
+    "app-pubkey:cookies.signer"
+  ],
+  "termCounts": {
+    "readflag": 24,
+    "flag.txt": 16,
+    "/flag": 16,
+    "child_process": 0,
+    "exec": 8,
+    "spawn": 0,
+    "sign-token": 16,
+    "signer_secret": 0,
+    "uov_private": 0,
+    "sendFile": 2,
+    "fetch": 1
+  }
+}

@@ -1,0 +1,4 @@
+TypeError: Cannot read properties of undefined (reading 'slice')
+    at /snapshot/chal/src/server.js
+    at Array.map (<anonymous>)
+    at /snapshot/chal/src/server.js

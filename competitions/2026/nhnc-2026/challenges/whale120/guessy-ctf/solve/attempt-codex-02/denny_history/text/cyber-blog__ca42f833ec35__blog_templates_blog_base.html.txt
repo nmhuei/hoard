@@ -1,0 +1,107 @@
+<!-- repo=cyber-blog path=blog/templates/blog/base.html sha=ca42f833ec3570c5a28e6fb1603a65c93f15fce8 reason=head_or_interesting_path -->
+{% load static %}
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}System Root{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'blog/css/style.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=VT323&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23fcee0a'/><path d='M32 8 L8 32 L32 56 L56 32 Z' fill='none' stroke='%23000' stroke-width='4'/><rect x='24' y='24' width='16' height='16' fill='%23000'/><path d='M32 8 V16 M8 32 H16 M32 56 V48 M56 32 H48' stroke='%23000' stroke-width='4'/></svg>">
+    
+    <style>
+        .no-img-bg {
+            width: 100%; height: 100%; background: #111;
+            display: flex; align-items: center; justify-content: center;
+            border: 1px dashed #333; color: #555; font-family: 'Rajdhani';
+        }
+        .link-btn { cursor: pointer; display: inline-block; text-decoration: none; }
+        .link-btn:hover { text-decoration: underline; }
+        /* 私密專區按鈕樣式 */
+        .cyber-link.magenta { border-color: #ff003c; color: #ff003c; }
+        .cyber-link.magenta:hover { background: #ff003c; color: #000; box-shadow: 0 0 15px #ff003c; }
+        
+        /* 驗證碼圖片樣式 */
+        .captcha { cursor: pointer; border: 1px solid #00f0ff; margin-left: 10px; vertical-align: middle; }
+        .captcha:hover { opacity: 0.8; }
+    </style>
+</head>
+<body>
+    <div id="cyber-loader">
+        <div class="loader-text">>> SYSTEM_BOOTING... <span id="loading-dots"></span></div>
+        <div class="loader-bar"></div>
+    </div>
+
+    <div class="noise-bg"></div>
+    <div class="scanlines"></div>
+    <div class="cursor"></div>
+
+    <div class="cyber-dashboard">
+        <aside class="sidebar">
+            <div class="cyber-box profile-box">
+                <div class="glitch-img-container">
+                    <img src="{% static 'blog/images/125571606.jpeg' %}" alt="Avatar" class="profile-img" onerror="this.src='https://placehold.co/150x150/fcee0a/000?text=Denny'">
+                    <div class="img-overlay"></div>
+                </div>
+                <div class="profile-details">
+                    <h2 class="yellow-text">DENNY (吳典哲)</h2>
+                    <p class="role">LVL.5 網路白癡</p>
+                    <div class="hp-bar-container">
+                        <span>HP</span><div class="hp-bar"><div class="hp-fill" style="width: 100%;"></div></div>
+                    </div>
+                    <div class="xp-bar-container">
+                        <span>XP</span><div class="xp-bar"><div class="xp-fill" style="width: 65%;"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cyber-box music-player">
+                <div class="decor-label">music-player</div>
+                <div class="equalizer">
+                    <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+                    <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+                </div>
+                <div class="player-controls">
+                    <i class="ri-skip-back-fill"></i>
+                    <i class="ri-play-fill yellow-text"></i>
+                    <i class="ri-skip-forward-fill"></i>
+                </div>
+            </div>
+
+            <div class="cyber-box links-box">
+                <a href="https://github.com/denny200897" target="_blank" class="cyber-link">
+                    <i class="ri-github-fill"></i> GO MY GITHUB
+                </a>
+                <a href="mailto:dennyjick@gmail.com" class="cyber-link cyan">
+                    <i class="ri-mail-send-fill"></i> CONTACT_ME
+                </a>
+                <a href="{% url 'secret_login' %}" class="cyber-link magenta">
+                    <i class="ri-lock-2-fill"></i> SECRET_ZONE
+                </a>
+                <a href="{% url 'post_list' %}" class="cyber-link">
+                    <i class="ri-home-4-fill"></i> BACK TO HOME
+                </a>
+            </div>
+
+            <div class="system-logs">
+                <p>> IP: 127.0.0.1</p>
+                <p>> LOC: TAIWAN</p>
+                <p>> STATUS: ONLINE</p>
+            </div>
+        </aside>
+
+        <main class="main-feed">
+            {% block content %}
+            {% endblock %}
+            
+            <footer class="mini-footer">
+                Copyright © 2025 by Denny. All rights reserved.
+            </footer>
+        </main>
+    </div>
+
+    <script src="{% static 'blog/js/script.js' %}"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> </body>
+</html>

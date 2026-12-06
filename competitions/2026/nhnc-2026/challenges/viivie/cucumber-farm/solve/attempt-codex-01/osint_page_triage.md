@@ -1,0 +1,87 @@
+# Saved public profile page triage
+
+Saved pages: 100
+Interesting after generic-page filtering: 12
+
+- `osint_profile_pages/bahamut-home_stu990450.html` title='shin的小屋首頁 - 巴哈姆特' clues=['stu990450', 'shin'] flags=[]
+  - stu990450: circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 勇者資訊 帳號： stu990450 暱稱： shin 稱號： 只知k
+  - stu990450: 牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 勇者資訊 帳號： stu990450 暱稱： shin 稱號： 只知kuso的小平民 LV-／-／- 巴幣：- GP：- 被贊助 - 勇者紅心： - HP： HP：717 / 717 MP： MP：648 / 648 
+  - shin: shin的小屋首頁 - 巴哈姆特 最近閱覽 我的哈啦板 通知 聊天 N 註冊 登入 我的小屋 個人捷徑 0 GP 0 巴幣 0 贊助 每日簽到 我的收藏 我的公會 我的信箱 更換造型 創作者後台 闇黑模式 設定 登出 通知 訂閱 查看全部 查看全部 巴哈姆特 Now! - 我的聊天列表 好友 下載Now! APP 首頁 追蹤內
+  - shin: 0週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 勇者資訊 帳號： stu990450 暱稱：
+  - url: https://ani.gamer.com.tw
+  - url: https://avatar1.gamer.com.tw/
+  - url: https://avatar1.gamer.com.tw/wardrobe.php
+- `osint_profile_pages/bahamut-home_stu990450shin.html` title='會員登入頁 - 巴哈姆特' clues=[] flags=[]
+- `osint_profile_pages/gist_viivie.html` title='viivie’s gists · GitHub' clues=['viivie'] flags=[]
+  - viivie: viivie’s gists · GitHub Skip to content --> Search Gists Search Gists All gists Back to GitHub Sign in Sign up Sign in Sign up You signed in with another tab or windo
+  - viivie: session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Instantly share code, notes, and snippets. viivie viivie 0 followers · 1 following View GitHub Profile All gists 0 viivie doesn’t have any publ
+- `osint_profile_pages/gist_wakabamutsumi.html` title='WakabaMutsumi’s gists · GitHub' clues=['mutsumi', 'wakaba'] flags=[]
+  - mutsumi: WakabaMutsumi’s gists · GitHub Skip to content --> Search Gists Search Gists All gists Back to GitHub Sign in Sign up Sign in Sign up You signed in with another tab or windo
+  - mutsumi: n. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Instantly share code, notes, and snippets. WakabaMutsumi View GitHub Profile All gists 0 WakabaMutsumi doesn’t have any public gists yet. Footer © 20
+  - wakaba: WakabaMutsumi’s gists · GitHub Skip to content --> Search Gists Search Gists All gists Back to GitHub Sign in Sign up Sign in Sign up You signed in with another tab o
+  - wakaba: session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert {{ message }} Instantly share code, notes, and snippets. WakabaMutsumi View GitHub Profile All gists 0 WakabaMutsumi doesn’t have any public gists yet. Foote
+- `osint_profile_pages/hackmd_viivie.html` title='viivie - HackMD' clues=['viivie'] flags=[]
+  - viivie: viivie - HackMD Create a note from template Create a note from template Oops... This template has been removed or transferred. Use this template Sign in Upgrade All A
+- `osint_profile_pages/linktree_viivie.html` title='viivie | Linktree' clues=['viivie'] flags=[]
+  - viivie: viivie | Linktree viivie DAFTAR HADIR SISWA DAFTAR HADIR SISWA MATERI KELAS 9 MATERI KELAS 9 VIDEO PEMBELAJARAN VIDEO PEMBELAJARAN POWER POINT POWER POINT QUIZ QUIZ J
+  - viivie: viivie | Linktree viivie DAFTAR HADIR SISWA DAFTAR HADIR SISWA MATERI KELAS 9 MATERI KELAS 9 VIDEO PEMBELAJARAN VIDEO PEMBELAJARAN POWER POINT POWER POINT QUIZ QUIZ Join viivie on Link
+- `osint_profile_pages/plurk_stu990450.html` title='shin5575 [stu990450] - Plurk' clues=['stu990450', 'shin'] flags=[]
+  - stu990450: shin5575 [stu990450] - Plurk Sign in Register your plurk account for free stu990450 All plurks shin5575 @stu990450 not stating / other 把blogspot當圖床用了 Blog → 趙元館 動圖/繪圖委託可以至clibo cl
+  - stu990450: shin5575 [stu990450] - Plurk Sign in Register your plurk account for free stu990450 All plurks shin5575 @stu990450 not stating / other 把blogspot當圖床用了 Blog → 趙元館 動圖/繪圖委託可以至clibo clibo → shin | Clibo 同人委託平台 Tainan City, Taiwan Stats Karma: 0.00 
+  - shin: shin5575 [stu990450] - Plurk Sign in Register your plurk account for free stu990450 All plurks shin5575 @stu990450 not stating / other 把blogspot當圖床用了 Blog → 趙元館 動圖/
+  - shin: shin5575 [stu990450] - Plurk Sign in Register your plurk account for free stu990450 All plurks shin5575 @stu990450 not stating / other 把blogspot當圖床用了 Blog → 趙元館 動圖/繪圖委託可以至clibo clibo → shin | Clibo 同人委託平台 Tainan City, Taiwan Stats Karma: 0.00 Profile views 56
+  - url: https://avatars.plurk.com/14986994-big75659073.jpg
+- `osint_profile_pages/plurk_stu990450shin.html` title='User Not Found! - Plurk' clues=['stu990450', 'shin'] flags=[]
+  - stu990450: User Not Found! - Plurk Sign in Register your plurk account for free User Not Found! stu990450shin is not found! © 2008- Plurk About Brand Assets Verified Account Terms Privacy Content Policy FAQ Contact Us English 中文 (繁體) 中文 (香港) 中文 (简体) 日本語 Filipino Ba
+  - shin: User Not Found! - Plurk Sign in Register your plurk account for free User Not Found! stu990450shin is not found! © 2008- Plurk About Brand Assets Verified Account Terms Privacy Content Policy FAQ Contact Us English 中文 (繁體) 中文 (香港) 中文 (简体) 日本語 Filipino Bahasa
+  - url: https://s.plurk.com
+- `osint_profile_pages/plurk_viivie.html` title='Viivie - Plurk' clues=['viivie'] flags=[]
+  - viivie: Viivie - Plurk Sign in Register your plurk account for free Viivie All plurks Viivie @Viivie female www.youtube.com/watch?v=nJaNvP1rnt4 Samarinda, Indonesia Relations
+  - viivie: Viivie - Plurk Sign in Register your plurk account for free Viivie All plurks Viivie @Viivie female www.youtube.com/watch?v=nJaNvP1rnt4 Samarinda, Indonesia Relationship single Stats Karma: 0.00 Profile views 272 Friends invit
+  - url: http://images.plurk.com/8e1878f718e97cd45b69859117d27450.jpg
+  - url: https://avatars.plurk.com/8479564-big20.jpg
+- `osint_profile_pages/soundcloud_viivie.html` title='Stream Viivie music | Listen to songs, albums, playlists for free on SoundCloud' clues=['viivie'] flags=[]
+  - viivie: Stream Viivie music | Listen to songs, albums, playlists for free on SoundCloud SoundCloud JavaScript is disabled You need to enable JavaScript to use SoundCloud Show me how
+  - viivie: n to songs, albums, playlists for free on SoundCloud SoundCloud JavaScript is disabled You need to enable JavaScript to use SoundCloud Show me how to enable it Viivie dwi evi Yogyakarta Viivie's likes Viivie's playlists Viivie's tracks Viivie's comments Your c
+- `osint_profile_pages/youtube-handle_viivie.html` title='' clues=['flag', 'viivie', 'shin'] flags=[]
+  - flag: er\u003d10_15_7\u0026cplatform\u003dDESKTOP","DISABLE_YT_IMG_DELAY_LOADING":false,"ELEMENT_POOL_DEFAULT_CAP":75,"EVENT_ID":"1SlJarqHKJClrtoPqumiMA","EXPERIMENT_FLAGS":{"PremiumClientSharedConfig__enable_att_context_processor":true,"ab_det_apm":true,"ab_det_el_
+  - flag: iss_cta":true,"use_request_time_ms_header":true,"use_session_based_sampling":true,"use_thumbnail_overlay_time_status_renderer_for_live_badge":true,"use_unified_flag_accessor":true,"use_ytd_player_for_desktop_masthead":true,"vss_final_ping_send_and_write":true,
+  - viivie: fari/537.36,gzip(gfe)","clientName":"WEB","clientVersion":"2.20260630.03.00","osName":"Macintosh","osVersion":"10_15_7","originalUrl":"https://www.youtube.com/@viivie","platform":"DESKTOP","clientFormFactor":"UNKNOWN_FORM_FACTOR","configInfo":{"appInstallData"
+  - viivie: ue\u003dhttps%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den-GB%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540viivie%26feature%3D__FEATURE__\u0026hl\u003den-GB","VISITOR_DATA":"Cgtla1RSV25WN3lDZyjV06TSBjIKCgJTR
+  - shin: 026enable_progres_commands_lr_feeds\u003dtrue\u0026enable_progress_commands_el_dai\u003dtrue\u0026enable_progress_commands_lr_shorts\u003dtrue\u0026enable_publishing_region_param_in_sus\u003dtrue\u0026enable_pv_screen_modern_text\u003dtrue\u0026enable_redirect
+  - shin: 026enable_progres_commands_lr_feeds\u003dtrue\u0026enable_progress_commands_el_dai\u003dtrue\u0026enable_progress_commands_lr_shorts\u003dtrue\u0026enable_publishing_region_param_in_sus\u003dtrue\u0026enable_pv_screen_modern_text\u003dtrue\u0026enable_redirect
+  - url: https://accounts.google.com/ServiceLogin?service\u003dyoutube\u0026uilel\u003d3\u0026passive\u003dtrue\u0026continue\u003dhttps%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den-GB%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540viivie%26feature%3D__FEATURE__\u0026hl\u003den-GB
+  - url: https://www.youtube.com/@viivie
+- `osint_profile_pages/youtube-handle_wakabamutsumi.html` title='' clues=['flag', 'mutsumi', 'wakaba', 'shin'] flags=[]
+  - flag: r\u003d10_15_7\u0026cplatform\u003dDESKTOP","DISABLE_YT_IMG_DELAY_LOADING":false,"ELEMENT_POOL_DEFAULT_CAP":75,"EVENT_ID":"rCpJaoKPA-vWrtoPgcfC0A8","EXPERIMENT_FLAGS":{"PremiumClientSharedConfig__enable_att_context_processor":true,"ab_det_apm":true,"ab_det_el_
+  - flag: iss_cta":true,"use_request_time_ms_header":true,"use_session_based_sampling":true,"use_thumbnail_overlay_time_status_renderer_for_live_badge":true,"use_unified_flag_accessor":true,"use_ytd_player_for_desktop_masthead":true,"vss_final_ping_send_and_write":true,
+  - mutsumi: 37.36,gzip(gfe)","clientName":"WEB","clientVersion":"2.20260630.03.00","osName":"Macintosh","osVersion":"10_15_7","originalUrl":"https://www.youtube.com/@wakabamutsumi","platform":"DESKTOP","clientFormFactor":"UNKNOWN_FORM_FACTOR","configInfo":{"appInstallData
+  - mutsumi: 3dhttps%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den-GB%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540wakabamutsumi%26feature%3D__FEATURE__\u0026hl\u003den-GB","VISITOR_DATA":"CgtWdDVRTTNCZjM2MCis1aTSBjIKCgJT
+  - wakaba: fari/537.36,gzip(gfe)","clientName":"WEB","clientVersion":"2.20260630.03.00","osName":"Macintosh","osVersion":"10_15_7","originalUrl":"https://www.youtube.com/@wakabamutsumi","platform":"DESKTOP","clientFormFactor":"UNKNOWN_FORM_FACTOR","configInfo":{"appInsta
+  - wakaba: ue\u003dhttps%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den-GB%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540wakabamutsumi%26feature%3D__FEATURE__\u0026hl\u003den-GB","VISITOR_DATA":"CgtWdDVRTTNCZjM2MCis1aTSBj
+  - shin: 026enable_progres_commands_lr_feeds\u003dtrue\u0026enable_progress_commands_el_dai\u003dtrue\u0026enable_progress_commands_lr_shorts\u003dtrue\u0026enable_publishing_region_param_in_sus\u003dtrue\u0026enable_pv_screen_modern_text\u003dtrue\u0026enable_redirect
+  - shin: 026enable_progres_commands_lr_feeds\u003dtrue\u0026enable_progress_commands_el_dai\u003dtrue\u0026enable_progress_commands_lr_shorts\u003dtrue\u0026enable_publishing_region_param_in_sus\u003dtrue\u0026enable_pv_screen_modern_text\u003dtrue\u0026enable_redirect
+  - url: https://accounts.google.com/ServiceLogin?service\u003dyoutube\u0026uilel\u003d3\u0026passive\u003dtrue\u0026continue\u003dhttps%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den-GB%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252F%2540wakabamutsumi%26feature%3D__FEATURE__\u0026hl\u003den-GB
+  - url: https://www.youtube.com/@wakabamutsumi
+
+## Extracted clue-like tokens
+- `viivie` x20
+- `enable_web_60_min_flag` x11
+- `featureflags` x11
+- `stu990450` x4
+- `wakabamutsumi` x4
+- `experiment_flags` x2
+- `use_unified_flag_accessor` x2
+- `serializedexperimentflags` x2
+- `@viivie.bsky.social` x1
+- `viivie.bsky.social` x1
+- `itsneversun` x1
+- `@stu990450` x1
+- `stu990450shin` x1
+- `@viivie` x1
+- `viivie_shark` x1
+- `viivieshark` x1
+- `https://www.youtube.com/@viivie` x1
+- `2540viivie` x1
+- `https://www.youtube.com/@wakabamutsumi` x1
+- `2540wakabamutsumi` x1

@@ -1,0 +1,6 @@
+name: &lt;\w+
+category: web
+status: solved
+tier: T1
+flag: "SEKAI{l0g1c_l1v3s_1n_c0d3..._vuln_l1v3s_1n_t1m3!}"
+solved_by: "user"

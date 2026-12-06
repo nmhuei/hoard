@@ -1,0 +1,6 @@
+/work/solve/attempt-codex-05/runtime_trace_out/app.exit_status 2
+/work/solve/attempt-codex-05/runtime_trace_out/app.stderr 690
+/work/solve/attempt-codex-05/runtime_trace_out/app.stdout 0
+/work/solve/attempt-codex-05/runtime_trace_out/created_files.txt 0
+/work/solve/attempt-codex-05/runtime_trace_out/strace.21 2696
+/work/solve/attempt-codex-05/runtime_trace_out/strace.22 304231

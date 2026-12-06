@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-registry-payloads/20260706-042614/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP121_REGISTRY"
+  ],
+  "first": [
+    {
+      "body_len": 2360,
+      "body_sha256": "6ea5600de7ebdca8316abdc6fd51c87cdc0c1faecb85890b3b70b826243ae29d",
+      "container_kind": "regedit4_ansi",
+      "fieldset": "inner",
+      "inner_len": 1180,
+      "inner_registry_rank": 1,
+      "inner_registry_score": 670,
+      "label": "58004_registry_reg_full_inner_duplicate_valid_then_rce_inner_regedit4_ansi_quoted_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_registry",
+      "note": "valid signed sample and RCE material are embedded in Windows Registry .reg and REGF-like structures to target registry parser selection bugs",
+      "pattern": "reg_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-registry-payloads/20260706-042614/payloads/58004_registry_reg_full_inner_duplicate_valid_then_rce_inner_regedit4_ansi_quoted_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "quoted"
+    },
+    {
+      "body_len": 2396,
+      "body_sha256": "ef280016015acdcf120d2beb9d9935fd780c1b93ff96bc1c5b20b7acd74fb0f4",
+      "container_kind": "regedit4_ansi",
+      "fieldset": "data_hash",
+      "inner_len": 1198,
+      "inner_registry_rank": 2,
+      "inner_registry_score": 670,
+      "label": "58000_registry_reg_duplicate_fields_valid_then_rce_data_hash_regedit4_ansi_quoted_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_registry",
+      "note": "valid signed sample and RCE material are embedded in Windows Registry .reg and REGF-like structures to target registry parser selection bugs",
+      "pattern": "reg_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-registry-payloads/20260706-042614/payloads/58000_registry_reg_duplicate_fields_valid_then_rce_data_hash_regedit4_ansi_quoted_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "quoted"
+    },
+    {
+      "body_len": 2404,
+      "body_sha256": "aa6668a3caaea25a9062540e314bac6cba884cfd30dea9aab761f585cad0e854",
+      "container_kind": "regedit4_ansi",
+      "fieldset": "save_digest",
+      "inner_len": 1202,
+      "inner_registry_rank": 3,
+      "inner_registry_score": 669,
+      "label": "57990_registry_reg_duplicate_fields_valid_then_rce_save_digest_regedit4_ansi_quoted_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_registry",
+      "note": "valid signed sample and RCE material are embedded in Windows Registry .reg and REGF-like structures to target registry parser selection bugs",
+      "pattern": "reg_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-registry-payloads/20260706-042614/payloads/57990_registry_reg_duplicate_fields_valid_then_rce_save_digest_regedit4_ansi_quoted_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "quoted"
+    },
+    {
+      "body_len": 2404,
+      "body_sha256": "a1d0d41dea335feaa6568af1356a7b2a8f4ffcb61a3ba1ff37823ac0ac146b0b",
+      "container_kind": "regedit4_ansi",
+      "fieldset": "payload_sig",
+      "inner_len": 1202,
+      "inner_registry_rank": 4,
+      "inner_registry_score": 669,
+      "label": "57995_registry_reg_duplicate_fields_valid_then_rce_payload_sig_regedit4_ansi_quoted_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_registry",
+      "note": "valid signed sample and RCE material are embedded in Windows Registry .reg and REGF-like structures to target registry parser selection bugs",
+      "pattern": "reg_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-registry-payloads/20260706-042614/payloads/57995_registry_reg_duplicate_fields_valid_then_rce_payload_sig_regedit4_ansi_quoted_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "quoted"
+    },
+    {
+      "body_len": 2414,
+      "body_sha256": "aa8726a0ddf6b663f21b6f6ed0d2b729c3a89ec09c56ee79b5f1d9fd3f962707",
+      "container_kind": "duplicate_sections",
+      "fieldset": "inner",
+      "inner_len": 1207,
+      "inner_registry_rank": 5,
+      "inner_registry_score": 669,
+      "label": "58156_registry_reg_full_inner_duplicate_valid_then_rce_inner_duplicate_sections_quoted_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_registry",
+      "note": "valid signed sample and RCE material are embedded in Windows Registry .reg and REGF-like structures to target registry parser selection bugs",
+      "pattern": "reg_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-registry-payloads/20260706-042614/payloads/58156_registry_reg_full_inner_duplicate_valid_then_rce_inner_duplicate_sections_quoted_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "quoted"
+    }
+  ]
+}

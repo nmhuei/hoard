@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>若葉睦的小黃瓜農場</title>
+    <link rel="icon" href="Mutsumi.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="click-zone" aria-label="若葉睦的小黃瓜農場">
+        <header class="brand">
+          <div>
+            <p class="eyebrow">Wakaba Mutsumi Farm</p>
+            <h1>若葉睦的小黃瓜農場</h1>
+          </div>
+          <button class="icon-button" id="resetButton" type="button" title="重置遊戲" aria-label="重置遊戲">
+            <span aria-hidden="true">↺</span>
+          </button>
+        </header>
+
+        <div class="scoreboard" aria-live="polite">
+          <div>
+            <span class="label">小黃瓜</span>
+            <strong id="cucumberCount">0</strong>
+          </div>
+          <div>
+            <span class="label">每秒</span>
+            <strong id="perSecond">0</strong>
+          </div>
+          <div>
+            <span class="label">每次點擊</span>
+            <strong id="perClick">1</strong>
+          </div>
+        </div>
+
+        <div class="status-strip">
+          <div class="fatigue-box">
+            <div class="status-label">
+              <span>疲勞</span>
+              <strong id="fatigueValue">0%</strong>
+            </div>
+            <div class="fatigue-track">
+              <div class="fatigue-fill" id="fatigueFill"></div>
+            </div>
+          </div>
+          <div class="event-box">
+            <div class="status-label">
+              <span>隨機事件</span>
+              <strong id="eventSummary">平靜</strong>
+            </div>
+            <div class="event-list" id="eventList"></div>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="harvest-balance" aria-live="polite">
+            <span>目前小黃瓜</span>
+            <strong id="fieldCucumberCount">0</strong>
+          </div>
+          <div class="garden-bed" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <button class="cucumber-button" id="cucumberButton" type="button" aria-label="採收小黃瓜">
+            <span class="cucumber-shine"></span>
+            <span class="cucumber-body">
+              <span class="bump b1"></span>
+              <span class="bump b2"></span>
+              <span class="bump b3"></span>
+              <span class="bump b4"></span>
+              <span class="bump b5"></span>
+            </span>
+            <span class="stem"></span>
+          </button>
+          <div class="float-layer" id="floatLayer" aria-hidden="true"></div>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-label">
+            <span id="rankName">Seedling</span>
+            <span id="nextRank">下一階段：100</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="rankProgress"></div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="side-panel">
+        <section class="inventory-panel" aria-labelledby="inventoryTitle">
+          <div class="inventory-heading">
+            <h2 id="inventoryTitle">持有物品</h2>
+            <span id="inventorySummary">0 件</span>
+          </div>
+          <div class="inventory-list" id="inventoryList"></div>
+        </section>
+
+        <nav class="tabs" aria-label="遊戲面板">
+          <button class="tab active" data-tab="shop" type="button">商店</button>
+          <button class="tab" data-tab="achievements" type="button">成就</button>
+          <button class="tab" data-tab="stats" type="button">統計</button>
+          <button class="tab" data-tab="settings" type="button">設定</button>
+        </nav>
+
+        <section class="panel active" id="shopPanel">
+          <div class="shop-section">
+            <div class="section-heading">
+              <h2>物品</h2>
+              <span>高階需徽章</span>
+            </div>
+            <div class="upgrade-list" id="upgradeList"></div>
+          </div>
+
+          <div class="shop-section">
+            <div class="section-heading">
+              <h2>徽章</h2>
+              <span>購買後解鎖</span>
+            </div>
+            <div class="badge-list" id="badgeList"></div>
+          </div>
+
+          <div class="shop-section consumable-section">
+            <div class="section-heading">
+              <h2>道具</h2>
+              <span>恢復疲勞</span>
+            </div>
+            <div class="consumable-list" id="consumableList"></div>
+          </div>
+        </section>
+
+        <section class="panel" id="achievementsPanel">
+          <div class="achievement-list" id="achievementList"></div>
+        </section>
+
+        <section class="panel stats-panel" id="statsPanel">
+          <dl>
+            <div>
+              <dt>總採收量</dt>
+              <dd id="totalHarvested">0</dd>
+            </div>
+            <div>
+              <dt>手動點擊</dt>
+              <dd id="totalClicks">0</dd>
+            </div>
+            <div>
+              <dt>已購項目</dt>
+              <dd id="totalUpgrades">0</dd>
+            </div>
+            <div>
+              <dt>開始時間</dt>
+              <dd id="startedAt">-</dd>
+              <!--please read the WORNING in the css file-->
+            </div>
+          </dl>
+        </section>
+        
+        <section class="panel settings-panel" id="settingsPanel">
+          <div class="settings-stack">
+            <div class="setting-row">
+              <div>
+                <h2>存檔備份</h2>
+              </div>
+              <button class="setting-button" id="saveBackupButton" type="button">儲存</button>
+            </div>
+            <div class="setting-row">
+              <div>
+                <h2>載入存檔</h2>
+                <p id="backupFileName">尚未選擇檔案</p>
+              </div>
+              <div class="setting-actions">
+                <input id="loadBackupInput" type="file" accept=".bak,application/octet-stream" hidden>
+                <button class="setting-button" id="chooseBackupButton" type="button">選擇</button>
+                <button class="setting-button" id="loadBackupButton" type="button" disabled>載入</button>
+              </div>
+            </div>
+            <div class="setting-row">
+              <div>
+                <h2>兌換碼</h2>
+                <p>輸入一次性獎勵代碼</p>
+              </div>
+              <div class="setting-actions redeem-actions">
+                <input class="setting-input" id="redeemCodeInput" type="text" autocomplete="off" spellcheck="false" placeholder="CODE">
+                <button class="setting-button" id="redeemCodeButton" type="button">兌換</button>
+              </div>
+            </div>
+            <div class="setting-group">
+              <h2>顯示偏好</h2>
+              <label class="toggle-row">
+                <input id="showFloatsToggle" type="checkbox">
+                <span>顯示點擊浮動數字</span>
+              </label>
+              <label class="toggle-row">
+                <input id="eventToastToggle" type="checkbox">
+                <span>顯示隨機事件提示</span>
+              </label>
+              <label class="toggle-row">
+                <input id="compactNumberToggle" type="checkbox">
+                <span>超過 10000 使用指數顯示</span>
+              </label>
+              <label class="toggle-row">
+                <input id="lowMotionToggle" type="checkbox">
+                <span>低動態模式</span>
+              </label>
+            </div>
+          </div>
+        </section>
+      </aside>
+
+      <aside class="badge-showcase" aria-labelledby="badgeShowcaseTitle">
+        <div class="badge-showcase-heading">
+          <h2 id="badgeShowcaseTitle">徽章展示</h2>
+          <span id="badgeShowcaseSummary">Lv.0</span>
+        </div>
+        <div class="badge-showcase-list" id="badgeShowcaseList"></div>
+      </aside>
+    </main>
+
+    <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+    <script src="game.js"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+name: greynote
+category: Pwn
+status: solved
+tier: T1
+flag: "grey{i sure hope you didn't cheese that challenge somehow U_U}"
+solved_by: "user"

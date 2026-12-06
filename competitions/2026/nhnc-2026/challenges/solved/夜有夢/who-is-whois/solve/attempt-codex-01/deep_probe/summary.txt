@@ -1,0 +1,347 @@
+### render ''
+status=404 bytes=34
+template not found: /app/tpl/.tpl
+
+
+### render 'about'
+status=200 bytes=1357
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About - Whois Gallery</title>
+  <link rel="stylesheet" href="/render?tpl=style">
+</head>
+<body>
+  <div class="shell compact">
+    <header class="nav single">
+      <a class="brand" href="/index" aria-label="Whois Gallery home">
+        <span class="brand-mark">WG</span>
+        <span>Whois Gallery</span>
+      </a>
+    </header>
+
+    <main class="p
+
+### render 'style'
+status=200 bytes=6154
+:root {
+  color-scheme: dark;
+  --bg: #070b14;
+  --panel: rgba(15, 23, 42, 0.84);
+  --panel-strong: rgba(15, 23, 42, 0.96);
+  --line: rgba(148, 163, 184, 0.22);
+  --text: #e5eefc;
+  --muted: #94a3b8;
+  --soft: #cbd5e1;
+  --accent: #38bdf8;
+  --accent-2: #a78bfa;
+  --code-bg: #020617;
+  --green: #34d399;
+  --shadow: 0 24px 80px rgba(0, 0, 0, 0.38);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSyst
+
+### render 'index'
+status=404 bytes=39
+template not found: /app/tpl/index.tpl
+
+
+### render 'index.html'
+status=404 bytes=44
+template not found: /app/tpl/index.html.tpl
+
+
+### render 'about.html'
+status=404 bytes=44
+template not found: /app/tpl/about.html.tpl
+
+
+### render 'style.css'
+status=404 bytes=43
+template not found: /app/tpl/style.css.tpl
+
+
+### render 'flag'
+status=404 bytes=38
+template not found: /app/tpl/flag.tpl
+
+
+### render 'flag.txt'
+status=404 bytes=42
+template not found: /app/tpl/flag.txt.tpl
+
+
+### render 'config'
+status=404 bytes=40
+template not found: /app/tpl/config.tpl
+
+
+### render 'config.py'
+status=404 bytes=43
+template not found: /app/tpl/config.py.tpl
+
+
+### render 'app'
+status=404 bytes=37
+template not found: /app/tpl/app.tpl
+
+
+### render 'app.py'
+status=404 bytes=40
+template not found: /app/tpl/app.py.tpl
+
+
+### render 'main'
+status=404 bytes=38
+template not found: /app/tpl/main.tpl
+
+
+### render 'main.py'
+status=404 bytes=41
+template not found: /app/tpl/main.py.tpl
+
+
+### render 'templates/about'
+status=404 bytes=49
+template not found: /app/tpl/templates/about.tpl
+
+
+### render 'templates/style'
+status=404 bytes=49
+template not found: /app/tpl/templates/style.tpl
+
+
+### render '../app'
+status=404 bytes=40
+template not found: /app/tpl/../app.tpl
+
+
+### render '../app.py'
+status=404 bytes=43
+template not found: /app/tpl/../app.py.tpl
+
+
+### render '../main.py'
+status=404 bytes=44
+template not found: /app/tpl/../main.py.tpl
+
+
+### render '../flag'
+status=404 bytes=41
+template not found: /app/tpl/../flag.tpl
+
+
+### render '../flag.txt'
+status=404 bytes=45
+template not found: /app/tpl/../flag.txt.tpl
+
+
+### render '../../app.py'
+status=404 bytes=46
+template not found: /app/tpl/../../app.py.tpl
+
+
+### render '../../../app/app.py'
+status=404 bytes=53
+template not found: /app/tpl/../../../app/app.py.tpl
+
+
+### render '../../../../etc/passwd'
+status=404 bytes=56
+template not found: /app/tpl/../../../../etc/passwd.tpl
+
+
+### render '%2e%2e%2fapp.py'
+status=404 bytes=43
+template not found: /app/tpl/../app.py.tpl
+
+
+### render '..%2fapp.py'
+status=404 bytes=43
+template not found: /app/tpl/../app.py.tpl
+
+
+### render '..%252fapp.py'
+status=404 bytes=45
+template not found: /app/tpl/..%2fapp.py.tpl
+
+
+### domain 'example.com;id'
+status=400 bytes=50
+blocked by whois input jail: forbidden symbol ';'
+
+
+### domain 'example.com%3Bid'
+status=200 bytes=50
+No whois server is known for this kind of object.
+
+
+### domain 'example.com&id'
+status=400 bytes=50
+blocked by whois input jail: forbidden symbol '&'
+
+
+### domain 'example.com%26id'
+status=200 bytes=50
+No whois server is known for this kind of object.
+
+
+### domain 'example.com&&id'
+status=400 bytes=50
+blocked by whois input jail: forbidden symbol '&'
+
+
+### domain 'example.com%26%26id'
+status=200 bytes=50
+No whois server is known for this kind of object.
+
+
+### domain 'example.com|id'
+status=200 bytes=50
+No whois server is known for this kind of object.
+
+
+### domain 'example.com%7Cid'
+status=200 bytes=50
+No whois server is known for this kind of object.
+
+
+### domain 'example.com;cat /flag'
+status=400 bytes=50
+blocked by whois input jail: forbidden symbol ';'
+
+
+### domain 'example.com;cat${IFS}/flag'
+status=400 bytes=50
+blocked by whois input jail: forbidden symbol ';'
+
+
+### domain 'example.com;ls /'
+status=400 bytes=50
+blocked by whois input jail: forbidden symbol ';'
+
+
+### domain 'example.com;env'
+status=400 bytes=50
+blocked by whois input jail: forbidden symbol ';'
+
+
+### domain 'example.com\nid'
+status=400 bytes=52
+blocked by whois input jail: forbidden symbol '\\n'
+
+
+### domain 'example.com%0Aid'
+status=200 bytes=50
+No whois server is known for this kind of object.
+
+
+### domain 'example.com\r\nid'
+status=400 bytes=52
+blocked by whois input jail: forbidden symbol '\\r'
+
+
+### domain 'a.com -h 127.0.0.1'
+status=200 bytes=28
+connect: Connection refused
+
+
+### domain 'a.com --help'
+status=200 bytes=1935
+Usage: whois [OPTION]... OBJECT...
+
+-h HOST, --host HOST   connect to server HOST
+-p PORT, --port PORT   connect to PORT
+-I                     query whois.iana.org and follow its referral
+-H                     hide legal disclaimers
+      --verbose        explain what is being done
+      --no-recursion   disable recursion from registry to registrar servers
+      --help           display this help and exit
+      --version        output version information and exit
+
+These flags are supported by whois.ripe.net and some RIPE-like servers:
+-l                     find the one level less specific match
+-L                     find all levels less specific matches
+-m                     find all one level more specific matches
+-M                     find all levels of more specific matches
+-c    
+
+### domain '-h 127.0.0.1 -p 6379 x'
+status=200 bytes=53
+-ERR unknown command `x`, with args beginning with: 
+
+
+### domain '--help'
+status=200 bytes=1935
+Usage: whois [OPTION]... OBJECT...
+
+-h HOST, --host HOST   connect to server HOST
+-p PORT, --port PORT   connect to PORT
+-I                     query whois.iana.org and follow its referral
+-H                     hide legal disclaimers
+      --verbose        explain what is being done
+      --no-recursion   disable recursion from registry to registrar servers
+      --help           display this help and exit
+      --version        output version information and exit
+
+These flags are supported by whois.ripe.net and some RIPE-like servers:
+-l                     find the one level less specific match
+-L                     find all levels less specific matches
+-m                     find all one level more specific matches
+-M                     find all levels of more specific matches
+-c    
+
+### domain 'teagod.tech'
+status=200 bytes=2269
+Domain Name: teagod.tech
+Registry Domain ID: DO_0c9f64a79bee4def6b3a7b02d39b8979-RADIX
+Registrar WHOIS Server: whois.gandi.net
+Registrar URL: https://www.gandi.net/fr
+Updated Date: 2026-06-10T10:30:02.094Z
+Creation Date: 2026-06-05T10:29:08.900Z
+Registry Expiry Date: 2027-06-05T10:29:08.900Z
+Registrar: Gandi SAS
+Registrar IANA ID: 81
+Registrar Abuse Contact Email: reg.tucows-abuse@gandi.net
+Registrar Abuse Contact Phone: +33.170377880
+Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+Name Server: augustus.ns.cloudflare.com
+Name Server: eleanor.ns.cloudflare.com
+DNSSEC: signedDelegation
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf
+
+>>> Last update of WHOIS database: 2026-07-04T00:52:18.809Z <<<
+
+For more information on domain s
+
+### domain 'chal2.teagod.tech'
+status=200 bytes=2269
+Domain Name: teagod.tech
+Registry Domain ID: DO_0c9f64a79bee4def6b3a7b02d39b8979-RADIX
+Registrar WHOIS Server: whois.gandi.net
+Registrar URL: https://www.gandi.net/fr
+Updated Date: 2026-06-10T10:30:02.094Z
+Creation Date: 2026-06-05T10:29:08.900Z
+Registry Expiry Date: 2027-06-05T10:29:08.900Z
+Registrar: Gandi SAS
+Registrar IANA ID: 81
+Registrar Abuse Contact Email: reg.tucows-abuse@gandi.net
+Registrar Abuse Contact Phone: +33.170377880
+Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+Name Server: augustus.ns.cloudflare.com
+Name Server: eleanor.ns.cloudflare.com
+DNSSEC: signedDelegation
+URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf
+
+>>> Last update of WHOIS database: 2026-07-04T00:52:19.433Z <<<
+
+For more information on domain s
+

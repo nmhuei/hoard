@@ -1,0 +1,13 @@
+{
+  "token_source": "/work/.token",
+  "token": "<redacted:69 chars>",
+  "candidate_urls": [],
+  "status": 500,
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Sun, 05 Jul 2026 22:41:50 GMT",
+    "Content-Length": "52",
+    "Connection": "close"
+  },
+  "preview": "{\"code\":500,\"data\":\"\",\"msg\":\"Internal server error\"}"
+}

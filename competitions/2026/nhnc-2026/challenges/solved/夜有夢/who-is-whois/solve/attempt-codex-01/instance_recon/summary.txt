@@ -1,0 +1,15 @@
+/ -> 200 , 4243 bytes
+/robots.txt -> None , 0 bytes
+/sitemap.xml -> None , 0 bytes
+/whois -> None , 0 bytes
+/api/whois -> None , 0 bytes
+/lookup -> None , 0 bytes
+/query -> None , 0 bytes
+/flag -> None , 0 bytes
+/health -> None , 0 bytes
+links:
+  ('link', 'href', '/render?tpl=style')
+  ('a', 'href', '/index')
+  ('a', 'href', '/render?tpl=about')
+forms:
+  {'id': 'whois-form', 'action': '/api/whois', 'method': 'post', 'class': 'lookup-card'}

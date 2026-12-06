@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-bmp-ico-payloads/20260706-044104/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP124_BMPICO"
+  ],
+  "first": [
+    {
+      "body_len": 2336,
+      "body_sha256": "cabb5c490af01fe06c3d070859e5e951ee3af6c307c94fd597091643c45d28b9",
+      "container_kind": "bmp_gap_then_pixels",
+      "fieldset": "inner",
+      "inner_bmp_ico_rank": 1,
+      "inner_bmp_ico_score": 670,
+      "inner_len": 1168,
+      "label": "68434_bmp_ico_image_full_inner_valid_then_rce_entries_inner_bmp_gap_then_pixels_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_bmp_ico",
+      "note": "valid signed sample and RCE material are embedded in BMP/DIB pixels, BMP gaps/trailers, and ICO/CUR image-entry data to target image parser selection bugs",
+      "pattern": "image_full_inner_valid_then_rce_entries",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-bmp-ico-payloads/20260706-044104/payloads/68434_bmp_ico_image_full_inner_valid_then_rce_entries_inner_bmp_gap_then_pixels_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2336,
+      "body_sha256": "2da47de3febcb3e603bb8c8405b76c4a9d1c9789a9d493407d7cf2d795c66739",
+      "container_kind": "bmp_gap_then_pixels",
+      "fieldset": "inner",
+      "inner_bmp_ico_rank": 2,
+      "inner_bmp_ico_score": 670,
+      "inner_len": 1168,
+      "label": "68453_bmp_ico_image_full_inner_valid_then_rce_entries_inner_bmp_gap_then_pixels_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_bmp_ico",
+      "note": "valid signed sample and RCE material are embedded in BMP/DIB pixels, BMP gaps/trailers, and ICO/CUR image-entry data to target image parser selection bugs",
+      "pattern": "image_full_inner_valid_then_rce_entries",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-bmp-ico-payloads/20260706-044104/payloads/68453_bmp_ico_image_full_inner_valid_then_rce_entries_inner_bmp_gap_then_pixels_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2340,
+      "body_sha256": "441745d5307fbf745810d1c0e744b5a53a3078056570b9f552b19a1022f124c8",
+      "container_kind": "bmp_concatenated",
+      "fieldset": "inner",
+      "inner_bmp_ico_rank": 3,
+      "inner_bmp_ico_score": 670,
+      "inner_len": 1170,
+      "label": "68606_bmp_ico_image_full_inner_duplicate_valid_then_rce_inner_bmp_concatenated_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_bmp_ico",
+      "note": "valid signed sample and RCE material are embedded in BMP/DIB pixels, BMP gaps/trailers, and ICO/CUR image-entry data to target image parser selection bugs",
+      "pattern": "image_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-bmp-ico-payloads/20260706-044104/payloads/68606_bmp_ico_image_full_inner_duplicate_valid_then_rce_inner_bmp_concatenated_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2340,
+      "body_sha256": "7e87edad07d46a5e28caa1cab40b763a7892a8941e9ccda088f37a58b33a3eb6",
+      "container_kind": "bmp_concatenated",
+      "fieldset": "inner",
+      "inner_bmp_ico_rank": 4,
+      "inner_bmp_ico_score": 670,
+      "inner_len": 1170,
+      "label": "68625_bmp_ico_image_full_inner_duplicate_valid_then_rce_inner_bmp_concatenated_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_bmp_ico",
+      "note": "valid signed sample and RCE material are embedded in BMP/DIB pixels, BMP gaps/trailers, and ICO/CUR image-entry data to target image parser selection bugs",
+      "pattern": "image_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-bmp-ico-payloads/20260706-044104/payloads/68625_bmp_ico_image_full_inner_duplicate_valid_then_rce_inner_bmp_concatenated_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2356,
+      "body_sha256": "7fb7c935c0dcaa9e34e37b2afd32b9719893409f526632504c6b277a1912b975",
+      "container_kind": "bmp_concatenated",
+      "fieldset": "data_hash",
+      "inner_bmp_ico_rank": 5,
+      "inner_bmp_ico_score": 670,
+      "inner_len": 1178,
+      "label": "68602_bmp_ico_image_duplicate_fields_valid_then_rce_data_hash_bmp_concatenated_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_bmp_ico",
+      "note": "valid signed sample and RCE material are embedded in BMP/DIB pixels, BMP gaps/trailers, and ICO/CUR image-entry data to target image parser selection bugs",
+      "pattern": "image_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-bmp-ico-payloads/20260706-044104/payloads/68602_bmp_ico_image_duplicate_fields_valid_then_rce_data_hash_bmp_concatenated_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    }
+  ]
+}

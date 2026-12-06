@@ -1,0 +1,9 @@
+== tools ==
+cppcheck: missing
+flawfinder: missing
+clang++: /usr/bin/clang++
+Ubuntu clang version 14.0.0-1ubuntu1.1
+Target: x86_64-pc-linux-gnu
+g++: /usr/bin/g++
+g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+Copyright (C) 2021 Free Software Foundation, Inc.

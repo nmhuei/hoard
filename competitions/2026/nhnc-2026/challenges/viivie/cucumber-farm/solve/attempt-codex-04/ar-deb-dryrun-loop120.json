@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-ar-deb-payloads/20260706-042136/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP120_ARDEB"
+  ],
+  "first": [
+    {
+      "body_len": 2364,
+      "body_sha256": "e7fdab06611cf551ebb273fd98f2d3eebc9c9c9732c8e9daee02a8d97d974e58",
+      "container_kind": "simple_members",
+      "fieldset": "inner",
+      "inner_ar_deb_rank": 1,
+      "inner_ar_deb_score": 670,
+      "inner_len": 1182,
+      "label": "43526_ar_deb_ar_full_inner_duplicate_valid_then_rce_inner_simple_members_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ar_deb",
+      "note": "valid signed sample and RCE material are embedded in Unix ar and Debian-package member structures to target archive member selection bugs",
+      "pattern": "ar_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ar-deb-payloads/20260706-042136/payloads/43526_ar_deb_ar_full_inner_duplicate_valid_then_rce_inner_simple_members_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2364,
+      "body_sha256": "ed84d7b5b314e44161e674d6477b87838891e736ff48848f2d993b39b6406a7f",
+      "container_kind": "simple_members",
+      "fieldset": "inner",
+      "inner_ar_deb_rank": 2,
+      "inner_ar_deb_score": 670,
+      "inner_len": 1182,
+      "label": "43545_ar_deb_ar_full_inner_duplicate_valid_then_rce_inner_simple_members_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ar_deb",
+      "note": "valid signed sample and RCE material are embedded in Unix ar and Debian-package member structures to target archive member selection bugs",
+      "pattern": "ar_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ar-deb-payloads/20260706-042136/payloads/43545_ar_deb_ar_full_inner_duplicate_valid_then_rce_inner_simple_members_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2364,
+      "body_sha256": "712712076face5597efad54851eaa7df7bd05339fd01e66c77fb956946b9b25c",
+      "container_kind": "duplicate_members",
+      "fieldset": "inner",
+      "inner_ar_deb_rank": 3,
+      "inner_ar_deb_score": 670,
+      "inner_len": 1182,
+      "label": "43583_ar_deb_ar_full_inner_duplicate_valid_then_rce_inner_duplicate_members_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ar_deb",
+      "note": "valid signed sample and RCE material are embedded in Unix ar and Debian-package member structures to target archive member selection bugs",
+      "pattern": "ar_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ar-deb-payloads/20260706-042136/payloads/43583_ar_deb_ar_full_inner_duplicate_valid_then_rce_inner_duplicate_members_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2364,
+      "body_sha256": "a434673b05e403ee9a1590168cf4cbe0b7bac3378826410daa148ff6b4ce9c8f",
+      "container_kind": "duplicate_members",
+      "fieldset": "inner",
+      "inner_ar_deb_rank": 4,
+      "inner_ar_deb_score": 670,
+      "inner_len": 1182,
+      "label": "43602_ar_deb_ar_full_inner_duplicate_valid_then_rce_inner_duplicate_members_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ar_deb",
+      "note": "valid signed sample and RCE material are embedded in Unix ar and Debian-package member structures to target archive member selection bugs",
+      "pattern": "ar_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ar-deb-payloads/20260706-042136/payloads/43602_ar_deb_ar_full_inner_duplicate_valid_then_rce_inner_duplicate_members_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2384,
+      "body_sha256": "cff8c0a37a7697f4dae203bcd1126039352b74e23b6c620b44e8b38ae27f18fc",
+      "container_kind": "simple_members",
+      "fieldset": "data_hash",
+      "inner_ar_deb_rank": 5,
+      "inner_ar_deb_score": 670,
+      "inner_len": 1192,
+      "label": "43522_ar_deb_ar_duplicate_fields_valid_then_rce_data_hash_simple_members_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ar_deb",
+      "note": "valid signed sample and RCE material are embedded in Unix ar and Debian-package member structures to target archive member selection bugs",
+      "pattern": "ar_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ar-deb-payloads/20260706-042136/payloads/43522_ar_deb_ar_duplicate_fields_valid_then_rce_data_hash_simple_members_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    }
+  ]
+}

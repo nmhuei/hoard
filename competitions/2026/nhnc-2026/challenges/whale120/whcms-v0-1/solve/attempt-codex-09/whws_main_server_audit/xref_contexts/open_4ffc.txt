@@ -1,0 +1,39 @@
+│           0x00004fb4      add byte [rax + 0x3d], cl
+│           0x00004fb7      and byte [rdx], al
+│           0x00004fb9      add byte [rax], al
+│       ┌─< 0x00004fbb      je 0x5788
+│       │   ; CODE XREF from fcn.00004150 @ 0x57ff(x)
+│       │   0x00004fc1      mov rdi, qword [s2]                        ; const char *s
+│       │   0x00004fc6      call sym.imp.strlen                        ; size_t strlen(const char *s)
+│       │   0x00004fcb      mov rbp, rax
+│       │   0x00004fce      mov rax, qword [0x00012020]                ; [0x12020:8]=0x9e3779b97f4a7c15
+│       │   0x00004fd5      and eax, 0x3e0
+│       │   0x00004fda      cmp rax, 0x220
+│      ┌──< 0x00004fe0      je 0x570c
+│      ││   ; CODE XREF from fcn.00004150 @ 0x5783(x)
+│      ││   0x00004fe6      xor r10d, r10d
+│      ││   0x00004fe9      lea rdi, str._dev_urandom                  ; 0xd3e6 ; "/dev/urandom" ; const char *path
+│      ││   0x00004ff0      mov esi, 0x80000                           ; int oflag
+│      ││   0x00004ff5      xor eax, eax
+│      ││   0x00004ff7      mov dword [buf], r10d
+│      ││   0x00004ffc      call sym.imp.open                          ; int open(const char *path, int oflag)
+│      ││   0x00005001      mov edi, eax
+│      ││   0x00005003      test eax, eax
+│     ┌───< 0x00005005      js 0x5030
+│     │││   0x00005007      lea rsi, [buf]                             ; void *buf
+│     │││   0x0000500c      mov edx, 4                                 ; size_t nbyte
+│     │││   0x00005011      mov dword [fildes], eax
+│     │││   0x00005015      call sym.imp.read                          ; ssize_t read(int fildes, void *buf, size_t nbyte)
+│     │││   0x0000501a      mov edi, dword [fildes]                    ; int fildes
+│     │││   0x0000501e      mov rbx, rax
+│     │││   0x00005021      call sym.imp.close                         ; int close(int fildes)
+│     │││   0x00005026      cmp rbx, 4
+│    ┌────< 0x0000502a      je 0x5804
+│    ││││   ; CODE XREF from fcn.00004150 @ 0x5005(x)
+│    │└───> 0x00005030      xor edi, edi                               ; time_t *timer
+│    │ ││   0x00005032      call sym.imp.time                          ; time_t time(time_t *timer)
+│    │ ││   0x00005037      mov rbx, rax
+│    │ ││   0x0000503a      call sym.imp.getpid                        ; int getpid(void)
+│    │ ││   0x0000503f      mov ecx, 0x35a4e900
+│    │ ││   0x00005044      xor edx, edx
+│    │ ││   0x00005046      shl eax, 0x10

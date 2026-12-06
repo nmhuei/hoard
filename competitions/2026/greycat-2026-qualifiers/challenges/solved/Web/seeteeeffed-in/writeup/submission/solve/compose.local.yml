@@ -1,0 +1,31 @@
+services:
+  db:
+    image: postgres:18.3
+    container_name: ctf-db-local
+    environment:
+      POSTGRES_DB: ctf
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - ./db/init.sql:/docker-entrypoint-initdb.d/001-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d ctf"]
+      interval: 3s
+      timeout: 5s
+      retries: 30
+  backend:
+    build:
+      context: .
+      dockerfile: ./backend/Dockerfile
+    container_name: ctf-backend-local
+    environment:
+      DB_DSN: dbname=ctf user=app_user password=app_pw host=db
+      FLASK_APP: app.py
+      FLASK_ENV: development
+      CHALLENGE_FLAG: "grey{r3f1nt_c4sc4d3_tr1gg3r_sql1_local_demo}"
+      TEAM_TOKEN_GATE_ENABLED: "false"
+    ports:
+      - "34568:5000"
+    depends_on:
+      db:
+        condition: service_healthy

@@ -1,0 +1,4 @@
+<!-- repo=cyber-blog path=.vscode/settings.json sha=c9ebf2d2794e8b36bb157c3e78a7372073395a3d reason=head_or_interesting_path -->
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system"
+}

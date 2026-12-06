@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-iso9660-payloads/20260706-035705/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP115_ISO9660"
+  ],
+  "first": [
+    {
+      "body_len": 90112,
+      "body_sha256": "734ee08e699352ac392955362d694cf49259a462603168a2875d832fc0650653",
+      "container_kind": "files",
+      "fieldset": "save_digest",
+      "inner_iso9660_rank": 1,
+      "inner_iso9660_score": 596,
+      "inner_len": 45056,
+      "label": "31086_iso9660_iso_duplicate_fields_valid_then_rce_save_digest_files_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_iso9660",
+      "note": "valid signed sample and RCE material are embedded in ISO9660 volume/file records to target ISO parser selection bugs",
+      "pattern": "iso_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-iso9660-payloads/20260706-035705/payloads/31086_iso9660_iso_duplicate_fields_valid_then_rce_save_digest_files_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 90112,
+      "body_sha256": "3f2936aff145d81d1e79d8474ad7f8b906db82301f655d6c69ef33751c3ccbc9",
+      "container_kind": "files",
+      "fieldset": "payload_sig",
+      "inner_iso9660_rank": 2,
+      "inner_iso9660_score": 596,
+      "inner_len": 45056,
+      "label": "31091_iso9660_iso_duplicate_fields_valid_then_rce_payload_sig_files_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_iso9660",
+      "note": "valid signed sample and RCE material are embedded in ISO9660 volume/file records to target ISO parser selection bugs",
+      "pattern": "iso_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-iso9660-payloads/20260706-035705/payloads/31091_iso9660_iso_duplicate_fields_valid_then_rce_payload_sig_files_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 90112,
+      "body_sha256": "58a5bec57ff1d86189254d952ca60fd8e3444eb5c2de1059122a80115ab8e38e",
+      "container_kind": "files",
+      "fieldset": "data_hash",
+      "inner_iso9660_rank": 3,
+      "inner_iso9660_score": 596,
+      "inner_len": 45056,
+      "label": "31096_iso9660_iso_duplicate_fields_valid_then_rce_data_hash_files_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_iso9660",
+      "note": "valid signed sample and RCE material are embedded in ISO9660 volume/file records to target ISO parser selection bugs",
+      "pattern": "iso_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-iso9660-payloads/20260706-035705/payloads/31096_iso9660_iso_duplicate_fields_valid_then_rce_data_hash_files_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 90112,
+      "body_sha256": "48023022ef64a6974acd7f891f1fb913935ab1a48c77462f762b67bc1c6fba6b",
+      "container_kind": "files",
+      "fieldset": "inner",
+      "inner_iso9660_rank": 4,
+      "inner_iso9660_score": 596,
+      "inner_len": 45056,
+      "label": "31100_iso9660_iso_full_inner_duplicate_valid_then_rce_inner_files_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_iso9660",
+      "note": "valid signed sample and RCE material are embedded in ISO9660 volume/file records to target ISO parser selection bugs",
+      "pattern": "iso_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-iso9660-payloads/20260706-035705/payloads/31100_iso9660_iso_full_inner_duplicate_valid_then_rce_inner_files_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 90112,
+      "body_sha256": "6d0009c353ec98831ab40cb775268e56b34719673baadee12fd3b9c6664b4f38",
+      "container_kind": "files",
+      "fieldset": "save_digest",
+      "inner_iso9660_rank": 5,
+      "inner_iso9660_score": 596,
+      "inner_len": 45056,
+      "label": "31105_iso9660_iso_duplicate_fields_valid_then_rce_save_digest_files_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_iso9660",
+      "note": "valid signed sample and RCE material are embedded in ISO9660 volume/file records to target ISO parser selection bugs",
+      "pattern": "iso_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-iso9660-payloads/20260706-035705/payloads/31105_iso9660_iso_duplicate_fields_valid_then_rce_save_digest_files_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    }
+  ]
+}

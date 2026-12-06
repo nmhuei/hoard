@@ -1,0 +1,200 @@
+{
+  "started_at": "2026-07-06T07:49:41+0800",
+  "purpose": "read-only public profiles for teams listed by /api/v1/challenges/17/solves; looking only for website/writeup links",
+  "token_source": "/work/.token <redacted:69>",
+  "entries": [
+    {
+      "path": "/api/v1/teams/488",
+      "status": 200,
+      "elapsed_ms": 368.07,
+      "content_type": "application/json",
+      "body_len": 445,
+      "sha256": "ef9b88a094dc2e81c36e4a0e9a2c5b9ccc6fc38985206ddcdd247a196bdfd19b",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "W4llz",
+          "members": [
+            848,
+            910,
+            1020,
+            1244,
+            2139
+          ],
+          "id": 488,
+          "fields": [
+            {
+              "name": "Taiwan students",
+              "description": "",
+              "field_id": 1,
+              "type": "boolean",
+              "value": false
+            },
+            {
+              "name": "International",
+              "description": "",
+              "field_id": 2,
+              "type": "boolean",
+              "value": true
+            }
+          ],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "captain_id": 848,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "1st",
+          "score": 9132
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"W4llz\", \"members\": [848, 910, 1020, 1244, 2139], \"id\": 488, \"fields\": [{\"name\": \"Taiwan students\", \"description\": \"\", \"field_id\": 1, \"type\": \"boolean\", \"value\": false}, {\"name\": \"International\", \"description\": \"\", \"field_id\": 2, \"type\": \"boolean\", \"value\": true}], \"country\": null, \"website\": null, \"bracket_id\": null, \"captain_id\": 848, \"oauth_id\": null, \"affiliation\": null, \"place\": \"1st\", \"score\": 9132}}\n"
+    },
+    {
+      "path": "/api/v1/teams/339",
+      "status": 200,
+      "elapsed_ms": 178.93,
+      "content_type": "application/json",
+      "body_len": 424,
+      "sha256": "fe0a1b490add679cc5f1801c0437dc6afde2607ff8650d2fbd620c8835c740cd",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "VinSOC",
+          "members": [
+            551
+          ],
+          "id": 339,
+          "fields": [
+            {
+              "name": "Taiwan students",
+              "description": "",
+              "field_id": 1,
+              "type": "boolean",
+              "value": false
+            },
+            {
+              "name": "International",
+              "description": "",
+              "field_id": 2,
+              "type": "boolean",
+              "value": true
+            }
+          ],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "captain_id": 551,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "16th",
+          "score": 6683
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"VinSOC\", \"members\": [551], \"id\": 339, \"fields\": [{\"name\": \"Taiwan students\", \"description\": \"\", \"field_id\": 1, \"type\": \"boolean\", \"value\": false}, {\"name\": \"International\", \"description\": \"\", \"field_id\": 2, \"type\": \"boolean\", \"value\": true}], \"country\": null, \"website\": null, \"bracket_id\": null, \"captain_id\": 551, \"oauth_id\": null, \"affiliation\": null, \"place\": \"16th\", \"score\": 6683}}\n"
+    },
+    {
+      "path": "/api/v1/teams/153",
+      "status": 200,
+      "elapsed_ms": 334.04,
+      "content_type": "application/json",
+      "body_len": 497,
+      "sha256": "03460e67fb426e1afd62f312c372af600b461b5e221d3f5317fd656f42926d3c",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "KR-X",
+          "members": [
+            259,
+            317,
+            997,
+            1205,
+            1211,
+            1212,
+            1214,
+            1247,
+            1251,
+            1267,
+            1404,
+            1525,
+            1618,
+            1758
+          ],
+          "id": 153,
+          "fields": [
+            {
+              "name": "Taiwan students",
+              "description": "",
+              "field_id": 1,
+              "type": "boolean",
+              "value": false
+            },
+            {
+              "name": "International",
+              "description": "",
+              "field_id": 2,
+              "type": "boolean",
+              "value": true
+            }
+          ],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "captain_id": 259,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "4th",
+          "score": 8133
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"KR-X\", \"members\": [259, 317, 997, 1205, 1211, 1212, 1214, 1247, 1251, 1267, 1404, 1525, 1618, 1758], \"id\": 153, \"fields\": [{\"name\": \"Taiwan students\", \"description\": \"\", \"field_id\": 1, \"type\": \"boolean\", \"value\": false}, {\"name\": \"International\", \"description\": \"\", \"field_id\": 2, \"type\": \"boolean\", \"value\": true}], \"country\": null, \"website\": null, \"bracket_id\": null, \"captain_id\": 259, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    }
+  ],
+  "compact": [
+    {
+      "path": "/api/v1/teams/488",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 488,
+        "name": "W4llz",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "1st",
+        "score": 9132
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"W4llz\", \"members\": [848, 910, 1020, 1244, 2139], \"id\": 488, \"fields\": [{\"name\": \"Taiwan students\", \"description\": \"\", \"field_id\": 1, \"type\": \"boolean\", \"value\": false}, {\"name\": \"International\", \"description\": \"\", "
+    },
+    {
+      "path": "/api/v1/teams/339",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 339,
+        "name": "VinSOC",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "16th",
+        "score": 6683
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"VinSOC\", \"members\": [551], \"id\": 339, \"fields\": [{\"name\": \"Taiwan students\", \"description\": \"\", \"field_id\": 1, \"type\": \"boolean\", \"value\": false}, {\"name\": \"International\", \"description\": \"\", \"field_id\": 2, \"type\":"
+    },
+    {
+      "path": "/api/v1/teams/153",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 153,
+        "name": "KR-X",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "4th",
+        "score": 8133
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"KR-X\", \"members\": [259, 317, 997, 1205, 1211, 1212, 1214, 1247, 1251, 1267, 1404, 1525, 1618, 1758], \"id\": 153, \"fields\": [{\"name\": \"Taiwan students\", \"description\": \"\", \"field_id\": 1, \"type\": \"boolean\", \"value\": f"
+    }
+  ]
+}

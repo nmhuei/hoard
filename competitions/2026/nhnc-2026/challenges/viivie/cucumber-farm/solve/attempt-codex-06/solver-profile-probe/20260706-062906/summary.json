@@ -1,0 +1,150 @@
+{
+  "token_source": "",
+  "token": "",
+  "records": [
+    {
+      "team_id": 488,
+      "kind": "api",
+      "url": "https://nhnc.ic3dt3a.org/api/v1/teams/488",
+      "status": 200,
+      "content_type": "application/json",
+      "raw_file": "team_488_api.txt",
+      "flags": [],
+      "links": [],
+      "json_summary": {
+        "id": 488,
+        "name": "W4llz",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "1st",
+        "score": 9215,
+        "oauth_id": null,
+        "members": []
+      }
+    },
+    {
+      "team_id": 488,
+      "kind": "html",
+      "url": "https://nhnc.ic3dt3a.org/teams/488",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "team_488_html.txt",
+      "flags": [],
+      "links": [
+        "https://ctfd.io",
+        "https://ic3dt3a.org/",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496"
+      ]
+    },
+    {
+      "team_id": 339,
+      "kind": "api",
+      "url": "https://nhnc.ic3dt3a.org/api/v1/teams/339",
+      "status": 200,
+      "content_type": "application/json",
+      "raw_file": "team_339_api.txt",
+      "flags": [],
+      "links": [],
+      "json_summary": {
+        "id": 339,
+        "name": "VinSOC",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "15th",
+        "score": 6764,
+        "oauth_id": null,
+        "members": []
+      }
+    },
+    {
+      "team_id": 339,
+      "kind": "html",
+      "url": "https://nhnc.ic3dt3a.org/teams/339",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "team_339_html.txt",
+      "flags": [],
+      "links": [
+        "https://ctfd.io",
+        "https://ic3dt3a.org/",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496"
+      ]
+    },
+    {
+      "team_id": 153,
+      "kind": "api",
+      "url": "https://nhnc.ic3dt3a.org/api/v1/teams/153",
+      "status": 200,
+      "content_type": "application/json",
+      "raw_file": "team_153_api.txt",
+      "flags": [],
+      "links": [],
+      "json_summary": {
+        "id": 153,
+        "name": "KR-X",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "6th",
+        "score": 7749,
+        "oauth_id": null,
+        "members": []
+      }
+    },
+    {
+      "team_id": 153,
+      "kind": "html",
+      "url": "https://nhnc.ic3dt3a.org/teams/153",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "team_153_html.txt",
+      "flags": [],
+      "links": [
+        "https://ctfd.io",
+        "https://ic3dt3a.org/",
+        "https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496"
+      ]
+    }
+  ],
+  "profile_links": [
+    "https://ctfd.io",
+    "https://ic3dt3a.org/",
+    "https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496"
+  ],
+  "link_records": [
+    {
+      "url": "https://ctfd.io",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "external_00.txt",
+      "flags": [],
+      "snippets": [
+        "flex-col text-sm\"> <p> Clone the CTFd repository from GitHub and navigate to the project directory. Configure the settings as needed. </p> <p ",
+        "4 lg:gap-6 bg-[#22262A] rounded-md text-white text-center\" > <a href=\"https://github.com/CTFd/CTFd\" target=\"_blank\" rel=\"noopener\"> <div class=\"bg-slate-700 text-white p-2 px-3 rounded-full text",
+        "ass=\"fa-solid fa-star text-[#EBCB4E]\"></i> Starred by 6.5k+ users on GitHub </div> </a> <h1 class=\"text-xl lg:text-3xl font-medium\">Deploy your challenge today</h1> <a href=\"/pricin",
+        "tps://facebook.com/ctfdio\">Facebook</a></li> <li><a href=\"https://github.com/CTFd\">Github</a></li> </ul> </div> </div> </div> <!-- Copyright Section "
+      ]
+    },
+    {
+      "url": "https://ic3dt3a.org/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "external_01.txt",
+      "flags": [],
+      "snippets": []
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496",
+      "status": 200,
+      "content_type": "text/javascript;charset=UTF-8",
+      "raw_file": "external_02.txt",
+      "flags": [],
+      "snippets": [
+        "ndomValues)throw new Error(\"crypto.getRandomValues() not supported. See https://github.com/uuidjs/uuid#getrandomvalues-not-supported\");d=crypto.getRandomValues.bind(crypto)}return d(f)}const g={};function m"
+      ]
+    }
+  ],
+  "flags": []
+}

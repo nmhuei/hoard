@@ -1,0 +1,18 @@
+dist/	0	directory
+dist/.dockerignore	172	ASCII text
+dist/.gitignore	78	ASCII text
+dist/Dockerfile	1363	ASCII text
+dist/bin/	0	directory
+dist/bin/whcms-init	74781464	ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=91160af762a0673551405123ef582a9ce3fdb470, for GNU/Linux 3.2.0, stripped
+dist/bin/whcms-signer	74782080	ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=91160af762a0673551405123ef582a9ce3fdb470, for GNU/Linux 3.2.0, stripped
+dist/bin/whcms-web	74781912	ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=91160af762a0673551405123ef582a9ce3fdb470, for GNU/Linux 3.2.0, stripped
+dist/bin/whws	244120	ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, with debug_info, not stripped
+dist/docker-compose.yml	167	ASCII text
+dist/entrypoint.sh	1805	Bourne-Again shell script text executable, ASCII text
+dist/public/	0	directory
+dist/public/assets/	0	directory
+dist/public/assets/realtime.js	63480	ASCII text, with very long lines (63480), with no line terminators
+dist/public/assets/style.css	3885	ASCII text, with very long lines (3885), with no line terminators
+dist/readflag.c	403	c program text, ASCII text
+dist/views/	0	directory
+dist/views/login.html	781	HTML document text, ASCII text, with very long lines (781), with no line terminators

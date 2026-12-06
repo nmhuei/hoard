@@ -1,0 +1,6 @@
+name: CPP-BBQ
+category: Pwn
+status: solved
+tier: T1
+flag: "grey{migrating_to_rust_soon_8bc766f8436fb0db}"
+solved_by: "user"

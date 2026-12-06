@@ -1,0 +1,112 @@
+{
+  "started_at": "2026-07-06T07:31:57+0800",
+  "entries": [
+    {
+      "url": "https://nhnc.ic3dt3a.org/challenges",
+      "status": 200,
+      "error": null,
+      "elapsed_ms": 507.48,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 14666,
+      "sha256": "743bd25e4337567a0b51f6284fca7518972b46b2a3192dab313803c0d54bba33",
+      "body_path": "ctfd-html-asset-probe/bodies/https_nhnc.ic3dt3a.org_challenges.body",
+      "matches": [],
+      "asset_urls": [
+        "https://nhnc.ic3dt3a.org/themes/core/static/assets/color_mode_switcher.52334129.js",
+        "https://nhnc.ic3dt3a.org/themes/core/static/assets/index.94b01c79.js",
+        "https://nhnc.ic3dt3a.org/themes/core/static/assets/main.e9ec7884.css",
+        "https://nhnc.ic3dt3a.org/themes/core/static/assets/page.9d188b19.js"
+      ],
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/challenges/17",
+      "status": 200,
+      "error": null,
+      "elapsed_ms": 308.45,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 14666,
+      "sha256": "743bd25e4337567a0b51f6284fca7518972b46b2a3192dab313803c0d54bba33",
+      "body_path": "ctfd-html-asset-probe/bodies/https_nhnc.ic3dt3a.org_api_v1_challenges_17.body",
+      "matches": [],
+      "asset_urls": [
+        "https://nhnc.ic3dt3a.org/themes/core/static/assets/color_mode_switcher.52334129.js",
+        "https://nhnc.ic3dt3a.org/themes/core/static/assets/index.94b01c79.js",
+        "https://nhnc.ic3dt3a.org/themes/core/static/assets/main.e9ec7884.css",
+        "https://nhnc.ic3dt3a.org/themes/core/static/assets/page.9d188b19.js"
+      ],
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/themes/core/static/assets/color_mode_switcher.52334129.js",
+      "status": 200,
+      "error": null,
+      "elapsed_ms": 191.14,
+      "content_type": "application/javascript; charset=utf-8",
+      "body_len": 779,
+      "sha256": "0d090af10a39efabf2f4eac35d9cccb19252b27181c59a6c60d74f30ecaafa77",
+      "body_path": "ctfd-html-asset-probe/bodies/https_nhnc.ic3dt3a.org_themes_core_static_assets_color_mode_switcher.52334129.js.body",
+      "matches": [],
+      "asset_urls": [],
+      "preview": "function a(){const t=localStorage.getItem(\"theme\");return t||(window.matchMedia(\"(<redacted:20>: dark)\").matches?\"dark\":\"light\")}function c(t){const r=document.querySelector(\".theme-switch i.fas\");r.classList.toggle(\"fa-moon\",t===\"dark\"),r.classList.toggle(\"fa-sun\",t!==\"dark\")}let e=a();docum",
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/themes/core/static/assets/index.94b01c79.js",
+      "status": 200,
+      "error": null,
+      "elapsed_ms": 144.81,
+      "content_type": "application/javascript; charset=utf-8",
+      "body_len": 215536,
+      "sha256": "9d1944f1a855f86d3df49fe81f41bae934c288dcb58f9ddffad81701ab04b395",
+      "body_path": "ctfd-html-asset-probe/bodies/https_nhnc.ic3dt3a.org_themes_core_static_assets_index.94b01c79.js.body",
+      "matches": [
+        {
+          "line": 3,
+          "text": "`))}`}const pu=/file|reset|submit|button|image/i,Io=/radio|checkbox/i;C.serialize=function(){let e=\"\";return this.each((t,n)=>{ie(n.elements||[n],(r,i)=>{if(i.disabled||!i.name||i.tagName===\"FIELDSET\"||pu.test(i.type)||Io.test(i.type)&&!i.checked)return;const o=Oo(i);if(!he(o)){const a=Fn(o)?o:[o];ie(a,(u,f)=>{e+=hu(i.name,f)})}})}),e.slice(1)};nn.extend(mo);function _u(){let e=document.querySelectorAll(\"[data-time]\");for(const t of e){let n=t.dataset.time,r=t.dataset.timeFormat;t.innerText=nn(n).format(r)}}function mu(e,t){H(t).select(),document.execCommand(\"copy\"),H(e.target).tooltip({title:\"Copied!\",trigger:\"manual\"}),H(e.target).tooltip(\"show\"),setTimeout(function(){H(e.target).tooltip(\""
+        },
+        {
+          "line": 21,
+          "text": " */(function(){HowlerGlobal.prototype._pos=[0,0,0],HowlerGlobal.prototype._orientation=[0,0,-1,0,1,0],HowlerGlobal.prototype.stereo=function(n){var r=this;if(!r.ctx||!r.ctx.listener)return r;for(var i=r._howls.length-1;i>=0;i--)r._howls[i].stereo(n);return r},HowlerGlobal.prototype.pos=function(n,r,i){var o=this;if(!o.ctx||!o.ctx.listener)return o;if(r=typeof r!=\"number\"?o._pos[1]:r,i=typeof i!=\"number\"?o._pos[2]:i,typeof n==\"number\")o._pos=[n,r,i],typeof o.ctx.listener.positionX<\"u\"?(o.ctx.listener.positionX.setTargetAtTime(o._pos[0],Howler.ctx.currentTime,.1),o.ctx.listener.positionY.setTargetAtTime(o._pos[1],Howler.ctx.currentTime,.1),o.ctx.listener.positionZ.setTargetAtTime(o._pos[2],How"
+        },
+        {
+          "line": 22,
+          "text": "`);alert(n)},submitChallenge:null,<redacted:25>:null,displaySolves:null,checkSolution:null},challenges:{displayChallenges:null,sortChallenges:null},events:{eventAlert:null,eventToast:null,eventBackground:null,eventRead:null,eventCount:null}},Qu={htmlEntities:Go,colorHash:vu,copyToClipboard:mu,hashCode:gu,renderTimes:_u},Ju={ajax:{getScript:Ro},html:{createHtmlNode:Wu,htmlEntities:Go}},Zu={challenge:{displayChallenge:bu,submitChallenge:Eu,loadSolves:jo,displaySolves:Au,loadHint:Ho,loadUnlock:gi,displayUnlock:wu,displayHintUnlock:Fo,<redacted:21>:Vo,displayHint:Bo,getSolution:Tu,checkSolution:Su,loadSolution:Wo,displaySolution:Yo,submitRating:Ou},challenges:{getChallenges:k"
+        }
+      ],
+      "asset_urls": [],
+      "preview": "var oe=typeof globalThis<\"u\"&&globalThis||typeof self<\"u\"&&self||typeof oe<\"u\"&&oe,ue={searchParams:\"URLSearchParams\"in oe,iterable:\"Symbol\"in oe&&\"iterator\"in Symbol,blob:\"FileReader\"in oe&&\"Blob\"in oe&&function(){try{return new Blob,!0}catch{return!1}}(),formData:\"FormData\"in oe,arrayBuffer:\"Array",
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/themes/core/static/assets/main.e9ec7884.css",
+      "status": 200,
+      "error": null,
+      "elapsed_ms": 210.41,
+      "content_type": "text/css; charset=utf-8",
+      "body_len": 345067,
+      "sha256": "e9ec7884c3e9a03123fff6d844f0b7269f508b01dc601adc495a5ea9694c6092",
+      "body_path": "ctfd-html-asset-probe/bodies/https_nhnc.ic3dt3a.org_themes_core_static_assets_main.e9ec7884.css.body",
+      "matches": [],
+      "asset_urls": [],
+      "preview": "@charset \"UTF-8\";/*!\n * Bootstrap  v5.3.3 (https://getbootstrap.com/)\n * Copyright 2011-2024 The Bootstrap Authors\n * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)\n */:root,[data-bs-theme=light]{--bs-blue: #0d6efd;--bs-indigo: #6610f2;--bs-purple: #6f42c1;--bs-pink: #d6338",
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/themes/core/static/assets/page.9d188b19.js",
+      "status": 200,
+      "error": null,
+      "elapsed_ms": 147.03,
+      "content_type": "application/javascript; charset=utf-8",
+      "body_len": 88,
+      "sha256": "1e910cebfbaf33f08b955b2dda6bb227082313b569b60a28061bcd25d71c157a",
+      "body_path": "ctfd-html-asset-probe/bodies/https_nhnc.ic3dt3a.org_themes_core_static_assets_page.9d188b19.js.body",
+      "matches": [],
+      "asset_urls": [],
+      "preview": "import{C as o,m as d}from\"./index.94b01c79.js\";window.CTFd=o;window.Alpine=d;d.start();\n",
+      "token_source": "/work/.token <redacted:69>"
+    }
+  ]
+}

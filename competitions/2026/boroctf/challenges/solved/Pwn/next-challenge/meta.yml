@@ -1,0 +1,6 @@
+name: "Next Challenge"
+category: "Pwn"
+status: solved
+tier: T0
+flag: "boroCTF{0nLinE_C@ts*}"
+solved_by: user

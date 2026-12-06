@@ -1,0 +1,207 @@
+{
+  "address": "challenge.ctf2026.r3kapig.com:30721",
+  "generated_at": 1783152306,
+  "header_rows": [
+    {
+      "body_len": 1656,
+      "has_flagish": false,
+      "has_private_origin": false,
+      "headers": {
+        "content-length": "1656",
+        "content-type": "text/html; charset=utf-8",
+        "x-p1groxy-cache": "hit"
+      },
+      "prefix": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>WarehouseHub Status</title>\n  <link rel=\"canonical\" href=\"/status\">\n  <link",
+      "sha256": "a6299734c36e6da2ec81b365c3a34c6aef717b6e53cf78ac22bcdf22c5216141",
+      "status": 200,
+      "target": "/status"
+    },
+    {
+      "body_len": 1656,
+      "has_flagish": false,
+      "has_private_origin": false,
+      "headers": {
+        "content-length": "1656",
+        "content-type": "text/html; charset=utf-8",
+        "x-p1groxy-cache": "hit"
+      },
+      "prefix": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>WarehouseHub Status</title>\n  <link rel=\"canonical\" href=\"/status\">\n  <link",
+      "sha256": "a6299734c36e6da2ec81b365c3a34c6aef717b6e53cf78ac22bcdf22c5216141",
+      "status": 200,
+      "target": "/status"
+    },
+    {
+      "body_len": 1656,
+      "has_flagish": false,
+      "has_private_origin": false,
+      "headers": {
+        "content-length": "1656",
+        "content-type": "text/html; charset=utf-8",
+        "x-p1groxy-cache": "hit"
+      },
+      "prefix": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>WarehouseHub Status</title>\n  <link rel=\"canonical\" href=\"/status\">\n  <link",
+      "sha256": "a6299734c36e6da2ec81b365c3a34c6aef717b6e53cf78ac22bcdf22c5216141",
+      "status": 200,
+      "target": "/status"
+    }
+  ],
+  "rows": [
+    {
+      "body_len": 4398,
+      "has_flagish": false,
+      "has_private_origin": false,
+      "headers": {
+        "cache-control": "no-store",
+        "content-length": "4398",
+        "content-type": "text/html; charset=utf-8",
+        "x-p1groxy-cache": "bypass"
+      },
+      "prefix": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>WarehouseHub Overview</title>\n  <link rel=\"canonical\" href=\"/\">\n  <link rel",
+      "sha256": "d857cc216e1ac6c0acdbf0919a4c9aacfef49a9efc5f263f45e07f3d4b94990e",
+      "status": 200,
+      "target": "/"
+    },
+    {
+      "body_len": 1656,
+      "has_flagish": false,
+      "has_private_origin": false,
+      "headers": {
+        "content-length": "1656",
+        "content-type": "text/html; charset=utf-8",
+        "x-p1groxy-cache": "store"
+      },
+      "prefix": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>WarehouseHub Status</title>\n  <link rel=\"canonical\" href=\"/status\">\n  <link",
+      "sha256": "a6299734c36e6da2ec81b365c3a34c6aef717b6e53cf78ac22bcdf22c5216141",
+      "status": 200,
+      "target": "/status"
+    },
+    {
+      "body_len": 719,
+      "has_flagish": false,
+      "has_private_origin": false,
+      "headers": {
+        "content-length": "719",
+        "content-type": "application/json",
+        "x-p1groxy-cache": "store"
+      },
+      "prefix": "{\"checks\":[{\"detail\":\"localhost upstream routing\",\"latency_ms\":18,\"name\":\"receiving-api\",\"owner\":\"platform\",\"state\":\"nominal\"},{\"detail\":\"print queue drain within target\",\"latency_ms\":24,\"name\":\"label-print\",\"owner\":\"ope",
+      "sha256": "f2c1ef37f79f7d7259e3a2c210f0c67ace9cc0af1ced975e45b29a0072de90e8",
+      "status": 200,
+      "target": "/api/status"
+    },
+    {
+      "body_len": 61,
+      "has_flagish": false,
+      "has_private_origin": false,
+      "headers": {
+        "content-length": "61",
+        "content-type": "application/json",
+        "x-p1groxy-cache": "store"
+      },
+      "prefix": "{\"service\":\"WarehouseHub\",\"status\":\"ok\",\"uptime_seconds\":13}\n",
+      "sha256": "5260e96d0eab55cdf2f3a95144e3aa1506efc354a0356b1e733ec6692ea2ca1b",
+      "status": 200,
+      "target": "/healthz"
+    },
+    {
+      "body_len": 207,
+      "has_flagish": false,
+      "has_private_origin": false,
+      "headers": {
+        "content-length": "207",
+        "content-type": "text/html; charset=utf-8",
+        "x-p1groxy-cache": "bypass"
+      },
+      "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+      "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+      "status": 404,
+      "target": "/flag.txt"
+    },
+    {
+      "body_len": 239,
+      "has_flagish": false,
+      "has_private_origin": true,
+      "headers": {
+        "content-length": "239",
+        "content-type": "text/html; charset=utf-8",
+        "location": "http://127.0.0.1:15081/static/app.css",
+        "x-p1groxy-cache": "bypass"
+      },
+      "prefix": "<!doctype html>\n<html lang=en>\n<title>Redirecting...</title>\n<h1>Redirecting...</h1>\n<p>You should be redirected automatically to the target URL: <a href=\"/static/app.css\">http://127.0.0.1:15081/static/app.css</a>. If no",
+      "sha256": "45c35d8a61052b3a2adb53d7ee70bcddc357966e808de237cfc992205ff33729",
+      "status": 308,
+      "target": "/static//app.css"
+    },
+    {
+      "body_len": 1656,
+      "has_flagish": false,
+      "has_private_origin": false,
+      "headers": {
+        "content-length": "1656",
+        "content-type": "text/html; charset=utf-8",
+        "x-p1groxy-cache": "store"
+      },
+      "prefix": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>WarehouseHub Status</title>\n  <link rel=\"canonical\" href=\"/status\">\n  <link",
+      "sha256": "a6299734c36e6da2ec81b365c3a34c6aef717b6e53cf78ac22bcdf22c5216141",
+      "status": 200,
+      "target": "/%73tatus"
+    },
+    {
+      "body_len": 719,
+      "has_flagish": false,
+      "has_private_origin": false,
+      "headers": {
+        "content-length": "719",
+        "content-type": "application/json",
+        "x-p1groxy-cache": "store"
+      },
+      "prefix": "{\"checks\":[{\"detail\":\"localhost upstream routing\",\"latency_ms\":18,\"name\":\"receiving-api\",\"owner\":\"platform\",\"state\":\"nominal\"},{\"detail\":\"print queue drain within target\",\"latency_ms\":24,\"name\":\"label-print\",\"owner\":\"ope",
+      "sha256": "f2c1ef37f79f7d7259e3a2c210f0c67ace9cc0af1ced975e45b29a0072de90e8",
+      "status": 200,
+      "target": "/api%2fstatus"
+    },
+    {
+      "body_len": 1656,
+      "has_flagish": false,
+      "has_private_origin": false,
+      "headers": {
+        "content-length": "1656",
+        "content-type": "text/html; charset=utf-8",
+        "x-p1groxy-cache": "hit"
+      },
+      "prefix": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>WarehouseHub Status</title>\n  <link rel=\"canonical\" href=\"/status\">\n  <link",
+      "sha256": "a6299734c36e6da2ec81b365c3a34c6aef717b6e53cf78ac22bcdf22c5216141",
+      "status": 200,
+      "target": "http://example.invalid/status"
+    },
+    {
+      "body_len": 4398,
+      "has_flagish": false,
+      "has_private_origin": false,
+      "headers": {
+        "cache-control": "no-store",
+        "content-length": "4398",
+        "content-type": "text/html; charset=utf-8",
+        "x-p1groxy-cache": "bypass"
+      },
+      "prefix": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>WarehouseHub Overview</title>\n  <link rel=\"canonical\" href=\"/\">\n  <link rel",
+      "sha256": "d857cc216e1ac6c0acdbf0919a4c9aacfef49a9efc5f263f45e07f3d4b94990e",
+      "status": 200,
+      "target": "http://127.0.0.1:15081%2fflag.txt"
+    },
+    {
+      "body_len": 207,
+      "has_flagish": false,
+      "has_private_origin": false,
+      "headers": {
+        "content-length": "207",
+        "content-type": "text/html; charset=utf-8",
+        "x-p1groxy-cache": "bypass"
+      },
+      "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+      "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+      "status": 404,
+      "target": "http://127.0.0.1:15081/flag.txt"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-java-class-payloads/20260706-033848/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP111_JAVACLASS"
+  ],
+  "first": [
+    {
+      "body_len": 2394,
+      "body_sha256": "71c07e072d430dddf92ebafe20911467b09003ebef990b119d89fe0b3dd992bb",
+      "container_kind": "custom_attrs_field_names",
+      "fieldset": "inner",
+      "inner_java_class_rank": 1,
+      "inner_java_class_score": 668,
+      "inner_len": 1197,
+      "label": "31099_java_class_java_full_inner_valid_then_rce_attrs_inner_custom_attrs_field_names_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_java_class_attribute",
+      "note": "valid signed sample and RCE material are embedded in Java classfile class attributes to target classfile parser selection bugs",
+      "pattern": "java_full_inner_valid_then_rce_attrs",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-java-class-payloads/20260706-033848/payloads/31099_java_class_java_full_inner_valid_then_rce_attrs_inner_custom_attrs_field_names_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2394,
+      "body_sha256": "d7d0940804ba80fd1b81a640a2184a0e325903ce9ebb63a70f63ce3069821f69",
+      "container_kind": "custom_attrs_field_names",
+      "fieldset": "inner",
+      "inner_java_class_rank": 2,
+      "inner_java_class_score": 668,
+      "inner_len": 1197,
+      "label": "31118_java_class_java_full_inner_valid_then_rce_attrs_inner_custom_attrs_field_names_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_java_class_attribute",
+      "note": "valid signed sample and RCE material are embedded in Java classfile class attributes to target classfile parser selection bugs",
+      "pattern": "java_full_inner_valid_then_rce_attrs",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-java-class-payloads/20260706-033848/payloads/31118_java_class_java_full_inner_valid_then_rce_attrs_inner_custom_attrs_field_names_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2394,
+      "body_sha256": "c483597e0fdac98f135da7473d4047e518154db6e3c1fb69b2404aed8093904c",
+      "container_kind": "custom_attrs_fixed_name",
+      "fieldset": "inner",
+      "inner_java_class_rank": 3,
+      "inner_java_class_score": 668,
+      "inner_len": 1197,
+      "label": "31156_java_class_java_full_inner_valid_then_rce_attrs_inner_custom_attrs_fixed_name_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_java_class_attribute",
+      "note": "valid signed sample and RCE material are embedded in Java classfile class attributes to target classfile parser selection bugs",
+      "pattern": "java_full_inner_valid_then_rce_attrs",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-java-class-payloads/20260706-033848/payloads/31156_java_class_java_full_inner_valid_then_rce_attrs_inner_custom_attrs_fixed_name_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2394,
+      "body_sha256": "ffc7f11b36c66ddb490a5b22f682bf340dde4092bbe333d448df853e7909f8a5",
+      "container_kind": "custom_attrs_fixed_name",
+      "fieldset": "inner",
+      "inner_java_class_rank": 4,
+      "inner_java_class_score": 668,
+      "inner_len": 1197,
+      "label": "31175_java_class_java_full_inner_valid_then_rce_attrs_inner_custom_attrs_fixed_name_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_java_class_attribute",
+      "note": "valid signed sample and RCE material are embedded in Java classfile class attributes to target classfile parser selection bugs",
+      "pattern": "java_full_inner_valid_then_rce_attrs",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-java-class-payloads/20260706-033848/payloads/31175_java_class_java_full_inner_valid_then_rce_attrs_inner_custom_attrs_fixed_name_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2414,
+      "body_sha256": "d6570d90500f1564671c60a0a0f994bb151c2ab0c50ed73e3e2d235cd735c75f",
+      "container_kind": "mixed_source_and_custom",
+      "fieldset": "inner",
+      "inner_java_class_rank": 5,
+      "inner_java_class_score": 668,
+      "inner_len": 1207,
+      "label": "31327_java_class_java_full_inner_valid_then_rce_attrs_inner_mixed_source_and_custom_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_java_class_attribute",
+      "note": "valid signed sample and RCE material are embedded in Java classfile class attributes to target classfile parser selection bugs",
+      "pattern": "java_full_inner_valid_then_rce_attrs",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-java-class-payloads/20260706-033848/payloads/31327_java_class_java_full_inner_valid_then_rce_attrs_inner_mixed_source_and_custom_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    }
+  ]
+}

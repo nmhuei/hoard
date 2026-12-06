@@ -1,0 +1,6 @@
+name: "AI Slop"
+category: "Misc"
+status: solved
+tier: T1
+flag: "boroCTF{gemini}"
+solved_by: user

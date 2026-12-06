@@ -1,0 +1,62 @@
+#!/usr/bin/env python3
+"""run-timeout <seconds> <command> [args...]
+
+Portable timeout wrapper. macOS ships no GNU `timeout`/`gtimeout`, so the
+Linux-style `timeout N cmd` wrappers copied from challenge writeups fail on the
+host before they ever reach the service. This helper gives the same behaviour
+using Python's `subprocess` timeout, with stdin/stdout/stderr passed straight
+through so it works for interactive `nc`-style service connects too.
+
+Exit codes mirror GNU `timeout`:
+  124  the command timed out (child is killed)
+  126  the command was found but could not be run
+  127  the command was not found
+  130  interrupted (Ctrl-C)
+  else the child's own exit code
+
+Examples:
+  toolkit/run-timeout 10 ./solve.py
+  toolkit/run-timeout 5 nc chal.example 1337 < payload
+"""
+import subprocess
+import os
+import shutil
+import sys
+
+
+def main() -> int:
+    if len(sys.argv) < 3:
+        sys.stderr.write(
+            "usage: run-timeout <seconds> <command> [args...]\n"
+            "  e.g. run-timeout 10 ./solve.py\n"
+        )
+        return 2
+    try:
+        secs = float(sys.argv[1])
+    except ValueError:
+        sys.stderr.write(f"run-timeout: invalid seconds: {sys.argv[1]!r}\n")
+        return 2
+    cmd = sys.argv[2:]
+    # Prefer real GNU `timeout` (coreutils: `gtimeout` on macOS, `timeout` on Linux) when present — it
+    # escalates SIGTERM→SIGKILL (`-k 10`) for a child that ignores TERM, which the subprocess fallback
+    # can't. Same exit-code contract (124 on timeout). Fall back to subprocess where coreutils is absent.
+    gnu = shutil.which("gtimeout") or shutil.which("timeout")
+    if gnu:
+        os.execvp(gnu, [gnu, "-k", "10", f"{secs:g}", *cmd])  # replaces this process; returns 124 on timeout
+    try:
+        return subprocess.run(cmd, timeout=secs).returncode
+    except subprocess.TimeoutExpired:
+        sys.stderr.write(f"run-timeout: timed out after {secs:g}s — killed: {cmd[0]}\n")
+        return 124
+    except FileNotFoundError:
+        sys.stderr.write(f"run-timeout: command not found: {cmd[0]}\n")
+        return 127
+    except PermissionError:
+        sys.stderr.write(f"run-timeout: cannot execute: {cmd[0]}\n")
+        return 126
+    except KeyboardInterrupt:
+        return 130
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,52 @@
+{
+  "queries": [
+    "python pickle hmac signed save base64 verify bypass ctf",
+    "pickle loads digest check before unpickle ctf hmac",
+    "base64 b64decode validate false hmac pickle ctf",
+    "signed pickle save file sha256 digest ctf",
+    "python http.server pickle save ctf exploit"
+  ],
+  "flags": [],
+  "results": [
+    {
+      "query": "python pickle hmac signed save base64 verify bypass ctf",
+      "returncode": 1,
+      "raw_file": "query_00.txt",
+      "flags": [],
+      "pickle_hits": 0,
+      "preview": "# lexical matches (grep — RAG unavailable or --lexical):\n"
+    },
+    {
+      "query": "pickle loads digest check before unpickle ctf hmac",
+      "returncode": 1,
+      "raw_file": "query_01.txt",
+      "flags": [],
+      "pickle_hits": 0,
+      "preview": "# lexical matches (grep — RAG unavailable or --lexical):\n"
+    },
+    {
+      "query": "base64 b64decode validate false hmac pickle ctf",
+      "returncode": 1,
+      "raw_file": "query_02.txt",
+      "flags": [],
+      "pickle_hits": 0,
+      "preview": "# lexical matches (grep — RAG unavailable or --lexical):\n"
+    },
+    {
+      "query": "signed pickle save file sha256 digest ctf",
+      "returncode": 1,
+      "raw_file": "query_03.txt",
+      "flags": [],
+      "pickle_hits": 0,
+      "preview": "# lexical matches (grep — RAG unavailable or --lexical):\n"
+    },
+    {
+      "query": "python http.server pickle save ctf exploit",
+      "returncode": 1,
+      "raw_file": "query_04.txt",
+      "flags": [],
+      "pickle_hits": 0,
+      "preview": "# lexical matches (grep — RAG unavailable or --lexical):\n"
+    }
+  ]
+}

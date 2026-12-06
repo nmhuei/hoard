@@ -1,0 +1,241 @@
+                                        backend.fetch_videos(it.category, "")
+                                    backend.fetch_videos("search", clean)
+                                    backend.fetch_videos(category, "")
+                                    backend.subscribe(currentChannelId, currentChannelName)
+                                    backend.unsubscribe(currentChannelId)
+                            backend.fetch_videos(item.category, "")
+                        backend.fetch_video_description(videoId)
+                        id: subscribeButton
+                backend.fetch_video_description(videoId)
+            backend.fetch_videos("news", "")
+        (typ, [data]) = <instance>.subscribe(mailbox)
+        (typ, [data]) = <instance>.unsubscribe(mailbox)
+        SUBS       => sub { $self->get_channel_subscriber_count($info) },
+        SUBS_SHORT => sub { $self->short_human_number($self->get_channel_subscriber_count($info)) },
+        backend.fetch_videos("channel", channelId)
+        backend.fetch_videos("news", "")
+        var raw = backend.get_subscriptions_json()
+        visible: !backend.playback_active
+        visible: backend.playback_active
+    $channel{subCount}         = _extract_subscriber_count($info);
+    ClassVar accepts only types and cannot be further subscribed.
+    return _human_number_to_int(eval { $info->{subscriberCountText}{runs}[0]{text} } || 0);
+  $req->content("Please subscribe me to the libwww-perl mailing list!\n");
+  $req->header(Subject => "subscribe");
+# Copy this file to config.yaml and adjust the codec list for your SBC.
+# Optionally read config.yaml for custom Invidious instance
+15QProcessPrivate
+15QProcessWrapper
+19QProcessEnvironment
+2:PySide6.QtCore.QProcess
+2:PySide6.QtCore.QProcess.ExitStatus
+2:PySide6.QtCore.QProcess.InputChannelMode
+2:PySide6.QtCore.QProcess.ProcessChannel
+2:PySide6.QtCore.QProcess.ProcessChannelMode
+2:PySide6.QtCore.QProcess.ProcessError
+2:PySide6.QtCore.QProcess.ProcessState
+2:PySide6.QtCore.QProcess.UnixProcessFlag
+2:PySide6.QtCore.QProcess.UnixProcessParameters
+2:PySide6.QtCore.QProcessEnvironment
+2:PySide6.QtCore.QProcessEnvironment.Initialization
+8QProcess
+Chrome currently only supports the Push API for subscriptions that will result in user-visible messages. You can indicate this by calling pushManager.subscribe({userVisibleOnly: true}) instead. See https://goo.gl/yqv4Q4 for more details.
+Failed to subscribe to PulseAudio events.
+Failed to unsubscribe from PulseAudio events.
+FuError: GROQ_API_KEY not found in environment or config.yaml
+IMAP4.subscribeW
+IMAP4.unsubscribe
+List 'subscribed' mailbox names in directory matching pattern.
+N8QProcess21UnixProcessParametersE
+PulseAudioService: failed to subscribe to context notifications
+PushMessaging.NumUnsubscribedEntries
+PushSubscriptionChangeEventOnResubscribe
+PySide6.QtCore.QProcess.UnixProcessFlags
+QFlags<QProcess::UnixProcessFlag>
+QProcess
+QProcess&
+QProcess*
+QProcess: Cannot create pipe
+QProcess: Destroyed while process (
+QProcess::ExitStatus
+QProcess::InputChannelMode
+QProcess::ProcessChannel
+QProcess::ProcessChannelMode
+QProcess::ProcessError
+QProcess::ProcessState
+QProcess::UnixProcessFlag
+QProcess::UnixProcessFlags
+QProcess::UnixProcessParameters
+QProcess::UnixProcessParameters&
+QProcess::UnixProcessParameters*
+QProcess::openChannels: Inconsistent stderr channel configuration
+QProcess::openChannels: Inconsistent stdin channel configuration
+QProcess::openChannels: Inconsistent stdout channel configuration
+QProcess::openChannelsForDetached: Inconsistent stderr channel configuration
+QProcess::openChannelsForDetached: Inconsistent stdin channel configuration
+QProcess::openChannelsForDetached: Inconsistent stdout channel configuration
+QProcess::readAllStandardError: Called with MergedChannels
+QProcess::setProgram: Process is already running
+QProcess::start: Process is already running
+QProcess::start: program not set
+QProcess::startCommand: empty or whitespace-only command was provided
+QProcess::startDetached: Process is already running
+QProcessEnvironment
+QProcessEnvironment&
+QProcessEnvironment*
+QProcessEnvironment::Initialization
+Registration failed - A subscription with a different applicationServerKey (or gcm_sender_id) already exists; to change the applicationServerKey, unsubscribe then resubscribe.
+The provided application server key is not a VAPID key. Only VAPID keys are supported. For more information check https://crbug.ID keys will be supported in the future. For more information check https://crbuGeneric notificaUnsubscribed duePush message recstd::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::operator[](std::vector<_Tp, _Alloc>::size_type) [with _Tp = std::basic_string_view<char>; _Alloc = std::allocator<std::basic_string_view<char> >; std::vector<_Tp, _Alloc>::reference = std::basic_string_view<char>&; std::vector<_Tp, _Alloc>::size_type = long unsigned int]
+_Z13comparesEqualRK19QProcessEnvironmentS1_
+_ZN10QSqlDriver23subscribeToNotificationERK7QString
+_ZN10QSqlDriver27unsubscribeFromNotificationERK7QString
+_ZN19QProcessEnvironment17systemEnvironmentEv
+_ZN19QProcessEnvironment5clearEv
+_ZN19QProcessEnvironment6insertERK7QStringS2_
+_ZN19QProcessEnvironment6insertERKS_
+_ZN19QProcessEnvironment6removeERK7QString
+_ZN19QProcessEnvironmentC1ENS_14InitializationE
+_ZN19QProcessEnvironmentC1ERKS_
+_ZN19QProcessEnvironmentC1Ev
+_ZN19QProcessEnvironmentC2ENS_14InitializationE
+_ZN19QProcessEnvironmentC2ERKS_
+_ZN19QProcessEnvironmentC2Ev
+_ZN19QProcessEnvironmentD1Ev
+_ZN19QProcessEnvironmentD2Ev
+_ZN19QProcessEnvironmentaSERKS_
+_ZN8QProcess10nullDeviceEv
+_ZN8QProcess10setProgramERK7QString
+_ZN8QProcess11qt_metacallEN11QMetaObject4CallEiPPv
+_ZN8QProcess11qt_metacastEPKc
+_ZN8QProcess12setArgumentsERK5QListI7QStringE
+_ZN8QProcess12splitCommandE11QStringView
+_ZN8QProcess12startCommandERK7QString6QFlagsIN13QIODeviceBase12OpenModeFlagEE
+_ZN8QProcess12stateChangedENS_12ProcessStateENS_14QPrivateSignalE
+_ZN8QProcess13errorOccurredENS_12ProcessErrorE
+_ZN8QProcess13startDetachedEPx
+_ZN8QProcess13startDetachedERK7QStringRK5QListIS0_ES2_Px
+_ZN8QProcess14setEnvironmentERK5QListI7QStringE
+_ZN8QProcess14setReadChannelENS_14ProcessChannelE
+_ZN8QProcess14waitForStartedEi
+_ZN8QProcess15setProcessStateENS_12ProcessStateE
+_ZN8QProcess15waitForFinishedEi
+_ZN8QProcess16closeReadChannelENS_14ProcessChannelE
+_ZN8QProcess16staticMetaObjectE
+_ZN8QProcess16waitForReadyReadEi
+_ZN8QProcess17closeWriteChannelEv
+_ZN8QProcess17setupChildProcessEv
+_ZN8QProcess17systemEnvironmentEv
+_ZN8QProcess19setInputChannelModeENS_16InputChannelModeE
+_ZN8QProcess19setWorkingDirectoryERK7QString
+_ZN8QProcess19waitForBytesWrittenEi
+_ZN8QProcess20readAllStandardErrorEv
+_ZN8QProcess20setStandardErrorFileERK7QString6QFlagsIN13QIODeviceBase12OpenModeFlagEE
+_ZN8QProcess20setStandardInputFileERK7QString
+_ZN8QProcess21readAllStandardOutputEv
+_ZN8QProcess21setProcessChannelModeENS_18ProcessChannelModeE
+_ZN8QProcess21setProcessEnvironmentERK19QProcessEnvironment
+_ZN8QProcess21setStandardOutputFileERK7QString6QFlagsIN13QIODeviceBase12OpenModeFlagEE
+_ZN8QProcess22readyReadStandardErrorENS_14QPrivateSignalE
+_ZN8QProcess23readyReadStandardOutputENS_14QPrivateSignalE
+_ZN8QProcess23setChildProcessModifierERKSt8functionIFvvEE
+_ZN8QProcess24failChildProcessModifierEPKci
+_ZN8QProcess24setStandardOutputProcessEPS_
+_ZN8QProcess24setUnixProcessParametersE6QFlagsINS_15UnixProcessFlagEE
+_ZN8QProcess24setUnixProcessParametersERKNS_21UnixProcessParametersE
+_ZN8QProcess4killEv
+_ZN8QProcess4openE6QFlagsIN13QIODeviceBase12OpenModeFlagEE
+_ZN8QProcess5closeEv
+_ZN8QProcess5startE6QFlagsIN13QIODeviceBase12OpenModeFlagEE
+_ZN8QProcess5startERK7QStringRK5QListIS0_E6QFlagsIN13QIODeviceBase12OpenModeFlagEE
+_ZN8QProcess7executeERK7QStringRK5QListIS0_E
+_ZN8QProcess7startedENS_14QPrivateSignalE
+_ZN8QProcess8finishedEiNS_10ExitStatusE
+_ZN8QProcess8readDataEPcx
+_ZN8QProcess9terminateEv
+_ZN8QProcess9writeDataEPKcx
+_ZN8QProcessC1EP7QObject
+_ZN8QProcessC2EP7QObject
+_ZN8QProcessD0Ev
+_ZN8QProcessD1Ev
+_ZN8QProcessD2Ev
+_ZNK10QSqlDriver25subscribedToNotificationsEv
+_ZNK19QProcessEnvironment12toStringListEv
+_ZNK19QProcessEnvironment18inheritsFromParentEv
+_ZNK19QProcessEnvironment4keysEv
+_ZNK19QProcessEnvironment5valueERK7QStringS2_
+_ZNK19QProcessEnvironment7isEmptyEv
+_ZNK19QProcessEnvironment8containsERK7QString
+_ZNK19QProcessEnvironmenteqERKS_
+_ZNK8QProcess10exitStatusEv
+_ZNK8QProcess10metaObjectEv
+_ZNK8QProcess11environmentEv
+_ZNK8QProcess11readChannelEv
+_ZNK8QProcess12bytesToWriteEv
+_ZNK8QProcess12isSequentialEv
+_ZNK8QProcess16inputChannelModeEv
+_ZNK8QProcess16workingDirectoryEv
+_ZNK8QProcess18processChannelModeEv
+_ZNK8QProcess18processEnvironmentEv
+_ZNK8QProcess20childProcessModifierEv
+_ZNK8QProcess21unixProcessParametersEv
+_ZNK8QProcess5errorEv
+_ZNK8QProcess5stateEv
+_ZNK8QProcess7programEv
+_ZNK8QProcess8exitCodeEv
+_ZNK8QProcess9argumentsEv
+_ZNK8QProcess9processIdEv
+_ZTI8QProcess
+_ZTS19QProcessEnvironment
+_ZTS8QProcess
+_ZTSN8QProcess21UnixProcessParametersE
+_ZTV8QProcess
+aQProcess
+a_playback_active
+afetch_video_description
+aget_subscriptions_json
+aplayback_active
+aplayback_active_changed
+aset_playback_active
+asubscribe
+aunsubscribe
+avideos_loaded
+backend/yt_api.pl
+config.yaml.example
+gcm.push_messaging_unsubscribed_entries_list
+my $config_path = "$FindBin::Bin/../config.yaml";
+pa_context_set_subscribe_callback
+pa_context_subscribe
+resourcescountriesquestionsequipmentcommunityavailablehighlightDTD/xhtmlmarketingknowledgesomethingcontainerdirectionsubscribeadvertisecharacter" value="</select>Australia" class="situationauthorityfollowingprimarilyoperationchallengedevelopedanonymousfunction functionscompaniesstructureagreement" title="potentialeducationargumentssecondarycopyrightlanguagesexclusivecondition</form>
+safetch_videos
+savideo_description_loaded
+snd_seq_port_subscribe_set_dest
+snd_seq_port_subscribe_set_sender
+snd_seq_port_subscribe_sizeof
+snd_seq_subscribe_port
+snd_seq_subscribe_port fails: 
+snd_seq_subscribe_port on the announce port fails: 
+std::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::back() [with _Tp = PushMessagingUnsubscribedEntry; _Alloc = std::allocator<PushMessagingUnsubscribedEntry>; std::vector<_Tp, _Alloc>::reference = PushMessagingUnsubscribedEntry&]
+sub _extract_subscriber_count {
+sub get_channel_subscriber_count {
+sub get_subscriber_count {
+subscribe() is not allowed in fenced frames.
+subscribez
+typename std::add_lvalue_reference<_Tp>::type std::unique_ptr<_Tp, _Dp>::operator*() const [with _Tp = blink::mojom::PushMessaging_Unsubscribe_ProxyToResponder; _Dp = std::default_delete<blink::mojom::PushMessaging_Unsubscribe_ProxyToResponder>; typename std::add_lvalue_reference<_Tp>::type = blink::mojom::PushMessaging_Unsubscribe_ProxyToResponder&]
+uBackend.fetch_video_description
+uBackend.fetch_video_description.<locals>.w
+uBackend.fetch_videos
+uBackend.fetch_videos.<locals>.w
+uBackend.get_subscriptions_json
+uBackend.playback_active
+uBackend.set_playback_active
+uBackend.subscribe
+uBackend.unsubscribe
+uLoad groq_api_key and voice_language from config.yaml or env.
+ubackend/yt_api.pl
+uconfig.yaml
+uconfig.yaml.example
+unsubscribe
+unsubscribez
+usubscriptions.json
+z_Unsubscribe from old mailbox.
+|O:QProcess

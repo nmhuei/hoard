@@ -1,0 +1,11 @@
+HTTP/2 200 
+access-control-allow-origin: *
+alt-svc: h3=":443"; ma=2592000
+content-type: application/json
+date: Sat, 04 Jul 2026 03:50:23 GMT
+server: Caddy
+x-ratelimit-limit: 32
+x-ratelimit-remaining: 23
+x-request-id: QHwSFoOxx70e9-IabQU9e
+content-length: 552
+

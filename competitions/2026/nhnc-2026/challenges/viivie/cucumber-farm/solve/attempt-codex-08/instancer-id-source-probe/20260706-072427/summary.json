@@ -1,0 +1,292 @@
+{
+  "repo": "Jimmy01240397/CTF-Instancer",
+  "branch": "master",
+  "tree_status": 200,
+  "tree_error": null,
+  "tree_paths": 26,
+  "selected_paths": [
+    "docker-compose.yml",
+    "middlewares/proxy/proxy.go",
+    "middlewares/token/token.go",
+    "models/auth/ctfd.go",
+    "models/instance/api.go",
+    "models/instance/init.go",
+    "models/instance/instance.go",
+    "models/instance/tools.go",
+    "router/router.go",
+    "main.go",
+    "go.mod",
+    "go.sum",
+    "utils/config/config.go",
+    "utils/id/id.go",
+    "utils/id/genid.go",
+    "utils/random/random.go",
+    "utils/auth/auth.go",
+    "models/user/user.go",
+    "models/instance/map.go",
+    "models/instance/id.go",
+    "controllers/instance.go",
+    "routes/route.go",
+    "templates/index.html",
+    "views/index.html",
+    "README.md"
+  ],
+  "fetched": {
+    "docker-compose.yml": {
+      "status": 200,
+      "saved": "instancer-id-source-probe/20260706-072427/raw/docker-compose.yml",
+      "sha256": "92372c383c6cc15a3713dc4a9f59da113e1d50bb93d521ba86a397d27a83cd9e",
+      "size": 1271
+    },
+    "middlewares/proxy/proxy.go": {
+      "status": 200,
+      "saved": "instancer-id-source-probe/20260706-072427/raw/middlewares/proxy/proxy.go",
+      "sha256": "49ac958b6640c22d3152ccf27a63c2d3516633c98deb5f4c9fa7997d245d957d",
+      "size": 1180
+    },
+    "middlewares/token/token.go": {
+      "status": 200,
+      "saved": "instancer-id-source-probe/20260706-072427/raw/middlewares/token/token.go",
+      "sha256": "ee2e3b99b95b7ab52c48d395738839275f9208bf903e9e68b75dd78d1e6416fd",
+      "size": 503
+    },
+    "models/auth/ctfd.go": {
+      "status": 200,
+      "saved": "instancer-id-source-probe/20260706-072427/raw/models/auth/ctfd.go",
+      "sha256": "d5e7715f26c8bccd18b36fb296e4d9492a9a5c4239a7474178152afe9bdad173",
+      "size": 1584
+    },
+    "models/instance/api.go": {
+      "status": 200,
+      "saved": "instancer-id-source-probe/20260706-072427/raw/models/instance/api.go",
+      "sha256": "5f2222b9595460567ccbad8ee3bf5c322a37984db9ba5b9ac0db4aec78348193",
+      "size": 864
+    },
+    "models/instance/init.go": {
+      "status": 200,
+      "saved": "instancer-id-source-probe/20260706-072427/raw/models/instance/init.go",
+      "sha256": "758ed3d6bc71677b0014da97e8bd7d36b10cbca1f3a9a2f16d4283f8af6d73af",
+      "size": 487
+    },
+    "models/instance/instance.go": {
+      "status": 200,
+      "saved": "instancer-id-source-probe/20260706-072427/raw/models/instance/instance.go",
+      "sha256": "3f7bee8903e7608ab8254cbc710942b2e140fcd2c33cbfe4dc8ad4c430b03dd3",
+      "size": 4093
+    },
+    "models/instance/tools.go": {
+      "status": 200,
+      "saved": "instancer-id-source-probe/20260706-072427/raw/models/instance/tools.go",
+      "sha256": "100cf29880c32e585863c11d9ce726fba81a733d026b5e8c56a6909ab04183c6",
+      "size": 4253
+    },
+    "router/router.go": {
+      "status": 200,
+      "saved": "instancer-id-source-probe/20260706-072427/raw/router/router.go",
+      "sha256": "1da473492f721289f169bc95c77323e4256d311900213239f19d6e7bf67919a6",
+      "size": 6200
+    },
+    "main.go": {
+      "status": 200,
+      "saved": "instancer-id-source-probe/20260706-072427/raw/main.go",
+      "sha256": "ac14e82b912a3e78bdedf6fe0b209482fb26d4fa869418219d008272546c554e",
+      "size": 2165
+    },
+    "go.mod": {
+      "status": 200,
+      "saved": "instancer-id-source-probe/20260706-072427/raw/go.mod",
+      "sha256": "ad02c19796dcc9c9bdc5dcab368521c3a3e1c520b3b8391aab12753b94729297",
+      "size": 1842
+    },
+    "go.sum": {
+      "status": 200,
+      "saved": "instancer-id-source-probe/20260706-072427/raw/go.sum",
+      "sha256": "3f5047d9485708bbd93507e86bafa5f44325bed4611d01362c1a81f1dbbde39b",
+      "size": 11134
+    },
+    "utils/config/config.go": {
+      "status": 200,
+      "saved": "instancer-id-source-probe/20260706-072427/raw/utils/config/config.go",
+      "sha256": "2f03b22cb0e76c5c10fd662715b0333a765ba21d34585293492faf31fd1bd7ef",
+      "size": 3629
+    },
+    "utils/id/id.go": {
+      "status": 404,
+      "error": null,
+      "size": 14
+    },
+    "utils/id/genid.go": {
+      "status": 404,
+      "error": null,
+      "size": 14
+    },
+    "utils/random/random.go": {
+      "status": 404,
+      "error": null,
+      "size": 14
+    },
+    "utils/auth/auth.go": {
+      "status": 404,
+      "error": null,
+      "size": 14
+    },
+    "models/user/user.go": {
+      "status": 404,
+      "error": null,
+      "size": 14
+    },
+    "models/instance/map.go": {
+      "status": 404,
+      "error": null,
+      "size": 14
+    },
+    "models/instance/id.go": {
+      "status": 404,
+      "error": null,
+      "size": 14
+    },
+    "controllers/instance.go": {
+      "status": 404,
+      "error": null,
+      "size": 14
+    },
+    "routes/route.go": {
+      "status": 404,
+      "error": null,
+      "size": 14
+    },
+    "templates/index.html": {
+      "status": 404,
+      "error": null,
+      "size": 14
+    },
+    "views/index.html": {
+      "status": 404,
+      "error": null,
+      "size": 14
+    },
+    "README.md": {
+      "status": 200,
+      "saved": "instancer-id-source-probe/20260706-072427/raw/README.md",
+      "sha256": "a662651ca752272a153c099198a6938c1d416ccc7492f3774ed9b545d99e0c33",
+      "size": 2032
+    }
+  },
+  "analysis": {
+    "facts": {
+      "has_crypto_rand": true,
+      "has_math_rand": false,
+      "has_uuid": true,
+      "has_delete_on_failure": true,
+      "has_docker_compose": true,
+      "has_in_memory_id_map": true
+    },
+    "snippets": [
+      {
+        "pattern": "genid",
+        "snippet": " 0; i < portlength; i++ {\n        ports[i], err = genport()\n        if err != nil {\n            for j := 0; j < i; j++ {\n                portpool.Push(ports[j])\n            }\n            return nil, false, err\n        }\n    }\n\n    ins := instance{\n        ID: genid(),\n        User: user,\n        Flag: genid(),\n        Ports: ports,\n        ExpiredAt: time.Now().Add(config.Validity),\n        SubNets: subnets,\n    }\n\n    idmap[ins.ID] = &ins\n    usermap[ins.User] = &ins\n    os.Mkdir(fmt.Sprintf(\"/tmp/%s\", ins.ID), 0755)\n "
+      },
+      {
+        "pattern": "genid",
+        "snippet": " err = genport()\n        if err != nil {\n            for j := 0; j < i; j++ {\n                portpool.Push(ports[j])\n            }\n            return nil, false, err\n        }\n    }\n\n    ins := instance{\n        ID: genid(),\n        User: user,\n        Flag: genid(),\n        Ports: ports,\n        ExpiredAt: time.Now().Add(config.Validity),\n        SubNets: subnets,\n    }\n\n    idmap[ins.ID] = &ins\n    usermap[ins.User] = &ins\n    os.Mkdir(fmt.Sprintf(\"/tmp/%s\", ins.ID), 0755)\n    os.WriteFile(fmt.Sprintf(\"/tmp/%s/userid"
+      },
+      {
+        "pattern": "genid",
+        "snippet": "bnetqueue) Remove(net *netaddr.IPv4Net) {\n    length := config.SubNetPool.Resize(uint(config.Prefix)).Len()\n    index := uint64((net.Network().Addr() - config.SubNetPool.Network().Addr()) / length)\n    *c = subnetqueue(remove([]rangedata(*c), index))\n}\n\n\nfunc genid() (id string) {\n    reg := regexp.MustCompile(`[^a-zA-Z0-9]`)\n    id = reg.ReplaceAllString(uuid.NewString(), \"\")\n    for _, exist := idmap[id]; exist; _, exist = idmap[id] {\n        id = reg.ReplaceAllString(uuid.NewString(), \"\")\n    }\n    return\n}\n\nfunc gen"
+      },
+      {
+        "pattern": "rand.",
+        "snippet": "s.LookupEnv(\"DEBUG\")\n    if !exists {\n        Debug = false\n    } else {\n        Debug, err = strconv.ParseBool(debugstr)\n        if err != nil {\n            Debug = false\n        }\n    }\n    Port = os.Getenv(\"PORT\")\n    Secret = make([]byte, 12)\n    _, err = rand.Read(Secret)\n    if err != nil {\n        panic(err)\n    }\n    Sessionname = os.Getenv(\"SESSIONNAME\")\n    Title = os.Getenv(\"TITLE\")\n    Token = os.Getenv(\"TOKEN\")\n    FlagPrefix = os.Getenv(\"FLAGPREFIX\")\n    FlagMsg = os.Getenv(\"FLAGMSG\")\n    ChalDir = os.Gete"
+      },
+      {
+        "pattern": "crypto/rand",
+        "snippet": "nullprogram.com/x/optparse v1.0.0/go.mod h1:KdyPE+Igbe0jQUrVfMqDMeJQIJZEuyV7pjYmp6pbG50=\nrsc.io/pdf v0.1.1/go.mod h1:n8OzWcQ6Sp37PL01nO98y4iUCRdTGarVfzxY20ICaU4=\n\n\n// FILE: utils/config/config.go\npackage config\n\nimport (\n    \"os\"\n    \"strconv\"\n    \"time\"\n    \"crypto/rand\"\n    \"fmt\"\n    \"strings\"\n\n    netaddr \"github.com/dspinhirne/netaddr-go\"\n)\n\nvar Debug bool\nvar Port string\nvar ServiceMode string\nvar Secret []byte\nvar Sessionname string\nvar Token string\nvar Title string\nvar MaxPort uint16\nvar MinPort uint16\nvar Validity tim"
+      },
+      {
+        "pattern": "uuid",
+        "snippet": " c.Ports {\n            portpool.Push(port)\n        }\n        for _, subnet := range c.SubNets {\n            subnetpool.Push(subnet)\n        }\n    }\n}\n\n\n// FILE: models/instance/tools.go\npackage instance\n\nimport (\n    \"regexp\"\n    \"fmt\"\n\n    \"github.com/google/uuid\"\n    netaddr \"github.com/dspinhirne/netaddr-go\"\n\n    \"github.com/Jimmy01240397/CTF-Instancer/utils/config\"\n)\n\ntype rangedata struct {\n    min uint64\n    max uint64\n}\n\ntype portqueue []rangedata\ntype subnetqueue []rangedata\n\nvar idmap map[string]*instance\nvar "
+      },
+      {
+        "pattern": "uuid",
+        "snippet": "x)).Len()\n    index := uint64((net.Network().Addr() - config.SubNetPool.Network().Addr()) / length)\n    *c = subnetqueue(remove([]rangedata(*c), index))\n}\n\n\nfunc genid() (id string) {\n    reg := regexp.MustCompile(`[^a-zA-Z0-9]`)\n    id = reg.ReplaceAllString(uuid.NewString(), \"\")\n    for _, exist := idmap[id]; exist; _, exist = idmap[id] {\n        id = reg.ReplaceAllString(uuid.NewString(), \"\")\n    }\n    return\n}\n\nfunc genport() (uint16, error) {\n    return portpool.Pop()\n}\n\nfunc gensubnet() (*netaddr.IPv4Net, error) "
+      },
+      {
+        "pattern": "uuid",
+        "snippet": "eue(remove([]rangedata(*c), index))\n}\n\n\nfunc genid() (id string) {\n    reg := regexp.MustCompile(`[^a-zA-Z0-9]`)\n    id = reg.ReplaceAllString(uuid.NewString(), \"\")\n    for _, exist := idmap[id]; exist; _, exist = idmap[id] {\n        id = reg.ReplaceAllString(uuid.NewString(), \"\")\n    }\n    return\n}\n\nfunc genport() (uint16, error) {\n    return portpool.Pop()\n}\n\nfunc gensubnet() (*netaddr.IPv4Net, error) {\n    return subnetpool.Pop()\n}\n\n\n\n// FILE: router/router.go\npackage router\nimport (\n    \"fmt\"\n    \"bytes\"\n    \"time\""
+      },
+      {
+        "pattern": "uuid",
+        "snippet": " // indirect\n\tgithub.com/go-playground/locales v0.14.1 // indirect\n\tgithub.com/go-playground/universal-translator v0.18.1 // indirect\n\tgithub.com/go-playground/validator/v10 v10.26.0 // indirect\n\tgithub.com/goccy/go-json v0.10.5 // indirect\n\tgithub.com/google/uuid v1.6.0 // indirect\n\tgithub.com/gorilla/context v1.1.2 // indirect\n\tgithub.com/gorilla/securecookie v1.1.2 // indirect\n\tgithub.com/gorilla/sessions v1.2.2 // indirect\n\tgithub.com/joho/godotenv v1.5.1 // indirect\n\tgithub.com/json-iterator/go v1.1.12 // indirect"
+      },
+      {
+        "pattern": "uuid",
+        "snippet": "cy/go-json v0.10.5 h1:Fq85nIqj+gXn/S5ahsiTlK3TmC85qgirsdTP/+DeaC4=\ngithub.com/goccy/go-json v0.10.5/go.mod h1:oq7eo15ShAhp70Anwd5lgX2pLfOS3QCiwU/PULtXL6M=\ngithub.com/google/gofuzz v1.0.0/go.mod h1:dBl0BpW6vV/+mYPU4Po3pmUjxk6FQPldtuIdl/M65Eg=\ngithub.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=\ngithub.com/google/uuid v1.6.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=\ngithub.com/gorilla/context v1.1.2 h1:WRkNAv2uoa03QNIc1A6u4O7DAGMUVoopZhkiXWA2V1o=\ngithub.com/gorilla/context v1.1.2/go."
+      },
+      {
+        "pattern": "uuid",
+        "snippet": "goccy/go-json v0.10.5/go.mod h1:oq7eo15ShAhp70Anwd5lgX2pLfOS3QCiwU/PULtXL6M=\ngithub.com/google/gofuzz v1.0.0/go.mod h1:dBl0BpW6vV/+mYPU4Po3pmUjxk6FQPldtuIdl/M65Eg=\ngithub.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=\ngithub.com/google/uuid v1.6.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=\ngithub.com/gorilla/context v1.1.2 h1:WRkNAv2uoa03QNIc1A6u4O7DAGMUVoopZhkiXWA2V1o=\ngithub.com/gorilla/context v1.1.2/go.mod h1:KDPwT9i/MeWHiLl90fuTgrt4/wPcv75vFAZLaOOcbxM=\ngithub.com/gorilla/securec"
+      },
+      {
+        "pattern": "time.Now",
+        "snippet": "r := cmd.Run()\n    if err != nil {\n        return err\n    }\n    return nil\n}\n\nfunc (c *instance) GetFlag() string {\n    return fmt.Sprintf(\"%s{%s_%s}\", config.FlagPrefix, config.FlagMsg, c.Flag)\n}\n\nfunc (c *instance) expired() {\n    time.Sleep(c.ExpiredAt.Sub(time.Now()))\n    lock.Lock()\n    defer lock.Unlock()\n    err := c.down()\n    if err == nil {\n        c.del()\n    }\n}\n\nfunc removeDuplicates(datas []string) (result []string) {\n    for _, value := range datas {\n        if !slices.Contains(result, value) {\n            r"
+      },
+      {
+        "pattern": "time.Now",
+        "snippet": "   for j := 0; j < i; j++ {\n                portpool.Push(ports[j])\n            }\n            return nil, false, err\n        }\n    }\n\n    ins := instance{\n        ID: genid(),\n        User: user,\n        Flag: genid(),\n        Ports: ports,\n        ExpiredAt: time.Now().Add(config.Validity),\n        SubNets: subnets,\n    }\n\n    idmap[ins.ID] = &ins\n    usermap[ins.User] = &ins\n    os.Mkdir(fmt.Sprintf(\"/tmp/%s\", ins.ID), 0755)\n    os.WriteFile(fmt.Sprintf(\"/tmp/%s/userid\", ins.ID), []byte(ins.User), 0644)\n    os.WriteFile("
+      },
+      {
+        "pattern": "time.Now",
+        "snippet": "   var name string\n    var session sessions.Session\n    data := gin.H{\n        \"Title\": config.Title,\n        \"CAPTCHA_SRC\": config.CAPTCHA_SRC,\n        \"CAPTCHA_CLASS\": config.CAPTCHA_CLASS,\n        \"CAPTCHA_SITE_KEY\": config.CAPTCHA_SITE_KEY,\n        \"Now\": time.Now(),\n    }\n    switch config.ServiceMode {\n    case \"web\":\n        session = sessions.Default(c)\n        name, _ = session.Get(\"name\").(string)\n        ins := instance.GetInstance(name)\n        if ins == nil {\n            data[\"InstanceId\"] = \"\"\n            c.H"
+      },
+      {
+        "pattern": "GetIDMap",
+        "snippet": "\n\n    \"github.com/gin-gonic/gin\"\n\n    \"github.com/Jimmy01240397/CTF-Instancer/models/instance\"\n    \"github.com/Jimmy01240397/CTF-Instancer/utils/config\"\n)\n\nfunc Proxy(c *gin.Context) {\n    re := regexp.MustCompile(`:[0-9]+$`)\n    for id, ins := range instance.GetIDMap() {\n        for idx, port := range ins.Ports {\n            if config.GetMode(idx) == config.Proxy && c.Request.Host == fmt.Sprintf(\"%s%d.%s%s\", id, idx, config.BaseHost, re.FindString(c.Request.Host)) {\n                proxy := &httputil.ReverseProxy{}\n      "
+      },
+      {
+        "pattern": "GetIDMap",
+        "snippet": "own()\n        if err != nil {\n            return err\n        }\n        data.del()\n    }\n    return nil\n}\n\nfunc GetInstance(user string) (ins *instance) {\n    var exist bool\n    if ins, exist = usermap[user]; !exist {\n        ins = nil\n    }\n    return\n}\n\nfunc GetIDMap() map[string]*instance {\n    return idmap\n}\n\n\n// FILE: models/instance/init.go\npackage instance\n\nimport (\n    \"sync\"\n    \n    \"github.com/Jimmy01240397/CTF-Instancer/utils/config\"\n)\n\nfunc init() {\n    lock = new(sync.RWMutex)\n    idmap = make(map[string]*inst"
+      },
+      {
+        "pattern": "Delete",
+        "snippet": "    os.WriteFile(fmt.Sprintf(\"/tmp/%s/flag\", ins.ID), []byte(ins.GetFlag()), 0644)\n    return &ins, false, nil\n}\n\nfunc (c *instance) del() {\n    if data, exist := usermap[c.User]; exist && data == c {\n        os.RemoveAll(fmt.Sprintf(\"/tmp/%s\", c.ID))\n        delete(idmap, c.ID)\n        delete(usermap, c.User)\n        for _, port := range c.Ports {\n            portpool.Push(port)\n        }\n        for _, subnet := range c.SubNets {\n            subnetpool.Push(subnet)\n        }\n    }\n}\n\n\n// FILE: models/instance/tools.go\n"
+      },
+      {
+        "pattern": "Delete",
+        "snippet": "(\"/tmp/%s/flag\", ins.ID), []byte(ins.GetFlag()), 0644)\n    return &ins, false, nil\n}\n\nfunc (c *instance) del() {\n    if data, exist := usermap[c.User]; exist && data == c {\n        os.RemoveAll(fmt.Sprintf(\"/tmp/%s\", c.ID))\n        delete(idmap, c.ID)\n        delete(usermap, c.User)\n        for _, port := range c.Ports {\n            portpool.Push(port)\n        }\n        for _, subnet := range c.SubNets {\n            subnetpool.Push(subnet)\n        }\n    }\n}\n\n\n// FILE: models/instance/tools.go\npackage instance\n\nimport (\n "
+      },
+      {
+        "pattern": "docker compose",
+        "snippet": "  volumes:\n    - /tmp/${ID}/userid:/userid:ro\n    - /tmp/${ID}/flag:/flag:ro\n    networks:\n      default:\n\nnetworks:\n  default:\n    ipam:\n      config:\n      # Instancer will use ${SUBNET<Number>} to control your subnet\n      - subnet: ${SUBNET0}\n```\n\n4. Run `docker compose up -d` and wait for 2 minute\n\n5. Optional: Install [CTFd-Instance-Challenge-Plugin](https://github.com/Jimmy01240397/CTFd-Instance-Challenge-Plugin) on your CTFd for ctfd api mode\n\n## Reference\n\nfrontend: https://github.com/splitline/My-CTF-Challenges/blob/5c"
+      },
+      {
+        "pattern": "cmd.Run",
+        "snippet": "    for i, port := range c.Ports {\n        cmd.Env = append(cmd.Environ(), fmt.Sprintf(\"PORT%d=%d\", i, port))\n    }\n    for i, subnet := range c.SubNets {\n        cmd.Env = append(cmd.Environ(), fmt.Sprintf(\"SUBNET%d=%s\", i, subnet.String()))\n    }\n    err := cmd.Run()\n    if err != nil {\n        c.down()\n        return err\n    }\n    return nil\n}\n\nfunc (c *instance) down() error {\n    cmd := exec.Command(\"docker\", \"compose\", \"-p\", c.ID, \"down\")\n    cmd.Dir = config.ChalDir\n    cmd.Env = append(cmd.Environ(), fmt.Sprintf(\""
+      },
+      {
+        "pattern": "cmd.Run",
+        "snippet": "    for i, port := range c.Ports {\n        cmd.Env = append(cmd.Environ(), fmt.Sprintf(\"PORT%d=%d\", i, port))\n    }\n    for i, subnet := range c.SubNets {\n        cmd.Env = append(cmd.Environ(), fmt.Sprintf(\"SUBNET%d=%s\", i, subnet.String()))\n    }\n    err := cmd.Run()\n    if err != nil {\n        return err\n    }\n    return nil\n}\n\nfunc (c *instance) GetFlag() string {\n    return fmt.Sprintf(\"%s{%s_%s}\", config.FlagPrefix, config.FlagMsg, c.Flag)\n}\n\nfunc (c *instance) expired() {\n    time.Sleep(c.ExpiredAt.Sub(time.Now()))"
+      },
+      {
+        "pattern": "Up(",
+        "snippet": "code: %d, res: %s\", identity.(string), res.StatusCode, string(result))\n    } else {\n        err = fmt.Errorf(\"Couldn't login as token\")\n    }\n    return\n}\n\n\n\n// FILE: models/instance/api.go\npackage instance\n\nimport (\n    \"sync\"\n)\n\nvar lock *sync.RWMutex\n\nfunc Up(user string) (ins *instance, err error) {\n    lock.Lock()\n    defer lock.Unlock()\n    var exist bool\n    ins, exist, err = newinstance(user)\n    if err != nil {\n        return\n    }\n    if !exist {\n        err = ins.up()\n        if err != nil {\n            ins"
+      },
+      {
+        "pattern": "Up(",
+        "snippet": "  \"sync\"\n)\n\nvar lock *sync.RWMutex\n\nfunc Up(user string) (ins *instance, err error) {\n    lock.Lock()\n    defer lock.Unlock()\n    var exist bool\n    ins, exist, err = newinstance(user)\n    if err != nil {\n        return\n    }\n    if !exist {\n        err = ins.up()\n        if err != nil {\n            ins.del()\n            return\n        }\n        go ins.expired()\n    }\n    return\n}\n\nfunc Down(user string) error {\n    lock.Lock()\n    defer lock.Unlock()\n    if data, exist := usermap[user]; exist {\n        err := data.do"
+      },
+      {
+        "pattern": "Up(",
+        "snippet": "thub.com/dspinhirne/netaddr-go\"\n\n    \"github.com/Jimmy01240397/CTF-Instancer/utils/config\"\n)\n\ntype instance struct {\n    ID string\n    User string\n    Flag string\n    Ports []uint16\n    ExpiredAt time.Time\n    SubNets netaddr.IPv4NetList\n}\n\nfunc (c *instance) up() error {\n    cmd := exec.Command(\"docker\", \"compose\", \"-p\", c.ID, \"up\", \"-d\")\n    cmd.Dir = config.ChalDir\n    cmd.Env = append(cmd.Environ(), fmt.Sprintf(\"ID=%s\", c.ID))\n    cmd.Env = append(cmd.Environ(), fmt.Sprintf(\"FLAG=%s\", c.GetFlag()))\n    for i, port"
+      },
+      {
+        "pattern": "Up(",
+        "snippet": "        if err := c.ShouldBindJSON(&user); err != nil {\n            errutil.AbortAndStatus(c, 400)\n            return\n        }\n        name = strconv.Itoa(user.ID)\n    default:\n        errutil.AbortAndStatus(c, 500)\n        return\n    }\n    _, err = instance.Up(name)\n    if err != nil {\n        panic(err)\n    }\n    switch config.ServiceMode {\n    case \"web\":\n        session = sessions.Default(c)\n        session.Set(\"name\", name)\n        session.Save()\n        c.Redirect(301, \"/\")\n        return\n    case \"api\":\n      "
+      }
+    ],
+    "conclusion": [
+      "ID generation appears cryptographic/non-enumerable from public source.",
+      "Fetched source suggests failed create may delete/cleanup registered instance state.",
+      "Routing appears tied to an in-memory ID map, so stale DNS labels do not imply live instances."
+    ]
+  }
+}

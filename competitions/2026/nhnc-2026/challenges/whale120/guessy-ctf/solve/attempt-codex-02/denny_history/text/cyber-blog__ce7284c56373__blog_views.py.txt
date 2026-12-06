@@ -1,0 +1,117 @@
+<!-- repo=cyber-blog path=blog/views.py sha=ce7284c56373b6a7d587922c1e9f762d7b4d6e0a reason=head_or_interesting_path -->
+# blog/views.py
+from django.shortcuts import render, get_object_or_404, redirect
+from django.http import JsonResponse
+from django.contrib.admin.views.decorators import staff_member_required
+from django.utils import timezone
+from datetime import timedelta
+from django.db.models import Sum
+from django.contrib.auth.hashers import check_password
+from django.contrib import messages
+from django_ratelimit.decorators import ratelimit
+
+from .models import Post, DailyStats, LoginLog, Project, SecretZoneConfig, SecretGallery
+from two_factor.views import LoginView
+from .forms import Captcha2FALoginForm, SecretZoneLoginForm
+from two_factor.forms import AuthenticationTokenForm, BackupTokenForm
+
+# 1. 文章列表
+def post_list(request):
+    posts = Post.objects.all().order_by('-created_at')
+    projects = Project.objects.all().order_by('-created_at')
+    return render(request, 'blog/post_list.html', {'posts': posts, 'projects': projects})
+
+# 2. 文章內頁
+def post_detail(request, pk):
+    post = get_object_or_404(Post, pk=pk)
+    post.views += 1
+    post.save(update_fields=['views'])
+    today = timezone.now().date()
+    stats, created = DailyStats.objects.get_or_create(date=today)
+    stats.count += 1
+    stats.save()
+    return render(request, 'blog/post_detail.html', {'post': post})
+
+# 3. 2FA 登入
+class Custom2FALoginView(LoginView):
+    template_name = 'two_factor/core/login.html'
+    form_list = (
+        ('auth', Captcha2FALoginForm),
+        ('token', AuthenticationTokenForm),
+        ('backup', BackupTokenForm),
+    )
+
+# 4. 私密專區 - 登入頁 (★資安修正版★)
+@ratelimit(key='ip', rate='5/m', method='POST', block=True)
+def secret_login(request):
+    if request.method == 'POST':
+        form = SecretZoneLoginForm(request.POST)
+        if form.is_valid():
+            input_code = form.cleaned_data['code']
+            config = SecretZoneConfig.objects.first()
+            
+            # ★★★ 修正後：只允許 check_password ★★★
+            # 這時候你再輸入那一長串亂碼，check_password 會把它當成明文再加密一次，
+            # 結果絕對不會等於資料庫裡的亂碼，所以駭客就算拿到資料庫也進不來！
+            if config and check_password(input_code, config.passcode):
+                request.session['is_verified_secret'] = True
+                messages.success(request, '>> ACCESS GRANTED.')
+                return redirect('secret_index')
+            else:
+                messages.error(request, '>> ACCESS_DENIED: INVALID_PASSCODE')
+                form.add_error('code', '代碼錯誤，ACCESS DENIED')
+    else:
+        form = SecretZoneLoginForm()
+    
+    return render(request, 'blog/secret/login.html', {'form': form})
+
+# 5. 私密專區 - 首頁
+def secret_index(request):
+    if not request.session.get('is_verified_secret'):
+        return redirect('secret_login')
+    galleries = SecretGallery.objects.all()
+    return render(request, 'blog/secret/index.html', {'galleries': galleries})
+
+# 6. 私密專區 - 相簿內容
+def secret_detail(request, pk):
+    if not request.session.get('is_verified_secret'):
+        return redirect('secret_login')
+    gallery = get_object_or_404(SecretGallery, pk=pk)
+    return render(request, 'blog/secret/detail.html', {'gallery': gallery})
+
+# 7. 後台數據 API
+@staff_member_required
+def chart_data(request):
+    today = timezone.now().date()
+    dates = []
+    counts = []
+    for i in range(6, -1, -1):
+        target_date = today - timedelta(days=i)
+        dates.append(target_date.strftime('%m/%d'))
+        stat = DailyStats.objects.filter(date=target_date).first()
+        counts.append(stat.count if stat else 0)
+
+    top_posts = Post.objects.filter(views__gt=0).order_by('-views')[:5]
+    post_titles = [p.title for p in top_posts]
+    post_views = [p.views for p in top_posts]
+
+    logs = LoginLog.objects.select_related('user').order_by('-timestamp')[:10]
+    log_data = [{
+        'user': log.user.username,
+        'ip': log.ip_address,
+        'time': log.timestamp.strftime('%H:%M'),
+        'date': log.timestamp.strftime('%Y/%m/%d')
+    } for log in logs]
+
+    total_views = DailyStats.objects.aggregate(sum=Sum('count'))['sum'] or 0
+    total_posts = Post.objects.count()
+
+    return JsonResponse({
+        'traffic_labels': dates,
+        'traffic_data': counts,
+        'post_titles': post_titles,
+        'post_views': post_views,
+        'logs': log_data,
+        'total_views': total_views,
+        'total_posts': total_posts
+    })

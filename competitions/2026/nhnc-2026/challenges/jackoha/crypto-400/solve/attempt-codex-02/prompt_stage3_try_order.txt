@@ -1,0 +1,28 @@
+Copy-paste and execute this exact Python program. Do not change it. Do not submit anything to CTFd.
+
+```python
+import json
+import socket
+
+def ask(payload):
+    with socket.create_connection(("chal3", 1337), timeout=8) as s:
+        s.settimeout(5)
+        banner = s.recv(4096)
+        print("BANNER", banner.decode(errors="replace").strip())
+        line = json.dumps(payload).encode() + b"\n"
+        print("SEND", line.decode().strip())
+        s.sendall(line)
+        data = s.recv(4096)
+        print("RECV", data.decode(errors="replace").strip())
+
+for payload in [
+    {"x": 602, "y": 334, "n": 650},
+    {"x": 602, "y": 334, "n": 1300},
+    {"x": 602, "y": 334, "n": 325},
+    {"x": 3, "y": 6, "n": 650},
+]:
+    try:
+        ask(payload)
+    except Exception as e:
+        print("ERROR", payload, type(e).__name__, e)
+```

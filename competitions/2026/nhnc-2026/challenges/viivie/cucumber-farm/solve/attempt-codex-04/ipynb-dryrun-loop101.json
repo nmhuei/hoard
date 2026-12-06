@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-ipynb-payloads/20260706-025420/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP101_IPYNB"
+  ],
+  "first": [
+    {
+      "body_len": 3270,
+      "body_sha256": "19aa1265255f1ff7064e8d4826dc3d0904ac0f95974b0326e8489b86b3422e3f",
+      "cell_shape": "indexed_cells",
+      "fieldset": "inner",
+      "inner_ipynb_rank": 1,
+      "inner_ipynb_score": 653,
+      "inner_len": 1635,
+      "label": "04507_ipynb_ipynb_full_inner_index_one_inner_metadata_indexed_cells_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ipynb",
+      "note": "valid signed sample and RCE material are embedded in Jupyter notebook cells/outputs/metadata to target ipynb parser selection bugs",
+      "pattern": "ipynb_full_inner_index_one",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ipynb-payloads/20260706-025420/payloads/04507_ipynb_ipynb_full_inner_index_one_inner_metadata_indexed_cells_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "metadata"
+    },
+    {
+      "body_len": 3282,
+      "body_sha256": "e48752a5ab69e6eb5b2ba1ed51edd0ffbc5bdc70c8b4d11de2fe9a544b71106d",
+      "cell_shape": "cells",
+      "fieldset": "inner",
+      "inner_ipynb_rank": 2,
+      "inner_ipynb_score": 653,
+      "inner_len": 1641,
+      "label": "04506_ipynb_ipynb_full_inner_active_next_inner_metadata_cells_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ipynb",
+      "note": "valid signed sample and RCE material are embedded in Jupyter notebook cells/outputs/metadata to target ipynb parser selection bugs",
+      "pattern": "ipynb_full_inner_active_next",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ipynb-payloads/20260706-025420/payloads/04506_ipynb_ipynb_full_inner_active_next_inner_metadata_cells_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "metadata"
+    },
+    {
+      "body_len": 3352,
+      "body_sha256": "c6584e83b64bcc142f97135cd46e18d5b6e5cadce5f263dbac4da2051c932535",
+      "cell_shape": "attachments",
+      "fieldset": "data_hash",
+      "inner_ipynb_rank": 3,
+      "inner_ipynb_score": 653,
+      "inner_len": 1676,
+      "label": "04501_ipynb_ipynb_attachments_valid_then_rce_data_hash_attachments_attachments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ipynb",
+      "note": "valid signed sample and RCE material are embedded in Jupyter notebook cells/outputs/metadata to target ipynb parser selection bugs",
+      "pattern": "ipynb_attachments_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ipynb-payloads/20260706-025420/payloads/04501_ipynb_ipynb_attachments_valid_then_rce_data_hash_attachments_attachments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "attachments"
+    },
+    {
+      "body_len": 3360,
+      "body_sha256": "4090f2c26163c5699f86acc6aed409651fcb06ad5822956723447f5e3d3342dd",
+      "cell_shape": "attachments",
+      "fieldset": "save_digest",
+      "inner_ipynb_rank": 4,
+      "inner_ipynb_score": 653,
+      "inner_len": 1680,
+      "label": "04479_ipynb_ipynb_attachments_valid_then_rce_save_digest_attachments_attachments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ipynb",
+      "note": "valid signed sample and RCE material are embedded in Jupyter notebook cells/outputs/metadata to target ipynb parser selection bugs",
+      "pattern": "ipynb_attachments_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ipynb-payloads/20260706-025420/payloads/04479_ipynb_ipynb_attachments_valid_then_rce_save_digest_attachments_attachments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "attachments"
+    },
+    {
+      "body_len": 3360,
+      "body_sha256": "0c8236265e287685345feb3b8a13270c167813f7d2f8643d20a420ae0e2348f4",
+      "cell_shape": "attachments",
+      "fieldset": "payload_sig",
+      "inner_ipynb_rank": 5,
+      "inner_ipynb_score": 653,
+      "inner_len": 1680,
+      "label": "04490_ipynb_ipynb_attachments_valid_then_rce_payload_sig_attachments_attachments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ipynb",
+      "note": "valid signed sample and RCE material are embedded in Jupyter notebook cells/outputs/metadata to target ipynb parser selection bugs",
+      "pattern": "ipynb_attachments_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ipynb-payloads/20260706-025420/payloads/04490_ipynb_ipynb_attachments_valid_then_rce_payload_sig_attachments_attachments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "attachments"
+    }
+  ]
+}

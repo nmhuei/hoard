@@ -1,0 +1,132 @@
+:root {
+    --panel-bg: rgba(255, 255, 255, 0.82);
+    --accent: #3aa757;
+    --accent-dark: #2c7d42;
+    --text: #234;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    color: var(--text);
+}
+
+#scene {
+    position: fixed;
+    inset: 0;
+}
+
+#topbar {
+    position: fixed;
+    top: 18px;
+    left: 20px;
+    pointer-events: none;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+#topbar h1 {
+    margin: 0;
+    font-size: 1.7rem;
+    color: #fff;
+}
+#topbar p {
+    margin: 2px 0 0;
+    color: #eef;
+    font-size: 0.85rem;
+}
+
+#panel {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 240px;
+    padding: 16px;
+    background: var(--panel-bg);
+    backdrop-filter: blur(10px);
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+button {
+    padding: 9px;
+    border: none;
+    border-radius: 9px;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background 0.15s,
+        transform 0.05s;
+}
+button:hover {
+    background: var(--accent-dark);
+}
+button:active {
+    transform: translateY(1px);
+}
+button.ghost {
+    background: transparent;
+    color: var(--accent-dark);
+    border: 1px solid var(--accent);
+}
+button.ghost:hover {
+    background: rgba(58, 167, 87, 0.12);
+}
+
+#roster {
+    list-style: none;
+    margin: 4px 0 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    max-height: 40vh;
+    overflow-y: auto;
+}
+#roster li {
+    padding: 6px 10px;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 8px;
+    font-size: 0.85rem;
+}
+
+.hint {
+    font-size: 0.72rem;
+    color: #567;
+    margin: 4px 0 0;
+    line-height: 1.4;
+}
+
+#loader {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(0, 0, 0, 0.25);
+}
+#loader[hidden] {
+    display: none;
+}
+.spinner {
+    width: 46px;
+    height: 46px;
+    border: 5px solid rgba(255, 255, 255, 0.5);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

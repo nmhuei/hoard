@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="androidx_startup">androidx.startup</string>
-    <string name="app_name">Ariadne\'s Tab</string>
-    <string name="chrome_unavailable">Chrome Custom Tabs unavailable.</string>
-    <string name="invalid_action">Invalid action.</string>
-    <string name="invalid_document_id">Invalid document ID.</string>
-</resources>

@@ -1,0 +1,13 @@
+solve/attempt-codex-02/work/handout-extract/dist/readflag.c: C source, ASCII text
+solve/attempt-codex-02/work/handout-extract/dist/bin/whcms-init: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=91160af762a0673551405123ef582a9ce3fdb470, for GNU/Linux 3.2.0, stripped
+solve/attempt-codex-02/work/handout-extract/dist/bin/whcms-signer: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=91160af762a0673551405123ef582a9ce3fdb470, for GNU/Linux 3.2.0, stripped
+solve/attempt-codex-02/work/handout-extract/dist/bin/whcms-web: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=91160af762a0673551405123ef582a9ce3fdb470, for GNU/Linux 3.2.0, stripped
+solve/attempt-codex-02/work/handout-extract/dist/bin/whws: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, with debug_info, not stripped
+solve/attempt-codex-02/work/handout-extract/dist/Dockerfile: ASCII text
+solve/attempt-codex-02/work/handout-extract/dist/.dockerignore: ASCII text
+solve/attempt-codex-02/work/handout-extract/dist/public/assets/realtime.js: ASCII text, with very long lines (63480), with no line terminators
+solve/attempt-codex-02/work/handout-extract/dist/public/assets/style.css: ASCII text, with very long lines (3885), with no line terminators
+solve/attempt-codex-02/work/handout-extract/dist/.gitignore: ASCII text
+solve/attempt-codex-02/work/handout-extract/dist/docker-compose.yml: ASCII text
+solve/attempt-codex-02/work/handout-extract/dist/views/login.html: HTML document, ASCII text, with very long lines (781), with no line terminators
+solve/attempt-codex-02/work/handout-extract/dist/entrypoint.sh: Bourne-Again shell script, ASCII text executable

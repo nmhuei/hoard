@@ -1,0 +1,5 @@
+<!-- repo=2026-denny.li-new-blog path=public/favicon.svg sha=a81cbcb2a8aa3d14c562d4ed1844ab064260b49e reason=head_or_interesting_path -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="15" fill="#050505"/>
+  <text x="10" y="70" font-family="monospace" font-weight="bold" font-size="70" fill="#00ff41">&gt;_</text>
+</svg>

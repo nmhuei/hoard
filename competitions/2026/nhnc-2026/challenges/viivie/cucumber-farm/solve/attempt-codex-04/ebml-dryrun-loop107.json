@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-ebml-metadata-payloads/20260706-032239/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP107_EBML"
+  ],
+  "first": [
+    {
+      "body_len": 2414,
+      "body_sha256": "ef43bbabc90d2f6cab6c43ab5dfac1250fc8ab432ecfa2c8a6159355897630da",
+      "container_kind": "webm_tags",
+      "fieldset": "inner",
+      "inner_ebml_metadata_rank": 1,
+      "inner_ebml_metadata_score": 670,
+      "inner_len": 1207,
+      "label": "31157_ebml_meta_ebml_full_inner_duplicate_valid_then_rce_inner_webm_tags_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ebml_metadata",
+      "note": "valid signed sample and RCE material are embedded in EBML/Matroska/WebM metadata to target container parser selection bugs",
+      "pattern": "ebml_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ebml-metadata-payloads/20260706-032239/payloads/31157_ebml_meta_ebml_full_inner_duplicate_valid_then_rce_inner_webm_tags_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2414,
+      "body_sha256": "c217496684697a6dd74eb44b89a7785ee90031403157a245b8fa7d452e0d5ce4",
+      "container_kind": "webm_tags",
+      "fieldset": "inner",
+      "inner_ebml_metadata_rank": 2,
+      "inner_ebml_metadata_score": 670,
+      "inner_len": 1207,
+      "label": "31176_ebml_meta_ebml_full_inner_duplicate_valid_then_rce_inner_webm_tags_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ebml_metadata",
+      "note": "valid signed sample and RCE material are embedded in EBML/Matroska/WebM metadata to target container parser selection bugs",
+      "pattern": "ebml_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ebml-metadata-payloads/20260706-032239/payloads/31176_ebml_meta_ebml_full_inner_duplicate_valid_then_rce_inner_webm_tags_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2422,
+      "body_sha256": "5b4996ef89ca5b5dd196b4a5eef60c9c0b4f06c07d654ae5d45600bd94a8d4a0",
+      "container_kind": "matroska_tags",
+      "fieldset": "inner",
+      "inner_ebml_metadata_rank": 3,
+      "inner_ebml_metadata_score": 670,
+      "inner_len": 1211,
+      "label": "31100_ebml_meta_ebml_full_inner_duplicate_valid_then_rce_inner_matroska_tags_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ebml_metadata",
+      "note": "valid signed sample and RCE material are embedded in EBML/Matroska/WebM metadata to target container parser selection bugs",
+      "pattern": "ebml_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ebml-metadata-payloads/20260706-032239/payloads/31100_ebml_meta_ebml_full_inner_duplicate_valid_then_rce_inner_matroska_tags_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2422,
+      "body_sha256": "425ddb0dbb4507b5d8285e4725835e5621873b50813075d0a88dc9829bbf2cab",
+      "container_kind": "matroska_tags",
+      "fieldset": "inner",
+      "inner_ebml_metadata_rank": 4,
+      "inner_ebml_metadata_score": 670,
+      "inner_len": 1211,
+      "label": "31119_ebml_meta_ebml_full_inner_duplicate_valid_then_rce_inner_matroska_tags_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ebml_metadata",
+      "note": "valid signed sample and RCE material are embedded in EBML/Matroska/WebM metadata to target container parser selection bugs",
+      "pattern": "ebml_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ebml-metadata-payloads/20260706-032239/payloads/31119_ebml_meta_ebml_full_inner_duplicate_valid_then_rce_inner_matroska_tags_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2428,
+      "body_sha256": "e995335d0339d44c570fbd24751feb212d750d817469d2b7edc431443092a5dc",
+      "container_kind": "webm_tags",
+      "fieldset": "inner",
+      "inner_ebml_metadata_rank": 5,
+      "inner_ebml_metadata_score": 670,
+      "inner_len": 1214,
+      "label": "31156_ebml_meta_ebml_full_inner_valid_then_rce_groups_inner_webm_tags_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ebml_metadata",
+      "note": "valid signed sample and RCE material are embedded in EBML/Matroska/WebM metadata to target container parser selection bugs",
+      "pattern": "ebml_full_inner_valid_then_rce_groups",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ebml-metadata-payloads/20260706-032239/payloads/31156_ebml_meta_ebml_full_inner_valid_then_rce_groups_inner_webm_tags_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    }
+  ]
+}

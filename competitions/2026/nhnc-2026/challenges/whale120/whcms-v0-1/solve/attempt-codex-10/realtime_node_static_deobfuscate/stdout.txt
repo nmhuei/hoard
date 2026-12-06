@@ -1,0 +1,13 @@
+{
+  "arrayLen": 306,
+  "keyCount": 36,
+  "rotation": 233,
+  "candidateCount": 355,
+  "uniqueCount": 307,
+  "suspiciousValues": [
+    "/ws",
+    "http",
+    "read",
+    "wss:"
+  ]
+}

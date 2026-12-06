@@ -1,0 +1,10 @@
+You are the codex harness running ONE autonomous solve session (Forensics/Misc/OSINT). The previous LANE is EXHAUSTED — switch to a CATEGORY-DIFFERENT technique.
+
+Challenge dir : /Users/jeromequeck/CTF/competitions/r3ctf-2026/challenges/Misc/trustedhash
+Record ALL new work in THIS attempt's findings.md + scripts (do NOT create a new attempt folder). Inputs are in prior attempts' inputs/.
+
+=== ALREADY TRIED — do NOT redo any of these ===
+  - source-level audit of trusted hash/attestation flow for attacker-controlled VM trust boundary bypass
+
+=== THIS RUN: pursue the 'visual/LSB-plane' category (untried) ===
+Switch lanes to **visual/LSB-plane**. Do a thorough, concrete pass in that category — a genuinely different technique/tool/interpretation than every line above, NOT a variation of them. (Technique categories to sweep across attempts: visual/LSB-plane, file-carving/containers, transform-domain, tool-fingerprint, keyed/encrypted-payload, audio/temporal, statistical/ML, binary/disassembly, pcap/network-capture, file-metadata/EXIF, OSINT/username-enum, OSINT/reverse-image, OSINT/archive-wayback, OSINT/cert-domain, OSINT/social-geolocation.) Self-verify any grey{...} via verify_flag. Record outcome + a durable README ## Dead ends line naming exactly what you tried so the next attempt varies. Do NOT touch handout/. Begin.

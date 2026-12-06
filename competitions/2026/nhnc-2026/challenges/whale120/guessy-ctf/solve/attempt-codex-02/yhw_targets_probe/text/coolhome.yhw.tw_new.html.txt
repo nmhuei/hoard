@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>!!!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://data.yuanhau.com/script.js" data-website-id="58b32fca-0ca5-49f6-813c-532467e6c388"></script>
+  </head>
+  <body class="m-0 p-0">
+  <button id="clickme" class="absolute inset-0 w-full h-screen object-cover cursor-default"><span class="text-xl">點我!</span></button>
+     <video
+      id="video"
+      loop
+      playsinline
+      class="hidden absolute inset-0 w-full h-screen object-cover cursor-not-allowed"
+    >
+      <source src="/bwcwefibbafucwyo.webm" type="video/webm" />
+      <source src="/bwcefibbafucwyo.mp4" type="video/mp4" />
+    </video>
+  </body>
+  <script>
+    const video = document.getElementById("video");
+    const clickme = document.getElementById("clickme");
+
+    clickme.addEventListener("click", videoPlay);
+    async function videoPlay() {
+        umami.track('Rickrolld_new');
+        video.play();
+        clickme.className="hidden"
+        video.className = "absolute inset-0 w-full h-screen object-cover cursor-not-allowed"
+        video.muted = false;
+        if (navigator.keyboard && navigator.keyboard.lock) {
+               await navigator.keyboard.lock([
+        "Escape",
+        "Tab",
+        "MetaLeft",
+        "MetaRight",
+        "AltLeft",
+        "AltRight",
+        "F11",
+        "ControlLeft",
+        "ControlRight"
+      ]);
+        }
+                video.requestPointerLock =
+          video.requestPointerLock || video.webkitRequestPointerLock;
+        video.requestPointerLock();
+              if(document.documentElement.requestFullScreen) {
+        document.documentElement.requestFullScreen();
+      } else if(document.documentElement.mozRequestFullScreen) {
+        document.documentElement.mozRequestFullScreen();
+      } else if(document.documentElement.webkitRequestFullScreen) {
+        document.documentElement.webkitRequestFullScreen();
+      }
+ 
+    }
+document.addEventListener('keydown', function(event) {
+            event.preventDefault(); // Prevent the default browser action
+            videoPlay()
+});
+  </script>
+</html>

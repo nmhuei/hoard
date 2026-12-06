@@ -1,0 +1,79 @@
+base=http://chal3.teagod.tech:34148
+
+/login?payload=test&proof=test code=401 bytes=30
+HTTP/1.0 401 Unauthorized
+Content-Type: text/plain; charset=utf-8
+Content-Length: 30
+login temporarily unavailable 
+
+/login?payload=admin&proof=admin code=401 bytes=30
+HTTP/1.0 401 Unauthorized
+Content-Type: text/plain; charset=utf-8
+Content-Length: 30
+login temporarily unavailable 
+
+/login?payload=admin&proof=00000000 code=401 bytes=30
+HTTP/1.0 401 Unauthorized
+Content-Type: text/plain; charset=utf-8
+Content-Length: 30
+login temporarily unavailable 
+
+/login?payload=admin&proof=00000000000000000000000000000000 code=401 bytes=30
+HTTP/1.0 401 Unauthorized
+Content-Type: text/plain; charset=utf-8
+Content-Length: 30
+login temporarily unavailable 
+
+/login?payload=admin&proof=0000000000000000000000000000000000000000000000000000000000000000 code=401 bytes=30
+HTTP/1.0 401 Unauthorized
+Content-Type: text/plain; charset=utf-8
+Content-Length: 30
+login temporarily unavailable 
+
+/login?user=admin&proof=admin code=401 bytes=30
+HTTP/1.0 401 Unauthorized
+Content-Type: text/plain; charset=utf-8
+Content-Length: 30
+login temporarily unavailable 
+
+/login?username=admin&proof=admin code=401 bytes=30
+HTTP/1.0 401 Unauthorized
+Content-Type: text/plain; charset=utf-8
+Content-Length: 30
+login temporarily unavailable 
+
+/login?payload=flag&proof=flag code=401 bytes=30
+HTTP/1.0 401 Unauthorized
+Content-Type: text/plain; charset=utf-8
+Content-Length: 30
+login temporarily unavailable 
+
+/login?payload=/flag&proof=flag code=401 bytes=30
+HTTP/1.0 401 Unauthorized
+Content-Type: text/plain; charset=utf-8
+Content-Length: 30
+login temporarily unavailable 
+
+/login;name=auth?payload=admin&proof=admin code=404 bytes=10
+HTTP/1.0 404 Not Found
+Content-Type: text/plain; charset=utf-8
+Content-Length: 10
+not found 
+
+/login;name=auth;handler=component?payload=admin&proof=admin code=404 bytes=10
+HTTP/1.0 404 Not Found
+Content-Type: text/plain; charset=utf-8
+Content-Length: 10
+not found 
+
+/login?payload=admin;name=auth;handler=component&proof=admin code=401 bytes=30
+HTTP/1.0 401 Unauthorized
+Content-Type: text/plain; charset=utf-8
+Content-Length: 30
+login temporarily unavailable 
+
+/login?payload=admin&proof=admin;name=auth;handler=component code=401 bytes=30
+HTTP/1.0 401 Unauthorized
+Content-Type: text/plain; charset=utf-8
+Content-Length: 30
+login temporarily unavailable 

@@ -1,0 +1,1266 @@
+{
+  "flask": {
+    "stderr": "",
+    "stdout": "URL_MAP\n/|endpoint=overview|methods=GET,HEAD,OPTIONS|args=\n/api/status|endpoint=api_status|methods=GET,HEAD,OPTIONS|args=\n/healthz|endpoint=healthz|methods=GET,HEAD,OPTIONS|args=\n/robots.txt|endpoint=robots|methods=GET,HEAD,OPTIONS|args=\n/static/<path:filename>|endpoint=static|methods=GET,HEAD,OPTIONS|args=filename\n/status|endpoint=status|methods=GET,HEAD,OPTIONS|args=\nCONFIG\nDEBUG=False\nTESTING=False\nENV=None\nSERVER_NAME=None\nAPPLICATION_ROOT='/'\nPREFERRED_URL_SCHEME='http'\nUSE_X_SENDFILE=False\n"
+  },
+  "generated_at": 1783152004,
+  "methods": [
+    {
+      "backend": {
+        "body_len": 1784,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "1784",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>WarehouseHub Status</title>\n  <link rel=\"canonical\" href=\"http://localhost/status\">\n  <link rel",
+        "private_origin": false,
+        "reason": "OK",
+        "sha256": "1c9b4f7cf826d11f8c75254d7ec15886d9b53e12b314d27473361d621ad39094",
+        "status": 200
+      },
+      "method": "GET",
+      "proxy": {
+        "body_len": 1656,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "1656",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "store"
+        },
+        "prefix": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>WarehouseHub Status</title>\n  <link rel=\"canonical\" href=\"/status\">\n  <link rel=\"alternate\" typ",
+        "private_origin": false,
+        "reason": "OK",
+        "sha256": "a6299734c36e6da2ec81b365c3a34c6aef717b6e53cf78ac22bcdf22c5216141",
+        "status": 200
+      }
+    },
+    {
+      "backend": {
+        "body_len": 184,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "184",
+          "content-type": "text/html"
+        },
+        "prefix": "<html>\n  <head>\n    <title>Bad Request</title>\n  </head>\n  <body>\n    <h1><p>Bad Request</p></h1>\n    Invalid Method &#x27;Invalid HTTP method: &#x27;get&#x27;&#x27;\n  </body>\n</html>\n",
+        "private_origin": false,
+        "reason": "Bad Request",
+        "sha256": "d33b089e30c17332a60e7183e6f155fc05a8d008ec9aa6cd6c1d26033bbaf9ec",
+        "status": 400
+      },
+      "method": "get",
+      "proxy": {
+        "body_len": 184,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "184",
+          "content-type": "text/html",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<html>\n  <head>\n    <title>Bad Request</title>\n  </head>\n  <body>\n    <h1><p>Bad Request</p></h1>\n    Invalid Method &#x27;Invalid HTTP method: &#x27;get&#x27;&#x27;\n  </body>\n</html>\n",
+        "private_origin": false,
+        "reason": "Bad Request",
+        "sha256": "d33b089e30c17332a60e7183e6f155fc05a8d008ec9aa6cd6c1d26033bbaf9ec",
+        "status": 400
+      }
+    },
+    {
+      "backend": {
+        "body_len": 184,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "184",
+          "content-type": "text/html"
+        },
+        "prefix": "<html>\n  <head>\n    <title>Bad Request</title>\n  </head>\n  <body>\n    <h1><p>Bad Request</p></h1>\n    Invalid Method &#x27;Invalid HTTP method: &#x27;GeT&#x27;&#x27;\n  </body>\n</html>\n",
+        "private_origin": false,
+        "reason": "Bad Request",
+        "sha256": "d441c238ee175edc79e9334b0f62df3d97dabeabcdb09e66edcf131e7e2f3516",
+        "status": 400
+      },
+      "method": "GeT",
+      "proxy": {
+        "body_len": 184,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "184",
+          "content-type": "text/html",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<html>\n  <head>\n    <title>Bad Request</title>\n  </head>\n  <body>\n    <h1><p>Bad Request</p></h1>\n    Invalid Method &#x27;Invalid HTTP method: &#x27;GeT&#x27;&#x27;\n  </body>\n</html>\n",
+        "private_origin": false,
+        "reason": "Bad Request",
+        "sha256": "d441c238ee175edc79e9334b0f62df3d97dabeabcdb09e66edcf131e7e2f3516",
+        "status": 400
+      }
+    },
+    {
+      "backend": {
+        "body_len": 0,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "1784",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "",
+        "private_origin": false,
+        "reason": "OK",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": 200
+      },
+      "method": "HEAD",
+      "proxy": {
+        "body_len": 24,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "24",
+          "content-type": "text/plain; charset=utf-8",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY"
+        },
+        "prefix": "upstream request failed\n",
+        "private_origin": false,
+        "reason": "Bad Gateway",
+        "sha256": "bbe6b347fc0e88699599e0448977b060aba412b89c850007f64f07c3aa9efd1a",
+        "status": 502
+      }
+    },
+    {
+      "backend": {
+        "body_len": 153,
+        "flagish": false,
+        "headers": {
+          "allow": "OPTIONS, HEAD, GET",
+          "connection": "close",
+          "content-length": "153",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>405 Method Not Allowed</title>\n<h1>Method Not Allowed</h1>\n<p>The method is not allowed for the requested URL.</p>\n",
+        "private_origin": false,
+        "reason": "METHOD NOT ALLOWED",
+        "sha256": "bfb286554b24db87b6cbcb6e68be23f89dee1be4d7db544d1e7c97c45664e0df",
+        "status": 405
+      },
+      "method": "POST",
+      "proxy": {
+        "body_len": 153,
+        "flagish": false,
+        "headers": {
+          "allow": "OPTIONS, HEAD, GET",
+          "connection": "keep-alive",
+          "content-length": "153",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>405 Method Not Allowed</title>\n<h1>Method Not Allowed</h1>\n<p>The method is not allowed for the requested URL.</p>\n",
+        "private_origin": false,
+        "reason": "METHOD NOT ALLOWED",
+        "sha256": "bfb286554b24db87b6cbcb6e68be23f89dee1be4d7db544d1e7c97c45664e0df",
+        "status": 405
+      }
+    },
+    {
+      "backend": {
+        "body_len": 0,
+        "flagish": false,
+        "headers": {
+          "allow": "OPTIONS, HEAD, GET",
+          "connection": "close",
+          "content-length": "0",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "",
+        "private_origin": false,
+        "reason": "OK",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": 200
+      },
+      "method": "OPTIONS",
+      "proxy": {
+        "body_len": 0,
+        "flagish": false,
+        "headers": {
+          "allow": "OPTIONS, HEAD, GET",
+          "connection": "keep-alive",
+          "content-length": "0",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "",
+        "private_origin": false,
+        "reason": "OK",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": 200
+      }
+    },
+    {
+      "backend": {
+        "body_len": 153,
+        "flagish": false,
+        "headers": {
+          "allow": "OPTIONS, HEAD, GET",
+          "connection": "close",
+          "content-length": "153",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>405 Method Not Allowed</title>\n<h1>Method Not Allowed</h1>\n<p>The method is not allowed for the requested URL.</p>\n",
+        "private_origin": false,
+        "reason": "METHOD NOT ALLOWED",
+        "sha256": "bfb286554b24db87b6cbcb6e68be23f89dee1be4d7db544d1e7c97c45664e0df",
+        "status": 405
+      },
+      "method": "TRACE",
+      "proxy": {
+        "body_len": 153,
+        "flagish": false,
+        "headers": {
+          "allow": "OPTIONS, HEAD, GET",
+          "connection": "keep-alive",
+          "content-length": "153",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>405 Method Not Allowed</title>\n<h1>Method Not Allowed</h1>\n<p>The method is not allowed for the requested URL.</p>\n",
+        "private_origin": false,
+        "reason": "METHOD NOT ALLOWED",
+        "sha256": "bfb286554b24db87b6cbcb6e68be23f89dee1be4d7db544d1e7c97c45664e0df",
+        "status": 405
+      }
+    },
+    {
+      "backend": {
+        "body_len": 153,
+        "flagish": false,
+        "headers": {
+          "allow": "OPTIONS, HEAD, GET",
+          "connection": "close",
+          "content-length": "153",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>405 Method Not Allowed</title>\n<h1>Method Not Allowed</h1>\n<p>The method is not allowed for the requested URL.</p>\n",
+        "private_origin": false,
+        "reason": "METHOD NOT ALLOWED",
+        "sha256": "bfb286554b24db87b6cbcb6e68be23f89dee1be4d7db544d1e7c97c45664e0df",
+        "status": 405
+      },
+      "method": "PRI",
+      "proxy": {
+        "body_len": 153,
+        "flagish": false,
+        "headers": {
+          "allow": "OPTIONS, HEAD, GET",
+          "connection": "keep-alive",
+          "content-length": "153",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>405 Method Not Allowed</title>\n<h1>Method Not Allowed</h1>\n<p>The method is not allowed for the requested URL.</p>\n",
+        "private_origin": false,
+        "reason": "METHOD NOT ALLOWED",
+        "sha256": "bfb286554b24db87b6cbcb6e68be23f89dee1be4d7db544d1e7c97c45664e0df",
+        "status": 405
+      }
+    },
+    {
+      "backend": {
+        "body_len": 188,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "188",
+          "content-type": "text/html"
+        },
+        "prefix": "<html>\n  <head>\n    <title>Bad Request</title>\n  </head>\n  <body>\n    <h1><p>Bad Request</p></h1>\n    Invalid Method &#x27;Invalid HTTP method: &#x27;GET\\x00&#x27;&#x27;\n  </body>\n</html>\n",
+        "private_origin": false,
+        "reason": "Bad Request",
+        "sha256": "dad0c7d337f3d7dad5f5a5893db656df4f0f8c7282bf645657676319b6bb2318",
+        "status": 400
+      },
+      "method": "GET\\x00",
+      "proxy": {
+        "body_len": 188,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "188",
+          "content-type": "text/html",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<html>\n  <head>\n    <title>Bad Request</title>\n  </head>\n  <body>\n    <h1><p>Bad Request</p></h1>\n    Invalid Method &#x27;Invalid HTTP method: &#x27;GET\\x00&#x27;&#x27;\n  </body>\n</html>\n",
+        "private_origin": false,
+        "reason": "Bad Request",
+        "sha256": "dad0c7d337f3d7dad5f5a5893db656df4f0f8c7282bf645657676319b6bb2318",
+        "status": 400
+      }
+    },
+    {
+      "backend": {
+        "body_len": 185,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "185",
+          "content-type": "text/html"
+        },
+        "prefix": "<html>\n  <head>\n    <title>Bad Request</title>\n  </head>\n  <body>\n    <h1><p>Bad Request</p></h1>\n    Invalid Method &#x27;Invalid HTTP method: &#x27;GET/&#x27;&#x27;\n  </body>\n</html>\n",
+        "private_origin": false,
+        "reason": "Bad Request",
+        "sha256": "d7f0e52ca7de1553da188a15b16dcb67a35b94bf0f3a473ac77f48f808ffe7ad",
+        "status": 400
+      },
+      "method": "GET/",
+      "proxy": {
+        "body_len": 185,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "185",
+          "content-type": "text/html",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<html>\n  <head>\n    <title>Bad Request</title>\n  </head>\n  <body>\n    <h1><p>Bad Request</p></h1>\n    Invalid Method &#x27;Invalid HTTP method: &#x27;GET/&#x27;&#x27;\n  </body>\n</html>\n",
+        "private_origin": false,
+        "reason": "Bad Request",
+        "sha256": "d7f0e52ca7de1553da188a15b16dcb67a35b94bf0f3a473ac77f48f808ffe7ad",
+        "status": 400
+      }
+    }
+  ],
+  "paths": [
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/__debugger__",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/console",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/_debug_toolbar/",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/werkzeug/console",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/favicon.ico",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/static",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/static/",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/static/..",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/static/../app.py",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/static/%2e%2e/app.py",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/static/%252e%252e/app.py",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/static/app.css/../../../../flag.txt",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/%2e%2e/%2e%2e/flag.txt",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/..%2f..%2fflag.txt",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/%252e%252e%252fflag.txt",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/proc/self/environ",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/etc/passwd",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/app/app.py",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/services/warehousehub/app/app.py",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/edge/routing/0123456789",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      },
+      "path": "/edge/routing/../../flag.txt",
+      "proxy": {
+        "body_len": 207,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "207",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass"
+        },
+        "prefix": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+        "private_origin": false,
+        "reason": "NOT FOUND",
+        "sha256": "e9639e3c4681ce85f852fbac48e2eeee5ba51296dbfec57c200d59b76237ab80",
+        "status": 404
+      }
+    },
+    {
+      "backend": {
+        "body_len": 1784,
+        "flagish": false,
+        "headers": {
+          "connection": "close",
+          "content-length": "1784",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn"
+        },
+        "prefix": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>WarehouseHub Status</title>\n  <link rel=\"canonical\" href=\"http://localhost/status\">\n  <link rel",
+        "private_origin": false,
+        "reason": "OK",
+        "sha256": "1c9b4f7cf826d11f8c75254d7ec15886d9b53e12b314d27473361d621ad39094",
+        "status": 200
+      },
+      "path": "/status?__debugger__=yes&cmd=pinauth",
+      "proxy": {
+        "body_len": 1656,
+        "flagish": false,
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "1656",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "store"
+        },
+        "prefix": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>WarehouseHub Status</title>\n  <link rel=\"canonical\" href=\"/status\">\n  <link rel=\"alternate\" typ",
+        "private_origin": false,
+        "reason": "OK",
+        "sha256": "a6299734c36e6da2ec81b365c3a34c6aef717b6e53cf78ac22bcdf22c5216141",
+        "status": 200
+      }
+    },
+    {
+      "backend": {
+        "body_len": 0,
+        "flagish": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "close",
+          "content-encoding": "deflate",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "server": "gunicorn",
+          "transfer-encoding": "chunked",
+          "vary": "Accept-Encoding",
+          "x-warehousehub-view": "overview"
+        },
+        "prefix": "",
+        "private_origin": false,
+        "reason": "OK",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": 200
+      },
+      "path": "/?__debugger__=yes&cmd=resource&f=style.css",
+      "proxy": {
+        "body_len": 4398,
+        "flagish": false,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "content-length": "4398",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Sat, 04 Jul 2026 08:00:04 GMT",
+          "referrer-policy": "same-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-p1groxy-cache": "bypass",
+          "x-warehousehub-view": "overview"
+        },
+        "prefix": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>WarehouseHub Overview</title>\n  <link rel=\"canonical\" href=\"/\">\n  <link rel=\"alternate\" type=\"a",
+        "private_origin": false,
+        "reason": "OK",
+        "sha256": "d857cc216e1ac6c0acdbf0919a4c9aacfef49a9efc5f263f45e07f3d4b94990e",
+        "status": 200
+      }
+    }
+  ]
+}

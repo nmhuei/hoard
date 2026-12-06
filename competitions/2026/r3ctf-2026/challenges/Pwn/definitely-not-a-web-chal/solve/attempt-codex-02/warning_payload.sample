@@ -1,0 +1,4 @@
+<br />
+<b>Warning</b>:  md5_file(/no/such/file
+echo CODEX_SHELL_LINE_EXECUTED
+): Failed to open stream

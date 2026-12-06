@@ -1,0 +1,284 @@
+== method records 0x181cb..0x18280 ==
+idx=0x181cb rec=000 off=0x4155f4 name='WarmChartCache' words=0014e3de 62de238c 08000000 000156e4 0001ffff 00960600 ffff0000
+idx=0x181cc rec=001 off=0x415612 name='RebuildTimingSeal' words=0014e3ed 6058238c 08000000 000156e5 0002ffff 00960600 ffff0000
+idx=0x181cd rec=002 off=0x415630 name='VerifyJudgementSeal' words=0014e40d 3f25238c 08000000 000156e7 0003ffff 00960600 ffff0000
+idx=0x181ce rec=003 off=0x41564e name='Ledger' words=0014e421 6058238c 08000000 000156ea 0004ffff 00910600 ffff0000
+idx=0x181cf rec=004 off=0x41566c name='Rol' words=0000601c 6058238c 08000000 000156ec 0005ffff 00930600 ffff0000
+idx=0x181d0 rec=005 off=0x41568a name='.cctor' words=00000a1a 62de238c 08000000 ffffffff 0006ffff 18910600 ffff0000
+idx=0x181d1 rec=006 off=0x4156a8 name='TryOpen' words=0014e44e 3f25238d 08000000 000156ee 0007ffff 00960600 ffff0000
+idx=0x181d2 rec=007 off=0x4156c6 name='Touch' words=0009ec89 6058238d 08000000 000156f0 0008ffff 00960600 ffff0000
+idx=0x181d3 rec=008 off=0x4156e4 name='.cctor' words=00000a1a 62de238d 08000000 ffffffff 0009ffff 18910600 ffff0000
+idx=0x181d4 rec=009 off=0x415702 name='Mix' words=000b4a73 6058238e 08000000 000156f1 000affff 00960600 ffff0000
+idx=0x181d5 rec=010 off=0x415720 name='Rol' words=0000601c 6058238e 08000000 000156f2 000bffff 00960600 ffff0000
+idx=0x181d6 rec=011 off=0x41573e name='Signature' words=00009356 6058238e 08000000 000156f4 000cffff 00960600 ffff0000
+idx=0x181d7 rec=012 off=0x41575c name='Decode' words=0000455a 5b8a238e 08000000 000156f6 000dffff 00960600 ffff0000
+idx=0x181d8 rec=013 off=0x41577a name='SlowFold' words=0014e494 6058238e 08000000 000156f8 000effff 00960600 ffff0000
+idx=0x181d9 rec=014 off=0x415798 name='TryOpen' words=0014e44e 3f25238f 08000000 000156fb 000fffff 00960600 ffff0000
+idx=0x181da rec=015 off=0x4157b6 name='SameDigest' words=0014e4af 3f25238f 08000000 000156fd 0010ffff 00910600 ffff0000
+idx=0x181db rec=016 off=0x4157d4 name='Read32' words=0014e4ba 6058238f 08000000 000156ff 0011ffff 00910600 ffff0000
+idx=0x181dc rec=017 off=0x4157f2 name='.cctor' words=00000a1a 62de238f 08000000 ffffffff 0012ffff 18910600 ffff0000
+idx=0x181dd rec=018 off=0x415810 name='Boot' words=0014e4e0 62de2390 08000000 ffffffff 0013ffff 00910600 ffff0000
+idx=0x181de rec=019 off=0x41582e name='Awake' words=000429d2 62de2390 08000000 ffffffff 0014ffff 00810600 ffff0000
+idx=0x181df rec=020 off=0x41584c name='BuildUi' words=0014e4e5 62de2390 08000000 ffffffff 0015ffff 00810600 ffff0000
+idx=0x181e0 rec=021 off=0x41586a name='CheckHiddenValue' words=0014e4ed 62de2390 08000000 ffffffff 0016ffff 00810600 ffff0000
+idx=0x181e1 rec=022 off=0x415888 name='DecodeCachedResult' words=0014e4fe 5b8a2390 08000000 00015701 0017ffff 00910600 ffff0000
+idx=0x181e2 rec=023 off=0x4158a6 name='ChartSignature' words=0014e511 60582390 08000000 00015702 0018ffff 00910600 ffff0000
+idx=0x181e3 rec=024 off=0x4158c4 name='ApproachSalt' words=0014e520 60582390 08000000 00015703 0019ffff 00910600 ffff0000
+idx=0x181e4 rec=025 off=0x4158e2 name='Next32' words=0014e52d 60582390 08000000 00015704 001affff 00910600 ffff0000
+idx=0x181e5 rec=026 off=0x415900 name='Rol' words=0000601c 60582390 08000000 00015705 001bffff 00910600 ffff0000
+idx=0x181e6 rec=027 off=0x41591e name='CreatePanel' words=000701f3 62de2390 08000000 00015707 001cffff 00910600 ffff0000
+idx=0x181e7 rec=028 off=0x41593c name='CreateText' words=000ee32e 5d552390 08000000 00015708 001dffff 00910600 ffff0000
+idx=0x181e8 rec=029 off=0x41595a name='CreateButton' words=000ee321 3f972390 08000000 0001570e 001effff 00910600 ffff0000
+idx=0x181e9 rec=030 off=0x415978 name='CreateInput' words=0014e534 4ce32390 08000000 00015713 001fffff 00910600 ffff0000
+idx=0x181ea rec=031 off=0x415996 name='.ctor' words=0000043a 62de2390 08000000 ffffffff 0020ffff 18860600 ffff0000
+idx=0x181eb rec=032 off=0x4159b4 name='.cctor' words=00000a1a 62de2390 08000000 ffffffff 0021ffff 18910600 ffff0000
+idx=0x181ec rec=033 off=0x4159d2 name='<BuildUi>b__6_0' words=0014e540 62de2390 08000000 ffffffff 0022ffff 00810600 ffff0000
+idx=0x181ed rec=034 off=0x4159f0 name='Eval' words=0008074a 60582391 08000000 00015716 0023ffff 05c60600 00000000
+idx=0x181ee rec=035 off=0x415a0e name='.ctor' words=0000043a 62de2392 08000000 00015719 0024ffff 18840600 ffff0000
+idx=0x181ef rec=036 off=0x415a2c name='Eval' words=0008074a 60582392 08000000 00015720 0025ffff 01e60600 00040000
+idx=0x181f0 rec=037 off=0x415a4a name='.ctor' words=0000043a 62de2393 08000000 ffffffff 0026ffff 18860600 ffff0000
+idx=0x181f1 rec=038 off=0x415a68 name='.ctor' words=0000043a 62de2394 08000000 ffffffff 0027ffff 18860600 ffff0000
+idx=0x181f2 rec=039 off=0x415a86 name='.ctor' words=0000043a 62de2395 08000000 ffffffff 0028ffff 18860600 ffff0000
+idx=0x181f3 rec=040 off=0x415aa4 name='.ctor' words=0000043a 62de2396 08000000 ffffffff 0029ffff 18860600 ffff0000
+idx=0x181f4 rec=041 off=0x415ac2 name='.ctor' words=0000043a 62de2397 08000000 ffffffff 002affff 18860600 ffff0000
+idx=0x181f5 rec=042 off=0x415ae0 name='.ctor' words=0000043a 62de2398 08000000 ffffffff 002bffff 18860600 ffff0000
+idx=0x181f6 rec=043 off=0x415afe name='.ctor' words=0000043a 62de2399 08000000 ffffffff 002cffff 18860600 ffff0000
+idx=0x181f7 rec=044 off=0x415b1c name='.ctor' words=0000043a 62de239a 08000000 ffffffff 002dffff 18860600 ffff0000
+idx=0x181f8 rec=045 off=0x415b3a name='.ctor' words=0000043a 62de239b 08000000 ffffffff 002effff 18860600 ffff0000
+idx=0x181f9 rec=046 off=0x415b58 name='.ctor' words=0000043a 62de239c 08000000 ffffffff 002fffff 18860600 ffff0000
+idx=0x181fa rec=047 off=0x415b76 name='.ctor' words=0000043a 62de239d 08000000 ffffffff 0030ffff 18860600 ffff0000
+idx=0x181fb rec=048 off=0x415b94 name='.ctor' words=0000043a 62de239e 08000000 ffffffff 0031ffff 18860600 ffff0000
+idx=0x181fc rec=049 off=0x415bb2 name='.ctor' words=0000043a 62de239f 08000000 ffffffff 0032ffff 18860600 ffff0000
+idx=0x181fd rec=050 off=0x415bd0 name='.ctor' words=0000043a 62de23a0 08000000 ffffffff 0033ffff 18860600 ffff0000
+idx=0x181fe rec=051 off=0x415bee name='.ctor' words=0000043a 62de23a1 08000000 ffffffff 0034ffff 18860600 ffff0000
+idx=0x181ff rec=052 off=0x415c0c name='.ctor' words=0000043a 62de23a2 08000000 ffffffff 0035ffff 18860600 ffff0000
+idx=0x18200 rec=053 off=0x415c2a name='.ctor' words=0000043a 62de23a3 08000000 ffffffff 0036ffff 18860600 ffff0000
+idx=0x18201 rec=054 off=0x415c48 name='.ctor' words=0000043a 62de23a4 08000000 ffffffff 0037ffff 18860600 ffff0000
+idx=0x18202 rec=055 off=0x415c66 name='.ctor' words=0000043a 62de23a5 08000000 ffffffff 0038ffff 18860600 ffff0000
+idx=0x18203 rec=056 off=0x415c84 name='.ctor' words=0000043a 62de23a6 08000000 ffffffff 0039ffff 18860600 ffff0000
+idx=0x18204 rec=057 off=0x415ca2 name='.ctor' words=0000043a 62de23a7 08000000 ffffffff 003affff 18860600 ffff0000
+idx=0x18205 rec=058 off=0x415cc0 name='.ctor' words=0000043a 62de23a8 08000000 ffffffff 003bffff 18860600 ffff0000
+idx=0x18206 rec=059 off=0x415cde name='.ctor' words=0000043a 62de23a9 08000000 ffffffff 003cffff 18860600 ffff0000
+idx=0x18207 rec=060 off=0x415cfc name='.ctor' words=0000043a 62de23aa 08000000 ffffffff 003dffff 18860600 ffff0000
+idx=0x18208 rec=061 off=0x415d1a name='.ctor' words=0000043a 62de23ab 08000000 ffffffff 003effff 18860600 ffff0000
+idx=0x18209 rec=062 off=0x415d38 name='.ctor' words=0000043a 62de23ac 08000000 ffffffff 003fffff 18860600 ffff0000
+idx=0x1820a rec=063 off=0x415d56 name='.ctor' words=0000043a 62de23ad 08000000 ffffffff 0040ffff 18860600 ffff0000
+idx=0x1820b rec=064 off=0x415d74 name='.ctor' words=0000043a 62de23ae 08000000 ffffffff 0041ffff 18860600 ffff0000
+idx=0x1820c rec=065 off=0x415d92 name='.ctor' words=0000043a 62de23af 08000000 ffffffff 0042ffff 18860600 ffff0000
+idx=0x1820d rec=066 off=0x415db0 name='.ctor' words=0000043a 62de23b0 08000000 ffffffff 0043ffff 18860600 ffff0000
+idx=0x1820e rec=067 off=0x415dce name='.ctor' words=0000043a 62de23b1 08000000 ffffffff 0044ffff 18860600 ffff0000
+idx=0x1820f rec=068 off=0x415dec name='.ctor' words=0000043a 62de23b2 08000000 ffffffff 0045ffff 18860600 ffff0000
+idx=0x18210 rec=069 off=0x415e0a name='.ctor' words=0000043a 62de23b3 08000000 ffffffff 0046ffff 18860600 ffff0000
+idx=0x18211 rec=070 off=0x415e28 name='.ctor' words=0000043a 62de23b4 08000000 ffffffff 0047ffff 18860600 ffff0000
+idx=0x18212 rec=071 off=0x415e46 name='.ctor' words=0000043a 62de23b5 08000000 ffffffff 0048ffff 18860600 ffff0000
+idx=0x18213 rec=072 off=0x415e64 name='.ctor' words=0000043a 62de23b6 08000000 ffffffff 0049ffff 18860600 ffff0000
+idx=0x18214 rec=073 off=0x415e82 name='.ctor' words=0000043a 62de23b7 08000000 ffffffff 004affff 18860600 ffff0000
+idx=0x18215 rec=074 off=0x415ea0 name='.ctor' words=0000043a 62de23b8 08000000 ffffffff 004bffff 18860600 ffff0000
+idx=0x18216 rec=075 off=0x415ebe name='.ctor' words=0000043a 62de23b9 08000000 ffffffff 004cffff 18860600 ffff0000
+idx=0x18217 rec=076 off=0x415edc name='.ctor' words=0000043a 62de23ba 08000000 ffffffff 004dffff 18860600 ffff0000
+idx=0x18218 rec=077 off=0x415efa name='.ctor' words=0000043a 62de23bb 08000000 ffffffff 004effff 18860600 ffff0000
+idx=0x18219 rec=078 off=0x415f18 name='.ctor' words=0000043a 62de23bc 08000000 ffffffff 004fffff 18860600 ffff0000
+idx=0x1821a rec=079 off=0x415f36 name='.ctor' words=0000043a 62de23bd 08000000 ffffffff 0050ffff 18860600 ffff0000
+idx=0x1821b rec=080 off=0x415f54 name='.ctor' words=0000043a 62de23be 08000000 ffffffff 0051ffff 18860600 ffff0000
+idx=0x1821c rec=081 off=0x415f72 name='.ctor' words=0000043a 62de23bf 08000000 ffffffff 0052ffff 18860600 ffff0000
+idx=0x1821d rec=082 off=0x415f90 name='.ctor' words=0000043a 62de23c0 08000000 ffffffff 0053ffff 18860600 ffff0000
+idx=0x1821e rec=083 off=0x415fae name='.ctor' words=0000043a 62de23c1 08000000 ffffffff 0054ffff 18860600 ffff0000
+idx=0x1821f rec=084 off=0x415fcc name='.ctor' words=0000043a 62de23c2 08000000 ffffffff 0055ffff 18860600 ffff0000
+idx=0x18220 rec=085 off=0x415fea name='.ctor' words=0000043a 62de23c3 08000000 ffffffff 0056ffff 18860600 ffff0000
+idx=0x18221 rec=086 off=0x416008 name='.ctor' words=0000043a 62de23c4 08000000 ffffffff 0057ffff 18860600 ffff0000
+idx=0x18222 rec=087 off=0x416026 name='.ctor' words=0000043a 62de23c5 08000000 ffffffff 0058ffff 18860600 ffff0000
+idx=0x18223 rec=088 off=0x416044 name='.ctor' words=0000043a 62de23c6 08000000 ffffffff 0059ffff 18860600 ffff0000
+idx=0x18224 rec=089 off=0x416062 name='.ctor' words=0000043a 62de23c7 08000000 ffffffff 005affff 18860600 ffff0000
+idx=0x18225 rec=090 off=0x416080 name='.ctor' words=0000043a 62de23c8 08000000 ffffffff 005bffff 18860600 ffff0000
+idx=0x18226 rec=091 off=0x41609e name='.ctor' words=0000043a 62de23c9 08000000 ffffffff 005cffff 18860600 ffff0000
+idx=0x18227 rec=092 off=0x4160bc name='.ctor' words=0000043a 62de23ca 08000000 ffffffff 005dffff 18860600 ffff0000
+idx=0x18228 rec=093 off=0x4160da name='.ctor' words=0000043a 62de23cb 08000000 ffffffff 005effff 18860600 ffff0000
+idx=0x18229 rec=094 off=0x4160f8 name='.ctor' words=0000043a 62de23cc 08000000 ffffffff 005fffff 18860600 ffff0000
+idx=0x1822a rec=095 off=0x416116 name='.ctor' words=0000043a 62de23cd 08000000 ffffffff 0060ffff 18860600 ffff0000
+idx=0x1822b rec=096 off=0x416134 name='.ctor' words=0000043a 62de23ce 08000000 ffffffff 0061ffff 18860600 ffff0000
+idx=0x1822c rec=097 off=0x416152 name='.ctor' words=0000043a 62de23cf 08000000 ffffffff 0062ffff 18860600 ffff0000
+idx=0x1822d rec=098 off=0x416170 name='.ctor' words=0000043a 62de23d0 08000000 ffffffff 0063ffff 18860600 ffff0000
+idx=0x1822e rec=099 off=0x41618e name='.ctor' words=0000043a 62de23d1 08000000 ffffffff 0064ffff 18860600 ffff0000
+idx=0x1822f rec=100 off=0x4161ac name='.ctor' words=0000043a 62de23d2 08000000 ffffffff 0065ffff 18860600 ffff0000
+idx=0x18230 rec=101 off=0x4161ca name='Get' words=0000dbb6 755b23d4 08000000 ffffffff 0066ffff 00910600 ffff0100
+idx=0x18231 rec=102 off=0x4161e8 name='.ctor' words=0000043a 62de23d4 08000000 ffffffff 0067ffff 18860600 ffff0000
+idx=0x18232 rec=103 off=0x416206 name='.ctor' words=0000043a 62de23e1 08000000 ffffffff 0001ffff 18860600 ffff0000
+idx=0x18233 rec=104 off=0x416224 name='.ctor' words=0000043a 62de23e2 08000000 00015723 0002ffff 18860600 ffff0000
+idx=0x18234 rec=105 off=0x416242 name='.ctor' words=0000043a 62de23e3 08000000 00015724 0003ffff 18860600 ffff0000
+idx=0x18235 rec=106 off=0x416260 name='RefreshTileList' words=0014ee21 62de23e3 08000000 00015725 0004ffff 03c30600 00040000
+idx=0x18236 rec=107 off=0x41627e name='RefreshTile' words=0014ee31 62de23e3 08000000 00015726 0005ffff 00860600 ffff0000
+idx=0x18237 rec=108 off=0x41629c name='RegisterCreateITilemapFunc' words=0014ee3d 62de23e3 08000000 00015727 0006ffff 00930600 ffff0000
+idx=0x18238 rec=109 off=0x4162ba name='CreateInstanceFromTilemap' words=0014ee58 4c0223e3 08000000 00015729 0007ffff 00930600 ffff0000
+idx=0x18239 rec=110 off=0x4162d8 name='GetInstanceFromTilemap' words=0014ee72 4c0223e3 08000000 0001572a 0008ffff 00910600 ffff0000
+idx=0x1823a rec=111 off=0x4162f6 name='HandleRefreshPositions' words=0014eead 62de23e3 08000000 0001572b 0009ffff 03c30600 00050000
+idx=0x1823b rec=112 off=0x416314 name='FindAllRefreshPositions' words=0014ef10 62de23e3 08000000 00015730 000affff 00910600 ffff0000
+idx=0x1823c rec=113 off=0x416332 name='HandleGetAllTileData' words=0014ef4b 4e2823e3 08000000 00015737 000bffff 03c30600 00060000
+idx=0x1823d rec=114 off=0x416350 name='GetAllTileData' words=0014ef7e 62de23e3 08000000 0001573d 000cffff 00910600 ffff0000
+idx=0x1823e rec=115 off=0x41636e name='HandleGetAllTileAnimation' words=0014efb9 4e2823e3 08000000 00015745 000dffff 03c30600 00070000
+idx=0x1823f rec=116 off=0x41638c name='GetAllTileAnimationData' words=0014f009 62de23e3 08000000 0001574c 000effff 00910600 ffff0000
+idx=0x18240 rec=117 off=0x4163aa name='HandleAllTileStartUp' words=0014f046 4e2823e3 08000000 00015755 000fffff 03c30600 00080000
+idx=0x18241 rec=118 off=0x4163c8 name='DoAllTileStartUp' words=0014f086 62de23e3 08000000 0001575c 0010ffff 00910600 ffff0000
+idx=0x18242 rec=119 off=0x4163e6 name='get_sprite' words=00034d5e 5ada23e5 08000000 ffffffff 0011ffff 08860600 ffff0000
+idx=0x18243 rec=120 off=0x416404 name='set_sprite' words=00034d69 62de23e5 08000000 00015764 0012ffff 08860600 ffff0000
+idx=0x18244 rec=121 off=0x416422 name='get_color' words=000470e5 40e923e5 08000000 ffffffff 0013ffff 08860600 ffff0000
+idx=0x18245 rec=122 off=0x416440 name='set_color' words=0004c543 62de23e5 08000000 00015765 0014ffff 08860600 ffff0000
+idx=0x18246 rec=123 off=0x41645e name='get_transform' words=000b7b98 508b23e5 08000000 ffffffff 0015ffff 08860600 ffff0000
+idx=0x18247 rec=124 off=0x41647c name='set_transform' words=0014f0ff 62de23e5 08000000 00015766 0016ffff 08860600 ffff0000
+idx=0x18248 rec=125 off=0x41649a name='get_gameObject' words=000b7ba6 488923e5 08000000 ffffffff 0017ffff 08860600 ffff0000
+idx=0x18249 rec=126 off=0x4164b8 name='set_gameObject' words=00113672 62de23e5 08000000 00015767 0018ffff 08860600 ffff0000
+idx=0x1824a rec=127 off=0x4164d6 name='get_flags' words=0004e004 5eb423e5 08000000 ffffffff 0019ffff 08860600 ffff0000
+idx=0x1824b rec=128 off=0x4164f4 name='set_flags' words=0004e00e 62de23e5 08000000 00015768 001affff 08860600 ffff0000
+idx=0x1824c rec=129 off=0x416512 name='get_colliderType' words=0014f10d 747c23e5 08000000 ffffffff 001bffff 08860600 ffff0000
+idx=0x1824d rec=130 off=0x416530 name='set_colliderType' words=0014f11e 62de23e5 08000000 00015769 001cffff 08860600 ffff0000
+idx=0x1824e rec=131 off=0x41654e name='OnEnable' words=00041752 62de23e5 08000000 ffffffff 001dffff 00c60600 00040000
+idx=0x1824f rec=132 off=0x41656c name='GetTileData' words=0014f138 62de23e5 08000000 0001576a 001effff 00c60600 00070000
+idx=0x18250 rec=133 off=0x41658a name='.ctor' words=0000043a 62de23e5 08000000 ffffffff 001fffff 18860600 ffff0000
+idx=0x18251 rec=134 off=0x4165a8 name='get_cachedEntityId' words=0014f1c0 45cb23e6 08000000 ffffffff 0020ffff 08860600 ffff0000
+idx=0x18252 rec=135 off=0x4165c6 name='OnEnable' words=00041752 62de23e6 08000000 ffffffff 0021ffff 01c60600 00040000
+idx=0x18253 rec=136 off=0x4165e4 name='OnDisable' words=0004175b 62de23e6 08000000 ffffffff 0022ffff 01c60600 00050000
+idx=0x18254 rec=137 off=0x416602 name='RefreshTile' words=0014ee31 62de23e6 08000000 0001576d 0023ffff 01c60600 00060000
+idx=0x18255 rec=138 off=0x416620 name='GetTileData' words=0014f138 62de23e6 08000000 0001576f 0024ffff 01c60600 00070000
+idx=0x18256 rec=139 off=0x41663e name='GetTileDataNoRef' words=0014f1d3 5eb123e6 08000000 00015772 0025ffff 00810600 ffff0000
+idx=0x18257 rec=140 off=0x41665c name='GetTileAnimationData' words=0014f1f6 3f2523e6 08000000 00015774 0026ffff 01c60600 00080000
+idx=0x18258 rec=141 off=0x41667a name='GetTileAnimationDataRef' words=0014f218 62de23e6 08000000 00015777 0027ffff 00810600 ffff0000
+idx=0x18259 rec=142 off=0x416698 name='StartUp' words=0014f230 3f2523e6 08000000 0001577b 0028ffff 01c60600 00090000
+idx=0x1825a rec=143 off=0x4166b6 name='StartUpRef' words=0014f24d 62de23e6 08000000 0001577e 0029ffff 00810600 ffff0000
+idx=0x1825b rec=144 off=0x4166d4 name='.ctor' words=0000043a 62de23e6 08000000 ffffffff 002affff 18840600 ffff0000
+idx=0x1825c rec=145 off=0x4166f2 name='get_bufferSyncTile' words=0014f280 3f2523ea 08000000 ffffffff 002bffff 08830600 ffff0000
+idx=0x1825d rec=146 off=0x416710 name='get_iTilemap' words=0014f293 4c0223ea 08000000 ffffffff 002cffff 08830600 ffff0000
+idx=0x1825e rec=147 off=0x41672e name='set_iTilemap' words=0014f2a0 62de23ea 08000000 00015782 002dffff 08830600 ffff0000
+idx=0x1825f rec=148 off=0x41674c name='HasLoopEndedForTileAnimationCallback' words=0014f2ad 3f2523ea 08000000 ffffffff 002effff 00930600 ffff0000
+idx=0x18260 rec=149 off=0x41676a name='HandleLoopEndedForTileAnimationCallback' words=0014f2d2 62de23ea 08000000 00015783 002fffff 00810600 ffff0000
+idx=0x18261 rec=150 off=0x416788 name='SendLoopEndedForTileAnimationCallback' words=0014f2fa 62de23ea 08000000 00015785 0030ffff 00810600 ffff0000
+idx=0x18262 rec=151 off=0x4167a6 name='HasSyncTileCallback' words=0014f320 3f2523ea 08000000 ffffffff 0031ffff 00930600 ffff0000
+idx=0x18263 rec=152 off=0x4167c4 name='HasPositionsChangedCallback' words=0014f334 3f2523ea 08000000 ffffffff 0032ffff 00930600 ffff0000
+idx=0x18264 rec=153 off=0x4167e2 name='HandleSyncTileCallback' words=0014f35a 62de23ea 08000000 00015786 0033ffff 00810600 ffff0000
+idx=0x18265 rec=154 off=0x416800 name='HandlePositionsChangedCallback' words=0014f371 62de23ea 08000000 00015787 0034ffff 00810600 ffff0000
+idx=0x18266 rec=155 off=0x41681e name='SendTilemapTileChangedCallback' words=0014f390 62de23ea 08000000 00015789 0035ffff 00810600 ffff0000
+idx=0x18267 rec=156 off=0x41683c name='SendTilemapPositionsChangedCallback' words=0014f3af 62de23ea 08000000 0001578a 0036ffff 00810600 ffff0000
+idx=0x18268 rec=157 off=0x41685a name='RefreshTile' words=0014ee31 62de23ea 08000000 0001578b 0037ffff 00860600 ffff0000
+idx=0x18269 rec=158 off=0x416878 name='RefreshTilesNative' words=0014f3e5 62de23ea 08000000 0001578c 0038ffff 00830600 ffff0000
+idx=0x1826a rec=159 off=0x416896 name='GetITilemapProxy' words=0014f3f8 4c0223ea 08000000 ffffffff 0039ffff 00810600 ffff0000
+idx=0x1826b rec=160 off=0x4168b4 name='GetLoopEndedForTileAnimationCallbackSettings' words=0014f42c 62de23ea 08000000 0001578f 003affff 00830600 ffff0000
+idx=0x1826c rec=161 off=0x4168d2 name='DoLoopEndedForTileAnimationCallback' words=0014f459 62de23ea 08000000 00015790 003bffff 00810600 ffff0000
+idx=0x1826d rec=162 off=0x4168f0 name='GetSyncTileCallbackSettings' words=0014f47d 62de23ea 08000000 00015792 003cffff 00830600 ffff0000
+idx=0x1826e rec=163 off=0x41690e name='DoSyncTileCallback' words=0014f499 62de23ea 08000000 00015793 003dffff 00810600 ffff0000
+idx=0x1826f rec=164 off=0x41692c name='DoPositionsChangedCallback' words=0014f4ac 62de23ea 08000000 00015794 003effff 00810600 ffff0000
+idx=0x18270 rec=165 off=0x41694a name='RefreshTile_Injected' words=0014f4c7 62de23ea 08000000 00015796 003fffff 00910600 ffff1000
+idx=0x18271 rec=166 off=0x416968 name='RefreshTilesNative_Injected' words=0014f4dc 62de23ea 08000000 00015798 0040ffff 00910600 ffff1000
+idx=0x18272 rec=167 off=0x416986 name='Dispose' words=00000e07 62de23e9 08000000 ffffffff 0041ffff 01e60600 00040000
+idx=0x18273 rec=168 off=0x4169a4 name='RegisterSpriteAtlasRegistered' words=0014f6bd 62de23ed 08000000 ffffffff 0042ffff 00830600 ffff0000
+idx=0x18274 rec=169 off=0x4169c2 name='UnregisterSpriteAtlasRegistered' words=0014f6db 62de23ed 08000000 ffffffff 0043ffff 00830600 ffff0000
+idx=0x18275 rec=170 off=0x4169e0 name='OnSpriteAtlasRegistered' words=0014f6fb 62de23ed 08000000 0001579c 0044ffff 00830600 ffff0000
+idx=0x18276 rec=171 off=0x4169fe name='OnSpriteAtlasRegistered_Injected' words=0014f713 62de23ed 08000000 0001579d 0045ffff 00910600 ffff1000
+idx=0x18277 rec=172 off=0x416a1c name='set_spriteEntityId' words=0014f734 62de23ee 08000000 0001579f 0046ffff 08860600 ffff0000
+idx=0x18278 rec=173 off=0x416a3a name='set_color' words=0004c543 62de23ee 08000000 000157a0 0047ffff 08860600 ffff0000
+idx=0x18279 rec=174 off=0x416a58 name='set_transform' words=0014f0ff 62de23ee 08000000 000157a1 0048ffff 08860600 ffff0000
+idx=0x1827a rec=175 off=0x416a76 name='set_gameObjectEntityId' words=0014f747 62de23ee 08000000 000157a2 0049ffff 08860600 ffff0000
+idx=0x1827b rec=176 off=0x416a94 name='set_flags' words=0004e00e 62de23ee 08000000 000157a3 004affff 08860600 ffff0000
+idx=0x1827c rec=177 off=0x416ab2 name='set_colliderType' words=0014f11e 62de23ee 08000000 000157a4 004bffff 08860600 ffff0000
+idx=0x1827d rec=178 off=0x416ad0 name='CreateDefault' words=0003c1bc 5eb123ee 08000000 ffffffff 004cffff 00910600 ffff0000
+idx=0x1827e rec=179 off=0x416aee name='.cctor' words=00000a1a 62de23ee 08000000 ffffffff 004dffff 18910600 ffff0000
+idx=0x1827f rec=180 off=0x416b0c name='get_animatedSprites' words=0014f7ad 3a3f23f0 08000000 ffffffff 004effff 08860600 ffff0000
+
+== custom-ish type records ==
+type_rec=00 off=0x74eb48 name='ApproachRingAudit' method_start=0x181cb method_count=6 field_start=0x9c55 field_count=4
+type_rec=01 off=0x74eb94 name='ChartFalseVault' method_start=0x181cf method_count=3 field_start=0x9c59 field_count=3
+type_rec=02 off=0x74ebe0 name='ChartLaneMath' method_start=0x181d3 method_count=5 field_start=0xffffffff field_count=0
+type_rec=03 off=0x74ec2c name='ChartLongHashGate' method_start=0x181d7 method_count=4 field_start=0x9c5c field_count=3
+type_rec=04 off=0x74ec78 name='ChartRuntimeBootstrap' method_start=0x181db method_count=16 field_start=0x9c5f field_count=4
+type_rec=05 off=0x74ecc4 name='ITimingWindowNode' method_start=0xffffffff method_count=1 field_start=0xffffffff field_count=0
+type_rec=06 off=0x74ed10 name='TimingWindowNodeBase' method_start=0x181df method_count=2 field_start=0x9c63 field_count=7
+type_rec=07 off=0x74ed5c name='TimingWindowNode00' method_start=0x181e4 method_count=1 field_start=0xffffffff field_count=0
+type_rec=08 off=0x74eda8 name='TimingWindowNode01' method_start=0x181e9 method_count=1 field_start=0xffffffff field_count=0
+type_rec=09 off=0x74edf4 name='TimingWindowNode02' method_start=0x181ee method_count=1 field_start=0xffffffff field_count=0
+type_rec=10 off=0x74ee40 name='TimingWindowNode03' method_start=0x181f3 method_count=1 field_start=0xffffffff field_count=0
+type_rec=11 off=0x74ee8c name='TimingWindowNode04' method_start=0x181f8 method_count=1 field_start=0xffffffff field_count=0
+type_rec=12 off=0x74eed8 name='TimingWindowNode05' method_start=0x181fd method_count=1 field_start=0xffffffff field_count=0
+type_rec=13 off=0x74ef24 name='TimingWindowNode06' method_start=0x18202 method_count=1 field_start=0xffffffff field_count=0
+type_rec=14 off=0x74ef70 name='TimingWindowNode07' method_start=0x18207 method_count=1 field_start=0xffffffff field_count=0
+type_rec=15 off=0x74efbc name='TimingWindowNode08' method_start=0x1820c method_count=1 field_start=0xffffffff field_count=0
+type_rec=16 off=0x74f008 name='TimingWindowNode09' method_start=0x18211 method_count=1 field_start=0xffffffff field_count=0
+type_rec=17 off=0x74f054 name='TimingWindowNode10' method_start=0x18216 method_count=1 field_start=0xffffffff field_count=0
+type_rec=18 off=0x74f0a0 name='TimingWindowNode11' method_start=0x1821b method_count=1 field_start=0xffffffff field_count=0
+type_rec=19 off=0x74f0ec name='TimingWindowNode12' method_start=0x18220 method_count=1 field_start=0xffffffff field_count=0
+type_rec=20 off=0x74f138 name='TimingWindowNode13' method_start=0x18225 method_count=1 field_start=0xffffffff field_count=0
+type_rec=21 off=0x74f184 name='TimingWindowNode14' method_start=0x1822a method_count=1 field_start=0xffffffff field_count=0
+type_rec=22 off=0x74f1d0 name='TimingWindowNode15' method_start=0x1822f method_count=1 field_start=0xffffffff field_count=0
+type_rec=23 off=0x74f21c name='TimingWindowNode16' method_start=0x18234 method_count=1 field_start=0xffffffff field_count=0
+type_rec=24 off=0x74f268 name='TimingWindowNode17' method_start=0x18239 method_count=1 field_start=0xffffffff field_count=0
+type_rec=25 off=0x74f2b4 name='TimingWindowNode18' method_start=0x1823e method_count=1 field_start=0xffffffff field_count=0
+type_rec=26 off=0x74f300 name='TimingWindowNode19' method_start=0x18243 method_count=1 field_start=0xffffffff field_count=0
+type_rec=27 off=0x74f34c name='TimingWindowNode20' method_start=0x18248 method_count=1 field_start=0xffffffff field_count=0
+type_rec=28 off=0x74f398 name='TimingWindowNode21' method_start=0x1824d method_count=1 field_start=0xffffffff field_count=0
+type_rec=29 off=0x74f3e4 name='TimingWindowNode22' method_start=0x18252 method_count=1 field_start=0xffffffff field_count=0
+type_rec=30 off=0x74f430 name='TimingWindowNode23' method_start=0x18257 method_count=1 field_start=0xffffffff field_count=0
+type_rec=31 off=0x74f47c name='TimingWindowNode24' method_start=0x1825c method_count=1 field_start=0xffffffff field_count=0
+type_rec=32 off=0x74f4c8 name='TimingWindowNode25' method_start=0x18261 method_count=1 field_start=0xffffffff field_count=0
+type_rec=33 off=0x74f514 name='TimingWindowNode26' method_start=0x18266 method_count=1 field_start=0xffffffff field_count=0
+type_rec=34 off=0x74f560 name='TimingWindowNode27' method_start=0x1826b method_count=1 field_start=0xffffffff field_count=0
+type_rec=35 off=0x74f5ac name='TimingWindowNode28' method_start=0x18270 method_count=1 field_start=0xffffffff field_count=0
+type_rec=36 off=0x74f5f8 name='TimingWindowNode29' method_start=0x18275 method_count=1 field_start=0xffffffff field_count=0
+type_rec=37 off=0x74f644 name='TimingWindowNode30' method_start=0x1827a method_count=1 field_start=0xffffffff field_count=0
+type_rec=38 off=0x74f690 name='TimingWindowNode31' method_start=0x1827f method_count=1 field_start=0xffffffff field_count=0
+type_rec=39 off=0x74f6dc name='TimingWindowNode32' method_start=0x18284 method_count=1 field_start=0xffffffff field_count=0
+type_rec=40 off=0x74f728 name='TimingWindowNode33' method_start=0x18289 method_count=1 field_start=0xffffffff field_count=0
+type_rec=41 off=0x74f774 name='TimingWindowNode34' method_start=0x1828e method_count=1 field_start=0xffffffff field_count=0
+type_rec=42 off=0x74f7c0 name='TimingWindowNode35' method_start=0x18293 method_count=1 field_start=0xffffffff field_count=0
+type_rec=43 off=0x74f80c name='TimingWindowNode36' method_start=0x18298 method_count=1 field_start=0xffffffff field_count=0
+type_rec=44 off=0x74f858 name='TimingWindowNode37' method_start=0x1829d method_count=1 field_start=0xffffffff field_count=0
+type_rec=45 off=0x74f8a4 name='TimingWindowNode38' method_start=0x182a2 method_count=1 field_start=0xffffffff field_count=0
+type_rec=46 off=0x74f8f0 name='TimingWindowNode39' method_start=0x182a7 method_count=1 field_start=0xffffffff field_count=0
+type_rec=47 off=0x74f93c name='TimingWindowNode40' method_start=0x182ac method_count=1 field_start=0xffffffff field_count=0
+type_rec=48 off=0x74f988 name='TimingWindowNode41' method_start=0x182b1 method_count=1 field_start=0xffffffff field_count=0
+type_rec=49 off=0x74f9d4 name='TimingWindowNode42' method_start=0x182b6 method_count=1 field_start=0xffffffff field_count=0
+type_rec=50 off=0x74fa20 name='TimingWindowNode43' method_start=0x182bb method_count=1 field_start=0xffffffff field_count=0
+type_rec=51 off=0x74fa6c name='TimingWindowNode44' method_start=0x182c0 method_count=1 field_start=0xffffffff field_count=0
+type_rec=52 off=0x74fab8 name='TimingWindowNode45' method_start=0x182c5 method_count=1 field_start=0xffffffff field_count=0
+type_rec=53 off=0x74fb04 name='TimingWindowNode46' method_start=0x182ca method_count=1 field_start=0xffffffff field_count=0
+type_rec=54 off=0x74fb50 name='TimingWindowNode47' method_start=0x182cf method_count=1 field_start=0xffffffff field_count=0
+type_rec=55 off=0x74fb9c name='TimingWindowNode48' method_start=0x182d4 method_count=1 field_start=0xffffffff field_count=0
+type_rec=56 off=0x74fbe8 name='TimingWindowNode49' method_start=0x182d9 method_count=1 field_start=0xffffffff field_count=0
+type_rec=57 off=0x74fc34 name='TimingWindowNode50' method_start=0x182de method_count=1 field_start=0xffffffff field_count=0
+type_rec=58 off=0x74fc80 name='TimingWindowNode51' method_start=0x182e3 method_count=1 field_start=0xffffffff field_count=0
+type_rec=59 off=0x74fccc name='TimingWindowNode52' method_start=0x182e8 method_count=1 field_start=0xffffffff field_count=0
+type_rec=60 off=0x74fd18 name='TimingWindowNode53' method_start=0x182ed method_count=1 field_start=0xffffffff field_count=0
+type_rec=61 off=0x74fd64 name='TimingWindowNode54' method_start=0x182f2 method_count=1 field_start=0xffffffff field_count=0
+type_rec=62 off=0x74fdb0 name='TimingWindowNode55' method_start=0x182f7 method_count=1 field_start=0xffffffff field_count=0
+type_rec=63 off=0x74fdfc name='TimingWindowNode56' method_start=0x182fc method_count=1 field_start=0xffffffff field_count=0
+type_rec=64 off=0x74fe48 name='TimingWindowNode57' method_start=0x18301 method_count=1 field_start=0xffffffff field_count=0
+type_rec=65 off=0x74fe94 name='TimingWindowNode58' method_start=0x18306 method_count=1 field_start=0xffffffff field_count=0
+type_rec=66 off=0x74fee0 name='TimingWindowNode59' method_start=0x1830b method_count=1 field_start=0xffffffff field_count=0
+type_rec=67 off=0x74ff2c name='TimingWindowNode60' method_start=0x18310 method_count=1 field_start=0xffffffff field_count=0
+type_rec=68 off=0x74ff78 name='TimingWindowNode61' method_start=0x18315 method_count=1 field_start=0xffffffff field_count=0
+type_rec=69 off=0x74ffc4 name='TimingWindowNode62' method_start=0x1831a method_count=1 field_start=0xffffffff field_count=0
+type_rec=70 off=0x750010 name='TimingWindowNode63' method_start=0x1831f method_count=1 field_start=0xffffffff field_count=0
+type_rec=71 off=0x75005c name='MonoScriptData' method_start=0x18328 method_count=0 field_start=0x9c6a field_count=5
+type_rec=72 off=0x7500a8 name='UnitySourceGeneratedAssemblyMonoScriptTypes_v1' method_start=0x18324 method_count=2 field_start=0xffffffff field_count=0
+type_rec=73 off=0x7500f4 name='__StaticArrayInitTypeSize=12' method_start=0x18330 method_count=0 field_start=0xffffffff field_count=0
+type_rec=74 off=0x750140 name='__StaticArrayInitTypeSize=32' method_start=0x18334 method_count=0 field_start=0xffffffff field_count=0
+type_rec=75 off=0x75018c name='__StaticArrayInitTypeSize=35' method_start=0x18338 method_count=0 field_start=0xffffffff field_count=0
+type_rec=76 off=0x7501d8 name='__StaticArrayInitTypeSize=41' method_start=0x1833c method_count=0 field_start=0xffffffff field_count=0
+type_rec=77 off=0x750224 name='__StaticArrayInitTypeSize=45' method_start=0x18340 method_count=0 field_start=0xffffffff field_count=0
+type_rec=78 off=0x750270 name='__StaticArrayInitTypeSize=46' method_start=0x18344 method_count=0 field_start=0xffffffff field_count=0
+type_rec=79 off=0x7502bc name='__StaticArrayInitTypeSize=47' method_start=0x18348 method_count=0 field_start=0xffffffff field_count=0
+type_rec=80 off=0x750308 name='__StaticArrayInitTypeSize=377' method_start=0x1834c method_count=0 field_start=0xffffffff field_count=0
+type_rec=81 off=0x750354 name='__StaticArrayInitTypeSize=512' method_start=0x18350 method_count=0 field_start=0xffffffff field_count=0
+type_rec=82 off=0x7503a0 name='__StaticArrayInitTypeSize=1698' method_start=0x18354 method_count=0 field_start=0xffffffff field_count=0
+type_rec=83 off=0x7503ec name='<PrivateImplementationDetails>' method_start=0x1832c method_count=0 field_start=0x9c6f field_count=10
+type_rec=84 off=0x750438 name='<Module>' method_start=0x18358 method_count=0 field_start=0xffffffff field_count=0
+type_rec=85 off=0x750484 name='EmbeddedAttribute' method_start=0x18358 method_count=1 field_start=0xffffffff field_count=0
+type_rec=86 off=0x7504d0 name='RefSafetyRulesAttribute' method_start=0x1835c method_count=1 field_start=0x9c79 field_count=1
+type_rec=87 off=0x75051c name='ITilemap' method_start=0x18360 method_count=14 field_start=0x9c7a field_count=7
+type_rec=88 off=0x750568 name='ColliderType' method_start=0x18373 method_count=0 field_start=0x9c89 field_count=4
+type_rec=89 off=0x7505b4 name='Tile' method_start=0x18369 method_count=393231 field_start=0x9c81 field_count=8
+type_rec=90 off=0x750600 name='TileBase' method_start=0x1838a method_count=65547 field_start=0x9c8d field_count=1
+type_rec=91 off=0x75064c name='SyncTile' method_start=0x18398 method_count=0 field_start=0x9c93 field_count=3
+type_rec=92 off=0x750698 name='SyncTileCallbackSettings' method_start=0x1839c method_count=0 field_start=0x9c96 field_count=3
+type_rec=93 off=0x7506e4 name='TilemapBuffer' method_start=0x183a0 method_count=1 field_start=0x9c99 field_count=3
+type_rec=94 off=0x750730 name='Tilemap' method_start=0x18394 method_count=131094 field_start=0x9c8e field_count=5
+type_rec=95 off=0x75077c name='TileFlags' method_start=0x183a5 method_count=0 field_start=0x9c9c field_count=7
+type_rec=96 off=0x7507c8 name='TileAnimationFlags' method_start=0x183bc method_count=0 field_start=0x9ca3 field_count=7
+type_rec=97 off=0x750814 name='TilemapRenderer' method_start=0x183d3 method_count=4 field_start=0xffffffff field_count=0
+type_rec=98 off=0x750860 name='TileData' method_start=0x183d7 method_count=393224 field_start=0x9caa field_count=7
+type_rec=99 off=0x7508ac name='TileChangeData' method_start=0x183db method_count=0 field_start=0x9cb1 field_count=4

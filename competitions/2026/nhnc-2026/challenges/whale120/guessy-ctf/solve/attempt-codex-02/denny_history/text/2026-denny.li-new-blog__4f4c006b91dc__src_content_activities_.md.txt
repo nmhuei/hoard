@@ -1,0 +1,7 @@
+<!-- repo=2026-denny.li-new-blog path=src/content/activities/資安大會.md sha=4f4c006b91dce4edc39d465dab141431b1e24a96 reason=head_or_interesting_path -->
+---
+title: "台灣資安大會 2026"
+pubDate: "2026-05"
+location: "Taipei"
+---
+台灣資安大會 會眾

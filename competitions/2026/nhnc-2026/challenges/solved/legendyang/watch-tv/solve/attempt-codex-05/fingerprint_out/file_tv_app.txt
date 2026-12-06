@@ -1,0 +1,1 @@
+solve/attempt-codex-05/fingerprint_out/extracted/watchingtv_binonly/tv-app/dist/tv-app: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=b3f45df282bda427c261e8980f848fb85944e8bb, for GNU/Linux 3.2.0, stripped

@@ -1,0 +1,14 @@
+== il2cpp tools ==
+Il2CppDumper                il2cppdumper                il2cppinspector             il2cpp_header_to_ghidra.py  ghidra_analyzeHeadless      radare2                     /usr/local/bin/radare2
+r2                          /usr/local/bin/r2
+rabin2                      /usr/local/bin/rabin2
+strings                     /usr/bin/strings
+objdump                     /usr/bin/objdump
+llvm-objdump                /usr/bin/llvm-objdump
+
+== python packages of interest ==
+lief missing ModuleNotFoundError
+pefile ok
+capstone ok
+r2pipe missing ModuleNotFoundError
+UnityPy missing ModuleNotFoundError

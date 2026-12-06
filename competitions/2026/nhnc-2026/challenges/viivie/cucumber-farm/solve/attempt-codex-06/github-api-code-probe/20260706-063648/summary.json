@@ -1,0 +1,173 @@
+{
+  "gh_available": true,
+  "records": [
+    {
+      "query": "\"flag-cucumber\"",
+      "gh": {
+        "returncode": 0,
+        "raw_file": "gh_00.json",
+        "stderr_preview": "",
+        "flags": [],
+        "hits": []
+      },
+      "rest": {
+        "status": null,
+        "error": "HTTPError:401",
+        "raw_file": "rest_00.txt",
+        "flags": [],
+        "hits": [],
+        "rate_remaining": "59"
+      }
+    },
+    {
+      "query": "\"chal3.teagod.tech\"",
+      "gh": {
+        "returncode": 0,
+        "raw_file": "gh_01.json",
+        "stderr_preview": "",
+        "flags": [],
+        "hits": []
+      },
+      "rest": {
+        "status": null,
+        "error": "HTTPError:401",
+        "raw_file": "rest_01.txt",
+        "flags": [],
+        "hits": [],
+        "rate_remaining": "58"
+      }
+    },
+    {
+      "query": "\"cucumber farm\" \"NHNC\"",
+      "gh": {
+        "returncode": 0,
+        "raw_file": "gh_02.json",
+        "stderr_preview": "",
+        "flags": [],
+        "hits": []
+      },
+      "rest": {
+        "status": null,
+        "error": "HTTPError:401",
+        "raw_file": "rest_02.txt",
+        "flags": [],
+        "hits": [],
+        "rate_remaining": "57"
+      }
+    },
+    {
+      "query": "\"cucumber farm\" \"flag-cucumber\"",
+      "gh": {
+        "returncode": 0,
+        "raw_file": "gh_03.json",
+        "stderr_preview": "",
+        "flags": [],
+        "hits": []
+      },
+      "rest": {
+        "status": null,
+        "error": "HTTPError:401",
+        "raw_file": "rest_03.txt",
+        "flags": [],
+        "hits": [],
+        "rate_remaining": "56"
+      }
+    },
+    {
+      "query": "\"gAWVNAEAAAAAAAB9lCiMCWN1Y3VtYmVyc5\"",
+      "gh": {
+        "returncode": 0,
+        "raw_file": "gh_04.json",
+        "stderr_preview": "",
+        "flags": [],
+        "hits": []
+      },
+      "rest": {
+        "status": null,
+        "error": "HTTPError:401",
+        "raw_file": "rest_04.txt",
+        "flags": [],
+        "hits": [],
+        "rate_remaining": "55"
+      }
+    },
+    {
+      "query": "\"bdd996f7c6db852dbb08e3eccde83c8c1a8bc003e3ed5aad605e31f9a9b33a50\"",
+      "gh": {
+        "returncode": 0,
+        "raw_file": "gh_05.json",
+        "stderr_preview": "",
+        "flags": [],
+        "hits": []
+      },
+      "rest": {
+        "status": null,
+        "error": "HTTPError:401",
+        "raw_file": "rest_05.txt",
+        "flags": [],
+        "hits": [],
+        "rate_remaining": "54"
+      }
+    },
+    {
+      "query": "\"itsneversun\" \"Mutsumi\"",
+      "gh": {
+        "returncode": 0,
+        "raw_file": "gh_06.json",
+        "stderr_preview": "",
+        "flags": [],
+        "hits": []
+      },
+      "rest": {
+        "status": null,
+        "error": "HTTPError:401",
+        "raw_file": "rest_06.txt",
+        "flags": [],
+        "hits": [],
+        "rate_remaining": "53"
+      }
+    },
+    {
+      "query": "\"Wakaba Mutsumi Farm\"",
+      "gh": {
+        "returncode": 0,
+        "raw_file": "gh_07.json",
+        "stderr_preview": "",
+        "flags": [],
+        "hits": []
+      },
+      "rest": {
+        "status": null,
+        "error": "HTTPError:401",
+        "raw_file": "rest_07.txt",
+        "flags": [],
+        "hits": [],
+        "rate_remaining": "52"
+      }
+    },
+    {
+      "query": "\"\u82e5\u8449\u7766\u7684\u5c0f\u9ec3\u74dc\u8fb2\u5834\"",
+      "gh": {
+        "returncode": 0,
+        "raw_file": "gh_08.json",
+        "stderr_preview": "",
+        "flags": [],
+        "hits": []
+      },
+      "rest": {
+        "status": null,
+        "error": "HTTPError:401",
+        "raw_file": "rest_08.txt",
+        "flags": [],
+        "hits": [],
+        "rate_remaining": "51"
+      }
+    }
+  ],
+  "flags": [],
+  "gh_auth_status": {
+    "returncode": 0,
+    "stderr_has_logged_in": true
+  },
+  "nonempty_hits": 0
+}

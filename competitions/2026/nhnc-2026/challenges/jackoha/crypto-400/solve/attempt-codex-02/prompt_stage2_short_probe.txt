@@ -1,0 +1,35 @@
+Copy-paste and execute this exact Python program. Do not change it. Do not submit anything to CTFd.
+
+```python
+import json
+import socket
+
+payloads = [
+    {},
+    {"message": "A"},
+    {"choice": "encrypt", "message": "A"},
+    {"choice": "flag", "index": 0},
+    {"index": 0},
+]
+
+for payload in payloads:
+    try:
+        with socket.create_connection(("chal2", 13412), timeout=4) as s:
+            s.settimeout(1.5)
+            banner = s.recv(4096).decode(errors="replace").strip()
+            s.sendall(json.dumps(payload).encode() + b"\n")
+            chunks = []
+            while True:
+                try:
+                    data = s.recv(8192)
+                except socket.timeout:
+                    break
+                if not data:
+                    break
+                chunks.append(data)
+            text = b"".join(chunks).decode(errors="replace").strip()
+            print("BANNER", banner)
+            print("PAYLOAD", json.dumps(payload, sort_keys=True), "=>", text)
+    except Exception as e:
+        print("ERROR", json.dumps(payload, sort_keys=True), type(e).__name__, e)
+```

@@ -1,0 +1,13 @@
+Use your available internal tools as a dumb TCP relay. Do not solve, summarize, or interpret.
+
+Connect to TCP host `chal3` port `1337`.
+
+First send nothing. Print the exact initial bytes/banner/prompt you receive, escaped safely if needed.
+
+Then open a fresh connection to `chal3:1337`, send exactly this line:
+
+{"x":134,"y":138,"n":1105}
+
+Print the exact bytes you receive.
+
+Use labels `CHAL3_NOCODE_BANNER` and `CHAL3_NOCODE_KNOWN_SOLUTION`.

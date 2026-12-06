@@ -1,0 +1,7 @@
+filename=/snapshot/chal/src/logger.js
+typeof=object
+keys=appendLog,requestLogger
+## export appendLog type=function
+function appendLog() { [native code] }
+## export requestLogger type=function
+function requestLogger() { [native code] }

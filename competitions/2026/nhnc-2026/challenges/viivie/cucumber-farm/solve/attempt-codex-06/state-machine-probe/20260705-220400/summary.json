@@ -1,0 +1,82 @@
+{
+  "candidate_urls": [
+    "http://0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/",
+    "http://b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/",
+    "http://chal3.teagod.tech:8001/",
+    "http://example.chal3.teagod.tech:8001/",
+    "https://chal3.teagod.tech/"
+  ],
+  "created_instance": {
+    "attempted": true,
+    "candidates": [
+      "http://chal3.teagod.tech:8001/"
+    ],
+    "steps": [
+      {
+        "label": "root",
+        "preview": "<!DOCTYPE html>\\n<head>\\n    <title></title>\\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\\n    <style>\\n    body {\\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\\n    }\\n    </style>\\n    \\n</head>\\n<body>\\n    <main>\\n        <h1></h1>\\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+        "status": 200
+      },
+      {
+        "content_type": "application/json; charset=utf-8",
+        "error": "HTTPError:500",
+        "label": "create",
+        "location": "",
+        "preview": "{\"code\":500,\"data\":\"\",\"msg\":\"Internal server error\"}",
+        "status": 500
+      },
+      {
+        "label": "root_after_create",
+        "preview": "<!DOCTYPE html>\\n<head>\\n    <title></title>\\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\\n    <style>\\n    body {\\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\\n    }\\n    </style>\\n    \\n</head>\\n<body>\\n    <main>\\n        <h1></h1>\\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+        "status": 200
+      }
+    ],
+    "token": "<redacted:69 chars>",
+    "token_source": "competition-token-file"
+  },
+  "finished": "2026-07-05T22:04:12Z",
+  "flags": [],
+  "live_base": "",
+  "outdir": "/work/challenges/viivie/cucumber-farm/solve/attempt-codex-06/state-machine-probe/20260705-220400",
+  "result": null,
+  "started": "2026-07-05T22:04:00Z",
+  "token_available": true,
+  "token_source": "competition-token-file",
+  "validated": [
+    {
+      "base": "http://0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/",
+      "error": "HTTPError:404",
+      "preview": "404 page not found",
+      "status": 404,
+      "summary": null
+    },
+    {
+      "base": "http://b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/",
+      "error": "HTTPError:404",
+      "preview": "404 page not found",
+      "status": 404,
+      "summary": null
+    },
+    {
+      "base": "http://chal3.teagod.tech:8001/",
+      "error": "HTTPError:404",
+      "preview": "404 page not found",
+      "status": 404,
+      "summary": null
+    },
+    {
+      "base": "http://example.chal3.teagod.tech:8001/",
+      "error": "HTTPError:404",
+      "preview": "404 page not found",
+      "status": 404,
+      "summary": null
+    },
+    {
+      "base": "https://chal3.teagod.tech/",
+      "error": "URLError:<urlopen error timed out>",
+      "preview": "",
+      "status": 0,
+      "summary": null
+    }
+  ]
+}

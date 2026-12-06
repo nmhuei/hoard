@@ -1,0 +1,3 @@
+
+/work/solve/attempt-codex-01/extracted/chal/share/chal:     file format elf64-x86-64
+

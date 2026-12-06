@@ -1,0 +1,23 @@
+Archive:  handout/dist.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  2026-06-20 13:13   dist/
+       78  2026-06-20 10:51   dist/.gitignore
+        0  2026-06-16 20:24   dist/public/
+        0  2026-06-16 23:55   dist/public/assets/
+     3885  2026-06-20 00:45   dist/public/assets/style.css
+    63480  2026-06-20 00:45   dist/public/assets/realtime.js
+        0  2026-06-16 20:35   dist/views/
+      781  2026-06-20 00:46   dist/views/login.html
+     1805  2026-06-20 10:05   dist/entrypoint.sh
+      167  2026-06-20 13:13   dist/docker-compose.yml
+        0  2026-06-20 10:51   dist/bin/
+ 74781464  2026-06-20 10:14   dist/bin/whcms-init
+ 74781912  2026-06-20 10:14   dist/bin/whcms-web
+ 74782080  2026-06-20 10:14   dist/bin/whcms-signer
+   244120  2026-06-20 10:11   dist/bin/whws
+     1363  2026-06-20 10:23   dist/Dockerfile
+      172  2026-06-20 10:51   dist/.dockerignore
+      403  2026-06-20 00:47   dist/readflag.c
+---------                     -------
+224661710                     18 files

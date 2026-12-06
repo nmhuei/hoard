@@ -1,0 +1,408 @@
+{
+  "started_at": "2026-07-06T07:59:31+0800",
+  "fetched": {
+    "template/index.tmpl": {
+      "url": "https://raw.githubusercontent.com/Jimmy01240397/CTF-Instancer/master/template/index.tmpl",
+      "status": 200,
+      "headers": {
+        "Connection": "close",
+        "Content-Length": "3286",
+        "Cache-Control": "max-age=300",
+        "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"35b067653ff1971f19578a384e892d37df5507f7aac052cac94fad22e06335af\"",
+        "Strict-Transport-Security": "max-age=31536000",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "deny",
+        "X-XSS-Protection": "1; mode=block",
+        "X-GitHub-Request-Id": "ADD8:131DDE:1A4208B:1DC960A:6A4AEFE0",
+        "Accept-Ranges": "bytes",
+        "Date": "Sun, 05 Jul 2026 23:59:29 GMT",
+        "Via": "1.1 varnish",
+        "X-Served-By": "cache-sin-wsat1880041-SIN",
+        "X-Cache": "MISS",
+        "X-Cache-Hits": "0",
+        "X-Timer": "S1783295969.902343,VS0,VE394",
+        "Vary": "Authorization,Accept-Encoding",
+        "Access-Control-Allow-Origin": "*",
+        "Cross-Origin-Resource-Policy": "cross-origin",
+        "X-Fastly-Request-ID": "c9b659a39510ed1ddbcf3e8069eb59522c10e98f",
+        "Expires": "Mon, 06 Jul 2026 00:04:29 GMT",
+        "Source-Age": "0"
+      },
+      "elapsed_ms": 492.85,
+      "sha256": "5b8998386805cd41ead6c3dbc487c5a94c6d9d2ecfb668cbee4cee7bb9c9ab14",
+      "size": 3286
+    },
+    "utils/captcha/captcha.go": {
+      "url": "https://raw.githubusercontent.com/Jimmy01240397/CTF-Instancer/master/utils/captcha/captcha.go",
+      "status": 200,
+      "headers": {
+        "Connection": "close",
+        "Content-Length": "877",
+        "Cache-Control": "max-age=300",
+        "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"a72366defc84021c32479f6111d50fc7d7a78e3ddcb8760b447a92680250e2e6\"",
+        "Strict-Transport-Security": "max-age=31536000",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "deny",
+        "X-XSS-Protection": "1; mode=block",
+        "X-GitHub-Request-Id": "FE8A:289A31:1A3AB2E:1DC20B8:6A4AEFE0",
+        "Accept-Ranges": "bytes",
+        "Date": "Sun, 05 Jul 2026 23:59:29 GMT",
+        "Via": "1.1 varnish",
+        "X-Served-By": "cache-sin-wsat1880073-SIN",
+        "X-Cache": "MISS",
+        "X-Cache-Hits": "0",
+        "X-Timer": "S1783295969.341752,VS0,VE361",
+        "Vary": "Authorization,Accept-Encoding",
+        "Access-Control-Allow-Origin": "*",
+        "Cross-Origin-Resource-Policy": "cross-origin",
+        "X-Fastly-Request-ID": "cbc192c8a415467392f90e23eb2a760acb879c87",
+        "Expires": "Mon, 06 Jul 2026 00:04:29 GMT",
+        "Source-Age": "0"
+      },
+      "elapsed_ms": 413.96,
+      "sha256": "b47f1b9d9c30a86aebf2b7bcfefe64dfc67b67291e5289ff8b8a0f126c61f7f2",
+      "size": 877
+    },
+    "utils/errutil/err.go": {
+      "url": "https://raw.githubusercontent.com/Jimmy01240397/CTF-Instancer/master/utils/errutil/err.go",
+      "status": 404,
+      "headers": {
+        "Connection": "close",
+        "Content-Length": "14",
+        "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+        "Strict-Transport-Security": "max-age=31536000",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "deny",
+        "X-XSS-Protection": "1; mode=block",
+        "Content-Type": "text/plain; charset=utf-8",
+        "X-GitHub-Request-Id": "A2A4:3B99A1:19E86B:4D9573:6A4AEFE1",
+        "Accept-Ranges": "bytes",
+        "Date": "Sun, 05 Jul 2026 23:59:29 GMT",
+        "Via": "1.1 varnish",
+        "X-Served-By": "cache-sin-wsat1880095-SIN",
+        "X-Cache": "MISS",
+        "X-Cache-Hits": "0",
+        "X-Timer": "S1783295970.757253,VS0,VE231",
+        "Vary": "Authorization,Accept-Encoding",
+        "Access-Control-Allow-Origin": "*",
+        "Cross-Origin-Resource-Policy": "cross-origin",
+        "X-Fastly-Request-ID": "793048f0db2c6d2d7cfb338f5dad07c64ab2deba",
+        "Expires": "Mon, 06 Jul 2026 00:04:29 GMT",
+        "Source-Age": "0"
+      },
+      "elapsed_ms": 268.05,
+      "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "size": 14
+    },
+    "utils/errutil/utils.go": {
+      "url": "https://raw.githubusercontent.com/Jimmy01240397/CTF-Instancer/master/utils/errutil/utils.go",
+      "status": 404,
+      "headers": {
+        "Connection": "close",
+        "Content-Length": "14",
+        "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+        "Strict-Transport-Security": "max-age=31536000",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "deny",
+        "X-XSS-Protection": "1; mode=block",
+        "Content-Type": "text/plain; charset=utf-8",
+        "X-GitHub-Request-Id": "4AB0:4A7C2:391C83:6D9856:6A4AEFE1",
+        "Accept-Ranges": "bytes",
+        "Date": "Sun, 05 Jul 2026 23:59:30 GMT",
+        "Via": "1.1 varnish",
+        "X-Served-By": "cache-sin-wsat1880048-SIN",
+        "X-Cache": "MISS",
+        "X-Cache-Hits": "0",
+        "X-Timer": "S1783295970.033749,VS0,VE261",
+        "Vary": "Authorization,Accept-Encoding",
+        "Access-Control-Allow-Origin": "*",
+        "Cross-Origin-Resource-Policy": "cross-origin",
+        "X-Fastly-Request-ID": "e615145b660ae33a9aeb4503ab4a0d9b416a7f51",
+        "Expires": "Mon, 06 Jul 2026 00:04:30 GMT",
+        "Source-Age": "0"
+      },
+      "elapsed_ms": 309.67,
+      "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "size": 14
+    },
+    "utils/config/env.go": {
+      "url": "https://raw.githubusercontent.com/Jimmy01240397/CTF-Instancer/master/utils/config/env.go",
+      "status": 404,
+      "headers": {
+        "Connection": "close",
+        "Content-Length": "14",
+        "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+        "Strict-Transport-Security": "max-age=31536000",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "deny",
+        "X-XSS-Protection": "1; mode=block",
+        "Content-Type": "text/plain; charset=utf-8",
+        "X-GitHub-Request-Id": "F07E:3FA43A:38B371:6D316C:6A4AEFE2",
+        "Accept-Ranges": "bytes",
+        "Date": "Sun, 05 Jul 2026 23:59:30 GMT",
+        "Via": "1.1 varnish",
+        "X-Served-By": "cache-sin-wsat1880053-SIN",
+        "X-Cache": "MISS",
+        "X-Cache-Hits": "0",
+        "X-Timer": "S1783295970.360113,VS0,VE268",
+        "Vary": "Authorization,Accept-Encoding",
+        "Access-Control-Allow-Origin": "*",
+        "Cross-Origin-Resource-Policy": "cross-origin",
+        "X-Fastly-Request-ID": "471b115def5643b76d12cdc79864e23909029de6",
+        "Expires": "Mon, 06 Jul 2026 00:04:30 GMT",
+        "Source-Age": "0"
+      },
+      "elapsed_ms": 471.95,
+      "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "size": 14
+    },
+    "utils/config/config.go": {
+      "url": "https://raw.githubusercontent.com/Jimmy01240397/CTF-Instancer/master/utils/config/config.go",
+      "status": 200,
+      "headers": {
+        "Connection": "close",
+        "Content-Length": "3629",
+        "Cache-Control": "max-age=300",
+        "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"f6850588a7464b0d833bce19ac6faf80849d989ae6b919ab0749b7631a271ca6\"",
+        "Strict-Transport-Security": "max-age=31536000",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "deny",
+        "X-XSS-Protection": "1; mode=block",
+        "X-GitHub-Request-Id": "D736:293F42:1A2DBB:4D1539:6A4AE7AF",
+        "Accept-Ranges": "bytes",
+        "Date": "Sun, 05 Jul 2026 23:59:31 GMT",
+        "Via": "1.1 varnish",
+        "X-Served-By": "cache-sin-wsat1880047-SIN",
+        "X-Cache": "HIT",
+        "X-Cache-Hits": "1",
+        "X-Timer": "S1783295971.819683,VS0,VE218",
+        "Vary": "Authorization,Accept-Encoding",
+        "Access-Control-Allow-Origin": "*",
+        "Cross-Origin-Resource-Policy": "cross-origin",
+        "X-Fastly-Request-ID": "ecf32b23ef84e0b816d1a5bea055c08b9566b5b3",
+        "Expires": "Mon, 06 Jul 2026 00:04:31 GMT",
+        "Source-Age": "0"
+      },
+      "elapsed_ms": 277.22,
+      "sha256": "2f03b22cb0e76c5c10fd662715b0333a765ba21d34585293492faf31fd1bd7ef",
+      "size": 3629
+    },
+    "README.md": {
+      "url": "https://raw.githubusercontent.com/Jimmy01240397/CTF-Instancer/master/README.md",
+      "status": 200,
+      "headers": {
+        "Connection": "close",
+        "Content-Length": "2032",
+        "Cache-Control": "max-age=300",
+        "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"d5bda8ff9f36a269a167623bed07ac107f84abe2d90ca72da036f6a2b3da641f\"",
+        "Strict-Transport-Security": "max-age=31536000",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "deny",
+        "X-XSS-Protection": "1; mode=block",
+        "X-GitHub-Request-Id": "834C:236CE6:38D499:6C768B:6A4AE7B3",
+        "Accept-Ranges": "bytes",
+        "Date": "Sun, 05 Jul 2026 23:59:31 GMT",
+        "Via": "1.1 varnish",
+        "X-Served-By": "cache-sin-wsat1880084-SIN",
+        "X-Cache": "HIT",
+        "X-Cache-Hits": "0",
+        "X-Timer": "S1783295971.098851,VS0,VE258",
+        "Vary": "Authorization,Accept-Encoding",
+        "Access-Control-Allow-Origin": "*",
+        "Cross-Origin-Resource-Policy": "cross-origin",
+        "X-Fastly-Request-ID": "d9774bce1957ad8d3368648a2420e022f5811a8a",
+        "Expires": "Mon, 06 Jul 2026 00:04:31 GMT",
+        "Source-Age": "0"
+      },
+      "elapsed_ms": 311.75,
+      "sha256": "a662651ca752272a153c099198a6938c1d416ccc7492f3774ed9b545d99e0c33",
+      "size": 2032
+    }
+  },
+  "source_analysis": {
+    "routes_or_fields": [
+      "\"/create\"",
+      "\"/destroy\""
+    ],
+    "env_names": [
+      [
+        "",
+        "DEBUG"
+      ],
+      [
+        "",
+        "MAXPORT"
+      ],
+      [
+        "",
+        "MINPORT"
+      ],
+      [
+        "",
+        "PREFIX"
+      ],
+      [
+        "",
+        "SERVICEMODE"
+      ],
+      [
+        "",
+        "SUBNETPOOL"
+      ],
+      [
+        "",
+        "VALIDITY"
+      ],
+      [
+        "BASEHOST",
+        ""
+      ],
+      [
+        "BASESCHEME",
+        ""
+      ],
+      [
+        "CAPTCHA_BACKEND",
+        ""
+      ],
+      [
+        "CAPTCHA_CLASS",
+        ""
+      ],
+      [
+        "CAPTCHA_RESPONSE_NAME",
+        ""
+      ],
+      [
+        "CAPTCHA_SECRET_KEY",
+        ""
+      ],
+      [
+        "CAPTCHA_SITE_KEY",
+        ""
+      ],
+      [
+        "CAPTCHA_SRC",
+        ""
+      ],
+      [
+        "CHALDIR",
+        ""
+      ],
+      [
+        "FLAGMSG",
+        ""
+      ],
+      [
+        "FLAGPREFIX",
+        ""
+      ],
+      [
+        "PORT",
+        ""
+      ],
+      [
+        "SESSIONNAME",
+        ""
+      ],
+      [
+        "TITLE",
+        ""
+      ],
+      [
+        "TOKEN",
+        ""
+      ]
+    ],
+    "captcha_mentions": [
+      "CAPTCHA_SRC",
+      "CAPTCHA_SRC",
+      "CAPTCHA_CLASS",
+      "CAPTCHA_SITE_KEY",
+      "CAPTCHA_CLASS",
+      "CAPTCHA_SITE_KEY",
+      "CAPTCHA_SECRET_KEY",
+      "CAPTCHA_SECRET_KEY",
+      "CAPTCHA_RESPONSE_NAME",
+      "CAPTCHA_BACKEND",
+      "CAPTCHA_SRC",
+      "CAPTCHA_CLASS",
+      "CAPTCHA_SITE_KEY",
+      "CAPTCHA_SECRET_KEY",
+      "CAPTCHA_BACKEND",
+      "CAPTCHA_RESPONSE_NAME",
+      "CAPTCHA_SRC",
+      "CAPTCHA_SRC",
+      "CAPTCHA_CLASS",
+      "CAPTCHA_CLASS",
+      "CAPTCHA_SITE_KEY",
+      "CAPTCHA_SITE_KEY",
+      "CAPTCHA_SECRET_KEY",
+      "CAPTCHA_SECRET_KEY",
+      "CAPTCHA_BACKEND",
+      "CAPTCHA_BACKEND",
+      "CAPTCHA_RESPONSE_NAME",
+      "CAPTCHA_RESPONSE_NAME",
+      "CAPTCHA_SITE_KEY",
+      "CAPTCHA_SECRET_KEY"
+    ],
+    "session_mentions": [
+      "Sessionname",
+      "Sessionname",
+      "SESSIONNAME",
+      "SESSIONNAME"
+    ]
+  },
+  "template_fields": [
+    "captcha",
+    "tmpl:CAPTCHA_CLASS",
+    "tmpl:CAPTCHA_SITE_KEY",
+    "tmpl:CAPTCHA_SRC",
+    "tmpl:Title",
+    "token"
+  ],
+  "live_root_fields": [
+    "captcha",
+    "token"
+  ],
+  "live": [
+    {
+      "path": "/",
+      "method": "GET",
+      "status": 200,
+      "elapsed_ms": 180.89,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2\" fill=\"currentColor\" style=\"transform-origin: 130px 106px;\" class=\"octo"
+    },
+    {
+      "path": "/destroy",
+      "method": "POST",
+      "status": 200,
+      "elapsed_ms": 338.79,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2\" fill=\"currentColor\" style=\"transform-origin: 130px 106px;\" class=\"octo"
+    }
+  ],
+  "conclusion": [
+    "This checks public CTF-Instancer template/captcha/config plumbing only; no challenge source/data traversal is attempted.",
+    "Useful findings would be hidden form fields, alternate lifecycle routes, captcha response names, or reflected config values not covered by prior probes."
+  ]
+}

@@ -1,0 +1,4 @@
+<!-- repo=ctf-competition path=.gitignore sha=9acd0ed746e34b197013e29b9bd9275f7b95aae7 reason=head_or_interesting_path -->
+*.env
+.venv/
+__pycache__/

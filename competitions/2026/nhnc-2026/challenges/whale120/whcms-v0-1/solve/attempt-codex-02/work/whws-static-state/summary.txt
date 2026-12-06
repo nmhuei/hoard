@@ -1,0 +1,12 @@
+== file ==
+solve/attempt-codex-02/work/handout-extract/dist/bin/whws: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, with debug_info, not stripped
+
+== sha256 ==
+361aae39406238135f7f85169bb808782841d0bb00c8a63e69c82ee1cae11cf5  solve/attempt-codex-02/work/handout-extract/dist/bin/whws
+
+== tools ==
+readelf: /usr/bin/readelf
+objdump: /usr/bin/objdump
+strings: /usr/bin/strings
+rabin2: /usr/local/bin/rabin2
+r2: /usr/local/bin/r2

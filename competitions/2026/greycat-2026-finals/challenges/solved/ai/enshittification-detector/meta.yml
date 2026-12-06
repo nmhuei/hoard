@@ -1,0 +1,6 @@
+name: Enshittification Detector
+category: Ai
+status: solved
+tier: T1
+flag: "grey{https://www.youtube.com/watch?v=T4Upf_B9RLQ}"
+solved_by: "user"

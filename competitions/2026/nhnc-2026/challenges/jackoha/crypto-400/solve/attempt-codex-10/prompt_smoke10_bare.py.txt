@@ -1,0 +1,1 @@
+print("SMOKE10_BARE_OK")

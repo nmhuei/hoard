@@ -1,0 +1,29 @@
+<!-- repo=cyber-blog path=blog/middleware.py sha=7f4789e35a1eb1cdc96cfad7db5542ad72e3f373 reason=head_or_interesting_path -->
+# blog/middleware.py
+from django.utils import timezone
+from .models import DailyStats
+from captcha.fields import CaptchaField # 確保引入這個
+from django import forms
+
+class TrafficMiddleware:
+    def __init__(self, get_response):
+        self.get_response = get_response
+
+    def __call__(self, request):
+        # 只有讀取前台頁面才計數 (排除 admin 和 API)
+        if not request.path.startswith('/denny970922/') and not request.path.startswith('/static/') and not request.path.startswith('/media/'):
+            today = timezone.now().date()
+            stats, created = DailyStats.objects.get_or_create(date=today)
+            stats.count += 1
+            stats.save()
+
+        response = self.get_response(request)
+        return response
+    
+class SecretZoneLoginForm(forms.Form):
+    code = forms.CharField(
+label="訪問代碼",
+    widget=forms.PasswordInput(attrs={'class': 'form-control', 'placeholder': '請輸入訪問代碼'}),
+        error_messages={'required': '請輸入代碼'}
+    )
+captcha = CaptchaField(label="驗證碼")

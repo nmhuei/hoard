@@ -1,0 +1,21 @@
+<!-- repo=cyber-blog path=blog/forms.py sha=cd73605364779b58d5ecdc3dc556362a33e6c812 reason=head_or_interesting_path -->
+from django import forms
+from django.contrib.auth.forms import AuthenticationForm
+from captcha.fields import CaptchaField
+
+# 1. 後台管理員登入表單
+class CaptchaAdminLoginForm(AuthenticationForm):
+    captcha = CaptchaField(label='驗證碼')
+
+# 2. 2FA 雙重驗證登入表單
+class Captcha2FALoginForm(AuthenticationForm):
+    captcha = CaptchaField(label='Security Code')
+
+# 3. 私密專區登入表單 (就是缺這個！)
+class SecretZoneLoginForm(forms.Form):
+    code = forms.CharField(
+        label="訪問代碼",
+        widget=forms.PasswordInput(attrs={'class': 'form-control', 'placeholder': '請輸入訪問代碼'}),
+        error_messages={'required': '請輸入代碼'}
+    )
+    captcha = CaptchaField(label="驗證碼")

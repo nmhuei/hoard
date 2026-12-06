@@ -1,0 +1,64 @@
+{
+  "approach": "detached instancer availability watcher that runs the saved /api/load verifier-state race probe whenever a game host is available",
+  "attempts_requested": 6,
+  "sleep": 60.0,
+  "rounds": 80,
+  "forged_per_round": 4,
+  "records": [
+    {
+      "attempt": 1,
+      "nonce": "CDX06_RACE_WATCH_20260705-223825_01",
+      "returncode": 0,
+      "elapsed_sec": 8.3,
+      "log": "/work/challenges/viivie/cucumber-farm/solve/attempt-codex-06/load-verify-race-watch/20260705-223825/attempt_01.log",
+      "stdout_preview": "{\\n  \"summary\": \"/work/challenges/viivie/cucumber-farm/solve/attempt-codex-06/load-verify-race-probe/20260705-223825/summary.json\",\\n  \"live_bases\": [],\\n  \"flag_count\": 0,\\n  \"race_candidate\": null\\n}\\n",
+      "flags": []
+    },
+    {
+      "attempt": 2,
+      "nonce": "CDX06_RACE_WATCH_20260705-223934_02",
+      "returncode": 0,
+      "elapsed_sec": 7.87,
+      "log": "/work/challenges/viivie/cucumber-farm/solve/attempt-codex-06/load-verify-race-watch/20260705-223825/attempt_02.log",
+      "stdout_preview": "{\\n  \"summary\": \"/work/challenges/viivie/cucumber-farm/solve/attempt-codex-06/load-verify-race-probe/20260705-223934/summary.json\",\\n  \"live_bases\": [],\\n  \"flag_count\": 0,\\n  \"race_candidate\": null\\n}\\n",
+      "flags": []
+    },
+    {
+      "attempt": 3,
+      "nonce": "CDX06_RACE_WATCH_20260705-224042_03",
+      "returncode": 0,
+      "elapsed_sec": 7.28,
+      "log": "/work/challenges/viivie/cucumber-farm/solve/attempt-codex-06/load-verify-race-watch/20260705-223825/attempt_03.log",
+      "stdout_preview": "{\\n  \"summary\": \"/work/challenges/viivie/cucumber-farm/solve/attempt-codex-06/load-verify-race-probe/20260705-224042/summary.json\",\\n  \"live_bases\": [],\\n  \"flag_count\": 0,\\n  \"race_candidate\": null\\n}\\n",
+      "flags": []
+    },
+    {
+      "attempt": 4,
+      "nonce": "CDX06_RACE_WATCH_20260705-224149_04",
+      "returncode": 0,
+      "elapsed_sec": 7.35,
+      "log": "/work/challenges/viivie/cucumber-farm/solve/attempt-codex-06/load-verify-race-watch/20260705-223825/attempt_04.log",
+      "stdout_preview": "{\\n  \"summary\": \"/work/challenges/viivie/cucumber-farm/solve/attempt-codex-06/load-verify-race-probe/20260705-224149/summary.json\",\\n  \"live_bases\": [],\\n  \"flag_count\": 0,\\n  \"race_candidate\": null\\n}\\n",
+      "flags": []
+    },
+    {
+      "attempt": 5,
+      "nonce": "CDX06_RACE_WATCH_20260705-224256_05",
+      "returncode": 0,
+      "elapsed_sec": 7.23,
+      "log": "/work/challenges/viivie/cucumber-farm/solve/attempt-codex-06/load-verify-race-watch/20260705-223825/attempt_05.log",
+      "stdout_preview": "{\\n  \"summary\": \"/work/challenges/viivie/cucumber-farm/solve/attempt-codex-06/load-verify-race-probe/20260705-224257/summary.json\",\\n  \"live_bases\": [],\\n  \"flag_count\": 0,\\n  \"race_candidate\": null\\n}\\n",
+      "flags": []
+    },
+    {
+      "attempt": 6,
+      "nonce": "CDX06_RACE_WATCH_20260705-224404_06",
+      "returncode": 0,
+      "elapsed_sec": 7.28,
+      "log": "/work/challenges/viivie/cucumber-farm/solve/attempt-codex-06/load-verify-race-watch/20260705-223825/attempt_06.log",
+      "stdout_preview": "{\\n  \"summary\": \"/work/challenges/viivie/cucumber-farm/solve/attempt-codex-06/load-verify-race-probe/20260705-224404/summary.json\",\\n  \"live_bases\": [],\\n  \"flag_count\": 0,\\n  \"race_candidate\": null\\n}\\n",
+      "flags": []
+    }
+  ],
+  "flags": []
+}

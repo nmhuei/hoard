@@ -1,0 +1,17 @@
++ find /app /tmp /root -maxdepth 5 '(' -name config.yaml -o -name subscriptions.json -o -name current_instance.json -o -name instances.json ')' -printf '%p %s\n' -exec sh -c 'echo === {}; sed -n 1,80p {}' ';'
++ sort
+/app/subscriptions.json 77
+/root/.config/subscriptions.json 77
+/root/.local/share/tv-app/subscriptions.json 77
+/root/subscriptions.json 77
+/tmp/tv-app-extract/subscriptions.json 77
+=== /app/subscriptions.json
+=== /root/.config/subscriptions.json
+=== /root/.local/share/tv-app/subscriptions.json
+=== /root/subscriptions.json
+=== /tmp/tv-app-extract/subscriptions.json
+[{"id":"http://example.invalid/channel/chal%3A8080%2Fhitme","name":"probe"}]
+[{"id":"http://example.invalid/channel/chal%3A8080%2Fhitme","name":"probe"}]
+[{"id":"http://example.invalid/channel/chal%3A8080%2Fhitme","name":"probe"}]
+[{"id":"http://example.invalid/channel/chal%3A8080%2Fhitme","name":"probe"}]
+[{"id":"http://example.invalid/channel/chal%3A8080%2Fhitme","name":"probe"}]

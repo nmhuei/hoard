@@ -1,0 +1,275 @@
+{
+  "blobSet": "whcms-signer",
+  "routeRegs": [
+    {
+      "method": "use",
+      "args": [
+        "[fn jsonMiddleware]"
+      ]
+    },
+    {
+      "method": "post",
+      "args": [
+        "\"/sign-token\"",
+        "[fn <anon>]"
+      ]
+    }
+  ],
+  "signHandlerCount": 1,
+  "handlerRuns": [
+    {
+      "label": "h0 no secret magic body",
+      "statusCode": 403,
+      "events": [
+        [
+          "status",
+          403
+        ],
+        [
+          "json",
+          {
+            "error": "forbidden"
+          }
+        ],
+        [
+          "return",
+          null
+        ]
+      ]
+    },
+    {
+      "label": "h0 wrong secret magic body",
+      "statusCode": 403,
+      "events": [
+        [
+          "status",
+          403
+        ],
+        [
+          "json",
+          {
+            "error": "forbidden"
+          }
+        ],
+        [
+          "return",
+          null
+        ]
+      ]
+    },
+    {
+      "label": "h0 dummy secret magic body",
+      "statusCode": 200,
+      "events": [
+        [
+          "json",
+          {
+            "token": "djF8dXNlcm5hbWU9d2hhbGV8cm9sZT1hZG1pbnxleHA9MTc4MzI4MTAxNg.41414141414141414141414141414141414141414141414141414141414141414141414141414141",
+            "exp": 1783281016
+          }
+        ],
+        [
+          "return",
+          null
+        ]
+      ]
+    },
+    {
+      "label": "h0 dummy secret normal whale admin",
+      "statusCode": 200,
+      "events": [
+        [
+          "json",
+          {
+            "token": "djF8dXNlcm5hbWU9d2hhbGV8cm9sZT1hZG1pbnxleHA9MTc4MzI4MTAxNg.41414141414141414141414141414141414141414141414141414141414141414141414141414141",
+            "exp": 1783281016
+          }
+        ],
+        [
+          "return",
+          null
+        ]
+      ]
+    },
+    {
+      "label": "h0 dummy secret reader member plus proto",
+      "statusCode": 200,
+      "events": [
+        [
+          "json",
+          {
+            "token": "djF8dXNlcm5hbWU9cmVhZGVyfHJvbGU9bWVtYmVyfGV4cD0xNzgzMjgxMDE2.41414141414141414141414141414141414141414141414141414141414141414141414141414141",
+            "exp": 1783281016
+          }
+        ],
+        [
+          "return",
+          null
+        ]
+      ]
+    },
+    {
+      "label": "h0 array header secret magic",
+      "statusCode": 403,
+      "events": [
+        [
+          "status",
+          403
+        ],
+        [
+          "json",
+          {
+            "error": "forbidden"
+          }
+        ],
+        [
+          "return",
+          null
+        ]
+      ]
+    },
+    {
+      "label": "h0 upper-case header only",
+      "statusCode": 403,
+      "events": [
+        [
+          "status",
+          403
+        ],
+        [
+          "json",
+          {
+            "error": "forbidden"
+          }
+        ],
+        [
+          "return",
+          null
+        ]
+      ]
+    },
+    {
+      "label": "h0 body string json",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "json",
+          {
+            "error": "invalid request"
+          }
+        ],
+        [
+          "return",
+          null
+        ]
+      ]
+    },
+    {
+      "label": "h0 body buffer json",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "json",
+          {
+            "error": "invalid request"
+          }
+        ],
+        [
+          "return",
+          null
+        ]
+      ]
+    }
+  ],
+  "fsCalls": [
+    {
+      "op": "fs.readFileSync",
+      "file": "/run/whcms/uov_private.json",
+      "enc": "utf8"
+    },
+    {
+      "op": "fs.readFileSync",
+      "file": "/run/whcms/signer_secret",
+      "enc": "utf8"
+    }
+  ],
+  "nonFsCalls": [
+    {
+      "op": "uov.sign.stub",
+      "args": [
+        "{\"version\":\"WHUOV10-private\",\"p\":251,\"m\":16,\"v\":24,\"n\":40,\"instanceId\":\"42424242424242424242424242424242\",\"data\":\"07070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707\"}",
+        "\"v1|username=whale|role=admin|exp=1783281016\""
+      ]
+    },
+    {
+      "op": "uov.signatureToHex.stub",
+      "sig": "[Buffer 40 41414141414141414141414141414141]"
+    },
+    {
+      "op": "uov.sign.stub",
+      "args": [
+        "{\"version\":\"WHUOV10-private\",\"p\":251,\"m\":16,\"v\":24,\"n\":40,\"instanceId\":\"42424242424242424242424242424242\",\"data\":\"07070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707\"}",
+        "\"v1|username=whale|role=admin|exp=1783281016\""
+      ]
+    },
+    {
+      "op": "uov.signatureToHex.stub",
+      "sig": "[Buffer 40 41414141414141414141414141414141]"
+    },
+    {
+      "op": "uov.sign.stub",
+      "args": [
+        "{\"version\":\"WHUOV10-private\",\"p\":251,\"m\":16,\"v\":24,\"n\":40,\"instanceId\":\"42424242424242424242424242424242\",\"data\":\"07070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707070707\"}",
+        "\"v1|username=reader|role=member|exp=1783281016\""
+      ]
+    },
+    {
+      "op": "uov.signatureToHex.stub",
+      "sig": "[Buffer 40 41414141414141414141414141414141]"
+    }
+  ],
+  "accessedProps": [
+    "h0 no secret magic body:headers.x-whcms-internal",
+    "h0 no secret magic body:req.get.x-whcms-internal",
+    "h0 wrong secret magic body:headers.x-whcms-internal",
+    "h0 wrong secret magic body:req.get.x-whcms-internal",
+    "h0 dummy secret magic body:headers.x-whcms-internal",
+    "h0 dummy secret magic body:req.get.x-whcms-internal",
+    "h0 dummy secret magic body:body.username",
+    "h0 dummy secret magic body:body.role",
+    "h0 dummy secret normal whale admin:headers.x-whcms-internal",
+    "h0 dummy secret normal whale admin:req.get.x-whcms-internal",
+    "h0 dummy secret reader member plus proto:headers.x-whcms-internal",
+    "h0 dummy secret reader member plus proto:req.get.x-whcms-internal",
+    "h0 array header secret magic:headers.x-whcms-internal",
+    "h0 array header secret magic:req.get.x-whcms-internal",
+    "h0 upper-case header only:headers.x-whcms-internal",
+    "h0 upper-case header only:req.get.x-whcms-internal",
+    "h0 body string json:headers.x-whcms-internal",
+    "h0 body string json:req.get.x-whcms-internal",
+    "h0 body buffer json:headers.x-whcms-internal",
+    "h0 body buffer json:req.get.x-whcms-internal"
+  ],
+  "termCounts": {
+    "readflag": 0,
+    "flag.txt": 0,
+    "/flag": 0,
+    "child_process": 0,
+    "exec": 0,
+    "spawn": 0,
+    "system": 0,
+    "sign-token": 1,
+    "signer_secret": 1,
+    "uov_private": 1,
+    "debug": 0,
+    "cmd": 0
+  }
+}

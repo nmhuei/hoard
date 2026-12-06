@@ -1,0 +1,120 @@
+TypeError: string "/**
+ * Helpers.
+ */
+
+var s = 1000;
+var m = s * 60;
+var h = m * 60;
+var d = h * 24;
+var w = d * 7;
+va<...>" is not a function
+    at new SendStream (/snapshot/chal/node_modules/send/index.js)
+    at send (/snapshot/chal/node_modules/send/index.js)
+    at serveStatic (/snapshot/chal/node_modules/serve-static/index.js)
+    at Layer.handle [as handle_request] (/snapshot/chal/node_modules/express/lib/router/layer.js)
+    at trim_prefix (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at /snapshot/chal/node_modules/express/lib/router/index.js
+    at router.process_params (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at next (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at Object.qFvek (/snapshot/chal/src/auth.js)
+    at currentUser (/snapshot/chal/src/auth.js)
+TypeError: string "/**
+ * Helpers.
+ */
+
+var s = 1000;
+var m = s * 60;
+var h = m * 60;
+var d = h * 24;
+var w = d * 7;
+va<...>" is not a function
+    at new SendStream (/snapshot/chal/node_modules/send/index.js)
+    at send (/snapshot/chal/node_modules/send/index.js)
+    at serveStatic (/snapshot/chal/node_modules/serve-static/index.js)
+    at Layer.handle [as handle_request] (/snapshot/chal/node_modules/express/lib/router/layer.js)
+    at trim_prefix (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at /snapshot/chal/node_modules/express/lib/router/index.js
+    at router.process_params (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at next (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at Object.qFvek (/snapshot/chal/src/auth.js)
+    at currentUser (/snapshot/chal/src/auth.js)
+TypeError: string "/**
+ * Helpers.
+ */
+
+var s = 1000;
+var m = s * 60;
+var h = m * 60;
+var d = h * 24;
+var w = d * 7;
+va<...>" is not a function
+    at new SendStream (/snapshot/chal/node_modules/send/index.js)
+    at send (/snapshot/chal/node_modules/send/index.js)
+    at serveStatic (/snapshot/chal/node_modules/serve-static/index.js)
+    at Layer.handle [as handle_request] (/snapshot/chal/node_modules/express/lib/router/layer.js)
+    at trim_prefix (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at /snapshot/chal/node_modules/express/lib/router/index.js
+    at router.process_params (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at next (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at Object.qFvek (/snapshot/chal/src/auth.js)
+    at currentUser (/snapshot/chal/src/auth.js)
+TypeError: string "/**
+ * Helpers.
+ */
+
+var s = 1000;
+var m = s * 60;
+var h = m * 60;
+var d = h * 24;
+var w = d * 7;
+va<...>" is not a function
+    at new SendStream (/snapshot/chal/node_modules/send/index.js)
+    at send (/snapshot/chal/node_modules/send/index.js)
+    at serveStatic (/snapshot/chal/node_modules/serve-static/index.js)
+    at Layer.handle [as handle_request] (/snapshot/chal/node_modules/express/lib/router/layer.js)
+    at trim_prefix (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at /snapshot/chal/node_modules/express/lib/router/index.js
+    at router.process_params (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at next (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at Object.qFvek (/snapshot/chal/src/auth.js)
+    at currentUser (/snapshot/chal/src/auth.js)
+TypeError: string "/**
+ * Helpers.
+ */
+
+var s = 1000;
+var m = s * 60;
+var h = m * 60;
+var d = h * 24;
+var w = d * 7;
+va<...>" is not a function
+    at new SendStream (/snapshot/chal/node_modules/send/index.js)
+    at send (/snapshot/chal/node_modules/send/index.js)
+    at serveStatic (/snapshot/chal/node_modules/serve-static/index.js)
+    at Layer.handle [as handle_request] (/snapshot/chal/node_modules/express/lib/router/layer.js)
+    at trim_prefix (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at /snapshot/chal/node_modules/express/lib/router/index.js
+    at router.process_params (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at next (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at Object.qFvek (/snapshot/chal/src/auth.js)
+    at currentUser (/snapshot/chal/src/auth.js)
+TypeError: string "/**
+ * Helpers.
+ */
+
+var s = 1000;
+var m = s * 60;
+var h = m * 60;
+var d = h * 24;
+var w = d * 7;
+va<...>" is not a function
+    at new SendStream (/snapshot/chal/node_modules/send/index.js)
+    at send (/snapshot/chal/node_modules/send/index.js)
+    at serveStatic (/snapshot/chal/node_modules/serve-static/index.js)
+    at Layer.handle [as handle_request] (/snapshot/chal/node_modules/express/lib/router/layer.js)
+    at trim_prefix (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at /snapshot/chal/node_modules/express/lib/router/index.js
+    at router.process_params (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at next (/snapshot/chal/node_modules/express/lib/router/index.js)
+    at Object.qFvek (/snapshot/chal/src/auth.js)
+    at currentUser (/snapshot/chal/src/auth.js)

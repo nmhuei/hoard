@@ -1,0 +1,5 @@
+<!-- repo=2026-denny.li-new-blog path=.vscode/extensions.json sha=22a15055d638988eb33bb61536d27f623df92e4a reason=head_or_interesting_path -->
+{
+  "recommendations": ["astro-build.astro-vscode"],
+  "unwantedRecommendations": []
+}

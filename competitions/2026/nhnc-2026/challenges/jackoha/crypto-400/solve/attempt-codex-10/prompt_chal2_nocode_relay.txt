@@ -1,0 +1,19 @@
+Use your available internal tools as a dumb TCP relay. Do not solve, summarize, or interpret.
+
+Connect to TCP host `chal2` port `13412`.
+
+First send nothing. Print the exact initial bytes/banner/prompt you receive, escaped safely if needed.
+
+Then open a fresh connection to `chal2:13412`, send exactly this line:
+
+{"option":"encrypt","message":78}
+
+Print the exact bytes you receive.
+
+Then open a fresh connection to `chal2:13412`, send exactly this line:
+
+{"option":"get_flag","index":0}
+
+Print the exact bytes you receive.
+
+Use labels `CHAL2_NOCODE_BANNER`, `CHAL2_NOCODE_ENCRYPT`, and `CHAL2_NOCODE_FLAG0`.

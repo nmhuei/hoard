@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Component Vault</title></head>
+<body>
+<h1>Component Vault</h1>
+<p>Service status:<br><code>/api/info</code></p>
+<p>Asset previewer:<br><code>/preview?file=/assets/manual.css;handler=static</code></p>
+<p>Public asset:<br><code>/assets/manual.css</code></p>
+</body>
+</html>

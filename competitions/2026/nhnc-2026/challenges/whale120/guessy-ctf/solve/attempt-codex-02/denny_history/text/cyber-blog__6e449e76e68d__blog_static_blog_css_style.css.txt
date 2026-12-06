@@ -1,0 +1,299 @@
+<!-- repo=cyber-blog path=blog/static/blog/css/style.css sha=6e449e76e68d78414ef9f02b0934a980eaadc225 reason=head_or_interesting_path -->
+/* --- 1. 核心變數 --- */
+:root {
+    --cp-yellow: #fcee0a;
+    --cp-cyan: #00f0ff;
+    --cp-magenta: #ff003c;
+    --cp-bg: #0b0b0b;
+    --cp-panel: #141414;
+}
+
+/* ★★★ 關鍵修改：強制隱藏系統鼠標，只留黃色方框 ★★★ */
+* { 
+    margin: 0; padding: 0; box-sizing: border-box; 
+    cursor: none !important; /* 隱藏系統鼠標 */
+}
+
+/* 確保連結、按鈕、輸入框也都看不到白色箭頭 */
+a, button, input, textarea, select { 
+    cursor: none !important; 
+}
+
+body {
+    background: var(--cp-bg);
+    color: #fff;
+    font-family: 'Rajdhani', sans-serif;
+    overflow-x: hidden;
+    height: 100vh;
+}
+
+/* --- 工具類 --- */
+.yellow-text { color: var(--cp-yellow) !important; }
+.cyan-text { color: var(--cp-cyan) !important; }
+.magenta-text { color: var(--cp-magenta) !important; }
+.cyan-border { border-color: var(--cp-cyan) !important; color: var(--cp-cyan) !important; }
+.magenta-border { border-color: var(--cp-magenta) !important; color: var(--cp-magenta) !important; }
+
+/* --- 背景特效 --- */
+.noise-bg {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: url('data:image/svg+xml;utf8,%3Csvg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="n"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.8" opacity="0.5"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23n)" opacity="0.05"/%3E%3C/svg%3E');
+    pointer-events: none; z-index: -1;
+}
+
+/* --- 儀表板佈局 --- */
+.cyber-dashboard {
+    display: grid; grid-template-columns: 320px 1fr; gap: 20px;
+    max-width: 1400px; margin: 0 auto; padding: 20px; height: 100vh;
+}
+
+/* 盒子樣式 */
+.cyber-box {
+    background: var(--cp-panel); border: 1px solid #333; padding: 20px; position: relative;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+.cyber-box::after {
+    content: ''; position: absolute; bottom: 0; right: 0; width: 0; height: 0;
+    border-style: solid; border-width: 0 0 20px 20px;
+    border-color: transparent transparent var(--cp-yellow) transparent;
+}
+
+/* --- 左側邊欄 --- */
+.sidebar { display: flex; flex-direction: column; gap: 20px; overflow-y: auto; padding-right: 5px; }
+.sidebar::-webkit-scrollbar { display: none; }
+
+.profile-box { text-align: center; border-top: 4px solid var(--cp-yellow); }
+.glitch-img-container {
+    width: 120px; height: 120px; margin: 0 auto 15px; position: relative;
+    border: 2px solid var(--cp-yellow); border-radius: 50%; overflow: hidden;
+}
+.profile-img { width: 100%; height: 100%; object-fit: cover; }
+.role { color: var(--cp-cyan); font-size: 0.9rem; letter-spacing: 1px; margin-bottom: 15px; }
+
+.hp-bar-container, .xp-bar-container { display: flex; align-items: center; gap: 10px; font-size: 0.8rem; margin-bottom: 5px; }
+.hp-bar, .xp-bar { flex-grow: 1; height: 8px; background: #333; transform: skewX(-20deg); }
+.hp-fill { height: 100%; background: var(--cp-magenta); }
+.xp-fill { height: 100%; background: var(--cp-cyan); }
+
+.music-player { border-left: 4px solid var(--cp-cyan); }
+.decor-label { font-size: 0.8rem; color: #666; margin-bottom: 10px; }
+.equalizer { display: flex; gap: 4px; height: 30px; align-items: flex-end; margin-bottom: 10px; }
+.bar { width: 8px; background: var(--cp-cyan); animation: bounce 1s infinite; }
+.bar:nth-child(even) { animation-delay: 0.2s; background: var(--cp-yellow); }
+@keyframes bounce { 0%, 100% { height: 5px; } 50% { height: 100%; } }
+.player-controls { display: flex; justify-content: center; gap: 20px; font-size: 1.5rem; cursor: pointer; }
+
+.links-box { display: flex; flex-direction: column; gap: 10px; border: none; background: transparent; padding: 0; }
+.cyber-link {
+    display: block; padding: 12px; background: var(--cp-panel);
+    border: 1px solid var(--cp-yellow); color: var(--cp-yellow);
+    text-decoration: none; font-weight: bold; text-align: center;
+    transition: 0.3s; clip-path: polygon(0 0, 100% 0, 95% 100%, 5% 100%);
+}
+.cyber-link:hover { background: var(--cp-yellow); color: #000; letter-spacing: 2px; }
+.cyber-link.cyan { border-color: var(--cp-cyan); color: var(--cp-cyan); }
+.cyber-link.cyan:hover { background: var(--cp-cyan); color: #000; }
+.cyber-link.magenta { border-color: var(--cp-magenta); color: var(--cp-magenta); }
+.cyber-link.magenta:hover { background: var(--cp-magenta); color: #000; }
+
+.system-logs { font-family: monospace; font-size: 0.7rem; color: #555; margin-top: auto; }
+
+/* --- 右側主內容 --- */
+.main-feed {
+    display: flex; flex-direction: column; gap: 20px;
+    overflow-y: auto; padding-right: 10px;
+    scrollbar-width: thin; scrollbar-color: var(--cp-yellow) #222;
+}
+
+.top-hud { display: flex; justify-content: space-between; border-bottom: 1px solid #333; padding-bottom: 10px; font-size: 1.2rem; font-weight: bold; letter-spacing: 2px; }
+
+/* --- 終端機樣式 --- */
+.terminal-section { 
+    height: 320px; 
+    display: flex; flex-direction: column; 
+    border-top: 4px solid var(--cp-magenta); 
+    cursor: none !important; /* 確保移入終端機也看不到系統鼠標 */
+    background: #0c0c0c;
+    font-family: 'Consolas', 'Courier New', monospace;
+}
+.window-header { display: flex; gap: 5px; align-items: center; margin-bottom: 5px; border-bottom: 1px dashed #444; padding: 5px 10px; background: #111; }
+.dot { width: 10px; height: 10px; border-radius: 50%; background: #555; }
+.terminal-content { 
+    flex-grow: 1; 
+    display: flex; flex-direction: column; 
+    overflow-y: auto; 
+    padding: 10px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #ccc;
+}
+
+/* 歷史指令行 */
+.cmd-history { margin-bottom: 5px; text-align: left; }
+.cmd-prompt { color: #fcee0a; font-weight: bold; margin-right: 8px; } 
+.cmd-text { color: #fff; }
+
+/* 回應文字 */
+.cmd-response { 
+    margin-bottom: 10px; 
+    color: var(--cp-cyan); 
+    white-space: pre-wrap; 
+    text-align: left;      
+    padding-left: 0;       
+}
+
+/* 輸入區域 */
+.input-line { display: flex; align-items: center; margin-top: 5px; }
+.prompt { color: #fcee0a; margin-right: 8px; font-weight: bold; white-space: nowrap; } 
+#cmd-input { 
+    background: transparent; border: none; color: #fff; 
+    font-family: inherit; font-size: inherit; 
+    width: 100%; outline: none; 
+}
+
+/* 監控與圖表 */
+.monitor-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 15px; }
+.monitor-box { display: flex; flex-direction: column; justify-content: space-between; min-height: 120px; }
+.traffic-graph { display: flex; align-items: flex-end; gap: 4px; height: 60px; border-bottom: 1px solid #333; padding-bottom: 5px; }
+.t-bar { flex: 1; background: var(--cp-cyan); animation: traffic 0.8s infinite alternate; }
+.t-bar:nth-child(odd) { animation-duration: 0.6s; background: var(--cp-yellow); }
+@keyframes traffic { 0% { height: 10%; opacity: 0.3; } 100% { height: 100%; opacity: 1; } }
+.monitor-stat { display: flex; justify-content: space-between; font-size: 0.8rem; margin-top: 10px; }
+
+.circular-chart { position: relative; width: 80px; height: 80px; margin: 0 auto; }
+.circular-chart-svg { transform: rotate(180deg); }
+.circle-bg { fill: none; stroke: #333; stroke-width: 3.8; }
+.circle { fill: none; stroke: var(--cp-magenta); stroke-width: 2.8; stroke-linecap: round; }
+.percentage { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 1.2rem; font-weight: bold; color: var(--cp-magenta); }
+
+/* 證照與技能 */
+.certs-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px; margin-bottom: 20px; }
+.cert-card { background: #111; border: 1px solid #333; border-left: 4px solid var(--cp-yellow); padding: 15px; display: flex; align-items: center; gap: 15px; position: relative; overflow: hidden; transition: 0.3s; }
+.cert-card:hover { background: #1a1a1a; transform: translateX(5px); border-color: var(--cp-yellow); box-shadow: 0 0 10px rgba(252, 238, 10, 0.1); }
+.c-icon { font-size: 2rem; color: #fff; background: #222; width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; border-radius: 5px; }
+.c-info h4 { font-size: 1rem; color: #fff; margin-bottom: 3px; }
+.c-info p { font-size: 0.8rem; color: #888; margin-bottom: 8px; }
+.c-meta { display: flex; gap: 10px; font-size: 0.7rem; }
+.badge { padding: 2px 6px; border-radius: 2px; color: #000; font-weight: bold; }
+.badge.yellow { background: var(--cp-yellow); }
+.badge.cyan { background: var(--cp-cyan); }
+.verified-stamp { position: absolute; right: -15px; bottom: -10px; font-size: 2.5rem; color: rgba(255,255,255,0.05); font-weight: 900; font-style: italic; pointer-events: none; }
+
+.skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
+.skill-card { background: #1a1a1a; padding: 15px; border-left: 2px solid #555; }
+.s-head { font-size: 0.8rem; color: #888; }
+.s-val { font-size: 1.5rem; font-weight: bold; margin: 5px 0; }
+.s-progress { height: 4px; background: #333; width: 100%; }
+.s-progress .fill { height: 100%; background: #fff; box-shadow: 0 0 10px currentColor; }
+.fill.cyan { background: var(--cp-cyan); color: var(--cp-cyan); }
+.fill.magenta { background: var(--cp-magenta); color: var(--cp-magenta); }
+.fill.yellow { background: var(--cp-yellow); color: var(--cp-yellow); }
+
+/* 專案與文章卡片 */
+.section-label { color: var(--cp-yellow); margin: 20px 0 10px; border-bottom: 1px solid #333; display: inline-block; padding-right: 20px; }
+.projects-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.mission-card { background: var(--cp-panel); border: 1px solid #333; transition: 0.3s; }
+.mission-card:hover { border-color: var(--cp-yellow); transform: translateY(-5px); }
+.m-img { height: 150px; overflow: hidden; position: relative; border-bottom: 1px solid #333; }
+.m-img img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(80%); transition: 0.5s; }
+.mission-card:hover .m-img img { filter: grayscale(0%); }
+.m-info { padding: 15px; }
+.m-info h4 { font-size: 1.2rem; margin-bottom: 5px; color: #fff; }
+.m-info p { font-size: 0.8rem; color: #888; margin-bottom: 15px; }
+.m-footer { display: flex; justify-content: space-between; align-items: center; }
+.tag { font-size: 0.7rem; border: 1px solid var(--cp-yellow); color: var(--cp-yellow); padding: 2px 6px; }
+.link-btn { text-decoration: none; font-size: 0.9rem; font-weight: bold; transition: 0.2s; color: var(--cp-yellow); }
+.link-btn:hover { text-shadow: 0 0 5px currentColor; letter-spacing: 1px; transform: translateX(5px); display: inline-block;}
+.mini-footer { text-align: center; font-size: 0.7rem; color: #444; margin-top: 40px; }
+
+/* 帥氣鼠標 (跟隨用) */
+.cursor {
+    width: 20px; height: 20px; 
+    border: 2px solid var(--cp-yellow);
+    position: fixed; 
+    pointer-events: none; z-index: 99999;
+    transform: translate(-50%, -50%) rotate(45deg);
+    mix-blend-mode: difference;
+    transition: transform 0.05s linear; 
+    display: none; 
+}
+
+@media (max-width: 900px) {
+    .cyber-dashboard { grid-template-columns: 1fr; height: auto; display: block; }
+    .sidebar { margin-bottom: 30px; }
+    .monitor-grid, .skills-grid { grid-template-columns: 1fr; }
+    /* 手機上恢復系統鼠標 */
+    * { cursor: auto !important; }
+    .cursor { display: none !important; }
+}
+
+.no-img-bg {
+    width: 100%; height: 100%; background-color: #0b0b0b;
+    background-image: linear-gradient(rgba(0, 240, 255, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 240, 255, 0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+    display: flex; align-items: center; justify-content: center;
+    position: relative; overflow: hidden;
+}
+.no-img-bg::after {
+    content: '>> TEXT_LOG'; 
+    color: #333; font-family: 'Rajdhani', sans-serif;
+    font-weight: bold; font-size: 1.5rem; letter-spacing: 2px;
+    border: 1px solid #333; padding: 5px 10px;
+    transform: rotate(-5deg);
+}
+/* =========================================
+   Cyberpunk 載入畫面專屬 CSS 
+   ========================================= */
+#cyber-loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: #050505; /* 最深邃的黑 */
+    z-index: 999999; /* 絕對要在最上層 */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #0ff;
+    font-family: 'Rajdhani', sans-serif;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.loader-text {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.8);
+    animation: textFlicker 1.5s infinite;
+}
+
+.loader-bar {
+    width: 300px;
+    height: 4px;
+    background: #222;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #0ff;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+}
+
+.loader-bar::before {
+    content: '';
+    position: absolute;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: #0ff;
+    animation: loadProgress 1.5s ease-in-out forwards;
+}
+
+@keyframes textFlicker {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+}
+@keyframes loadProgress {
+    0% { left: -100%; }
+    100% { left: 0; }
+}

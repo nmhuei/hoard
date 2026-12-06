@@ -1,0 +1,150 @@
+<!-- repo=cyber-blog path=blog/static/blog/js/script.js sha=4b8dc99b5aa57b6eddbca6a44afd9ed19d994a3d reason=head_or_interesting_path -->
+document.addEventListener('DOMContentLoaded', () => {
+    
+    // 1. 游標跟隨
+    const cursor = document.querySelector('.cursor');
+    if (window.matchMedia("(pointer: fine)").matches && cursor) {
+        cursor.style.display = 'block';
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+        document.addEventListener('mousedown', () => {
+            cursor.style.transform = 'translate(-50%, -50%) rotate(45deg) scale(0.8)';
+            cursor.style.borderColor = '#ff003c';
+        });
+        document.addEventListener('mouseup', () => {
+            cursor.style.transform = 'translate(-50%, -50%) rotate(45deg) scale(1)';
+            cursor.style.borderColor = '#fcee0a';
+        });
+    }
+
+    // 2. 時鐘
+    function updateClock() {
+        const clockElement = document.getElementById('clock');
+        if (clockElement) {
+            const now = new Date();
+            clockElement.innerText = now.toLocaleTimeString('en-US', { hour12: false });
+        }
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+
+    // 3. 技能條
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const bar = entry.target;
+                const targetWidth = bar.style.width;
+                bar.style.width = '0%';
+                setTimeout(() => {
+                    bar.style.transition = 'width 1s ease-out';
+                    bar.style.width = targetWidth;
+                }, 100);
+                observer.unobserve(bar);
+            }
+        });
+    }, { threshold: 0.5 });
+
+    document.querySelectorAll('.fill, .xp-fill, .hp-fill').forEach(bar => {
+        observer.observe(bar);
+    });
+
+    // 4. 終端機 (靠左版)
+    const input = document.getElementById('cmd-input');
+    const output = document.getElementById('terminal-output');
+    const terminalContent = document.querySelector('.terminal-content');
+    const terminalSection = document.querySelector('.terminal-section');
+
+    if (input && output) {
+        
+        // 點擊聚焦
+        if (terminalSection) {
+            terminalSection.addEventListener('click', () => {
+                input.focus();
+            });
+        }
+
+        input.addEventListener('keypress', function (e) {
+            if (e.key === 'Enter') {
+                const command = this.value.toLowerCase().trim();
+                const safeCommand = this.value.replace(/</g, "&lt;").replace(/>/g, "&gt;");
+                
+                // 顯示指令
+                output.innerHTML += `<div class="cmd-history"><span class="cmd-prompt">guest@denny:~$</span><span class="cmd-text">${safeCommand}</span></div>`;
+
+                let response = "";
+                switch(command) {
+                    case 'help':
+                        response = `AVAILABLE COMMANDS:
+-------------------
+[about]   - Who am I?
+[skills]  - Tech stack stats
+[certs]   - Licenses & Awards
+[contact] - How to reach me
+[clear]   - Clear terminal`;
+                        break;
+                    
+                    case 'about':
+                        response = "My name is Denny. I am currently 17 years old from Taiwan. I like information technology and programming. I have studied programming for 2 years. I am studying web design and information security research.";
+                        break;
+                    
+                    case 'skills':
+                        response = "JS (45%), React (40%), Python (40%), C-Lang (45%)";
+                        break;
+                    
+                    case 'certs':
+                        response = "1. 電腦軟體應用丙級技術士 (2025/6/13)<br>2. Google Gemini AI Education (2025/9/14)";
+                        break;
+                    
+                    case 'contact':
+                        response = `Email: <a href="mailto:dennyjick@gmail.com" class="cyan-text" style="text-decoration:underline;">dennyjick@gmail.com</a>`;
+                        break;
+                    
+                    case 'secret':
+                        response = "<span style='color:#ff003c;'>> [!] ACCESSING RESTRICTED AREA...<br>> [!] REDIRECTING...</span>";
+                        setTimeout(() => {
+                            window.location.href = '/secret/login/';
+                        }, 1000);
+                        break;
+
+                    case 'clear':
+                        output.innerHTML = "";
+                        this.value = "";
+                        return;
+                    case '':
+                        break;
+                    default:
+                        response = `Command '${safeCommand}' not found. Type 'help'.`;
+                }
+
+                if (response) {
+                    output.innerHTML += `<div class="cmd-response">${response}</div>`;
+                }
+                
+                // 捲動到底部
+                if (terminalContent) {
+                    terminalContent.scrollTop = terminalContent.scrollHeight;
+                }
+                
+                // 清空輸入框
+                this.value = "";
+                this.focus();
+            }
+        });
+    }
+}); // <--- 這裡才是 DOMContentLoaded 的結尾！
+
+// =========================================
+// 5. Cyberpunk 載入畫面淡出控制 (獨立放在最外層)
+// =========================================
+window.addEventListener('load', function() {
+    const loader = document.getElementById('cyber-loader');
+    if (loader) {
+        // 為了讓動畫跑完，稍微延遲 0.8 秒再淡出 (增加儀式感)
+        setTimeout(() => {
+            loader.style.opacity = '0';
+            loader.style.visibility = 'hidden';
+        }, 800);
+    }
+});

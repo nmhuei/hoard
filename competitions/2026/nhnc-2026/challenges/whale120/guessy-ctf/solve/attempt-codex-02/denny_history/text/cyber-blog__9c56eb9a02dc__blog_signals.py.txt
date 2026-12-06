@@ -1,0 +1,19 @@
+<!-- repo=cyber-blog path=blog/signals.py sha=9c56eb9a02dc2bb141abbc602f33b2dce4e9a9a9 reason=head_or_interesting_path -->
+# blog/signals.py
+from django.contrib.auth.signals import user_logged_in
+from django.dispatch import receiver
+from .models import LoginLog
+
+@receiver(user_logged_in)
+def log_user_login(sender, request, user, **kwargs):
+    # 取得 IP
+    x_forwarded_for = request.META.get('HTTP_X_FORWARDED_FOR')
+    if x_forwarded_for:
+        ip = x_forwarded_for.split(',')[0]
+    else:
+        ip = request.META.get('REMOTE_ADDR')
+
+    # 取得瀏覽器資訊
+    agent = request.META.get('HTTP_USER_AGENT', '')
+
+    LoginLog.objects.create(user=user, ip_address=ip, user_agent=agent)

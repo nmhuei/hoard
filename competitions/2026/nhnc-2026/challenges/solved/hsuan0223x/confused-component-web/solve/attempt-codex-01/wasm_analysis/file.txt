@@ -1,0 +1,1 @@
+/work/solve/attempt-codex-01/direct_semicolon/12.body: WebAssembly (wasm) binary module version 0x1 (MVP)

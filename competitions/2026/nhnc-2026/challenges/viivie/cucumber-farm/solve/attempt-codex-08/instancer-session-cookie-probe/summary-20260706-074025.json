@@ -1,0 +1,239 @@
+{
+  "started_at": "2026-07-06T07:40:25+0800",
+  "source_facts": {
+    "config": {
+      "has_crypto_rand_secret": true,
+      "has_cookie_store": false,
+      "has_session_env_name": true
+    },
+    "main": {
+      "has_crypto_rand_secret": false,
+      "has_cookie_store": true,
+      "has_session_env_name": false
+    }
+  },
+  "token_source": "/work/.token <redacted:69>",
+  "rows": [
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 173.57,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "body_sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "flags": [],
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82"
+    },
+    {
+      "method": "POST",
+      "path": "/destroy",
+      "status": 200,
+      "elapsed_ms": 362.27,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "body_sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "flags": [],
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82"
+    },
+    {
+      "method": "POST",
+      "path": "/create",
+      "status": 500,
+      "elapsed_ms": 522.72,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "body_len": 52,
+      "body_sha256": "e453fdd5513bfdac62feb4de80830ab316d8b57ec61f0bff713b4c45089c0437",
+      "flags": [],
+      "markers": [
+        "Internal server error"
+      ],
+      "preview": "{\"code\":500,\"data\":\"\",\"msg\":\"Internal server error\"}"
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 145.91,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "body_sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "flags": [],
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82"
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 138.57,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "body_sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "flags": [],
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82"
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 242.01,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "body_sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "flags": [],
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82"
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 139.26,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "body_sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "flags": [],
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82"
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 143.9,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "body_sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "flags": [],
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82"
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 236.01,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "body_sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "flags": [],
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82"
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 133.51,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "body_sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "flags": [],
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82"
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 144.93,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "body_sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "flags": [],
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82"
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 244.64,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_len": 2281,
+      "body_sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "flags": [],
+      "markers": [
+        "CTF-Instancer",
+        "Captcha"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;\" aria-hidden=\"true\"><path d=\"M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z\"/><path d=\"M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82"
+    }
+  ],
+  "interesting": [
+    {
+      "method": "POST",
+      "path": "/create",
+      "status": 500,
+      "set_cookie": null,
+      "location": null,
+      "markers": [
+        "Internal server error"
+      ],
+      "body_len": 52,
+      "error": null
+    }
+  ],
+  "conclusion": [
+    "Public CTF-Instancer source generates the Gin cookie signing key with crypto/rand at startup.",
+    "Live root/destroy/create responses are checked for Set-Cookie/debug/accesspoint behavior and raw cookie acceptance."
+  ]
+}

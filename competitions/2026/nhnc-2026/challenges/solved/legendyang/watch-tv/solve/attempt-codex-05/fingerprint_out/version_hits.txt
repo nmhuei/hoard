@@ -1,0 +1,1000 @@
+                                                              : Qt.rgba(control.palette.accent.r, control.palette.accent.g, control.palette.accent.b, 0.9020)
+                                                              : control.pressed ? Qt.rgba(control.palette.accent.r, control.palette.accent.g, control.palette.accent.b, 0.8)
+                                                              ? Application.styleHints.accessibility.contrastPreference === Qt.HighContrast
+                                                     InputContext.uppercase ? Qt.ShiftModifier : 0)
+                                                : Qt.rgba(control.palette.text.r, control.palette.text.g, control.palette.text.b, 0.7725)
+                                                ? Qt.rgba(control.palette.text.r, control.palette.text.g, control.palette.text.b, 0.62)
+                                         Qt.inputMethod.cursorRectangle.y + (Qt.inputMethod.cursorRectangle.height / 2) > (parent.height / 2) &&
+                                         Qt.inputMethod.cursorRectangle.y + Qt.inputMethod.cursorRectangle.height + (currentItem.height * 2) > parent.height
+                                        : Application.styleHints.accessibility.contrastPreference === Qt.HighContrast
+                                        : Application.styleHints.colorScheme === Qt.Dark ? "black" : "white"
+                                       : Qt.darker(Fusion.tabFrameColor(control.palette), 1.08)
+                                       : Qt.darker(Fusion.tabFrameColor(control.palette), 1.16)
+                                       Qt.lighter(Fusion.outline(control.palette), 1.4), 60)
+                                       qt_binormal,
+                                       qt_cameraPosition,
+                                       qt_cameraPosition[qt_viewIndex],
+                                       qt_heightAmount,
+                                       qt_material_properties4.y,
+                                       qt_material_properties4.z);
+                                       qt_tangent,
+                                       qt_varWorldPos, 
+                                       qt_world_normal,
+                                       || event.key === Qt.Key_A) {
+                                       || event.key === Qt.Key_D) {
+                                      : Application.styleHints.colorScheme === Qt.Light ? "#37000000" : "#28FFFFFF"
+                                      : Application.styleHints.colorScheme === Qt.Light ? "#9C000000" : "#9CFFFFFF"
+                                      : Qt.darker(control.palette.window, 1.5)
+                                      : Qt.lighter(Fusion.outline(control.palette), 1.1)
+                                      : Qt.point(0, 0) // maybe the delegate wasn't loaded yet
+                                      ? Qt.point((tableView.contentX - currentItem.x + tableView.jumpLocationMargin.x) / root.renderScale,
+                                    Qt.openUrlExternally(url)
+                                    if (key && key.functionKey && key.key !== Qt.Key_Context1)
+                                    keyboardInputArea.navigationCursor !== Qt.point(-1, -1))
+                                    wordCandidateView.effectiveLayoutDirection == Qt.LeftToRight ?
+                                   : control.first.pressed ? Qt.rgba(control.palette.accent.r, control.palette.accent.g, control.palette.accent.b, 0.8)
+                                   : control.pressed ? Qt.rgba(control.palette.accent.r, control.palette.accent.g, control.palette.accent.b, 0.8)
+                                   : control.second.pressed ? Qt.rgba(control.palette.accent.r, control.palette.accent.g, control.palette.accent.b, 0.8)
+                                InputContext.inputEngine.virtualKeyClick(key.key, InputContext.uppercase ? key.text.toUpperCase() : key.text, InputContext.uppercase ? Qt.ShiftModifier : 0)
+                                InputContext.inputEngine.virtualKeyPress(key.key, key.uppercased ? key.text.toUpperCase() : key.text, key.uppercased ? Qt.ShiftModifier : 0, key.repeat && !dragSymbolMode)
+                                InputContext.inputEngine.virtualKeyRelease(key.key, key.uppercased ? key.text.toUpperCase() : key.text, key.uppercased ? Qt.ShiftModifier : 0)
+                                Qt.openUrlExternally(url)
+                                const centroidOnPage = Qt.point(centroidInPoints.x * root.renderScale * ratio, centroidInPoints.y * root.renderScale * ratio)
+                                if (key && key.key === Qt.Key_Context1) {
+                                keyboardInputArea.navigationCursor = Qt.point(-1, -1)
+                                navigationCursor = Qt.point(0, height / 2)
+                                navigationCursor = Qt.point(width / 2, 0)
+                                navigationCursor = Qt.point(width / 2, height / 2)
+                                navigationCursor = Qt.point(width / 2, height)
+                                navigationCursor = Qt.point(width, height / 2)
+                               : Application.styleHints.colorScheme === Qt.Light ? "#06000000" : "#19000000"
+                               : control.hovered ? Application.styleHints.colorScheme === Qt.Light ? "#0F000000" : "#0BFFFFFF"
+                               : control.pressed ? Application.styleHints.colorScheme === Qt.Light ? "#18000000" : "#12FFFFFF"
+                               qt_attenuationColor,
+                               qt_attenuationDistance,
+                               qt_clearcoatF0,
+                               qt_clearcoatF90,
+                               qt_clearcoatNormal,
+                               qt_clearcoatRoughness,
+                               qt_customBaseColor,
+                               qt_customShared,
+                               qt_customSpecularAmount,
+                               qt_diffuseColor.rgb,
+                               qt_f0,
+                               qt_f90);
+                               qt_global_clearcoat,
+                               qt_global_transmission,
+                               qt_iOR,
+                               qt_metalnessAmount,
+                               qt_roughnessAmount,
+                               qt_specularAmount,
+                               qt_specularTint,
+                               qt_thicknessFactor,
+                               qt_transmissionFactor,
+                               qt_varWorldPos,
+                               qt_view_vector,
+                               qt_world_normal.xyz,
+                              QtVirtualKeyboard.KeyboardFunctionKeys.Language
+                            Layout.alignment: Qt.AlignLeft | Qt.AlignTop
+                            Layout.alignment: Qt.AlignRight | Qt.AlignTop
+                            color: Qt.rgba(control.color.r,
+                            color: Qt.rgba(control.color.r, control.color.g, control.color.b, 1)
+                            const centroidInPoints = Qt.point(pinch.centroid.position.x / root.renderScale,
+                            if (event.key === Qt.Key_Space) {
+                            if (event.key === Qt.Key_Up) {
+                            if (initialKey.keyType === QtVirtualKeyboard.KeyType.FlickKey) {
+                            if (keyboard.activeKey.keyType === QtVirtualKeyboard.KeyType.FlickKey)
+                            navigationCursor = Qt.point(x, y)
+                            qtest_runBenchmarkFunction(prop, row)
+                            qtest_runFunction(prop, row)
+                            resizableColumns: false // otherwise QTBUG-111013 happens
+                            } else if (event.key === Qt.Key_Down) {
+                            } else if (event.key === Qt.Key_Left
+                            } else if (event.key === Qt.Key_Right
+                            } else if (event.key === Qt.Key_S) {
+                           qtest_results.warn("no data supplied for " + prop + "() by " + datafunc + "()"
+                           qtest_runFunction(prop, null, isBenchmark)
+                           they are properly folded, so that a parser won't
+                          : Qt.rect(0, 0, 0, 0)
+                          ? Qt.rect(0, -root.radius, width, root._paddedTexHeight)
+                          Qt.styleHints.accessibility.contrastPreference === Qt.HighContrast ?
+                          in a short Python int on the box where the pickle
+                        : Qt.rgba(control.palette.buttonText.r, control.palette.buttonText.g, control.palette.buttonText.b, 0.7725))
+                        ? Qt.rgba(1, 1, 1, 0.7) : Qt.rgba(0, 0, 0, 0.5)
+                        ? Qt.rgba(control.palette.buttonText.r, control.palette.buttonText.g, control.palette.buttonText.b, 0.62)
+                        Carp::croak('json text or perl structure exceeds maximum nesting level (max_depth set too low?)');
+                        Qt.openUrlExternally(url)
+                        const centroidOnPage = Qt.point(centroidInPoints.x * root.renderScale * ratio, centroidInPoints.y * root.renderScale * ratio)
+                        if (!keyboard.navigationModeActive || keyboard.navigationCursor === Qt.point(-1, -1)) {
+                        if (wordCandidateView.effectiveLayoutDirection == Qt.LeftToRight &&
+                        qtest_results.dataTag = ""
+                        qtest_results.dataTag = row.tag
+                        qtest_results.skipped = false
+                        scale: Qt.size(paper.pageScale, paper.pageScale)
+                        typeFilter: "QtQuick3D.Texture"
+                        } else if (activeKey && activeKey.keyType === QtVirtualKeyboard.KeyType.FlickKey) {
+                        } else if (wordCandidateView.effectiveLayoutDirection == Qt.RightToLeft &&
+                       Python 3.12 or higher, the default is 'meson'.
+                       Qt.rect(0, 0, width, height)
+                       Qt.rect(keyboard.x,
+                       drag.accept(Qt.LinkAction)
+                      (Qt.styleHints.accessibility.contrastPreference == Qt.HighContrast) ? 1 : 0
+                      Qt.styleHints.accessibility.contrastPreference == Qt.HighContrast ? 1 : 0
+                      Qt.styleHints.accessibility.contrastPreference === Qt.HighContrast ? 1 : 0
+                    # only works with Perl 5.18+
+                    : (Application.styleHints.colorScheme === Qt.Dark ? "black" : "white")
+                    : (Application.styleHints.colorScheme === Qt.Light
+                    : Qt.rect(0, 0, 0, 0)
+                    ? Application.styleHints.colorScheme == Qt.Light
+                    ? Application.styleHints.colorScheme === Qt.Light
+                    ? Qt.rect(-root.radius, 0, root._paddedTexWidth, parent.height)
+                    ? Qt.rgba(1, 1, 1, 0.5302)
+                    Python will use the official U+FFFD REPLACEMENT
+                    Qt.quit()
+                    Qt.rect(0, 0, 0, 0)
+                    Qt.rect(traceInputArea.x + traceInputArea.anchors.leftMargin,
+                    acceptedButtons: Qt.LeftButton
+                    case Qt.ControlModifier:
+                    case Qt.NoModifier:
+                    case Qt.ShiftModifier:
+                    color: !control.checked ? "transparent" : Application.styleHints.colorScheme === Qt.Light ? "#0F000000" : "#12FFFFFF"
+                    color: !control.checked ? "transparent" : Application.styleHints.colorScheme === Qt.Light ? "#29000000" : "#18FFFFFF"
+                    color: Application.styleHints.colorScheme == Qt.Light ? "#9C000000" : "#9AFFFFFF"
+                    color: Application.styleHints.colorScheme === Qt.Light ? "#9C000000" : "#9AFFFFFF"
+                    color: Qt.lighter(Fusion.highlight(control.palette), 1.2)
+                    color: Qt.rgba(0, 0, 0, 0.05)
+                    color: Qt.rgba(76 / 255, 134 / 255, 191 / 255, 0.25)
+                    const centroidInPoints = Qt.point(pinch.centroid.position.x / root.renderScale,
+                    if (!languagePopupListActive && keyboardInputArea.navigationCursor !== Qt.point(-1, -1))
+                    if (keyboardInputArea.navigationCursor !== Qt.point(-1, -1))
+                    inputMethodHints: Qt.ImhFormattedNumbersOnly
+                    languagePopupList.anchors.leftMargin = Qt.binding(function() {
+                    languagePopupList.anchors.leftMargin = Qt.binding(function() {return Math.round((keyboard.width - languagePopupList.width) / 2)})
+                    languagePopupList.anchors.topMargin = Qt.binding(function() {return Math.round((keyboard.height - languagePopupList.height) / 2)})
+                    languagePopupList.anchors.topMargin = Qt.binding(function() {return Math.round(keyboard.mapFromItem(parentItem, 0, -languagePopupList.height).y)})
+                    let caseFuncName = qtest_results.functionsToRun[index]
+                    let success = qtest_runInternal(prop, arg)
+                    let table = qtest_testCaseResult
+                    let tagName = qtest_results.tagsToRun[index]
+                    multiSoundEffect = Qt.createQmlObject('import QtQuick; import QtQuick.VirtualKeyboard; MultiSoundEffect {}', soundEffect)
+                    placeholderText: qsTr("Qt Lightmapper")
+                    property point navigationCursor: Qt.point(-1, -1)
+                    qtest_fail("No id given to TouchEventSequence::move", 1);
+                    qtest_fail("No id given to TouchEventSequence::press", 1);
+                    qtest_fail("No id given to TouchEventSequence::release", 1);
+                    qtest_fail("No id given to TouchEventSequence::stationary", 1);
+                    qtest_results.clearTestTable()
+                    qtest_results.finishTestData()
+                    qtest_results.initTestTable()
+                    qtest_results.nextBenchmark()
+                    qtest_results.startBenchmark(TestResult.RepeatUntilValidMeasurement, qtest_results.dataTag)
+                    qtest_results.startBenchmark(TestResult.RunOnce, qtest_results.dataTag)
+                    qtest_results.stopLogging()
+                    readonly property QtObject background: QtObject {
+                    readonly property QtObject contentItem: QtObject {
+                    readonly property QtObject first_handle: QtObject {
+                    readonly property QtObject groove: QtObject {
+                    readonly property QtObject handle: QtObject {
+                    readonly property QtObject handle_background: QtObject {
+                    readonly property QtObject icon: QtObject {
+                    readonly property QtObject indicator1: QtObject {
+                    readonly property QtObject indicator2: QtObject {
+                    readonly property QtObject indicator: QtObject {
+                    readonly property QtObject indicator_down_background: QtObject {
+                    readonly property QtObject indicator_down_icon: QtObject {
+                    readonly property QtObject indicator_up_background: QtObject {
+                    readonly property QtObject indicator_up_icon: QtObject {
+                    readonly property QtObject label: QtObject {
+                    readonly property QtObject label_background: QtObject {
+                    readonly property QtObject label_contentItem: QtObject {
+                    readonly property QtObject label_text: QtObject {
+                    readonly property QtObject popup_background: QtObject {
+                    readonly property QtObject popup_contentItem: QtObject {
+                    readonly property QtObject second_handle: QtObject {
+                    readonly property QtObject tabButton1: QtObject {
+                    readonly property QtObject tabButton2: QtObject {
+                    readonly property QtObject textInput: QtObject {
+                    readonly property QtObject toolButton1: QtObject {
+                    readonly property QtObject toolButton2: QtObject {
+                    readonly property QtObject track: QtObject {
+                    return Application.styleHints.colorScheme === Qt.Dark ? "black" : "white"
+                    return Qt.tint(control.palette.accent, Color.transparent("white", 0.1))
+                    return Qt.tint(control.palette.accent, Color.transparent("white", 0.2))
+                    scale: Qt.size(image.pageScale, image.pageScale)
+                    scope: "Qt"
+                    source: "qrc:/qt-project.org/imports/QtQuick/Dialogs/quickimpl/images/checkers.png"
+                    typeFilter: "QtQuick3D.BakedLightmap"
+                    typeFilter: "QtQuick3D.Camera"
+                    typeFilter: "QtQuick3D.CubeMapTexture"
+                    typeFilter: "QtQuick3D.DebugSettings"
+                    typeFilter: "QtQuick3D.Effect"
+                    typeFilter: "QtQuick3D.Fog"
+                    typeFilter: "QtQuick3D.Geometry"
+                    typeFilter: "QtQuick3D.Instancing"
+                    typeFilter: "QtQuick3D.Lightmapper"
+                    typeFilter: "QtQuick3D.Material"
+                    typeFilter: "QtQuick3D.MorphTarget"
+                    typeFilter: "QtQuick3D.Node"
+                    typeFilter: "QtQuick3D.Particles3D.EmitBurst3D"
+                    typeFilter: "QtQuick3D.Particles3D.Particle3D"
+                    typeFilter: "QtQuick3D.Particles3D.ParticleSystem3D"
+                    typeFilter: "QtQuick3D.Skeleton"
+                    typeFilter: "QtQuick3D.Skin"
+                    typeFilter: "QtQuick3D.Texture"
+                    typeFilter: "QtQuick3D.View3D"
+                    var index = trace.addPoint(Qt.point(touchPoints[i].x, touchPoints[i].y))
+                    var qv = Qt.vector3d(q.x, q.y, q.z)
+                  'program' | 'block data' | 'type' | 'pythonmodule' |
+                  coercion behavior.  Use PYTHONCOERCECLOCALE=warn to request
+                  on Python memory allocators.  Use PYTHONMALLOC=debug to
+                  qt_binormal,
+                  qt_customAttenuationColor,
+                  qt_customAttenuationDistance
+                  qt_customClearcoatAmount,
+                  qt_customClearcoatFresnelBias
+                  qt_customClearcoatFresnelPower,
+                  qt_customClearcoatFresnelScale,
+                  qt_customClearcoatNormal
+                  qt_customClearcoatRoughness,
+                  qt_customEmissiveColor,
+                  qt_customFresnelBias
+                  qt_customFresnelPower,
+                  qt_customFresnelScale,
+                  qt_customIOR,
+                  qt_customMetalnessAmount,
+                  qt_customOcclusionAmount
+                  qt_customSpecularAmount,
+                  qt_customSpecularRoughness,
+                  qt_customThicknessFactor,
+                  qt_customTransmissionFactor,
+                  qt_tangent,
+                  qt_texCoord0,
+                  qt_texCoord1,
+                  qt_view_vector,
+                  qt_world_normal,
+                  { "type": "vec2", "name": "qt_cameraProperties" },
+                  { "type": "vec3", "name": "qt_cameraPosition", "multiview_dependent": true },
+                  { "type": "vec4", "name": "qt_fogColor" },
+                  { "type": "vec4", "name": "qt_fogDepthProperties" },
+                  { "type": "vec4", "name": "qt_fogHeightProperties" },
+                  { "type": "vec4", "name": "qt_fogTransmitProperties" }
+                 QtVirtualKeyboard.KeyboardFunction.ChangeLanguage,
+                 QtVirtualKeyboard.KeyboardFunction.HideInputPanel,
+                 QtVirtualKeyboard.KeyboardFunction.ToggleHandwritingMode,
+                "AA_QtQuickUseDefaultSizePolicy",
+                "AboutQtRole",
+                "ChartThemeQt"
+                "HyperlinkEndIndexChanged",
+                "HyperlinkNumberOfAnchorsChanged",
+                "HyperlinkSelectedLinkChanged",
+                "HyperlinkStartIndexChanged",
+                "MouseEventSynthesizedByQt",
+                "QtGreen",
+                "QtGreenNeon",
+                "QtTextRendering",
+                "ThemeQt",
+                # (but for older perls)
+                # LWP::UserAgent will use proxy from ENV
+                : (Application.styleHints.colorScheme === Qt.Dark ? "black" : "white")
+                : (Application.styleHints.colorScheme === Qt.Light
+                ? Application.styleHints.colorScheme == Qt.Light
+                As part of the `SPEC-007 <https://scientific-python.org/specs/spec-0007/>`_
+                InputContext.priv.previewRectangle = Qt.binding(function() {return previewRect})
+                Layout.alignment: Qt.AlignLeft
+                Layout.alignment: Qt.AlignRight
+                Layout.alignment: Qt.AlignTop
+                Layout.alignment: Qt.AlignVCenter
+                Python 
+                TestLogger.log_mandatory_test(qtest_testId)
+                TestLogger.log_optional_test(qtest_testId)
+                The "+" operator is deprecated in Qt For Python 6.0 .
+                [ Status => 'Active', Name => 'libwww-perl' ];
+                animDestLast = Qt.vector3d(0, 0, 0)
+                border.color: Application.styleHints.colorScheme === Qt.Light ? control.palette.midlight : Color.transparent(control.palette.shadow, 0.2)
+                border.color: Qt.darker(control.palette.light)
+                color: !control.checked ? "transparent" : Application.styleHints.colorScheme == Qt.Light ? "#0F000000" : "#12FFFFFF"
+                color: !control.checked ? "transparent" : Application.styleHints.colorScheme == Qt.Light ? "#29000000" : "#18FFFFFF"
+                color: !control.checked ? Application.styleHints.accessibility.contrastPreference === Qt.HighContrast
+                color: Application.styleHints.colorScheme === Qt.Light ? "white" : Qt.tint(control.palette.window, Color.transparent("white", 0.05))
+                color: Color.transparent(Qt.lighter(Fusion.highlight(control.palette), 1.2), 160 / 255)
+                color: Qt.alpha(Qt.lighter(indicator.control.palette.active.highlight, 1.2),
+                color: Qt.alpha(indicator.control.palette.active.highlight,
+                color: Qt.lighter(Fusion.highlight(groove.control.palette), 1.2)
+                color: Qt.lighter(control.palette.window, 1.04)
+                color: Qt.rgba(1,1,1,1)
+                color: Qt.rgba(stylePalette.blue.r, stylePalette.blue.g, stylePalette.blue.b, z + 1 * 0.5)
+                color: Qt.rgba(stylePalette.green.r, stylePalette.green.g, stylePalette.green.b, z + 1 * 0.5)
+                color: Qt.rgba(stylePalette.red.r, stylePalette.red.g, stylePalette.red.b, z + 1 * 0.5)
+                color: control.checked ? Qt.lighter(Fusion.tabFrameColor(control.palette), 1.04)
+                const currentLocation = Qt.point((root.contentX + root.width / 2) / root.renderScale,
+                const rectPx = Qt.rect(current.location.x * root.renderScale - tableView.jumpLocationMargin.x,
+                const rectPx = Qt.rect(rectPts.x * root.renderScale - tableView.jumpLocationMargin.x,
+                else if (Qt.styleHints.accessibility.contrastPreference !== Qt.HighContrast)
+                endPoint: Qt.vector2d(positiveX.x + ballBackground.subBallHalfWidth, positiveX.y + ballBackground.subBallHalfWidth)
+                endPoint: Qt.vector2d(positiveY.x + ballBackground.subBallHalfWidth, positiveY.y + ballBackground.subBallHalfWidth)
+                endPoint: Qt.vector2d(positiveZ.x + ballBackground.subBallHalfWidth, positiveZ.y + ballBackground.subBallHalfWidth)
+                float qt_Opacity;
+                for (let index in qtest_results.functionsToRun) {
+                fragColor *= qt_Opacity;
+                fragColor *= weight * qt_Opacity;
+                func.connect(spy.qtest_activated)
+                highp vec4 sample = texture2D(texture, qt_TexCoord0) * qt_Opacity;
+                icon.source: "qrc:/qt-project.org/imports/QtQuick/Dialogs/quickimpl/images/eye-dropper.png"
+                if (!TestLogger.log_complete_test(qtest_testId)) {
+                if (Application.styleHints.accessibility.contrastPreference === Qt.HighContrast) {
+                if (control.checkState === Qt.PartiallyChecked)
+                if (control.checkState === Qt.Unchecked)
+                if (keyboardInputArea.navigationCursor !== Qt.point(-1, -1))
+                if (qtest_results.skipped)
+                if (qtest_runInternal(datafunc)) {
+                image.sourceSize = Qt.size(0, height)
+                image.sourceSize = Qt.size(0, width)
+                image.sourceSize = Qt.size(height, 0)
+                image.sourceSize = Qt.size(width, 0)
+                initialPosition: Qt.vector3d(-1, 0, 0)
+                initialPosition: Qt.vector3d(0, -1, 0)
+                initialPosition: Qt.vector3d(0, 0, -1)
+                initialPosition: Qt.vector3d(0, 0, 1)
+                initialPosition: Qt.vector3d(0, 1, 0)
+                initialPosition: Qt.vector3d(1, 0, 0)
+                inputContext.setSelectionOnFocusObject(Qt.point(xx, yy), Qt.point(x2, y2))
+                inputContext.setSelectionOnFocusObject(Qt.point(xx,yy), Qt.point(x2,y2))
+                interval: Qt.styleHints.cursorFlashTime / 2
+                key: Qt.Key_E
+                key: Qt.Key_Q
+                key: Qt.Key_R
+                key: Qt.Key_T
+                key: Qt.Key_W
+                key: Qt.Key_Y
+                keyClick(Qt.Key_Left)
+                let velocity = Qt.vector3d(0, 0, 0)
+                locales.push({locale:Qt.locale(layoutFolder), index:localeIndices[i], name:layoutFolder})
+                map.animDest = Qt.vector3d(0, 0, 0)
+                maskSteps += "shift *= texture(maskSource, qt_TexCoord0).a;\n"
+                mat4 qt_Matrix;
+                onAccepted: Qt.quit()
+                onRejected: Qt.quit()
+                prevFunc.disconnect(spy.qtest_activated)
+                property var initialPosition: Qt.vector3d(0, 0, 0)
+                qtest_fail("TypeError: %1 requires an Item or Window type".arg(method), 2);
+                qtest_fail("window not shown", 2)
+                qtest_prevSignalName = signalName
+                qtest_prevTarget = target
+                qtest_results.fail("Could not find test functions: " + missingTests, "", 0)
+                qtest_results.fail("Uncaught exception: " + e.message,
+                qtest_results.finishTestDataCleanup()
+                qtest_results.stopBenchmark()
+                qtest_results.testCaseName = ""
+                qtest_runBenchmarkFunction(prop, null, isBenchmark)
+                qtest_runFunction(prop, null, isBenchmark)
+                qtest_runInternal("cleanup")
+                qtest_runInternal("init")
+                readonly property QtObject atlimit: QtObject {
+                readonly property QtObject checked: QtObject {
+                readonly property QtObject checked_disabled: QtObject {
+                readonly property QtObject checked_hovered: QtObject {
+                readonly property QtObject checked_pressed: QtObject {
+                readonly property QtObject delegate_current: QtObject {
+                readonly property QtObject delegate_current_hovered: QtObject {
+                readonly property QtObject delegate_current_pressed: QtObject {
+                readonly property QtObject delegate_pressed: QtObject {
+                readonly property QtObject disabled: QtObject {
+                readonly property QtObject disabled_footer: QtObject {
+                readonly property QtObject disabled_indeterminate: QtObject {
+                readonly property QtObject disabled_partiallyChecked: QtObject {
+                readonly property QtObject down_hovered: QtObject {
+                readonly property QtObject down_pressed: QtObject {
+                readonly property QtObject focused: QtObject {
+                readonly property QtObject handle_pressed: QtObject {
+                readonly property QtObject highlighted: QtObject {
+                readonly property QtObject highlighted_hovered: QtObject {
+                readonly property QtObject highlighted_pressed: QtObject {
+                readonly property QtObject hovered: QtObject {
+                readonly property QtObject hovered_open: QtObject {
+                readonly property QtObject hovered_partiallyChecked: QtObject {
+                readonly property QtObject indeterminate: QtObject {
+                readonly property QtObject normal: QtObject {
+                readonly property QtObject normal_footer: QtObject {
+                readonly property QtObject open: QtObject {
+                readonly property QtObject open_pressed: QtObject {
+                readonly property QtObject partiallyChecked: QtObject {
+                readonly property QtObject partiallyChecked_pressed: QtObject {
+                readonly property QtObject pressed: QtObject {
+                readonly property QtObject up_hovered: QtObject {
+                readonly property QtObject up_pressed: QtObject {
+                return "vector3d"; // Qt 3D vector
+                return (Application.styleHints.colorScheme === Qt.Dark && !control.enabled)
+                return Qt.KeyboardModifier(self.value | other.value)
+                return Qt.rgba(control.palette.button.r * 0.97, control.palette.button.g * 0.97, control.palette.button.b * 0.97, 0.3)
+                return Qt.rgba(control.palette.button.r * 0.97, control.palette.button.g * 0.97, control.palette.button.b * 0.97, 0.5)
+                return Qt.tint(control.palette.accent, Color.transparent("black", 0.1))
+                return Qt.tint(control.palette.accent, Color.transparent("black", 0.2))
+                return Qt.vector2d((2.0 * x / width) - 1.0,
+                root.mousePressed(Qt.vector2d(centroid.position.x, centroid.position.y));
+                root.mouseReleased(Qt.vector2d(centroid.position.x, centroid.position.y));
+                root.startPan(Qt.vector2d(centroid.position.x, centroid.position.y));
+                scope: "Qt"
+                shader: "qrc:/qtquick3d_helpers/shaders/ssr_composition.frag"
+                shader: "qrc:/qtquick3d_helpers/shaders/ssr_main.frag"
+                source: "qrc:/qt-project.org/imports/QtQuick/Controls/Fusion/images/progressmask.png"
+                source: "qrc:/qt-project.org/imports/QtQuick/Dialogs/quickimpl/images/checkers.png"
+                source: "qrc:/qt-project.org/imports/QtWebEngine/ControlsDelegates/information.png"
+                source: "qrc:/qt-project.org/imports/QtWebEngine/ControlsDelegates/question.png"
+                sourceRect: Qt.rect(0, 0, control.background.effect.width, control.background.effect.height)
+                sourceRect: Qt.rect(0, 0, control.contentItem.effect.width, control.contentItem.effect.height)
+                sourceSize: Qt.size(root.delegate.icon.width, root.delegate.icon.height)
+                spy.qtest_signalArguments = []
+                spy.qtest_valid = false
+                spy.qtest_valid = true
+                success = qtest_compareInternalArrays(act, exp)
+                success = qtest_compareInternalObjects(act, exp)
+                success = qtest_compareInternalObjects(act, exp) // @todo improve comparison of declarative items
+                tableView.pendingLocation = Qt.point(-1, -1)
+                tableView.positionViewAtCell(0, current.page, TableView.AlignLeft | TableView.AlignTop, Qt.point(0, 0), rectPx)
+                tableView.positionViewAtCell(0, current.page, TableView.Contain, Qt.point(0, 0), rectPx)
+                tableView.positionViewAtRow(current.page, Qt.AlignTop, currentYOffset)
+                text: Qt.formatDateTime(root.delegate.fileModified)
+                text: `Baked with Qt version: ${LightmapFile.qtVersion || "
+                to = Qt.vector3d(vel.x / duration * 100, vel.y / duration * 100, 0)
+                type: "Qt3DAnimation::QAbstractClipBlendNode"
+                type: "Qt3DRender::QAbstractTexture"
+                type: "Qt3DRender::QBlendEquationArguments::Blending"
+                typeFilter: "QtQuick.Item"
+                typeFilter: "QtQuick3D.Buffer"
+                typeFilter: "QtQuick3D.Camera"
+                typeFilter: "QtQuick3D.Command"
+                typeFilter: "QtQuick3D.CubeMapTexture"
+                typeFilter: "QtQuick3D.Geometry"
+                typeFilter: "QtQuick3D.InstanceListEntry"
+                typeFilter: "QtQuick3D.Instancing"
+                typeFilter: "QtQuick3D.Light"
+                typeFilter: "QtQuick3D.Node"
+                typeFilter: "QtQuick3D.Particles3D.Particle3D"
+                typeFilter: "QtQuick3D.Particles3D.ParticleSystem3D"
+                typeFilter: "QtQuick3D.Particles3D.SpriteSequence3D"
+                typeFilter: "QtQuick3D.Pass"
+                typeFilter: "QtQuick3D.SceneEnvironment"
+                typeFilter: "QtQuick3D.Shader"
+                typeFilter: "QtQuick3D.Skeleton"
+                typeFilter: "QtQuick3D.Texture"
+                typeFilter: "QtQuick3D.TextureData"
+                var delta = Qt.vector2d(lastPos.x - currentPos.x,
+                var index = trace.addPoint(Qt.point(touchPoints[i].x, touchPoints[i].y))
+                var soundId = Qt.md5(sound)
+                vec2 texCoord = qt_TexCoord0;
+                vec4 color1 = texture(source, qt_TexCoord0);
+                vec4 color2 = texture(foregroundSource, qt_TexCoord0);
+                velocity = velocity.plus(Qt.vector3d(xDirection.x * delta.x,
+                velocity = velocity.plus(Qt.vector3d(yDirection.x * delta.y,
+                visible: Qt.styleHints.accessibility.contrastPreference === Qt.HighContrast && highlightedItem
+                while (!qtest_results.isBenchmarkDone()) {
+                {"bottom": control.edge === Qt.BottomEdge}
+                {"checked": control.checkState === Qt.Checked},
+                {"horizontal":control.orientation === Qt.Horizontal},
+                {"left": control.edge === Qt.LeftEdge},
+                {"partially-checked": control.checkState === Qt.PartiallyChecked},
+                {"right": control.edge === Qt.RightEdge},
+                {"top": control.edge === Qt.TopEdge},
+                {"vertical": control.orientation === Qt.Vertical},
+                } else if (keyboard.activeKey.key === Qt.Key_Context1 && !keyboard.symbolMode) {
+              (?P<named>zJ)       |   # delimiter and a Python identifier
+              Python implementation of the "DOP853" algorithm originally
+              by TestCase::wait(). Qt cannot give hard guarantees on the drift,
+             "perl.tar.gz"'
+             $self->_decode_error('cannot decode perl-object (package does not exist)') if $@;
+             $self->_decode_error('cannot decode perl-object (package does not have a THAW method)');
+             - qt_calcRGBAvg(texture2D(inSampler, vec2(texCoord.x, texCoord.y)));
+             The format is unique to Python, and shared with the struct
+             can be called from Python. With the -c option the corresponding
+             not make sense in Python 3.
+            !control.enabled && control.checkState !== Qt.Unchecked && "disabled",
+            "Qt.labs.animation/BoundaryRule 1.0",
+            "Qt.labs.animation/BoundaryRule 6.0"
+            "Qt.labs.folderlistmodel/FolderListModel 1.0",
+            "Qt.labs.folderlistmodel/FolderListModel 2.1",
+            "Qt.labs.folderlistmodel/FolderListModel 2.11",
+            "Qt.labs.folderlistmodel/FolderListModel 2.12",
+            "Qt.labs.folderlistmodel/FolderListModel 2.2",
+            "Qt.labs.folderlistmodel/FolderListModel 6.0",
+            "Qt.labs.folderlistmodel/FolderListModel 6.4"
+            "Qt.labs.platform/MenuItem 1.0",
+            "Qt.labs.platform/MenuItem 1.1"
+            "Qt.labs.platform/MenuSeparator 1.0",
+            "Qt.labs.platform/MenuSeparator 1.1"
+            "Qt.labs.platform/SystemTrayIcon 1.0",
+            "Qt.labs.platform/SystemTrayIcon 1.1"
+            "Qt.labs.qmlmodels/DelegateChoice 1.0",
+            "Qt.labs.qmlmodels/DelegateChoice 6.0"
+            "Qt.labs.qmlmodels/DelegateChooser 1.0",
+            "Qt.labs.qmlmodels/DelegateChooser 2.0",
+            "Qt.labs.qmlmodels/DelegateChooser 6.0"
+            "Qt.labs.qmlmodels/TableModel 1.0",
+            "Qt.labs.qmlmodels/TableModel 6.0",
+            "Qt.labs.qmlmodels/TableModel 6.4"
+            "Qt.labs.qmlmodels/TableModelColumn 1.0",
+            "Qt.labs.qmlmodels/TableModelColumn 6.0"
+            "Qt.labs.settings/Settings 1.0",
+            "Qt.labs.settings/Settings 6.0"
+            "Qt.labs.wavefrontmesh/WavefrontMesh 1.0",
+            "Qt.labs.wavefrontmesh/WavefrontMesh 2.0",
+            "Qt.labs.wavefrontmesh/WavefrontMesh 6.0"
+            "Qt3D.Animation/AbstractAnimation 2.9",
+            "Qt3D.Animation/AbstractAnimation 6.0"
+            "Qt3D.Animation/AbstractAnimationClip 2.9",
+            "Qt3D.Animation/AbstractAnimationClip 6.0"
+            "Qt3D.Animation/AbstractChannelMapping 2.10",
+            "Qt3D.Animation/AbstractChannelMapping 6.0"
+            "Qt3D.Animation/AbstractClipAnimator 2.9",
+            "Qt3D.Animation/AbstractClipAnimator 6.0"
+            "Qt3D.Animation/AbstractClipBlendNode 2.9",
+            "Qt3D.Animation/AbstractClipBlendNode 6.0"
+            "Qt3D.Animation/AdditiveClipBlend 2.9",
+            "Qt3D.Animation/AdditiveClipBlend 6.0"
+            "Qt3D.Animation/AnimationClip 2.9",
+            "Qt3D.Animation/AnimationClip 6.0"
+            "Qt3D.Animation/AnimationClipLoader 2.9",
+            "Qt3D.Animation/AnimationClipLoader 6.0"
+            "Qt3D.Animation/AnimationController 2.9",
+            "Qt3D.Animation/AnimationController 6.0"
+            "Qt3D.Animation/AnimationGroup 2.9",
+            "Qt3D.Animation/AnimationGroup 6.0"
+            "Qt3D.Animation/BlendedClipAnimator 2.9",
+            "Qt3D.Animation/BlendedClipAnimator 6.0"
+            "Qt3D.Animation/ChannelMapper 2.9",
+            "Qt3D.Animation/ChannelMapper 6.0"
+            "Qt3D.Animation/ChannelMapping 2.9",
+            "Qt3D.Animation/ChannelMapping 6.0"
+            "Qt3D.Animation/ClipAnimator 2.9",
+            "Qt3D.Animation/ClipAnimator 6.0"
+            "Qt3D.Animation/ClipBlendValue 2.9",
+            "Qt3D.Animation/ClipBlendValue 6.0"
+            "Qt3D.Animation/KeyframeAnimation 2.9",
+            "Qt3D.Animation/KeyframeAnimation 6.0"
+            "Qt3D.Animation/LerpClipBlend 2.9",
+            "Qt3D.Animation/LerpClipBlend 6.0"
+            "Qt3D.Animation/MorphTarget 2.9",
+            "Qt3D.Animation/MorphTarget 6.0"
+            "Qt3D.Animation/MorphingAnimation 2.9",
+            "Qt3D.Animation/MorphingAnimation 6.0"
+            "Qt3D.Animation/SkeletonMapping 2.10",
+            "Qt3D.Animation/SkeletonMapping 6.0"
+            "Qt3D.Animation/VertexBlendAnimation 2.9",
+            "Qt3D.Animation/VertexBlendAnimation 6.0"
+            "Qt3D.Core/AbstractSkeleton 2.10",
+            "Qt3D.Core/AbstractSkeleton 6.0"
+            "Qt3D.Core/Attribute 2.0",
+            "Qt3D.Core/Attribute 2.10",
+            "Qt3D.Core/Attribute 2.11",
+            "Qt3D.Core/Attribute 6.0"
+            "Qt3D.Core/BoundingVolume 2.16",
+            "Qt3D.Core/BoundingVolume 6.0"
+            "Qt3D.Core/Buffer 2.0",
+            "Qt3D.Core/Buffer 2.9",
+            "Qt3D.Core/Buffer 6.0"
+            "Qt3D.Core/BufferBase 2.0",
+            "Qt3D.Core/BufferBase 2.9",
+            "Qt3D.Core/BufferBase 6.0"
+            "Qt3D.Core/EntityLoader 2.0",
+            "Qt3D.Core/EntityLoader 2.12",
+            "Qt3D.Core/EntityLoader 6.0"
+            "Qt3D.Core/Geometry 2.0",
+            "Qt3D.Core/Geometry 2.13",
+            "Qt3D.Core/Geometry 6.0"
+            "Qt3D.Core/NodeInstantiator 2.0",
+            "Qt3D.Core/NodeInstantiator 6.0"
+            "Qt3D.Core/QuaternionAnimation 2.0",
+            "Qt3D.Core/QuaternionAnimation 2.12",
+            "Qt3D.Core/QuaternionAnimation 6.0"
+            "Qt3D.Core/SkeletonLoader 2.10",
+            "Qt3D.Core/SkeletonLoader 6.0"
+            "Qt3D.Core/Transform 2.0",
+            "Qt3D.Core/Transform 2.14",
+            "Qt3D.Core/Transform 6.0"
+            "Qt3D.Extras/ConeGeometry 2.0",
+            "Qt3D.Extras/ConeGeometry 2.13",
+            "Qt3D.Extras/ConeGeometry 6.0"
+            "Qt3D.Extras/ConeGeometryView 2.16",
+            "Qt3D.Extras/ConeGeometryView 6.0"
+            "Qt3D.Extras/CuboidGeometry 2.0",
+            "Qt3D.Extras/CuboidGeometry 2.13",
+            "Qt3D.Extras/CuboidGeometry 6.0"
+            "Qt3D.Extras/CuboidGeometryView 2.16",
+            "Qt3D.Extras/CuboidGeometryView 6.0"
+            "Qt3D.Extras/CylinderGeometry 2.0",
+            "Qt3D.Extras/CylinderGeometry 2.13",
+            "Qt3D.Extras/CylinderGeometry 6.0"
+            "Qt3D.Extras/CylinderGeometryView 2.16",
+            "Qt3D.Extras/CylinderGeometryView 6.0"
+            "Qt3D.Extras/CylinderMesh 2.0",
+            "Qt3D.Extras/CylinderMesh 6.0"
+            "Qt3D.Extras/DiffuseMapMaterial 2.0",
+            "Qt3D.Extras/DiffuseMapMaterial 6.0"
+            "Qt3D.Extras/DiffuseSpecularMapMaterial 2.0",
+            "Qt3D.Extras/DiffuseSpecularMapMaterial 6.0"
+            "Qt3D.Extras/DiffuseSpecularMaterial 2.10",
+            "Qt3D.Extras/DiffuseSpecularMaterial 6.0"
+            "Qt3D.Extras/ExtrudedTextGeometry 2.13",
+            "Qt3D.Extras/ExtrudedTextGeometry 2.9",
+            "Qt3D.Extras/ExtrudedTextGeometry 6.0"
+            "Qt3D.Extras/ExtrudedTextMesh 2.9",
+            "Qt3D.Extras/ExtrudedTextMesh 6.0"
+            "Qt3D.Extras/FirstPersonCameraController 2.0",
+            "Qt3D.Extras/FirstPersonCameraController 6.0"
+            "Qt3D.Extras/ForwardRenderer 2.0",
+            "Qt3D.Extras/ForwardRenderer 6.0"
+            "Qt3D.Extras/GoochMaterial 2.0",
+            "Qt3D.Extras/GoochMaterial 6.0"
+            "Qt3D.Extras/LevelOfDetailLoader 2.9",
+            "Qt3D.Extras/LevelOfDetailLoader 6.0"
+            "Qt3D.Extras/MetalRoughMaterial 2.9",
+            "Qt3D.Extras/MetalRoughMaterial 6.0"
+            "Qt3D.Extras/NormalDiffuseMapAlphaMaterial 2.0",
+            "Qt3D.Extras/NormalDiffuseMapAlphaMaterial 6.0"
+            "Qt3D.Extras/NormalDiffuseMapMaterial 2.0",
+            "Qt3D.Extras/NormalDiffuseMapMaterial 6.0"
+            "Qt3D.Extras/NormalDiffuseSpecularMapMaterial 2.0",
+            "Qt3D.Extras/NormalDiffuseSpecularMapMaterial 6.0"
+            "Qt3D.Extras/OrbitCameraController 2.0",
+            "Qt3D.Extras/OrbitCameraController 6.0",
+            "Qt3D.Extras/OrbitCameraController 6.7"
+            "Qt3D.Extras/PerVertexColorMaterial 2.0",
+            "Qt3D.Extras/PerVertexColorMaterial 6.0"
+            "Qt3D.Extras/PhongAlphaMaterial 2.0",
+            "Qt3D.Extras/PhongAlphaMaterial 6.0"
+            "Qt3D.Extras/PhongMaterial 2.0",
+            "Qt3D.Extras/PhongMaterial 6.0"
+            "Qt3D.Extras/PlaneGeometry 2.0",
+            "Qt3D.Extras/PlaneGeometry 2.13",
+            "Qt3D.Extras/PlaneGeometry 6.0"
+            "Qt3D.Extras/PlaneGeometryView 2.16",
+            "Qt3D.Extras/PlaneGeometryView 6.0"
+            "Qt3D.Extras/SkyboxEntity 2.0",
+            "Qt3D.Extras/SkyboxEntity 6.0"
+            "Qt3D.Extras/SphereGeometry 2.0",
+            "Qt3D.Extras/SphereGeometry 2.13",
+            "Qt3D.Extras/SphereGeometry 6.0"
+            "Qt3D.Extras/SphereGeometryView 2.16",
+            "Qt3D.Extras/SphereGeometryView 6.0"
+            "Qt3D.Extras/SpriteSheet 2.10",
+            "Qt3D.Extras/SpriteSheet 6.0"
+            "Qt3D.Extras/Text2DEntity 2.9",
+            "Qt3D.Extras/Text2DEntity 6.0"
+            "Qt3D.Extras/TextureMaterial 2.0",
+            "Qt3D.Extras/TextureMaterial 6.0"
+            "Qt3D.Extras/TorusGeometry 2.0",
+            "Qt3D.Extras/TorusGeometry 2.13",
+            "Qt3D.Extras/TorusGeometry 6.0"
+            "Qt3D.Extras/TorusGeometryView 2.16",
+            "Qt3D.Extras/TorusGeometryView 6.0"
+            "Qt3D.Render/AlphaCoverage 2.0",
+            "Qt3D.Render/AlphaCoverage 6.0"
+            "Qt3D.Render/BlendEquation 2.0",
+            "Qt3D.Render/BlendEquation 6.0"
+            "Qt3D.Render/BlendEquationArguments 2.0",
+            "Qt3D.Render/BlendEquationArguments 6.0"
+            "Qt3D.Render/BlitFramebuffer 2.10",
+            "Qt3D.Render/BlitFramebuffer 6.0"
+            "Qt3D.Render/BufferCapture 2.9",
+            "Qt3D.Render/BufferCapture 6.0"
+            "Qt3D.Render/Camera 2.0",
+            "Qt3D.Render/Camera 2.14",
+            "Qt3D.Render/Camera 2.9",
+            "Qt3D.Render/Camera 6.0"
+            "Qt3D.Render/CameraLens 2.0",
+            "Qt3D.Render/CameraLens 2.9",
+            "Qt3D.Render/CameraLens 6.0"
+            "Qt3D.Render/CameraSelector 2.0",
+            "Qt3D.Render/CameraSelector 6.0"
+            "Qt3D.Render/ClearBuffers 2.0",
+            "Qt3D.Render/ClearBuffers 6.0"
+            "Qt3D.Render/ComputeCommand 2.0",
+            "Qt3D.Render/ComputeCommand 2.13",
+            "Qt3D.Render/ComputeCommand 6.0"
+            "Qt3D.Render/DebugOverlay 2.16",
+            "Qt3D.Render/DebugOverlay 6.0"
+            "Qt3D.Render/DirectionalLight 2.0",
+            "Qt3D.Render/DirectionalLight 6.0"
+            "Qt3D.Render/DispatchCompute 2.0",
+            "Qt3D.Render/DispatchCompute 6.0"
+            "Qt3D.Render/EnvironmentLight 2.9",
+            "Qt3D.Render/EnvironmentLight 6.0"
+            "Qt3D.Render/FrameGraphNode 2.0",
+            "Qt3D.Render/FrameGraphNode 6.0"
+            "Qt3D.Render/FrustumCulling 2.0",
+            "Qt3D.Render/FrustumCulling 6.0"
+            "Qt3D.Render/GeometryRenderer 2.0",
+            "Qt3D.Render/GeometryRenderer 6.0"
+            "Qt3D.Render/GraphicsApiFilter 2.0",
+            "Qt3D.Render/GraphicsApiFilter 6.0"
+            "Qt3D.Render/LayerFilter 2.0",
+            "Qt3D.Render/LayerFilter 6.0"
+            "Qt3D.Render/LevelOfDetail 2.9",
+            "Qt3D.Render/LevelOfDetail 6.0"
+            "Qt3D.Render/LevelOfDetailSwitch 2.9",
+            "Qt3D.Render/LevelOfDetailSwitch 6.0"
+            "Qt3D.Render/MemoryBarrier 2.9",
+            "Qt3D.Render/MemoryBarrier 6.0"
+            "Qt3D.Render/MultiSampleAntiAliasing 2.0",
+            "Qt3D.Render/MultiSampleAntiAliasing 6.0"
+            "Qt3D.Render/NoDepthMask 2.0",
+            "Qt3D.Render/NoDepthMask 6.0"
+            "Qt3D.Render/ObjectPicker 2.0",
+            "Qt3D.Render/ObjectPicker 2.13",
+            "Qt3D.Render/ObjectPicker 6.0"
+            "Qt3D.Render/PickEvent 2.0",
+            "Qt3D.Render/PickEvent 2.14",
+            "Qt3D.Render/PickEvent 6.0"
+            "Qt3D.Render/PickingProxy 2.16",
+            "Qt3D.Render/PickingProxy 6.0"
+            "Qt3D.Render/PickingSettings 2.0",
+            "Qt3D.Render/PickingSettings 6.0"
+            "Qt3D.Render/PolygonOffset 2.0",
+            "Qt3D.Render/PolygonOffset 6.0"
+            "Qt3D.Render/ProximityFilter 2.10",
+            "Qt3D.Render/ProximityFilter 6.0"
+            "Qt3D.Render/QAbstractTextureImage 2.0",
+            "Qt3D.Render/QAbstractTextureImage 6.0"
+            "Qt3D.Render/QShaderData 2.0",
+            "Qt3D.Render/QShaderData 6.0"
+            "Qt3D.Render/RenderCapabilities 2.15",
+            "Qt3D.Render/RenderCapabilities 6.0"
+            "Qt3D.Render/RenderCapture 2.1",
+            "Qt3D.Render/RenderCapture 2.10",
+            "Qt3D.Render/RenderCapture 2.9",
+            "Qt3D.Render/RenderCapture 6.0"
+            "Qt3D.Render/RenderCaptureReply 2.1",
+            "Qt3D.Render/RenderCaptureReply 6.0"
+            "Qt3D.Render/RenderPassFilter 2.0",
+            "Qt3D.Render/RenderPassFilter 6.0"
+            "Qt3D.Render/RenderSettings 2.0",
+            "Qt3D.Render/RenderSettings 2.15",
+            "Qt3D.Render/RenderSettings 6.0"
+            "Qt3D.Render/RenderState 2.0",
+            "Qt3D.Render/RenderState 6.0"
+            "Qt3D.Render/RenderStateSet 2.0",
+            "Qt3D.Render/RenderStateSet 6.0"
+            "Qt3D.Render/RenderSurfaceSelector 2.0",
+            "Qt3D.Render/RenderSurfaceSelector 6.0"
+            "Qt3D.Render/RenderTarget 2.0",
+            "Qt3D.Render/RenderTarget 6.0"
+            "Qt3D.Render/RenderTargetOutput 2.0",
+            "Qt3D.Render/RenderTargetOutput 6.0"
+            "Qt3D.Render/RenderTargetSelector 2.0",
+            "Qt3D.Render/RenderTargetSelector 6.0"
+            "Qt3D.Render/SceneLoader 2.0",
+            "Qt3D.Render/SceneLoader 2.9",
+            "Qt3D.Render/SceneLoader 6.0"
+            "Qt3D.Render/ScissorTest 2.0",
+            "Qt3D.Render/ScissorTest 6.0"
+            "Qt3D.Render/ScreenRayCaster 2.11",
+            "Qt3D.Render/ScreenRayCaster 6.0"
+            "Qt3D.Render/SeamlessCubemap 2.0",
+            "Qt3D.Render/SeamlessCubemap 6.0"
+            "Qt3D.Render/ShaderDataArray 2.0",
+            "Qt3D.Render/ShaderDataArray 6.0"
+            "Qt3D.Render/ShaderImage 2.14",
+            "Qt3D.Render/ShaderImage 6.0"
+            "Qt3D.Render/ShaderProgram 2.0",
+            "Qt3D.Render/ShaderProgram 2.15",
+            "Qt3D.Render/ShaderProgram 2.9",
+            "Qt3D.Render/ShaderProgram 6.0"
+            "Qt3D.Render/ShaderProgramBuilder 2.10",
+            "Qt3D.Render/ShaderProgramBuilder 2.13",
+            "Qt3D.Render/ShaderProgramBuilder 6.0"
+            "Qt3D.Render/SharedGLTexture 2.13",
+            "Qt3D.Render/SharedGLTexture 6.0"
+            "Qt3D.Render/StencilMask 2.0",
+            "Qt3D.Render/StencilMask 6.0"
+            "Qt3D.Render/StencilOperation 2.0",
+            "Qt3D.Render/StencilOperation 6.0"
+            "Qt3D.Render/StencilOperationArguments 2.0",
+            "Qt3D.Render/StencilOperationArguments 6.0"
+            "Qt3D.Render/StencilTest 2.0",
+            "Qt3D.Render/StencilTest 6.0"
+            "Qt3D.Render/StencilTestArguments 2.0",
+            "Qt3D.Render/StencilTestArguments 6.0"
+            "Qt3D.Render/SubtreeEnabler 2.14",
+            "Qt3D.Render/SubtreeEnabler 6.0"
+            "Qt3D.Render/TechniqueFilter 2.0",
+            "Qt3D.Render/TechniqueFilter 6.0"
+            "Qt3D.Render/Texture 2.0",
+            "Qt3D.Render/Texture 2.13",
+            "Qt3D.Render/Texture 6.0"
+            "Qt3D.Render/Texture1D 2.0",
+            "Qt3D.Render/Texture1D 2.13",
+            "Qt3D.Render/Texture1D 6.0"
+            "Qt3D.Render/Texture1DArray 2.0",
+            "Qt3D.Render/Texture1DArray 2.13",
+            "Qt3D.Render/Texture1DArray 6.0"
+            "Qt3D.Render/Texture2D 2.0",
+            "Qt3D.Render/Texture2D 2.13",
+            "Qt3D.Render/Texture2D 6.0"
+            "Qt3D.Render/Texture2DArray 2.0",
+            "Qt3D.Render/Texture2DArray 2.13",
+            "Qt3D.Render/Texture2DArray 6.0"
+            "Qt3D.Render/Texture2DMultisample 2.0",
+            "Qt3D.Render/Texture2DMultisample 2.13",
+            "Qt3D.Render/Texture2DMultisample 6.0"
+            "Qt3D.Render/Texture2DMultisampleArray 2.0",
+            "Qt3D.Render/Texture2DMultisampleArray 2.13",
+            "Qt3D.Render/Texture2DMultisampleArray 6.0"
+            "Qt3D.Render/Texture3D 2.0",
+            "Qt3D.Render/Texture3D 2.13",
+            "Qt3D.Render/Texture3D 6.0"
+            "Qt3D.Render/TextureBuffer 2.0",
+            "Qt3D.Render/TextureBuffer 2.13",
+            "Qt3D.Render/TextureBuffer 6.0"
+            "Qt3D.Render/TextureCubeMap 2.0",
+            "Qt3D.Render/TextureCubeMap 2.13",
+            "Qt3D.Render/TextureCubeMap 6.0"
+            "Qt3D.Render/TextureCubeMapArray 2.0",
+            "Qt3D.Render/TextureCubeMapArray 2.13",
+            "Qt3D.Render/TextureCubeMapArray 6.0"
+            "Qt3D.Render/TextureImage 2.0",
+            "Qt3D.Render/TextureImage 6.0"
+            "Qt3D.Render/TextureLoader 2.0",
+            "Qt3D.Render/TextureLoader 2.13",
+            "Qt3D.Render/TextureLoader 6.0"
+            "Qt3D.Render/TextureRectangle 2.0",
+            "Qt3D.Render/TextureRectangle 2.13",
+            "Qt3D.Render/TextureRectangle 6.0"
+            "Qt3D.Render/Viewport 2.0",
+            "Qt3D.Render/Viewport 2.9",
+            "Qt3D.Render/Viewport 6.0"
+            "Qt5Compat.GraphicalEffects.private/ShaderBuilder 5.0",
+            "Qt5Compat.GraphicalEffects.private/ShaderBuilder 6.0"
+            "Qt5Compat.GraphicalEffects.private/SourceProxy 5.0",
+            "Qt5Compat.GraphicalEffects.private/SourceProxy 6.0",
+            "Qt5Compat.GraphicalEffects.private/SourceProxy 6.3",
+            "Qt5Compat.GraphicalEffects.private/SourceProxy 6.7"
+            "QtCharts/AbstractAxis 1.0",
+            "QtCharts/AbstractAxis 6.0",
+            "QtCharts/AbstractAxis 6.2"
+            "QtCharts/AbstractBarSeries 1.0",
+            "QtCharts/AbstractBarSeries 6.0"
+            "QtCharts/AbstractSeries 1.0",
+            "QtCharts/AbstractSeries 6.0"
+            "QtCharts/AreaSeries 1.0",
+            "QtCharts/AreaSeries 1.1",
+            "QtCharts/AreaSeries 1.2",
+            "QtCharts/AreaSeries 1.3",
+            "QtCharts/AreaSeries 1.4",
+            "QtCharts/AreaSeries 6.0"
+            "QtCharts/BarCategoriesAxis 1.0",
+            "QtCharts/BarCategoriesAxis 6.0",
+            "QtCharts/BarCategoriesAxis 6.2"
+            "QtCharts/BarCategoryAxis 1.0",
+            "QtCharts/BarCategoryAxis 6.0",
+            "QtCharts/BarCategoryAxis 6.2",
+            "QtCharts/BarModelMapper 1.0",
+            "QtCharts/BarModelMapper 6.0"
+            "QtCharts/BarSeries 1.0",
+            "QtCharts/BarSeries 1.1",
+            "QtCharts/BarSeries 1.2",
+            "QtCharts/BarSeries 6.0"
+            "QtCharts/BarSet 1.0",
+            "QtCharts/BarSet 1.1",
+            "QtCharts/BarSet 1.4",
+            "QtCharts/BarSet 6.0",
+            "QtCharts/BarSet 6.2"
+            "QtCharts/BoxPlotModelMapper 2.0",
+            "QtCharts/BoxPlotModelMapper 6.0"
+            "QtCharts/BoxPlotSeries 1.3",
+            "QtCharts/BoxPlotSeries 1.4",
+            "QtCharts/BoxPlotSeries 2.0",
+            "QtCharts/BoxPlotSeries 6.0"
+            "QtCharts/BoxSet 1.3",
+            "QtCharts/BoxSet 1.4",
+            "QtCharts/BoxSet 6.0"
+            "QtCharts/CandlestickModelMapper 2.2",
+            "QtCharts/CandlestickModelMapper 6.0"
+            "QtCharts/CandlestickSeries 2.2",
+            "QtCharts/CandlestickSeries 6.0"
+            "QtCharts/CandlestickSet 2.2",
+            "QtCharts/CandlestickSet 6.0"
+            "QtCharts/CategoryAxis 1.1",
+            "QtCharts/CategoryAxis 2.1",
+            "QtCharts/CategoryAxis 2.3",
+            "QtCharts/CategoryAxis 6.0",
+            "QtCharts/CategoryAxis 6.2"
+            "QtCharts/ChartView 1.0",
+            "QtCharts/ChartView 1.1",
+            "QtCharts/ChartView 1.2",
+            "QtCharts/ChartView 1.3",
+            "QtCharts/ChartView 2.0",
+            "QtCharts/ChartView 2.1",
+            "QtCharts/ChartView 2.11",
+            "QtCharts/ChartView 2.4",
+            "QtCharts/ChartView 2.7",
+            "QtCharts/ChartView 6.0",
+            "QtCharts/ChartView 6.3",
+            "QtCharts/ChartView 6.7"
+            "QtCharts/DateTimeAxis 1.1",
+            "QtCharts/DateTimeAxis 6.0",
+            "QtCharts/DateTimeAxis 6.2"
+            "QtCharts/DeclarativeAxes 1.0",
+            "QtCharts/DeclarativeAxes 6.0"
+            "QtCharts/HBarModelMapper 1.0",
+            "QtCharts/HBarModelMapper 6.0"
+            "QtCharts/HBoxPlotModelMapper 2.0",
+            "QtCharts/HBoxPlotModelMapper 6.0"
+            "QtCharts/HCandlestickModelMapper 2.2",
+            "QtCharts/HCandlestickModelMapper 6.0"
+            "QtCharts/HPieModelMapper 1.0",
+            "QtCharts/HPieModelMapper 6.0"
+            "QtCharts/HXYModelMapper 1.0",
+            "QtCharts/HXYModelMapper 6.0"
+            "QtCharts/HorizontalBarSeries 1.0",
+            "QtCharts/HorizontalBarSeries 1.1",
+            "QtCharts/HorizontalBarSeries 1.2",
+            "QtCharts/HorizontalBarSeries 6.0"
+            "QtCharts/HorizontalPercentBarSeries 1.0",
+            "QtCharts/HorizontalPercentBarSeries 1.1",
+            "QtCharts/HorizontalPercentBarSeries 1.2",
+            "QtCharts/HorizontalPercentBarSeries 6.0"
+            "QtCharts/HorizontalStackedBarSeries 1.0",
+            "QtCharts/HorizontalStackedBarSeries 1.1",
+            "QtCharts/HorizontalStackedBarSeries 1.2",
+            "QtCharts/HorizontalStackedBarSeries 6.0"
+            "QtCharts/Legend 1.0",
+            "QtCharts/Legend 6.0",
+            "QtCharts/Legend 6.2"
+            "QtCharts/LineSeries 1.0",
+            "QtCharts/LineSeries 1.1",
+            "QtCharts/LineSeries 1.2",
+            "QtCharts/LineSeries 1.3",
+            "QtCharts/LineSeries 2.1",
+            "QtCharts/LineSeries 6.0",
+            "QtCharts/LineSeries 6.2"
+            "QtCharts/LogValueAxis 1.3",
+            "QtCharts/LogValueAxis 6.0",
+            "QtCharts/LogValueAxis 6.2"
+            "QtCharts/PercentBarSeries 1.0",
+            "QtCharts/PercentBarSeries 1.1",
+            "QtCharts/PercentBarSeries 1.2",
+            "QtCharts/PercentBarSeries 6.0"
+            "QtCharts/PieModelMapper 1.0",
+            "QtCharts/PieModelMapper 6.0"
+            "QtCharts/PolarChartView 1.3",
+            "QtCharts/PolarChartView 2.0",
+            "QtCharts/PolarChartView 2.1",
+            "QtCharts/PolarChartView 2.11",
+            "QtCharts/PolarChartView 2.4",
+            "QtCharts/PolarChartView 2.7",
+            "QtCharts/PolarChartView 6.0",
+            "QtCharts/PolarChartView 6.3",
+            "QtCharts/PolarChartView 6.7"
+            "QtCharts/ScatterSeries 1.0",
+            "QtCharts/ScatterSeries 1.1",
+            "QtCharts/ScatterSeries 1.2",
+            "QtCharts/ScatterSeries 1.3",
+            "QtCharts/ScatterSeries 1.4",
+            "QtCharts/ScatterSeries 2.1",
+            "QtCharts/ScatterSeries 6.0",
+            "QtCharts/ScatterSeries 6.2"
+            "QtCharts/SplineSeries 1.0",
+            "QtCharts/SplineSeries 1.1",
+            "QtCharts/SplineSeries 1.2",
+            "QtCharts/SplineSeries 1.3",
+            "QtCharts/SplineSeries 2.1",
+            "QtCharts/SplineSeries 6.0",
+            "QtCharts/SplineSeries 6.2"
+            "QtCharts/StackedBarSeries 1.0",
+            "QtCharts/StackedBarSeries 1.1",
+            "QtCharts/StackedBarSeries 1.2",
+            "QtCharts/StackedBarSeries 6.0"
+            "QtCharts/VBarModelMapper 1.0",
+            "QtCharts/VBarModelMapper 6.0"
+            "QtCharts/VBoxPlotModelMapper 2.0",
+            "QtCharts/VBoxPlotModelMapper 6.0"
+            "QtCharts/VCandlestickModelMapper 2.2",
+            "QtCharts/VCandlestickModelMapper 6.0"
+            "QtCharts/VPieModelMapper 1.0",
+            "QtCharts/VPieModelMapper 6.0"
+            "QtCharts/VXYModelMapper 1.0",
+            "QtCharts/VXYModelMapper 6.0"
+            "QtCharts/ValueAxis 1.0",
+            "QtCharts/ValueAxis 2.3",
+            "QtCharts/ValueAxis 6.0",
+            "QtCharts/ValueAxis 6.2",
+            "QtCharts/ValuesAxis 1.0",

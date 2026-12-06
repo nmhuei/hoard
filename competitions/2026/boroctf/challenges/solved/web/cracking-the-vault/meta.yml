@@ -1,0 +1,6 @@
+name: "Cracking the Vault"
+category: "web"
+status: solved
+tier: T1
+flag: "boroCTF{th3_p@th_l3ss_tr@vers3d}"
+solved_by: user

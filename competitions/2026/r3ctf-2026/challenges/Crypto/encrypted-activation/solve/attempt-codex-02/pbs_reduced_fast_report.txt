@@ -1,0 +1,2 @@
+score=0/5 idx_sign=1 init_sign=-1 ai_sign=1 diff=acc-rot ext=add got=[1, 2, 3, 1, 1]
+score=2/5 idx_sign=1 init_sign=-1 ai_sign=1 diff=acc-rot ext=sub got=[0, 0, 0, 3, 0]

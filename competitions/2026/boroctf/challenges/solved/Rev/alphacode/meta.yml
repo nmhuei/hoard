@@ -1,0 +1,6 @@
+name: "AlphaCode"
+category: "Rev"
+status: solved
+tier: T2
+flag: "boroCTF{r3verse_by_guessncheck}"
+solved_by: user

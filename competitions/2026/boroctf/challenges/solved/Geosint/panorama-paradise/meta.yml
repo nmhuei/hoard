@@ -1,0 +1,6 @@
+name: "Panorama Paradise"
+category: "Geosint"
+status: solved
+tier: T2
+flag: "boroCTF{Argentina,Egypt,India,Australia,Myanmar,Ecuador,Iceland,Kyrgyzstan,Ghana,Russia}"
+solved_by: user

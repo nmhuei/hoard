@@ -1,0 +1,13 @@
+00000000017fe760 sqlite3_exec
+00000000017fedb0 posix_spawn_file_actions_addclose
+00000000017fef10 posix_spawn_file_actions_init
+00000000017ff210 posix_spawn_file_actions_adddup2
+00000000017ff270 posix_spawn_file_actions_addchdir_np
+00000000017ff398 posix_spawn
+00000000017ff4c8 sigprocmask
+00000000017ff538 popen
+00000000017ff910 fork
+00000000017ff980 execvp
+00000000017ffa90 posix_spawnp
+00000000017ffb78 posix_madvise
+00000000017ffbd0 posix_spawn_file_actions_destroy

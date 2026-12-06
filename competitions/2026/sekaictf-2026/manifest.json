@@ -1,0 +1,245 @@
+{
+  "competition": "sekaictf-2026",
+  "platform": "rctf",
+  "source": "https://ctf.sekai.team",
+  "challenges": [
+    {
+      "id": "web_Migurimental",
+      "name": "Migurimental",
+      "category": "web",
+      "points": 50,
+      "solves": 154
+    },
+    {
+      "id": "web_&lt;\\w+",
+      "name": "&lt;\\w+",
+      "category": "web",
+      "points": 50,
+      "solves": 84
+    },
+    {
+      "id": "web_Filtered Reality",
+      "name": "Filtered Reality",
+      "category": "web",
+      "points": 396,
+      "solves": 6
+    },
+    {
+      "id": "web_EnD",
+      "name": "EnD",
+      "category": "web",
+      "points": 212,
+      "solves": 24
+    },
+    {
+      "id": "rev_Untitled Encore",
+      "name": "Untitled Encore",
+      "category": "rev",
+      "points": 50,
+      "solves": 237
+    },
+    {
+      "id": "rev_nevm",
+      "name": "nevm",
+      "category": "rev",
+      "points": 500,
+      "solves": 1
+    },
+    {
+      "id": "rev_mikuprotect",
+      "name": "mikuprotect",
+      "category": "rev",
+      "points": 67,
+      "solves": 55
+    },
+    {
+      "id": "rev_Chibile",
+      "name": "Chibile",
+      "category": "rev",
+      "points": 50,
+      "solves": 77
+    },
+    {
+      "id": "pwn_ppp",
+      "name": "ppp",
+      "category": "pwn",
+      "points": 50,
+      "solves": 242
+    },
+    {
+      "id": "pwn_MTE",
+      "name": "MTE",
+      "category": "pwn",
+      "points": 366,
+      "solves": 8
+    },
+    {
+      "id": "pwn_echo-chamber",
+      "name": "echo-chamber",
+      "category": "pwn",
+      "points": 413,
+      "solves": 5
+    },
+    {
+      "id": "pwn_3in1",
+      "name": "3in1",
+      "category": "pwn",
+      "points": 500,
+      "solves": 1
+    },
+    {
+      "id": "misc_ufo",
+      "name": "ufo",
+      "category": "misc",
+      "points": 50,
+      "solves": 168
+    },
+    {
+      "id": "misc_Survey",
+      "name": "Survey",
+      "category": "misc",
+      "points": 39,
+      "solves": 231
+    },
+    {
+      "id": "misc_skyblock",
+      "name": "skyblock",
+      "category": "misc",
+      "points": 50,
+      "solves": 150
+    },
+    {
+      "id": "misc_SekaiID",
+      "name": "SekaiID",
+      "category": "misc",
+      "points": 50,
+      "solves": 144
+    },
+    {
+      "id": "misc_\u25b6 Sanity Check",
+      "name": "\u25b6 Sanity Check",
+      "category": "misc",
+      "points": 39,
+      "solves": 787
+    },
+    {
+      "id": "misc_pwnable document fabricator",
+      "name": "pwnable document fabricator",
+      "category": "misc",
+      "points": 500,
+      "solves": 0
+    },
+    {
+      "id": "misc_pokemon park revenge",
+      "name": "pokemon park revenge",
+      "category": "misc",
+      "points": 193,
+      "solves": 27
+    },
+    {
+      "id": "misc_pokemon park",
+      "name": "pokemon park",
+      "category": "misc",
+      "points": 181,
+      "solves": 29
+    },
+    {
+      "id": "misc_impossible stego",
+      "name": "impossible stego",
+      "category": "misc",
+      "points": 50,
+      "solves": 290
+    },
+    {
+      "id": "misc_deadgame2",
+      "name": "deadgame2",
+      "category": "misc",
+      "points": 50,
+      "solves": 136
+    },
+    {
+      "id": "game_minions-in-16k",
+      "name": "Minions in 16k",
+      "category": "game",
+      "points": 0,
+      "solves": 242
+    },
+    {
+      "id": "game_Bejeweled",
+      "name": "Bejeweled",
+      "category": "game",
+      "points": 50,
+      "solves": 188
+    },
+    {
+      "id": "game_6-7 Puzzle Hunt",
+      "name": "6-7 Puzzle Hunt",
+      "category": "game",
+      "points": 50,
+      "solves": 360
+    },
+    {
+      "id": "crypto_orbital-strike",
+      "name": "orbital-strike",
+      "category": "crypto",
+      "points": 50,
+      "solves": 88
+    },
+    {
+      "id": "crypto_oneline6ryp7o",
+      "name": "oneline6ryp7o",
+      "category": "crypto",
+      "points": 50,
+      "solves": 418
+    },
+    {
+      "id": "crypto_needLe in a multivariate sekai",
+      "name": "needLe in a multivariate sekai",
+      "category": "crypto",
+      "points": 112,
+      "solves": 43
+    },
+    {
+      "id": "crypto_Iihash",
+      "name": "Iihash",
+      "category": "crypto",
+      "points": 187,
+      "solves": 28
+    },
+    {
+      "id": "crypto_apbq-rsa-iv",
+      "name": "apbq-rsa-iv",
+      "category": "crypto",
+      "points": 327,
+      "solves": 11
+    },
+    {
+      "id": "blockchain_PP Farming 2",
+      "name": "PP Farming 2",
+      "category": "blockchain",
+      "points": 50,
+      "solves": 166
+    },
+    {
+      "id": "blockchain_PP Farming",
+      "name": "PP Farming",
+      "category": "blockchain",
+      "points": 50,
+      "solves": 442
+    },
+    {
+      "id": "blockchain_Outer Stellar",
+      "name": "Outer Stellar",
+      "category": "blockchain",
+      "points": 50,
+      "solves": 129
+    },
+    {
+      "id": "blockchain_Open World",
+      "name": "Open World",
+      "category": "blockchain",
+      "points": 50,
+      "solves": 148
+    }
+  ]
+}

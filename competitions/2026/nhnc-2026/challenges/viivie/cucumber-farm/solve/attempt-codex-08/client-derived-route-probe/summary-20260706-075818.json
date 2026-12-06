@@ -1,0 +1,2516 @@
+{
+  "started_at": "2026-07-06T07:58:18+0800",
+  "paths": [
+    "/",
+    "/.history",
+    "/Mutsumi.ico",
+    "/api/buy-badge",
+    "/api/buy-consumable",
+    "/api/buy-upgrade",
+    "/api/click",
+    "/api/load",
+    "/api/redeem-code",
+    "/api/reset",
+    "/api/save",
+    "/api/state",
+    "/api/trigger-event",
+    "/game.js",
+    "/robots.txt",
+    "/styles.css"
+  ],
+  "sources": {
+    "/": [
+      "explicit"
+    ],
+    "/.history": [
+      "explicit"
+    ],
+    "/Mutsumi.ico": [
+      "explicit"
+    ],
+    "/api/buy-badge": [
+      "explicit",
+      "game.js"
+    ],
+    "/api/buy-consumable": [
+      "explicit",
+      "game.js"
+    ],
+    "/api/buy-upgrade": [
+      "explicit",
+      "game.js"
+    ],
+    "/api/click": [
+      "explicit",
+      "game.js"
+    ],
+    "/api/load": [
+      "explicit",
+      "game.js"
+    ],
+    "/api/redeem-code": [
+      "explicit",
+      "game.js"
+    ],
+    "/api/reset": [
+      "explicit",
+      "game.js"
+    ],
+    "/api/save": [
+      "explicit",
+      "game.js"
+    ],
+    "/api/state": [
+      "explicit",
+      "game.js"
+    ],
+    "/api/trigger-event": [
+      "explicit",
+      "game.js"
+    ],
+    "/game.js": [
+      "explicit"
+    ],
+    "/robots.txt": [
+      "explicit"
+    ],
+    "/styles.css": [
+      "explicit"
+    ]
+  },
+  "hosts": [
+    "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+    "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+    "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+    "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+    "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+    "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+    "chal3.teagod.tech:8001",
+    "example.chal3.teagod.tech:8001",
+    "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+    "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001"
+  ],
+  "rows": [
+    {
+      "host": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 287.38,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "flags": [],
+      "markers": [
+        "CTF-Instancer"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#"
+    },
+    {
+      "host": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/.history",
+      "status": 404,
+      "elapsed_ms": 154.32,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/Mutsumi.ico",
+      "status": 404,
+      "elapsed_ms": 141.11,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/buy-badge",
+      "status": 404,
+      "elapsed_ms": 225.88,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/buy-consumable",
+      "status": 404,
+      "elapsed_ms": 132.9,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/buy-upgrade",
+      "status": 404,
+      "elapsed_ms": 153.35,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/click",
+      "status": 404,
+      "elapsed_ms": 239.31,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/load",
+      "status": 404,
+      "elapsed_ms": 152.24,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/redeem-code",
+      "status": 404,
+      "elapsed_ms": 150.6,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/reset",
+      "status": 404,
+      "elapsed_ms": 284.57,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/save",
+      "status": 404,
+      "elapsed_ms": 154.34,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/state",
+      "status": 404,
+      "elapsed_ms": 147.1,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/trigger-event",
+      "status": 404,
+      "elapsed_ms": 234.42,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/game.js",
+      "status": 404,
+      "elapsed_ms": 133.57,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/robots.txt",
+      "status": 404,
+      "elapsed_ms": 147.67,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/styles.css",
+      "status": 404,
+      "elapsed_ms": 237.52,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 169.14,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "flags": [],
+      "markers": [
+        "CTF-Instancer"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#"
+    },
+    {
+      "host": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/.history",
+      "status": 404,
+      "elapsed_ms": 289.36,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/Mutsumi.ico",
+      "status": 404,
+      "elapsed_ms": 157.46,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/buy-badge",
+      "status": 404,
+      "elapsed_ms": 152.01,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/buy-consumable",
+      "status": 404,
+      "elapsed_ms": 289.94,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/buy-upgrade",
+      "status": 404,
+      "elapsed_ms": 150.89,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/click",
+      "status": 404,
+      "elapsed_ms": 144.5,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/load",
+      "status": 404,
+      "elapsed_ms": 292.16,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/redeem-code",
+      "status": 404,
+      "elapsed_ms": 172.71,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/reset",
+      "status": 404,
+      "elapsed_ms": 297.76,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/save",
+      "status": 404,
+      "elapsed_ms": 142.8,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/state",
+      "status": 404,
+      "elapsed_ms": 143.5,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/trigger-event",
+      "status": 404,
+      "elapsed_ms": 279.53,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/game.js",
+      "status": 404,
+      "elapsed_ms": 156.79,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/robots.txt",
+      "status": 404,
+      "elapsed_ms": 242.62,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/styles.css",
+      "status": 404,
+      "elapsed_ms": 148.86,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 164.97,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "flags": [],
+      "markers": [
+        "CTF-Instancer"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#"
+    },
+    {
+      "host": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/.history",
+      "status": 404,
+      "elapsed_ms": 274.87,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/Mutsumi.ico",
+      "status": 404,
+      "elapsed_ms": 143.26,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/buy-badge",
+      "status": 404,
+      "elapsed_ms": 134.39,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/buy-consumable",
+      "status": 404,
+      "elapsed_ms": 256.87,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/buy-upgrade",
+      "status": 404,
+      "elapsed_ms": 140.68,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/click",
+      "status": 404,
+      "elapsed_ms": 139.41,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/load",
+      "status": 404,
+      "elapsed_ms": 247.06,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/redeem-code",
+      "status": 404,
+      "elapsed_ms": 163.6,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/reset",
+      "status": 404,
+      "elapsed_ms": 287.93,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/save",
+      "status": 404,
+      "elapsed_ms": 142.76,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/state",
+      "status": 404,
+      "elapsed_ms": 131.5,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/api/trigger-event",
+      "status": 404,
+      "elapsed_ms": 252.17,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/game.js",
+      "status": 404,
+      "elapsed_ms": 139.51,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/robots.txt",
+      "status": 404,
+      "elapsed_ms": 136.58,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001",
+      "path": "/styles.css",
+      "status": 404,
+      "elapsed_ms": 1294.09,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 172.07,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "flags": [],
+      "markers": [
+        "CTF-Instancer"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#"
+    },
+    {
+      "host": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/.history",
+      "status": 404,
+      "elapsed_ms": 135.65,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/Mutsumi.ico",
+      "status": 404,
+      "elapsed_ms": 296.02,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/buy-badge",
+      "status": 404,
+      "elapsed_ms": 136.91,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/buy-consumable",
+      "status": 404,
+      "elapsed_ms": 153.05,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/buy-upgrade",
+      "status": 404,
+      "elapsed_ms": 281.82,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/click",
+      "status": 404,
+      "elapsed_ms": 141.66,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/load",
+      "status": 404,
+      "elapsed_ms": 255.46,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/redeem-code",
+      "status": 404,
+      "elapsed_ms": 135.24,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/reset",
+      "status": 404,
+      "elapsed_ms": 143.55,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/save",
+      "status": 404,
+      "elapsed_ms": 245.36,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/state",
+      "status": 404,
+      "elapsed_ms": 168.59,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/trigger-event",
+      "status": 404,
+      "elapsed_ms": 136.44,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/game.js",
+      "status": 404,
+      "elapsed_ms": 275.77,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/robots.txt",
+      "status": 404,
+      "elapsed_ms": 144.6,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/styles.css",
+      "status": 404,
+      "elapsed_ms": 129.18,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 271.49,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "flags": [],
+      "markers": [
+        "CTF-Instancer"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#"
+    },
+    {
+      "host": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/.history",
+      "status": 404,
+      "elapsed_ms": 157.64,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/Mutsumi.ico",
+      "status": 404,
+      "elapsed_ms": 290.34,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/buy-badge",
+      "status": 404,
+      "elapsed_ms": 133.84,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/buy-consumable",
+      "status": 404,
+      "elapsed_ms": 155.36,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/buy-upgrade",
+      "status": 404,
+      "elapsed_ms": 234.25,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/click",
+      "status": 404,
+      "elapsed_ms": 149.25,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/load",
+      "status": 404,
+      "elapsed_ms": 162.02,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/redeem-code",
+      "status": 404,
+      "elapsed_ms": 297.78,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/reset",
+      "status": 404,
+      "elapsed_ms": 139.46,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/save",
+      "status": 404,
+      "elapsed_ms": 298.6,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/state",
+      "status": 404,
+      "elapsed_ms": 146.94,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/trigger-event",
+      "status": 404,
+      "elapsed_ms": 146.86,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/game.js",
+      "status": 404,
+      "elapsed_ms": 233.65,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/robots.txt",
+      "status": 404,
+      "elapsed_ms": 1229.67,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/styles.css",
+      "status": 404,
+      "elapsed_ms": 175.49,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 335.56,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "flags": [],
+      "markers": [
+        "CTF-Instancer"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#"
+    },
+    {
+      "host": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/.history",
+      "status": 404,
+      "elapsed_ms": 161.9,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/Mutsumi.ico",
+      "status": 404,
+      "elapsed_ms": 259.1,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/buy-badge",
+      "status": 404,
+      "elapsed_ms": 141.04,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/buy-consumable",
+      "status": 404,
+      "elapsed_ms": 134.84,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/buy-upgrade",
+      "status": 404,
+      "elapsed_ms": 263.35,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/click",
+      "status": 404,
+      "elapsed_ms": 147.6,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/load",
+      "status": 404,
+      "elapsed_ms": 139.5,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/redeem-code",
+      "status": 404,
+      "elapsed_ms": 302.5,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/reset",
+      "status": 404,
+      "elapsed_ms": 130.89,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/save",
+      "status": 404,
+      "elapsed_ms": 243.13,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/state",
+      "status": 404,
+      "elapsed_ms": 151.89,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/api/trigger-event",
+      "status": 404,
+      "elapsed_ms": 136.68,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/game.js",
+      "status": 404,
+      "elapsed_ms": 234.0,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/robots.txt",
+      "status": 404,
+      "elapsed_ms": 128.68,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001",
+      "path": "/styles.css",
+      "status": 404,
+      "elapsed_ms": 144.36,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "chal3.teagod.tech:8001",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 391.16,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "flags": [],
+      "markers": [
+        "CTF-Instancer"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#"
+    },
+    {
+      "host": "chal3.teagod.tech:8001",
+      "path": "/.history",
+      "status": 404,
+      "elapsed_ms": 158.78,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "chal3.teagod.tech:8001",
+      "path": "/Mutsumi.ico",
+      "status": 404,
+      "elapsed_ms": 290.24,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "chal3.teagod.tech:8001",
+      "path": "/api/buy-badge",
+      "status": 404,
+      "elapsed_ms": 140.99,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "chal3.teagod.tech:8001",
+      "path": "/api/buy-consumable",
+      "status": 404,
+      "elapsed_ms": 132.78,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "chal3.teagod.tech:8001",
+      "path": "/api/buy-upgrade",
+      "status": 404,
+      "elapsed_ms": 253.75,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "chal3.teagod.tech:8001",
+      "path": "/api/click",
+      "status": 404,
+      "elapsed_ms": 120.69,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "chal3.teagod.tech:8001",
+      "path": "/api/load",
+      "status": 404,
+      "elapsed_ms": 146.54,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "chal3.teagod.tech:8001",
+      "path": "/api/redeem-code",
+      "status": 404,
+      "elapsed_ms": 238.04,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "chal3.teagod.tech:8001",
+      "path": "/api/reset",
+      "status": 404,
+      "elapsed_ms": 142.86,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "chal3.teagod.tech:8001",
+      "path": "/api/save",
+      "status": 404,
+      "elapsed_ms": 143.03,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "chal3.teagod.tech:8001",
+      "path": "/api/state",
+      "status": 404,
+      "elapsed_ms": 253.58,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "chal3.teagod.tech:8001",
+      "path": "/api/trigger-event",
+      "status": 404,
+      "elapsed_ms": 138.82,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "chal3.teagod.tech:8001",
+      "path": "/game.js",
+      "status": 404,
+      "elapsed_ms": 140.82,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "chal3.teagod.tech:8001",
+      "path": "/robots.txt",
+      "status": 404,
+      "elapsed_ms": 235.26,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "chal3.teagod.tech:8001",
+      "path": "/styles.css",
+      "status": 404,
+      "elapsed_ms": 143.68,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "example.chal3.teagod.tech:8001",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 436.15,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "flags": [],
+      "markers": [
+        "CTF-Instancer"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#"
+    },
+    {
+      "host": "example.chal3.teagod.tech:8001",
+      "path": "/.history",
+      "status": 404,
+      "elapsed_ms": 151.25,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "example.chal3.teagod.tech:8001",
+      "path": "/Mutsumi.ico",
+      "status": 404,
+      "elapsed_ms": 235.37,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "example.chal3.teagod.tech:8001",
+      "path": "/api/buy-badge",
+      "status": 404,
+      "elapsed_ms": 169.84,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "example.chal3.teagod.tech:8001",
+      "path": "/api/buy-consumable",
+      "status": 404,
+      "elapsed_ms": 148.34,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "example.chal3.teagod.tech:8001",
+      "path": "/api/buy-upgrade",
+      "status": 404,
+      "elapsed_ms": 280.56,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "example.chal3.teagod.tech:8001",
+      "path": "/api/click",
+      "status": 404,
+      "elapsed_ms": 141.75,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "example.chal3.teagod.tech:8001",
+      "path": "/api/load",
+      "status": 404,
+      "elapsed_ms": 136.64,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "example.chal3.teagod.tech:8001",
+      "path": "/api/redeem-code",
+      "status": 404,
+      "elapsed_ms": 239.25,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "example.chal3.teagod.tech:8001",
+      "path": "/api/reset",
+      "status": 404,
+      "elapsed_ms": 144.57,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "example.chal3.teagod.tech:8001",
+      "path": "/api/save",
+      "status": 404,
+      "elapsed_ms": 314.05,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "example.chal3.teagod.tech:8001",
+      "path": "/api/state",
+      "status": 404,
+      "elapsed_ms": 131.22,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "example.chal3.teagod.tech:8001",
+      "path": "/api/trigger-event",
+      "status": 404,
+      "elapsed_ms": 145.96,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "example.chal3.teagod.tech:8001",
+      "path": "/game.js",
+      "status": 404,
+      "elapsed_ms": 234.8,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "example.chal3.teagod.tech:8001",
+      "path": "/robots.txt",
+      "status": 404,
+      "elapsed_ms": 133.2,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "example.chal3.teagod.tech:8001",
+      "path": "/styles.css",
+      "status": 404,
+      "elapsed_ms": 168.64,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 370.84,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "flags": [],
+      "markers": [
+        "CTF-Instancer"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#"
+    },
+    {
+      "host": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/.history",
+      "status": 404,
+      "elapsed_ms": 139.36,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/Mutsumi.ico",
+      "status": 404,
+      "elapsed_ms": 304.31,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/buy-badge",
+      "status": 404,
+      "elapsed_ms": 149.4,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/buy-consumable",
+      "status": 404,
+      "elapsed_ms": 307.18,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/buy-upgrade",
+      "status": 404,
+      "elapsed_ms": 144.21,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/click",
+      "status": 404,
+      "elapsed_ms": 156.42,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/load",
+      "status": 404,
+      "elapsed_ms": 287.24,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/redeem-code",
+      "status": 404,
+      "elapsed_ms": 142.33,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/reset",
+      "status": 404,
+      "elapsed_ms": 134.47,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/save",
+      "status": 404,
+      "elapsed_ms": 250.52,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/state",
+      "status": 404,
+      "elapsed_ms": 144.77,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/api/trigger-event",
+      "status": 404,
+      "elapsed_ms": 147.84,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/game.js",
+      "status": 404,
+      "elapsed_ms": 288.29,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/robots.txt",
+      "status": 404,
+      "elapsed_ms": 137.63,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001",
+      "path": "/styles.css",
+      "status": 404,
+      "elapsed_ms": 249.72,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/",
+      "status": 200,
+      "elapsed_ms": 366.57,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 2281,
+      "sha256": "f12b243cd4dd3fda67eb3d3e76aa8b931889a96850642e519d724f68aeec097b",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "flags": [],
+      "markers": [
+        "CTF-Instancer"
+      ],
+      "preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#"
+    },
+    {
+      "host": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/.history",
+      "status": 404,
+      "elapsed_ms": 294.64,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/Mutsumi.ico",
+      "status": 404,
+      "elapsed_ms": 140.51,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/buy-badge",
+      "status": 404,
+      "elapsed_ms": 241.96,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/buy-consumable",
+      "status": 404,
+      "elapsed_ms": 155.4,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/buy-upgrade",
+      "status": 404,
+      "elapsed_ms": 144.92,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/click",
+      "status": 404,
+      "elapsed_ms": 305.71,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/load",
+      "status": 404,
+      "elapsed_ms": 144.05,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/redeem-code",
+      "status": 404,
+      "elapsed_ms": 298.03,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/reset",
+      "status": 404,
+      "elapsed_ms": 141.28,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/save",
+      "status": 404,
+      "elapsed_ms": 138.47,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/state",
+      "status": 404,
+      "elapsed_ms": 243.17,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/api/trigger-event",
+      "status": 404,
+      "elapsed_ms": 199.56,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/game.js",
+      "status": 404,
+      "elapsed_ms": 153.06,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/robots.txt",
+      "status": 404,
+      "elapsed_ms": 240.41,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    },
+    {
+      "host": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001",
+      "path": "/styles.css",
+      "status": 404,
+      "elapsed_ms": 152.79,
+      "content_type": "text/plain",
+      "body_len": 18,
+      "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "headers": {
+        "Content-Type": "text/plain"
+      },
+      "flags": [],
+      "markers": [],
+      "preview": "404 page not found"
+    }
+  ],
+  "interesting": []
+}

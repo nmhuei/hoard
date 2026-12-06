@@ -1,0 +1,543 @@
+{
+  "hosts": [
+    "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech",
+    "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech",
+    "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech",
+    "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech",
+    "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech",
+    "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech",
+    "chal3.teagod.tech",
+    "f3700970a214334be8045de7253c5b40.chal3.teagod.tech",
+    "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech"
+  ],
+  "dns": {
+    "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech": [
+      "160.30.99.158"
+    ],
+    "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech": [
+      "160.30.99.158"
+    ],
+    "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech": [
+      "160.30.99.158"
+    ],
+    "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech": [
+      "160.30.99.158"
+    ],
+    "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech": [
+      "160.30.99.158"
+    ],
+    "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech": [
+      "160.30.99.158"
+    ],
+    "chal3.teagod.tech": [
+      "160.30.99.158"
+    ],
+    "f3700970a214334be8045de7253c5b40.chal3.teagod.tech": [
+      "160.30.99.158"
+    ],
+    "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech": [
+      "160.30.99.158"
+    ]
+  },
+  "direct": [
+    {
+      "url": "http://0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:32 GMT",
+        "Connection": "close",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "url": "http://0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/api/state",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/.history",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/robots.txt",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001/",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:33 GMT",
+        "Connection": "close",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "url": "http://3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001/api/state",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001/.history",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001/robots.txt",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:34 GMT",
+        "Connection": "close",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "url": "http://581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/api/state",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/.history",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/robots.txt",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:35 GMT",
+        "Connection": "close",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "url": "http://722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/api/state",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/.history",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/robots.txt",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001/",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:35 GMT",
+        "Connection": "close",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "url": "http://9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001/api/state",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001/.history",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001/robots.txt",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:37 GMT",
+        "Connection": "close",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "url": "http://b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/api/state",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/.history",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/robots.txt",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://chal3.teagod.tech:8001/",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:38 GMT",
+        "Connection": "close",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "url": "http://chal3.teagod.tech:8001/api/state",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://chal3.teagod.tech:8001/.history",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://chal3.teagod.tech:8001/robots.txt",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001/",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:39 GMT",
+        "Connection": "close",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "url": "http://f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001/api/state",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001/.history",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001/robots.txt",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001/",
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:40 GMT",
+        "Connection": "close",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "url": "http://fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001/api/state",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001/.history",
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+      "url": "http://fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001/robots.txt",
+      "error": "<HTTPError 404: 'Not Found'>"
+    }
+  ],
+  "host_header": [
+    {
+      "ip": "160.30.99.158",
+      "host_header": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech",
+      "path": "/",
+      "status": 200,
+      "reason": "OK",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:40 GMT",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech",
+      "path": "/api/state",
+      "status": 404,
+      "reason": "Not Found",
+      "headers": {
+        "Content-Type": "text/plain",
+        "Date": "Sun, 05 Jul 2026 22:51:40 GMT",
+        "Content-Length": "18"
+      },
+      "body_sha256_2k": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "body_preview": "404 page not found",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech",
+      "path": "/",
+      "status": 200,
+      "reason": "OK",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:41 GMT",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech",
+      "path": "/api/state",
+      "status": 404,
+      "reason": "Not Found",
+      "headers": {
+        "Content-Type": "text/plain",
+        "Date": "Sun, 05 Jul 2026 22:51:41 GMT",
+        "Content-Length": "18"
+      },
+      "body_sha256_2k": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "body_preview": "404 page not found",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech",
+      "path": "/",
+      "status": 200,
+      "reason": "OK",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:41 GMT",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech",
+      "path": "/api/state",
+      "status": 404,
+      "reason": "Not Found",
+      "headers": {
+        "Content-Type": "text/plain",
+        "Date": "Sun, 05 Jul 2026 22:51:41 GMT",
+        "Content-Length": "18"
+      },
+      "body_sha256_2k": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "body_preview": "404 page not found",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech",
+      "path": "/",
+      "status": 200,
+      "reason": "OK",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:41 GMT",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech",
+      "path": "/api/state",
+      "status": 404,
+      "reason": "Not Found",
+      "headers": {
+        "Content-Type": "text/plain",
+        "Date": "Sun, 05 Jul 2026 22:51:41 GMT",
+        "Content-Length": "18"
+      },
+      "body_sha256_2k": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "body_preview": "404 page not found",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech",
+      "path": "/",
+      "status": 200,
+      "reason": "OK",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:42 GMT",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "9f3700970a214334be8045de7253c5b40.chal3.teagod.tech",
+      "path": "/api/state",
+      "status": 404,
+      "reason": "Not Found",
+      "headers": {
+        "Content-Type": "text/plain",
+        "Date": "Sun, 05 Jul 2026 22:51:42 GMT",
+        "Content-Length": "18"
+      },
+      "body_sha256_2k": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "body_preview": "404 page not found",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech",
+      "path": "/",
+      "status": 200,
+      "reason": "OK",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:42 GMT",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech",
+      "path": "/api/state",
+      "status": 404,
+      "reason": "Not Found",
+      "headers": {
+        "Content-Type": "text/plain",
+        "Date": "Sun, 05 Jul 2026 22:51:42 GMT",
+        "Content-Length": "18"
+      },
+      "body_sha256_2k": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "body_preview": "404 page not found",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "chal3.teagod.tech",
+      "path": "/",
+      "status": 200,
+      "reason": "OK",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:42 GMT",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "chal3.teagod.tech",
+      "path": "/api/state",
+      "status": 404,
+      "reason": "Not Found",
+      "headers": {
+        "Content-Type": "text/plain",
+        "Date": "Sun, 05 Jul 2026 22:51:43 GMT",
+        "Content-Length": "18"
+      },
+      "body_sha256_2k": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "body_preview": "404 page not found",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech",
+      "path": "/",
+      "status": 200,
+      "reason": "OK",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:43 GMT",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "f3700970a214334be8045de7253c5b40.chal3.teagod.tech",
+      "path": "/api/state",
+      "status": 404,
+      "reason": "Not Found",
+      "headers": {
+        "Content-Type": "text/plain",
+        "Date": "Sun, 05 Jul 2026 22:51:43 GMT",
+        "Content-Length": "18"
+      },
+      "body_sha256_2k": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "body_preview": "404 page not found",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech",
+      "path": "/",
+      "status": 200,
+      "reason": "OK",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Sun, 05 Jul 2026 22:51:43 GMT",
+        "Transfer-Encoding": "chunked"
+      },
+      "body_sha256_2k": "66b67050d1cfd8f3313551629d291e78f27eec73afa223496e7c71f1625b6215",
+      "body_preview": "<!DOCTYPE html>\n<head>\n    <title></title>\n    <link rel=\"stylesheet\" href=\"https://cdn.simplecss.org/simple.css\">\n    <style>\n    body {\n        font-family: Menlo, Consolas, Monaco, 'Liberation Mono', 'Lucida Console', monospace;\n    }\n    </style>\n    \n</head>\n<body>\n    <main>\n        <h1></h1>\n        <a href=\"https://github.com/Jimmy01240397/CTF-Instancer\" class=\"github-corner\" aria-label=\"View source on GitHub\"><svg width=\"80\" height=\"80\" viewBox=\"0 0 250 250\" style=\"fill:#151513; color:#",
+      "flags": []
+    },
+    {
+      "ip": "160.30.99.158",
+      "host_header": "fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech",
+      "path": "/api/state",
+      "status": 404,
+      "reason": "Not Found",
+      "headers": {
+        "Content-Type": "text/plain",
+        "Date": "Sun, 05 Jul 2026 22:51:43 GMT",
+        "Content-Length": "18"
+      },
+      "body_sha256_2k": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+      "body_preview": "404 page not found",
+      "flags": []
+    }
+  ],
+  "flags": [],
+  "live_bases": []
+}

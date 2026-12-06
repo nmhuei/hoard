@@ -1,0 +1,120 @@
+{
+  "totalCandidates": 43,
+  "acceptedLabels": [
+    "verifyToken(valid_admin)",
+    "verifyToken(valid_member)",
+    "verifyToken(valid_admin_upper_sig)",
+    "verifyToken(valid_member_standard_b64_with_padding)",
+    "verifyToken(issued_plain_member_with_own_sig)",
+    "verifyToken(issued_plain_admin_with_own_sig)",
+    "verifyToken(issued_role_array_with_own_sig)",
+    "verifyToken(issued_role_object_toString_with_own_sig)",
+    "verifyToken(issued_exp_string_future_with_own_sig)"
+  ],
+  "adminAccepted": [
+    {
+      "label": "verifyToken(valid_admin)",
+      "decoded": "v1|username=whale|role=admin|exp=1783308964",
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783308964"
+      }
+    },
+    {
+      "label": "verifyToken(valid_admin_upper_sig)",
+      "decoded": "v1|username=whale|role=admin|exp=1783308964",
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783308964"
+      }
+    },
+    {
+      "label": "verifyToken(issued_plain_admin_with_own_sig)",
+      "decoded": "v1|username=whale|role=admin|exp=1783308964",
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783308964"
+      }
+    }
+  ],
+  "memberAsAdmin": [],
+  "issueReturns": [
+    {
+      "label": "issueToken(plain_member)",
+      "decoded": "v1|username=reader|role=member|exp=1783308964",
+      "verify": {
+        "username": "reader",
+        "role": "member",
+        "exp": "1783308964"
+      },
+      "error": null
+    },
+    {
+      "label": "issueToken(plain_admin)",
+      "decoded": "v1|username=whale|role=admin|exp=1783308964",
+      "verify": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783308964"
+      },
+      "error": null
+    },
+    {
+      "label": "issueToken(username_inject_role_admin)",
+      "decoded": "v1|username=reader|role=admin|role=member|exp=1783308964",
+      "verify": null,
+      "error": null
+    },
+    {
+      "label": "issueToken(role_inject_username_whale)",
+      "decoded": "v1|username=reader|role=member|username=whale|role=admin|exp=1783308964",
+      "verify": null,
+      "error": null
+    },
+    {
+      "label": "issueToken(role_array)",
+      "decoded": "v1|username=reader|role=admin|exp=1783308964",
+      "verify": {
+        "username": "reader",
+        "role": "admin",
+        "exp": "1783308964"
+      },
+      "error": null
+    },
+    {
+      "label": "issueToken(role_object_toString)",
+      "decoded": "v1|username=reader|role=admin|exp=1783308964",
+      "verify": {
+        "username": "reader",
+        "role": "admin",
+        "exp": "1783308964"
+      },
+      "error": null
+    },
+    {
+      "label": "issueToken(exp_string_future)",
+      "decoded": "v1|username=reader|role=member|exp=1783308964",
+      "verify": {
+        "username": "reader",
+        "role": "member",
+        "exp": "1783308964"
+      },
+      "error": null
+    },
+    {
+      "label": "issueToken(exp_float)",
+      "decoded": "v1|username=reader|role=member|exp=1783308964.9",
+      "verify": null,
+      "error": null
+    },
+    {
+      "label": "issueToken(exp_hex)",
+      "decoded": "v1|username=reader|role=member|exp=0x6a4b22a4",
+      "verify": null,
+      "error": null
+    }
+  ]
+}

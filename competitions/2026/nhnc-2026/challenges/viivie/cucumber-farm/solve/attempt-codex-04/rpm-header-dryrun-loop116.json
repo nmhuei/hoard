@@ -1,0 +1,102 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-rpm-header-payloads/20260706-040154/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP116_RPMHEADER"
+  ],
+  "first": [
+    {
+      "body_len": 2528,
+      "body_sha256": "802f779d35b438c6e6ee9ffce958a82473a78c43e779d9555dff1219a2329eb3",
+      "container_kind": "split_sig_main",
+      "fieldset": "inner",
+      "inner_len": 1264,
+      "inner_rpm_header_rank": 1,
+      "inner_rpm_header_score": 673,
+      "label": "155986_rpm_rpm_full_inner_valid_then_rce_headers_inner_split_sig_main_bare_blob_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_rpm_header",
+      "note": "valid signed sample and RCE material are embedded in RPM lead/signature/main headers and payload bytes to target RPM parser selection bugs",
+      "pattern": "rpm_full_inner_valid_then_rce_headers",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-rpm-header-payloads/20260706-040154/payloads/155986_rpm_rpm_full_inner_valid_then_rce_headers_inner_split_sig_main_bare_blob_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "tag_mode": "blob",
+      "value_mode": "bare"
+    },
+    {
+      "body_len": 2544,
+      "body_sha256": "0bf16a3981f0873934846109d634a287ea202a9ae6d78ef6db4d09d6c0e6c74e",
+      "container_kind": "split_sig_main",
+      "fieldset": "inner",
+      "inner_len": 1272,
+      "inner_rpm_header_rank": 2,
+      "inner_rpm_header_score": 673,
+      "label": "155929_rpm_rpm_full_inner_valid_then_rce_headers_inner_split_sig_main_bare_duplicate_strings_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_rpm_header",
+      "note": "valid signed sample and RCE material are embedded in RPM lead/signature/main headers and payload bytes to target RPM parser selection bugs",
+      "pattern": "rpm_full_inner_valid_then_rce_headers",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-rpm-header-payloads/20260706-040154/payloads/155929_rpm_rpm_full_inner_valid_then_rce_headers_inner_split_sig_main_bare_duplicate_strings_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "tag_mode": "duplicate_strings",
+      "value_mode": "bare"
+    },
+    {
+      "body_len": 2544,
+      "body_sha256": "32ae68aeef248f19b43856f315056900e37e667ea975c393a543e1fbde9ed852",
+      "container_kind": "split_sig_main",
+      "fieldset": "inner",
+      "inner_len": 1272,
+      "inner_rpm_header_rank": 3,
+      "inner_rpm_header_score": 673,
+      "label": "155948_rpm_rpm_full_inner_valid_then_rce_headers_inner_split_sig_main_bare_array_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_rpm_header",
+      "note": "valid signed sample and RCE material are embedded in RPM lead/signature/main headers and payload bytes to target RPM parser selection bugs",
+      "pattern": "rpm_full_inner_valid_then_rce_headers",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-rpm-header-payloads/20260706-040154/payloads/155948_rpm_rpm_full_inner_valid_then_rce_headers_inner_split_sig_main_bare_array_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "tag_mode": "array",
+      "value_mode": "bare"
+    },
+    {
+      "body_len": 2544,
+      "body_sha256": "5d8454a2b2830dd35eebe075b2c01cc10d637068b6f2be5a7adbe4f22d8c8379",
+      "container_kind": "split_sig_main",
+      "fieldset": "inner",
+      "inner_len": 1272,
+      "inner_rpm_header_rank": 4,
+      "inner_rpm_header_score": 673,
+      "label": "155950_rpm_rpm_full_inner_active_next_inner_split_sig_main_bare_array_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_rpm_header",
+      "note": "valid signed sample and RCE material are embedded in RPM lead/signature/main headers and payload bytes to target RPM parser selection bugs",
+      "pattern": "rpm_full_inner_active_next",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-rpm-header-payloads/20260706-040154/payloads/155950_rpm_rpm_full_inner_active_next_inner_split_sig_main_bare_array_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "tag_mode": "array",
+      "value_mode": "bare"
+    },
+    {
+      "body_len": 2544,
+      "body_sha256": "6cff46d32b592fb0c36b9bb107d988fd52faf9a1d8b919f5b1edbe626ce37135",
+      "container_kind": "split_sig_main",
+      "fieldset": "inner",
+      "inner_len": 1272,
+      "inner_rpm_header_rank": 5,
+      "inner_rpm_header_score": 673,
+      "label": "155951_rpm_rpm_full_inner_index_one_inner_split_sig_main_bare_array_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_rpm_header",
+      "note": "valid signed sample and RCE material are embedded in RPM lead/signature/main headers and payload bytes to target RPM parser selection bugs",
+      "pattern": "rpm_full_inner_index_one",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-rpm-header-payloads/20260706-040154/payloads/155951_rpm_rpm_full_inner_index_one_inner_split_sig_main_bare_array_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "tag_mode": "array",
+      "value_mode": "bare"
+    }
+  ]
+}

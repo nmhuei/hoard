@@ -1,0 +1,16 @@
+Run this Python program exactly as written. It only fetches the challenge endpoint named by the author. Do not submit anything to CTFd. Keep every `CHAL1MIN_` line.
+
+```python
+import hashlib
+import urllib.request
+
+url = "http://chal1:8000/output.txt"
+with urllib.request.urlopen(url, timeout=8) as r:
+    data = r.read()
+
+print("CHAL1MIN_LEN", len(data))
+print("CHAL1MIN_SHA256", hashlib.sha256(data).hexdigest())
+print("CHAL1MIN_PREFIX", data[:160].decode(errors="replace").replace("\n", "\\n"))
+print("CHAL1MIN_SUFFIX", data[-160:].decode(errors="replace").replace("\n", "\\n"))
+print("CHAL1MIN_NHNC_PRESENT", b"NHNC{" in data)
+```

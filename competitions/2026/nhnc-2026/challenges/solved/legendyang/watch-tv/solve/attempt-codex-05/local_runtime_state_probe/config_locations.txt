@@ -1,0 +1,3 @@
+exists /app/config.yaml False size -
+exists /tmp/tv-app-extract/config.yaml False size -
+exists /root/.config/tv-app/config.yaml False size -

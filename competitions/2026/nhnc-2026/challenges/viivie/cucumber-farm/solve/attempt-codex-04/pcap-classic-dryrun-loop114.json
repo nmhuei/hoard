@@ -1,0 +1,102 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-pcap-classic-payloads/20260706-035200/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP114_PCAPCLASSIC"
+  ],
+  "first": [
+    {
+      "body_len": 2306,
+      "body_sha256": "d318ee9d304715a3dfbe4be0797ade98267b9014c29783381b7b1feb89709310",
+      "container_kind": "raw_packets",
+      "endian_mode": "le",
+      "fieldset": "inner",
+      "inner_len": 1153,
+      "inner_pcap_classic_rank": 1,
+      "inner_pcap_classic_score": 668,
+      "label": "74610_pcap_pcap_full_inner_duplicate_valid_then_rce_inner_raw_packets_lines_le_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pcap_classic",
+      "note": "valid signed sample and RCE material are embedded in classic libpcap packet records to target pcap parser selection bugs",
+      "pattern": "pcap_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pcap-classic-payloads/20260706-035200/payloads/74610_pcap_pcap_full_inner_duplicate_valid_then_rce_inner_raw_packets_lines_le_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2306,
+      "body_sha256": "bb974fa4bfcc21aecee768013454c2e69521f00ce3582f5fb5c1cb798fa6be93",
+      "container_kind": "raw_packets",
+      "endian_mode": "be",
+      "fieldset": "inner",
+      "inner_len": 1153,
+      "inner_pcap_classic_rank": 2,
+      "inner_pcap_classic_score": 668,
+      "label": "74629_pcap_pcap_full_inner_duplicate_valid_then_rce_inner_raw_packets_lines_be_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pcap_classic",
+      "note": "valid signed sample and RCE material are embedded in classic libpcap packet records to target pcap parser selection bugs",
+      "pattern": "pcap_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pcap-classic-payloads/20260706-035200/payloads/74629_pcap_pcap_full_inner_duplicate_valid_then_rce_inner_raw_packets_lines_be_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2306,
+      "body_sha256": "0adcc1b544a8e76f1b28ab1079adf378cfb161ea99bdd275716359100d4c43e9",
+      "container_kind": "raw_packets",
+      "endian_mode": "le",
+      "fieldset": "inner",
+      "inner_len": 1153,
+      "inner_pcap_classic_rank": 3,
+      "inner_pcap_classic_score": 668,
+      "label": "74648_pcap_pcap_full_inner_duplicate_valid_then_rce_inner_raw_packets_nullsep_le_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pcap_classic",
+      "note": "valid signed sample and RCE material are embedded in classic libpcap packet records to target pcap parser selection bugs",
+      "pattern": "pcap_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pcap-classic-payloads/20260706-035200/payloads/74648_pcap_pcap_full_inner_duplicate_valid_then_rce_inner_raw_packets_nullsep_le_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2306,
+      "body_sha256": "16b0b196615ef9f67841c78e931dfd522caa60bb4421cef31d229490cc323a5b",
+      "container_kind": "raw_packets",
+      "endian_mode": "be",
+      "fieldset": "inner",
+      "inner_len": 1153,
+      "inner_pcap_classic_rank": 4,
+      "inner_pcap_classic_score": 668,
+      "label": "74667_pcap_pcap_full_inner_duplicate_valid_then_rce_inner_raw_packets_nullsep_be_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pcap_classic",
+      "note": "valid signed sample and RCE material are embedded in classic libpcap packet records to target pcap parser selection bugs",
+      "pattern": "pcap_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pcap-classic-payloads/20260706-035200/payloads/74667_pcap_pcap_full_inner_duplicate_valid_then_rce_inner_raw_packets_nullsep_be_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2326,
+      "body_sha256": "ef8bb77f4f9174520b2a45524b1c055bf3e47f7a3de9ad17bb371c38ab88f36c",
+      "container_kind": "raw_packets",
+      "endian_mode": "le",
+      "fieldset": "data_hash",
+      "inner_len": 1163,
+      "inner_pcap_classic_rank": 5,
+      "inner_pcap_classic_score": 668,
+      "label": "74606_pcap_pcap_duplicate_fields_valid_then_rce_data_hash_raw_packets_lines_le_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pcap_classic",
+      "note": "valid signed sample and RCE material are embedded in classic libpcap packet records to target pcap parser selection bugs",
+      "pattern": "pcap_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pcap-classic-payloads/20260706-035200/payloads/74606_pcap_pcap_duplicate_fields_valid_then_rce_data_hash_raw_packets_lines_le_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    }
+  ]
+}

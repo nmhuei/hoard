@@ -1,0 +1,13 @@
+filename=/snapshot/chal/src/db.js
+typeof=object
+keys=openDb,run,get,all,close
+## export openDb type=function
+function openDb() { [native code] }
+## export run type=function
+function run() { [native code] }
+## export get type=function
+function get() { [native code] }
+## export all type=function
+function all() { [native code] }
+## export close type=function
+function close() { [native code] }

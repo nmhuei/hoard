@@ -1,0 +1,6 @@
+name: "Silent Sentinel"
+category: "Forensics"
+status: solved
+tier: T1
+flag: "boroCTF{Vanguard_1}"
+solved_by: user

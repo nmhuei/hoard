@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-wasm-custom-payloads/20260706-033422/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP110_WASM"
+  ],
+  "first": [
+    {
+      "body_len": 2276,
+      "body_sha256": "23ba60521d8a5a3e3b8072e99aa818db16650e34bf13434a91947f500b50d170",
+      "container_kind": "custom_per_field",
+      "fieldset": "inner",
+      "inner_len": 1138,
+      "inner_wasm_custom_rank": 1,
+      "inner_wasm_custom_score": 668,
+      "label": "31099_wasm_custom_wasm_full_inner_valid_then_rce_sections_inner_custom_per_field_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_wasm_custom_section",
+      "note": "valid signed sample and RCE material are embedded in WebAssembly custom sections to target section parser selection bugs",
+      "pattern": "wasm_full_inner_valid_then_rce_sections",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-wasm-custom-payloads/20260706-033422/payloads/31099_wasm_custom_wasm_full_inner_valid_then_rce_sections_inner_custom_per_field_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2276,
+      "body_sha256": "bdaa6052a95de9e43d284c5ab4226917b75c50354ff0b50e097ccfecbc68ef90",
+      "container_kind": "custom_per_field",
+      "fieldset": "inner",
+      "inner_len": 1138,
+      "inner_wasm_custom_rank": 2,
+      "inner_wasm_custom_score": 668,
+      "label": "31118_wasm_custom_wasm_full_inner_valid_then_rce_sections_inner_custom_per_field_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_wasm_custom_section",
+      "note": "valid signed sample and RCE material are embedded in WebAssembly custom sections to target section parser selection bugs",
+      "pattern": "wasm_full_inner_valid_then_rce_sections",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-wasm-custom-payloads/20260706-033422/payloads/31118_wasm_custom_wasm_full_inner_valid_then_rce_sections_inner_custom_per_field_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2276,
+      "body_sha256": "0205da47c198d66592c61581cf6837f85f958fb626df62438bcc17423c7abff1",
+      "container_kind": "custom_fixed_name",
+      "fieldset": "inner",
+      "inner_len": 1138,
+      "inner_wasm_custom_rank": 3,
+      "inner_wasm_custom_score": 668,
+      "label": "31156_wasm_custom_wasm_full_inner_valid_then_rce_sections_inner_custom_fixed_name_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_wasm_custom_section",
+      "note": "valid signed sample and RCE material are embedded in WebAssembly custom sections to target section parser selection bugs",
+      "pattern": "wasm_full_inner_valid_then_rce_sections",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-wasm-custom-payloads/20260706-033422/payloads/31156_wasm_custom_wasm_full_inner_valid_then_rce_sections_inner_custom_fixed_name_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2276,
+      "body_sha256": "158d5991c335b6e560ba4920d6bd8792de2027339633971f8a4ac60889a2dc71",
+      "container_kind": "custom_fixed_name",
+      "fieldset": "inner",
+      "inner_len": 1138,
+      "inner_wasm_custom_rank": 4,
+      "inner_wasm_custom_score": 668,
+      "label": "31175_wasm_custom_wasm_full_inner_valid_then_rce_sections_inner_custom_fixed_name_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_wasm_custom_section",
+      "note": "valid signed sample and RCE material are embedded in WebAssembly custom sections to target section parser selection bugs",
+      "pattern": "wasm_full_inner_valid_then_rce_sections",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-wasm-custom-payloads/20260706-033422/payloads/31175_wasm_custom_wasm_full_inner_valid_then_rce_sections_inner_custom_fixed_name_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2284,
+      "body_sha256": "38cb76d4b70040ae6850234153635372c9b0b45cad476b23a1bac5673e4fde43",
+      "container_kind": "mixed_name_and_custom",
+      "fieldset": "inner",
+      "inner_len": 1142,
+      "inner_wasm_custom_rank": 5,
+      "inner_wasm_custom_score": 668,
+      "label": "31327_wasm_custom_wasm_full_inner_valid_then_rce_sections_inner_mixed_name_and_custom_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_wasm_custom_section",
+      "note": "valid signed sample and RCE material are embedded in WebAssembly custom sections to target section parser selection bugs",
+      "pattern": "wasm_full_inner_valid_then_rce_sections",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-wasm-custom-payloads/20260706-033422/payloads/31327_wasm_custom_wasm_full_inner_valid_then_rce_sections_inner_mixed_name_and_custom_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    }
+  ]
+}

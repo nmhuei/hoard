@@ -1,0 +1,151 @@
+<!-- repo=cyber-blog path=blog/admin.py sha=d21cb9ffc57f082ba9a2c378b5f02428aeb1eea8 reason=head_or_interesting_path -->
+from django.contrib import admin
+from django.contrib.auth.admin import UserAdmin as BaseUserAdmin
+from django.contrib.auth.models import User
+from django.utils.html import format_html
+from django.contrib.auth.hashers import make_password  # ★★★ 記得引入這個 ★★★
+
+# 將所有 models 的引入整合成一行，避免重複
+from .models import (
+    Post, DailyStats, LoginLog, Profile, Project, 
+    SecretZoneConfig, SecretGallery, SecretPhoto, PostImage
+)
+from .forms import CaptchaAdminLoginForm 
+
+# 設定後台登入表單
+admin.site.login_form = CaptchaAdminLoginForm
+
+# ==========================================
+# ★★★ 修正點：必須先定義 PostImageInline ★★★
+# ==========================================
+class PostImageInline(admin.TabularInline):
+    model = PostImage
+    extra = 3  # 預設給你 3 個空白上傳欄位 (不夠會自動增加)
+
+
+# ==========================================
+# ★★★ 再將定義好的 PostImageInline 放入 PostAdmin ★★★
+# ==========================================
+@admin.register(Post)
+class PostAdmin(admin.ModelAdmin):
+    inlines = [PostImageInline] # 這裡現在找得到上面的 PostImageInline 了！
+    list_display = ('title', 'category', 'image_preview', 'created_at', 'views') 
+    search_fields = ('title', 'content')
+    list_filter = ('category', 'created_at')
+    readonly_fields = ('image_preview', 'views') 
+
+    def image_preview(self, obj):
+        if obj.image:
+            return format_html('<img src="{}" style="height: 50px; border: 1px solid #00f0ff; border-radius: 4px;" />', obj.image.url)
+        return "NO IMAGE"
+    image_preview.short_description = "封面預覽"
+
+# 專案管理
+@admin.register(Project)
+class ProjectAdmin(admin.ModelAdmin):
+    list_display = ('title', 'tech_stack', 'color_badge', 'link_button')
+    list_filter = ('color', 'created_at')
+    search_fields = ('title', 'tech_stack')
+
+    def color_badge(self, obj):
+        color_map = {'cyan': '#00f0ff', 'yellow': '#fcee0a', 'magenta': '#ff003c'}
+        color_code = color_map.get(obj.color, '#ccc')
+        return format_html(
+            '<span style="color: {}; font-weight: bold;">■ {}</span>',
+            color_code, obj.get_color_display()
+        )
+    color_badge.short_description = "色調"
+
+    def link_button(self, obj):
+        return format_html('<a href="{}" target="_blank" style="color: #38bdf8;">開啟連結</a>', obj.link)
+    link_button.short_description = "連結"
+
+@admin.register(DailyStats)
+class DailyStatsAdmin(admin.ModelAdmin):
+    list_display = ('date', 'count')
+    readonly_fields = ('date', 'count')
+    ordering = ('-date',)
+    def has_add_permission(self, request):
+        return False
+
+@admin.register(LoginLog)
+class LoginLogAdmin(admin.ModelAdmin):
+    list_display = ('user', 'ip_address', 'timestamp', 'user_agent')
+    readonly_fields = ('user', 'ip_address', 'timestamp', 'user_agent')
+    ordering = ('-timestamp',)
+    def has_add_permission(self, request):
+        return False
+
+# --- User 與 Profile 整合 ---
+class ProfileInline(admin.StackedInline):
+    model = Profile
+    can_delete = False
+    verbose_name_plural = '個人檔案 (大頭貼/簡介)'
+    fk_name = 'user'
+
+class UserAdmin(BaseUserAdmin):
+    inlines = (ProfileInline,)
+    list_display = ('username', 'email', 'first_name', 'last_name', 'is_staff', 'avatar_preview')
+    
+    def avatar_preview(self, obj):
+        if hasattr(obj, 'profile') and obj.profile.image:
+            return format_html(
+                '<img src="{}" style="width: 40px; height: 40px; border-radius: 50%; border: 2px solid #00ff9d; object-fit: cover;" />',
+                obj.profile.image.url
+            )
+        return "No Avatar"
+    avatar_preview.short_description = "大頭貼"
+
+# 重新註冊 User
+admin.site.unregister(User)
+admin.site.register(User, UserAdmin)
+
+# ★★★ 私密專區設定 (整合自動加密功能) ★★★
+@admin.register(SecretZoneConfig)
+class SecretZoneConfigAdmin(admin.ModelAdmin):
+    # 顯示部分雜湊碼，方便確認是否有加密
+    list_display = ('passcode_preview', 'short_description')
+
+    def passcode_preview(self, obj):
+        return obj.passcode[:20] + "..." if obj.passcode else "未設定"
+    passcode_preview.short_description = "密碼雜湊預覽"
+
+    def short_description(self, obj):
+        return "私密專區全域設定"
+    short_description.short_description = "描述"
+
+    # 1. 限制只能有一筆設定
+    def has_add_permission(self, request):
+        if SecretZoneConfig.objects.exists():
+            return False
+        return True
+
+    # 2. ★★★ 自動加密邏輯 ★★★
+    def save_model(self, request, obj, form, change):
+        # 如果是修改 (Change)
+        if change:
+            old_obj = SecretZoneConfig.objects.get(pk=obj.pk)
+            # 如果新輸入的密碼跟舊的不一樣 (代表你改了密碼)
+            if obj.passcode != old_obj.passcode:
+                # 幫你把新密碼加密
+                obj.passcode = make_password(obj.passcode)
+        
+        # 如果是新增 (Add)
+        else:
+            obj.passcode = make_password(obj.passcode)
+
+        super().save_model(request, obj, form, change)
+
+# ★★★ 照片內嵌管理 ★★★
+class SecretPhotoInline(admin.TabularInline):
+    model = SecretPhoto
+    extra = 3 
+
+@admin.register(SecretGallery)
+class SecretGalleryAdmin(admin.ModelAdmin):
+    list_display = ('title', 'created_at', 'photo_count')
+    inlines = [SecretPhotoInline]
+
+    def photo_count(self, obj):
+        return obj.photos.count()
+    photo_count.short_description = "照片數量"

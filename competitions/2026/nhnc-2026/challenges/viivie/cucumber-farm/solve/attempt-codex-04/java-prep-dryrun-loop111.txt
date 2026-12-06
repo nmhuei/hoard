@@ -1,0 +1,73 @@
+# nonce_bound_live_runner
+
+nonce: `CDX04_VERIFY_20260706_LOOP111_JAVACLASS`
+base: ``
+manifest: `None`
+
+- `step01` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/rce_gadget_variant_lab.py --nonce CDX04_VERIFY_20260706_LOOP111_JAVACLASS`
+- `step02` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/minimal_pickle_gadget_builder.py --nonce CDX04_VERIFY_20260706_LOOP111_JAVACLASS`
+- `step03` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/rce_variant_manifest_builder.py`
+- `step04` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_unicode_boundary_manifest_builder.py`
+- `step05` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_ascii_delimiter_manifest_builder.py`
+- `step06` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_ascii_priority_queue_builder.py`
+- `step07` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_control_byte_queue_builder.py`
+- `step08` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_multipart_queue_builder.py`
+- `step09` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_json_queue_builder.py`
+- `step10` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_yaml_ini_queue_builder.py`
+- `step11` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_xml_html_queue_builder.py`
+- `step12` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_headers_queue_builder.py`
+- `step13` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_csv_table_queue_builder.py`
+- `step14` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_python_literal_queue_builder.py`
+- `step15` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_length_prefixed_queue_builder.py`
+- `step16` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_binary_serial_queue_builder.py`
+- `step17` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_codec_stack_queue_builder.py`
+- `step18` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_archive_container_queue_builder.py`
+- `step19` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_sqlite_queue_builder.py`
+- `step20` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_plist_queue_builder.py`
+- `step21` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_line_config_queue_builder.py`
+- `step22` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_marshal_queue_builder.py`
+- `step23` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_dbm_shelve_queue_builder.py`
+- `step24` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_asn1_der_queue_builder.py`
+- `step25` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_armor_token_queue_builder.py`
+- `step26` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_protobuf_wire_queue_builder.py`
+- `step27` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_cookie_morsel_queue_builder.py`
+- `step28` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_shlex_argv_queue_builder.py`
+- `step29` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_netrc_queue_builder.py`
+- `step30` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_markdown_frontmatter_queue_builder.py`
+- `step31` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_text_transfer_queue_builder.py`
+- `step32` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_sexpr_edn_queue_builder.py`
+- `step33` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_mbox_queue_builder.py`
+- `step34` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_syslog_logfmt_queue_builder.py`
+- `step35` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_dns_zone_queue_builder.py`
+- `step36` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_ical_vcard_queue_builder.py`
+- `step37` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_warc_http_queue_builder.py`
+- `step38` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_ldif_queue_builder.py`
+- `step39` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_subtitle_queue_builder.py`
+- `step40` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_graphviz_dot_queue_builder.py`
+- `step41` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_patch_diff_queue_builder.py`
+- `step42` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_feed_queue_builder.py`
+- `step43` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_gettext_queue_builder.py`
+- `step44` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_ipynb_queue_builder.py`
+- `step45` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_pgn_queue_builder.py`
+- `step46` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_png_text_queue_builder.py`
+- `step47` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_jpeg_metadata_queue_builder.py`
+- `step48` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_pdf_metadata_queue_builder.py`
+- `step49` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_media_metadata_queue_builder.py`
+- `step50` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_ebml_metadata_queue_builder.py`
+- `step51` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_ttf_name_queue_builder.py`
+- `step52` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_elf_note_queue_builder.py`
+- `step53` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_wasm_custom_queue_builder.py`
+- `step54` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_java_class_queue_builder.py`
+- `step55` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_urlencoded_queue_builder.py`
+- `step56` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/inner_urlsafe_b64_queue_builder.py`
+- `step57` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/outer_hex_differential_manifest_builder.py`
+- `step58` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/text_outer_normalization_manifest_builder.py`
+- `step59` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/digest_truncation_manifest_builder.py`
+- `step60` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/priority_live_queue_builder.py`
+- `step61` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/parser_bug_model_coverage.py`
+- `step62` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/coverage_guided_queue_builder.py`
+- `step63` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_superqueue_builder.py`
+- `step64` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_hit_escalator.py --top 20`
+- `step65` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/first_strike_queue_builder.py`
+- `step66` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/state_compatible_queue_builder.py`
+- `step67` rc=0 cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/rce_payload_semantics_audit.py`

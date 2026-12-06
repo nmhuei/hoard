@@ -1,0 +1,551 @@
+{
+  "queries": [
+    "\"cucumber farm\" \"NHNC\"",
+    "\"cucumber farm\" \"flag-cucumber\"",
+    "\"cucumber farm\" \"W4llz\"",
+    "\"cucumber farm\" \"VinSOC\"",
+    "\"cucumber farm\" \"KR-X\"",
+    "\"flag-cucumber\"",
+    "\"chal3.teagod.tech\"",
+    "\"gAWVNAEAAAAAAAB9lCiMCWN1Y3VtYmVyc5\"",
+    "\"bdd996f7c6db852dbb08e3eccde83c8c1a8bc003e3ed5aad605e31f9a9b33a50\"",
+    "\"itsneversun\" \"cucumber\""
+  ],
+  "records": [
+    {
+      "query": "\"cucumber farm\" \"NHNC\"",
+      "provider": "grep_app",
+      "url": "https://grep.app/api/search?q=%22cucumber%20farm%22%20%22NHNC%22&regexp=false&case=false",
+      "status": 200,
+      "content_type": "application/json",
+      "raw_file": "raw_00_grep_app.txt",
+      "size": 73,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"cucumber farm\" \"NHNC\"",
+      "provider": "github_code",
+      "url": "https://github.com/search?q=%22cucumber%20farm%22%20%22NHNC%22&type=code",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_00_github_code.txt",
+      "size": 176304,
+      "flags": [],
+      "hits": [
+        {
+          "href": "/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3D%2522cucumber%2520farm%2522%2520%2522NHNC%2522%26type%3Dcode",
+          "title": "Sign in"
+        }
+      ]
+    },
+    {
+      "query": "\"cucumber farm\" \"NHNC\"",
+      "provider": "github_repos",
+      "url": "https://github.com/search?q=%22cucumber%20farm%22%20%22NHNC%22&type=repositories",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_00_github_repos.txt",
+      "size": 178777,
+      "flags": [],
+      "hits": [
+        {
+          "href": "/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3D%2522cucumber%2520farm%2522%2520%2522NHNC%2522%26type%3Drepositories",
+          "title": "Sign in"
+        },
+        {
+          "href": "/search/advanced?q=%22cucumber+farm%22+%22NHNC%22",
+          "title": "advanced search"
+        }
+      ]
+    },
+    {
+      "query": "\"cucumber farm\" \"NHNC\"",
+      "provider": "duckduckgo_html",
+      "url": "https://duckduckgo.com/html/?q=%22cucumber%20farm%22%20%22NHNC%22",
+      "status": 202,
+      "content_type": "text/html; charset=UTF-8",
+      "raw_file": "raw_00_duckduckgo_html.txt",
+      "size": 14287,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"cucumber farm\" \"flag-cucumber\"",
+      "provider": "grep_app",
+      "url": "https://grep.app/api/search?q=%22cucumber%20farm%22%20%22flag-cucumber%22&regexp=false&case=false",
+      "status": 200,
+      "content_type": "application/json",
+      "raw_file": "raw_01_grep_app.txt",
+      "size": 73,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"cucumber farm\" \"flag-cucumber\"",
+      "provider": "github_code",
+      "url": "https://github.com/search?q=%22cucumber%20farm%22%20%22flag-cucumber%22&type=code",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_01_github_code.txt",
+      "size": 176457,
+      "flags": [],
+      "hits": [
+        {
+          "href": "/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3D%2522cucumber%2520farm%2522%2520%2522flag-cucumber%2522%26type%3Dcode",
+          "title": "Sign in"
+        }
+      ]
+    },
+    {
+      "query": "\"cucumber farm\" \"flag-cucumber\"",
+      "provider": "github_repos",
+      "url": "https://github.com/search?q=%22cucumber%20farm%22%20%22flag-cucumber%22&type=repositories",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_01_github_repos.txt",
+      "size": 178931,
+      "flags": [],
+      "hits": [
+        {
+          "href": "/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3D%2522cucumber%2520farm%2522%2520%2522flag-cucumber%2522%26type%3Drepositories",
+          "title": "Sign in"
+        },
+        {
+          "href": "/search/advanced?q=%22cucumber+farm%22+%22flag-cucumber%22",
+          "title": "advanced search"
+        }
+      ]
+    },
+    {
+      "query": "\"cucumber farm\" \"flag-cucumber\"",
+      "provider": "duckduckgo_html",
+      "url": "https://duckduckgo.com/html/?q=%22cucumber%20farm%22%20%22flag-cucumber%22",
+      "status": 202,
+      "content_type": "text/html; charset=UTF-8",
+      "raw_file": "raw_01_duckduckgo_html.txt",
+      "size": 14305,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"cucumber farm\" \"W4llz\"",
+      "provider": "grep_app",
+      "url": "https://grep.app/api/search?q=%22cucumber%20farm%22%20%22W4llz%22&regexp=false&case=false",
+      "status": 200,
+      "content_type": "application/json",
+      "raw_file": "raw_02_grep_app.txt",
+      "size": 73,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"cucumber farm\" \"W4llz\"",
+      "provider": "github_code",
+      "url": "https://github.com/search?q=%22cucumber%20farm%22%20%22W4llz%22&type=code",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_02_github_code.txt",
+      "size": 176321,
+      "flags": [],
+      "hits": [
+        {
+          "href": "/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3D%2522cucumber%2520farm%2522%2520%2522W4llz%2522%26type%3Dcode",
+          "title": "Sign in"
+        }
+      ]
+    },
+    {
+      "query": "\"cucumber farm\" \"W4llz\"",
+      "provider": "github_repos",
+      "url": "https://github.com/search?q=%22cucumber%20farm%22%20%22W4llz%22&type=repositories",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_02_github_repos.txt",
+      "size": 178795,
+      "flags": [],
+      "hits": [
+        {
+          "href": "/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3D%2522cucumber%2520farm%2522%2520%2522W4llz%2522%26type%3Drepositories",
+          "title": "Sign in"
+        },
+        {
+          "href": "/search/advanced?q=%22cucumber+farm%22+%22W4llz%22",
+          "title": "advanced search"
+        }
+      ]
+    },
+    {
+      "query": "\"cucumber farm\" \"W4llz\"",
+      "provider": "duckduckgo_html",
+      "url": "https://duckduckgo.com/html/?q=%22cucumber%20farm%22%20%22W4llz%22",
+      "status": 202,
+      "content_type": "text/html; charset=UTF-8",
+      "raw_file": "raw_02_duckduckgo_html.txt",
+      "size": 14301,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"cucumber farm\" \"VinSOC\"",
+      "provider": "grep_app",
+      "url": "https://grep.app/api/search?q=%22cucumber%20farm%22%20%22VinSOC%22&regexp=false&case=false",
+      "status": 200,
+      "content_type": "application/json",
+      "raw_file": "raw_03_grep_app.txt",
+      "size": 73,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"cucumber farm\" \"VinSOC\"",
+      "provider": "github_code",
+      "url": "https://github.com/search?q=%22cucumber%20farm%22%20%22VinSOC%22&type=code",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_03_github_code.txt",
+      "size": 176338,
+      "flags": [],
+      "hits": [
+        {
+          "href": "/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3D%2522cucumber%2520farm%2522%2520%2522VinSOC%2522%26type%3Dcode",
+          "title": "Sign in"
+        }
+      ]
+    },
+    {
+      "query": "\"cucumber farm\" \"VinSOC\"",
+      "provider": "github_repos",
+      "url": "https://github.com/search?q=%22cucumber%20farm%22%20%22VinSOC%22&type=repositories",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_03_github_repos.txt",
+      "size": 178811,
+      "flags": [],
+      "hits": [
+        {
+          "href": "/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3D%2522cucumber%2520farm%2522%2520%2522VinSOC%2522%26type%3Drepositories",
+          "title": "Sign in"
+        },
+        {
+          "href": "/search/advanced?q=%22cucumber+farm%22+%22VinSOC%22",
+          "title": "advanced search"
+        }
+      ]
+    },
+    {
+      "query": "\"cucumber farm\" \"VinSOC\"",
+      "provider": "duckduckgo_html",
+      "url": "https://duckduckgo.com/html/?q=%22cucumber%20farm%22%20%22VinSOC%22",
+      "status": 202,
+      "content_type": "text/html; charset=UTF-8",
+      "raw_file": "raw_03_duckduckgo_html.txt",
+      "size": 14297,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"cucumber farm\" \"KR-X\"",
+      "provider": "grep_app",
+      "url": "https://grep.app/api/search?q=%22cucumber%20farm%22%20%22KR-X%22&regexp=false&case=false",
+      "status": 200,
+      "content_type": "application/json",
+      "raw_file": "raw_04_grep_app.txt",
+      "size": 73,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"cucumber farm\" \"KR-X\"",
+      "provider": "github_code",
+      "url": "https://github.com/search?q=%22cucumber%20farm%22%20%22KR-X%22&type=code",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_04_github_code.txt",
+      "size": 176304,
+      "flags": [],
+      "hits": [
+        {
+          "href": "/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3D%2522cucumber%2520farm%2522%2520%2522KR-X%2522%26type%3Dcode",
+          "title": "Sign in"
+        }
+      ]
+    },
+    {
+      "query": "\"cucumber farm\" \"KR-X\"",
+      "provider": "github_repos",
+      "url": "https://github.com/search?q=%22cucumber%20farm%22%20%22KR-X%22&type=repositories",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_04_github_repos.txt",
+      "size": 178778,
+      "flags": [],
+      "hits": [
+        {
+          "href": "/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3D%2522cucumber%2520farm%2522%2520%2522KR-X%2522%26type%3Drepositories",
+          "title": "Sign in"
+        },
+        {
+          "href": "/search/advanced?q=%22cucumber+farm%22+%22KR-X%22",
+          "title": "advanced search"
+        }
+      ]
+    },
+    {
+      "query": "\"cucumber farm\" \"KR-X\"",
+      "provider": "duckduckgo_html",
+      "url": "https://duckduckgo.com/html/?q=%22cucumber%20farm%22%20%22KR-X%22",
+      "status": 202,
+      "content_type": "text/html; charset=UTF-8",
+      "raw_file": "raw_04_duckduckgo_html.txt",
+      "size": 14293,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"flag-cucumber\"",
+      "provider": "grep_app",
+      "url": "https://grep.app/api/search?q=%22flag-cucumber%22&regexp=false&case=false",
+      "status": 200,
+      "content_type": "application/json",
+      "raw_file": "raw_05_grep_app.txt",
+      "size": 73,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"flag-cucumber\"",
+      "provider": "github_code",
+      "url": "https://github.com/search?q=%22flag-cucumber%22&type=code",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_05_github_code.txt",
+      "size": 176037,
+      "flags": [],
+      "hits": [
+        {
+          "href": "/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3D%2522flag-cucumber%2522%26type%3Dcode",
+          "title": "Sign in"
+        }
+      ]
+    },
+    {
+      "query": "\"flag-cucumber\"",
+      "provider": "github_repos",
+      "url": "https://github.com/search?q=%22flag-cucumber%22&type=repositories",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_05_github_repos.txt",
+      "size": 178522,
+      "flags": [],
+      "hits": [
+        {
+          "href": "/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3D%2522flag-cucumber%2522%26type%3Drepositories",
+          "title": "Sign in"
+        },
+        {
+          "href": "/search/advanced?q=%22flag-cucumber%22",
+          "title": "advanced search"
+        }
+      ]
+    },
+    {
+      "query": "\"flag-cucumber\"",
+      "provider": "duckduckgo_html",
+      "url": "https://duckduckgo.com/html/?q=%22flag-cucumber%22",
+      "status": 202,
+      "content_type": "text/html; charset=UTF-8",
+      "raw_file": "raw_05_duckduckgo_html.txt",
+      "size": 14241,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"chal3.teagod.tech\"",
+      "provider": "grep_app",
+      "url": "https://grep.app/api/search?q=%22chal3.teagod.tech%22&regexp=false&case=false",
+      "status": 200,
+      "content_type": "application/json",
+      "raw_file": "raw_06_grep_app.txt",
+      "size": 73,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"chal3.teagod.tech\"",
+      "provider": "github_code",
+      "url": "https://github.com/search?q=%22chal3.teagod.tech%22&type=code",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_06_github_code.txt",
+      "size": 176105,
+      "flags": [],
+      "hits": [
+        {
+          "href": "/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3D%2522chal3.teagod.tech%2522%26type%3Dcode",
+          "title": "Sign in"
+        }
+      ]
+    },
+    {
+      "query": "\"chal3.teagod.tech\"",
+      "provider": "github_repos",
+      "url": "https://github.com/search?q=%22chal3.teagod.tech%22&type=repositories",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_06_github_repos.txt",
+      "size": 178591,
+      "flags": [],
+      "hits": [
+        {
+          "href": "/login?return_to=https%3A%2F%2Fgithub.com%2Fsearch%3Fq%3D%2522chal3.teagod.tech%2522%26type%3Drepositories",
+          "title": "Sign in"
+        },
+        {
+          "href": "/search/advanced?q=%22chal3.teagod.tech%22",
+          "title": "advanced search"
+        }
+      ]
+    },
+    {
+      "query": "\"chal3.teagod.tech\"",
+      "provider": "duckduckgo_html",
+      "url": "https://duckduckgo.com/html/?q=%22chal3.teagod.tech%22",
+      "status": 202,
+      "content_type": "text/html; charset=UTF-8",
+      "raw_file": "raw_06_duckduckgo_html.txt",
+      "size": 14255,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"gAWVNAEAAAAAAAB9lCiMCWN1Y3VtYmVyc5\"",
+      "provider": "grep_app",
+      "url": "https://grep.app/api/search?q=%22gAWVNAEAAAAAAAB9lCiMCWN1Y3VtYmVyc5%22&regexp=false&case=false",
+      "status": 200,
+      "content_type": "application/json",
+      "raw_file": "raw_07_grep_app.txt",
+      "size": 73,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"gAWVNAEAAAAAAAB9lCiMCWN1Y3VtYmVyc5\"",
+      "provider": "github_code",
+      "url": "https://github.com/search?q=%22gAWVNAEAAAAAAAB9lCiMCWN1Y3VtYmVyc5%22&type=code",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_07_github_code.txt",
+      "size": 176394,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"gAWVNAEAAAAAAAB9lCiMCWN1Y3VtYmVyc5\"",
+      "provider": "github_repos",
+      "url": "https://github.com/search?q=%22gAWVNAEAAAAAAAB9lCiMCWN1Y3VtYmVyc5%22&type=repositories",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_07_github_repos.txt",
+      "size": 178880,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"gAWVNAEAAAAAAAB9lCiMCWN1Y3VtYmVyc5\"",
+      "provider": "duckduckgo_html",
+      "url": "https://duckduckgo.com/html/?q=%22gAWVNAEAAAAAAAB9lCiMCWN1Y3VtYmVyc5%22",
+      "status": 202,
+      "content_type": "text/html; charset=UTF-8",
+      "raw_file": "raw_07_duckduckgo_html.txt",
+      "size": 14289,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"bdd996f7c6db852dbb08e3eccde83c8c1a8bc003e3ed5aad605e31f9a9b33a50\"",
+      "provider": "grep_app",
+      "url": "https://grep.app/api/search?q=%22bdd996f7c6db852dbb08e3eccde83c8c1a8bc003e3ed5aad605e31f9a9b33a50%22&regexp=false&case=false",
+      "status": 200,
+      "content_type": "application/json",
+      "raw_file": "raw_08_grep_app.txt",
+      "size": 74,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"bdd996f7c6db852dbb08e3eccde83c8c1a8bc003e3ed5aad605e31f9a9b33a50\"",
+      "provider": "github_code",
+      "url": "https://github.com/search?q=%22bdd996f7c6db852dbb08e3eccde83c8c1a8bc003e3ed5aad605e31f9a9b33a50%22&type=code",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_08_github_code.txt",
+      "size": 176903,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"bdd996f7c6db852dbb08e3eccde83c8c1a8bc003e3ed5aad605e31f9a9b33a50\"",
+      "provider": "github_repos",
+      "url": "https://github.com/search?q=%22bdd996f7c6db852dbb08e3eccde83c8c1a8bc003e3ed5aad605e31f9a9b33a50%22&type=repositories",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "raw_08_github_repos.txt",
+      "size": 179389,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"bdd996f7c6db852dbb08e3eccde83c8c1a8bc003e3ed5aad605e31f9a9b33a50\"",
+      "provider": "duckduckgo_html",
+      "url": "https://duckduckgo.com/html/?q=%22bdd996f7c6db852dbb08e3eccde83c8c1a8bc003e3ed5aad605e31f9a9b33a50%22",
+      "status": 202,
+      "content_type": "text/html; charset=UTF-8",
+      "raw_file": "raw_08_duckduckgo_html.txt",
+      "size": 14349,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"itsneversun\" \"cucumber\"",
+      "provider": "grep_app",
+      "url": "https://grep.app/api/search?q=%22itsneversun%22%20%22cucumber%22&regexp=false&case=false",
+      "status": 200,
+      "content_type": "application/json",
+      "raw_file": "raw_09_grep_app.txt",
+      "size": 73,
+      "flags": [],
+      "hits": []
+    },
+    {
+      "query": "\"itsneversun\" \"cucumber\"",
+      "provider": "github_code",
+      "url": "https://github.com/search?q=%22itsneversun%22%20%22cucumber%22&type=code",
+      "error": "HTTPError:429",
+      "content_type": "text/html",
+      "raw_file": "raw_09_github_code.txt",
+      "flags": []
+    },
+    {
+      "query": "\"itsneversun\" \"cucumber\"",
+      "provider": "github_repos",
+      "url": "https://github.com/search?q=%22itsneversun%22%20%22cucumber%22&type=repositories",
+      "error": "HTTPError:429",
+      "content_type": "text/html",
+      "raw_file": "raw_09_github_repos.txt",
+      "flags": []
+    },
+    {
+      "query": "\"itsneversun\" \"cucumber\"",
+      "provider": "duckduckgo_html",
+      "url": "https://duckduckgo.com/html/?q=%22itsneversun%22%20%22cucumber%22",
+      "status": 202,
+      "content_type": "text/html; charset=UTF-8",
+      "raw_file": "raw_09_duckduckgo_html.txt",
+      "size": 14309,
+      "flags": [],
+      "hits": []
+    }
+  ],
+  "flags": []
+}

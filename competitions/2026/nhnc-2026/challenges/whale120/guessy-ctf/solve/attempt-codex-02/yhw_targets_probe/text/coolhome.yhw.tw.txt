@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>!!!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://data.yuanhau.com/script.js" data-website-id="58b32fca-0ca5-49f6-813c-532467e6c388"></script>
+  </head>
+  <body class="m-0 p-0">
+  <button id="clickme" class="absolute inset-0 w-full h-screen object-cover cursor-default"><span class="text-xl">點我!</span></button>
+      <video
+      id="video"
+      loop
+      playsinline
+      class="hidden absolute inset-0 w-full h-screen object-cover cursor-not-allowed"
+    >
+      <source src="/bwcwefibbafucwyo.webm" type="video/webm" />
+      <source src="/bwcefibbafucwyo.mp4" type="video/mp4" />
+    </video>
+  </body>
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+  const params = new URLSearchParams(window.location.search);
+  const noAudioParam = params.get("no_audio");
+
+  const clickme = document.getElementById("clickme");
+  const video = document.getElementById("video");
+
+  if (noAudioParam === "1") {
+    umami.track("Rickrolled_no_audio");
+
+    if (clickme) {
+      clickme.className = "hidden";
+    }
+
+    if (video) {
+      video.className =
+        "absolute inset-0 w-full h-screen object-cover cursor-not-allowed";
+
+      video.muted = true; // required for autoplay
+      video.play().catch(() => {
+        console.warn("Autoplay prevented by browser");
+      });
+    }
+  }
+});
+    const video = document.getElementById("video");
+    const clickme = document.getElementById("clickme");
+
+    clickme.addEventListener("click", () => {
+        umami.track('Rickrolld');
+        clickme.className="hidden"
+        video.className = "absolute inset-0 w-full h-screen object-cover cursor-not-allowed"
+        video.muted = false;
+        video.play();
+    });
+  </script>
+</html>

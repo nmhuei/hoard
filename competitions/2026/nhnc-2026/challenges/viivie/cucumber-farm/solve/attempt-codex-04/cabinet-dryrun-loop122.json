@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-cabinet-payloads/20260706-043107/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP122_CABINET"
+  ],
+  "first": [
+    {
+      "body_len": 2380,
+      "body_sha256": "f76ee8c061739c34b25aff62225fd57ce0e951d39ec6098f3cbcbae6d4ea88a3",
+      "container_kind": "duplicate_files",
+      "fieldset": "inner",
+      "inner_cabinet_rank": 1,
+      "inner_cabinet_score": 670,
+      "inner_len": 1190,
+      "label": "43583_cabinet_cab_full_inner_duplicate_valid_then_rce_inner_duplicate_files_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_cabinet",
+      "note": "valid signed sample and RCE material are embedded in Microsoft Cabinet MSCF/CFFILE/CFDATA structures to target CAB parser selection bugs",
+      "pattern": "cab_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-cabinet-payloads/20260706-043107/payloads/43583_cabinet_cab_full_inner_duplicate_valid_then_rce_inner_duplicate_files_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2380,
+      "body_sha256": "a6002e22588ba6f5ca30de76842e8934daa6f9cbf60416a5f499c55e6e206dfe",
+      "container_kind": "duplicate_files",
+      "fieldset": "inner",
+      "inner_cabinet_rank": 2,
+      "inner_cabinet_score": 670,
+      "inner_len": 1190,
+      "label": "43602_cabinet_cab_full_inner_duplicate_valid_then_rce_inner_duplicate_files_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_cabinet",
+      "note": "valid signed sample and RCE material are embedded in Microsoft Cabinet MSCF/CFFILE/CFDATA structures to target CAB parser selection bugs",
+      "pattern": "cab_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-cabinet-payloads/20260706-043107/payloads/43602_cabinet_cab_full_inner_duplicate_valid_then_rce_inner_duplicate_files_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2382,
+      "body_sha256": "a92f22e2f0920b38ff0c4af51391c120d2d3348f060c007d70907ac68e21ba49",
+      "container_kind": "simple_files",
+      "fieldset": "inner",
+      "inner_cabinet_rank": 3,
+      "inner_cabinet_score": 670,
+      "inner_len": 1191,
+      "label": "43526_cabinet_cab_full_inner_duplicate_valid_then_rce_inner_simple_files_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_cabinet",
+      "note": "valid signed sample and RCE material are embedded in Microsoft Cabinet MSCF/CFFILE/CFDATA structures to target CAB parser selection bugs",
+      "pattern": "cab_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-cabinet-payloads/20260706-043107/payloads/43526_cabinet_cab_full_inner_duplicate_valid_then_rce_inner_simple_files_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2382,
+      "body_sha256": "dafcbe0f2fdcb32ea620443fb95045ce7ca51afe988bf0cf109f7d4b9afcf48a",
+      "container_kind": "simple_files",
+      "fieldset": "inner",
+      "inner_cabinet_rank": 4,
+      "inner_cabinet_score": 670,
+      "inner_len": 1191,
+      "label": "43545_cabinet_cab_full_inner_duplicate_valid_then_rce_inner_simple_files_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_cabinet",
+      "note": "valid signed sample and RCE material are embedded in Microsoft Cabinet MSCF/CFFILE/CFDATA structures to target CAB parser selection bugs",
+      "pattern": "cab_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-cabinet-payloads/20260706-043107/payloads/43545_cabinet_cab_full_inner_duplicate_valid_then_rce_inner_simple_files_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2396,
+      "body_sha256": "c1bc38652152c4f1d77edb4d3ba158436d9f1436750431036a6ccefeb04f03af",
+      "container_kind": "current_next_files",
+      "fieldset": "inner",
+      "inner_cabinet_rank": 5,
+      "inner_cabinet_score": 670,
+      "inner_len": 1198,
+      "label": "43640_cabinet_cab_full_inner_duplicate_valid_then_rce_inner_current_next_files_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_cabinet",
+      "note": "valid signed sample and RCE material are embedded in Microsoft Cabinet MSCF/CFFILE/CFDATA structures to target CAB parser selection bugs",
+      "pattern": "cab_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-cabinet-payloads/20260706-043107/payloads/43640_cabinet_cab_full_inner_duplicate_valid_then_rce_inner_current_next_files_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    }
+  ]
+}

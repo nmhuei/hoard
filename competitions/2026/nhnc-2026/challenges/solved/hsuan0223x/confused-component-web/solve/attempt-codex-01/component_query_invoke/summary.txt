@@ -1,0 +1,34 @@
+base=http://chal3.teagod.tech:34199
+
+/assets/manual.css;name=auth;handler=component?payload=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&proof=BBBBBBBBBBBBBBBB code=000 bytes=0
+
+
+/assets/manual.css;name=auth;handler=component?invoke=verify&payload=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&proof=BBBBBBBBBBBBBBBB code=000 bytes=0
+
+
+/assets/manual.css;name=auth;handler=component?call=verify&payload=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&proof=BBBBBBBBBBBBBBBB code=000 bytes=0
+
+
+/assets/manual.css;name=auth;handler=component?method=verify&payload=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&proof=BBBBBBBBBBBBBBBB code=000 bytes=0
+
+
+/assets/manual.css;name=auth;handler=component?payload=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&proof=57fe2f67db2f49ae843935177832bd6b code=000 bytes=0
+
+
+/assets/manual.css;name=auth;handler=component?invoke=verify&payload=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&proof=57fe2f67db2f49ae843935177832bd6b code=000 bytes=0
+
+
+/assets/manual.css;name=auth;handler=component?call=verify&payload=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&proof=57fe2f67db2f49ae843935177832bd6b code=000 bytes=0
+
+
+/assets/manual.css;name=auth;handler=component?method=verify&payload=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&proof=57fe2f67db2f49ae843935177832bd6b code=000 bytes=0
+
+
+/assets/manual.css;name=auth;handler=component?payload=NHNC%7BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA%7D&proof=BBBBBBBBBBBBBBBB code=000 bytes=0
+
+
+/assets/manual.css;name=auth;handler=component?invoke=verify&payload=NHNC%7BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA%7D&proof=BBBBBBBBBBBBBBBB code=000 bytes=0
+
+
+/assets/manual.css;name=auth;handler=component?call=verify&payload=NHNC%7BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA%7D&proof=BBBBBBBBBBBBBBBB code=000 bytes=0
+

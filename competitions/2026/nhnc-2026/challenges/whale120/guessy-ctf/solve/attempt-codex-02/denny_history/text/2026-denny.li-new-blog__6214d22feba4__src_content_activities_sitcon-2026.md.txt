@@ -1,0 +1,7 @@
+<!-- repo=2026-denny.li-new-blog path=src/content/activities/sitcon-2026.md sha=6214d22feba41fee2acc35cda70d679f82191d16 reason=head_or_interesting_path -->
+---
+title: "SITCON 2026"
+pubDate: 2026-03-01
+location: "Taipei"
+---
+SITCON 會眾

@@ -1,0 +1,29 @@
+version: '3'
+
+services:
+  chal:
+    image: chall-panel
+    build: ./chal-panel
+    environment:
+      - FLAG=${FLAG}
+    ports:
+      - ${PORT1}:8080
+    networks:
+      default:
+
+  tv-app:
+    image: tv-app
+    build: ./tv-app
+    ports:
+      - ${PORT0}:6080
+    environment:
+      - DISPLAY=:99
+      - LC_NUMERIC=C
+    networks:
+      default:
+
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: ${SUBNET0}

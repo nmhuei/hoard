@@ -1,0 +1,144 @@
+---
+model: gpt-5.5
+approach: Non-algebraic UOV bypass via verification-logic and token-framing exploitation: recover exact signer/token/authorization flow from existing pkg artifacts, then fuzz the real JS token wrapper and native whws authorization for parser, type-coercion, framing, and replay bugs without attacking the UOV map.
+outcome: no-flag
+phase: verify-framing-complete
+---
+
+## Notes
+
+Session launched against `attempt-codex-05`.
+
+- 2026-07-05: Re-read `solve/INBOX.md`. Steering still says SQLi->admin and UOV algebra are dead; focus on auth/token verifier logic, signer framing, and whws differential behavior. No owned governor jobs were recorded or pending.
+- Wrote `flow_summary.py`; output `auth_token_flow.md` / `auth_token_flow.json` records the exact recovered flow:
+  - HTTP login selects an exact sqlite `users` row and compares `sha256(password)` to `password_hash`.
+  - `issueSession(user)` creates a random 48-hex `sid` and stores the copied user in an in-memory map.
+  - `/dashboard`, `/upload`, `/dashboard/posts` all require that exact HTTP `sid`.
+  - `/dashboard` asks loopback signer `POST /sign-token` for the **server-side session user only**, with `{"username": req.user.username, "role": req.user.role}` and `x-whcms-internal:<signer_secret>`.
+  - signer token payload is exactly `v1|username=<username>|role=<role>|exp=<exp>`, wire `base64url(payload).<80 hex signature>`.
+  - `whws` auth verifies the realtime token; `process` requires the authenticated identity to be `whale/admin` and then scans existing `.jpg`/`.png` uploads before running unquoted `ffmpeg`.
+- Wrote and ran `token_framing_matrix.js` via `run_token_framing_matrix.sh` inside `sandbox/box` using the extracted pkg cached `token.js` and the packaged Node runtime. Output: `token_framing_matrix/report.json`, summary in `token_framing_matrix/summary.json`.
+  - 43 token candidates were tested: empty/short/long/junk signatures, uppercase hex, standard base64 with padding, whitespace/newlines, extra dots, duplicate fields, field injection, NULs, unicode role lookalikes, exp float/hex, and non-string issue inputs.
+  - `parsePayload` is strict: duplicate `username`/`role`, extra fields, missing version, NUL suffixes, unicode/whitespace role variants, and trailing bytes all return `null`.
+  - `verifyToken` accepted only valid signatures over payloads that parsed cleanly. No `reader/member` token reframed as `whale/admin`; `memberAsAdmin=[]`.
+  - Found one real wrapper quirk: `issueToken` coerces `role` arrays/objects to string. With local private key, `issueToken(key, "reader", ["admin"], exp)` and an object whose `toString()` is `"admin"` produce a valid `reader/admin` token. This is not enough remotely because `/sign-token` is loopback + random `x-whcms-internal`, and `/dashboard` does not let the client choose the signer body.
+- Wrote and ran `exposed_token_hunt.py`; output `exposed_token_hunt/report.json`, summary `exposed_token_hunt/summary.json`.
+  - Scanned `handout/dist.zip`, extracted pkg VFS, cached blobs, prior runtime samples, and module dump files for token wires and raw `v1|username=whale|role=admin|exp=` payloads.
+  - Result: `token_hit_count=0`, `decoded_admin_like_count=0`, `raw_hit_count=0`. No exposed admin signature or replayable token found.
+- Wrote and ran `whws_authorization_differential.py` against the extracted inner `whws` plus real local signer/runtime in Docker. Output: `whws_authorization_differential/result.json`, summary `whws_authorization_differential/summary.json`.
+  - Valid signed tokens for `reader/member`, `reader/admin`, `whale/member`, `whale/admin`, `["whale"]/["admin"]`, and `["reader"]/["admin"]` all authenticated.
+  - `process` succeeded only for `whale/admin` and `["whale"]/["admin"]`.
+  - `reader/admin` and `whale/member` authenticate but cannot trigger `process`, so native authorization requires both username and role after parsing.
+  - NUL-bearing username/role values were rejected by the signer with HTTP 400 before token issuance; no C-string truncation bridge.
+- Wrote and ran `live_dashboard_signer_influence.py` with a real local `whcms-web` container, copied DB patched only for `readerpw`, and a host-side fake signer recording bodies. Output: `live_dashboard_signer_influence/result.json`, summary `live_dashboard_signer_influence/summary.json`.
+  - Login as local patched reader returned 302 and a real `sid`.
+  - For `/dashboard`, `/dashboard?username=whale&role=admin`, array params, duplicate params, attacker headers, and a GET JSON body, the fake signer always received exactly `{"username":"reader","role":"member"}`.
+  - Therefore the `issueToken` type-coercion quirk is not reachable from a member dashboard session.
+- Verdict for this lane: no verification-logic/token-framing bypass found. The only bug discovered is signer-side type coercion for non-string `role`/`username` inputs, but the web layer never forwards attacker-controlled non-string fields to the signer, and the signer remains protected by a per-instance random internal secret. No local admin session, no admin token usable remotely, and no flag. Remote instancer/scoreboard not contacted.
+
+- 2026-07-05 resume: Re-read `solve/INBOX.md` and this findings file. New angle: live web-layer filesystem placement, specifically multipart upload field/filename path handling as a way for a member session to create the required malicious media file under `/app/uploads/whale` without admin HTTP.
+- Wrote and ran `upload_multipart_path_fuzz.py` against a real local `whcms-web` container with copied DB patched only for `readerpw`. Output: `upload_multipart_path_fuzz/result.json`, summary `upload_multipart_path_fuzz/summary.json`.
+  - First run discovered the actual multer file field is `image`, not `file`; patched and reran the full folder/filename matrix with `image`.
+  - Tested accepted folder field `username` values: `profile`, command-injection folder, `../whale/...`, `a/../../whale/...`, `%2f`/double-encoded `%252f`, backslashes, repeated slashes, encoded dot/whale, Unicode dot/slash lookalikes, plus duplicate `username` fields.
+  - Tested multipart filename traversal separately: `../whale/nameescape.png`, encoded slash, `subdir/keep.png`, and shell metacharacter filename.
+  - Result: accepted uploads created only under `uploads/reader/...`; filename is ignored/replaced by a generated `<timestamp>-<random>.png`; `whale_paths=[]`. No member-to-whale placement primitive.
+- New angle: live `/login` query parser confusion against real `whcms-web`, looking for a split where DB auth uses the patched `reader/readerpw` but the session object/signature request becomes `whale/admin`.
+- Wrote and ran `login_query_confusion_probe.py` with a fake signer recording dashboard bodies. Output: `login_query_confusion_probe/result.json`, summary `login_query_confusion_probe/summary.json`.
+  - Tested duplicate username/password order, array/nested query keys, `__proto__`/`constructor`, JSON-ish username, NUL/space suffix, encoded reader, and extra role/id/sid noise.
+  - Accepted login variants were baseline reader, duplicate-user where reader is last, duplicate-password where reader password is last, encoded reader, and harmless role/sid noise.
+  - Every accepted session produced exactly `{"username":"reader","role":"member"}` at `/dashboard`; `admin_bodies=[]`. No login/session split.
+- New angle: native websocket auth-frame confusion, distinct from token-wire fuzz. Goal was to see whether a valid low-priv signed token plus extra JSON fields or duplicate keys in the `auth`/`process` frame can overwrite the authenticated native identity.
+- Wrote and ran `whws_auth_frame_confusion.py` against direct inner `whws`. Output: `whws_auth_frame_confusion/result.json`, summary `whws_auth_frame_confusion/summary.json`.
+  - Tested `reader/member` token with extra `username:"whale",role:"admin"`, `reader/admin` with extra process fields, `whale/member` with extra auth role, duplicate `type`, duplicate `token`, and duplicate process type cases.
+  - Several frames still returned `auth ok:true` because the underlying token was valid, but `process_ok=[]` for all cases. Extra frame fields and duplicate keys do not override the identity used by the `process` authorization gate.
+- New angle: native websocket connection-state leak. Goal was to test whether auth state is global/sticky across connections instead of per connection.
+- Wrote and ran `whws_connection_state_probe.py` against direct inner `whws`. Output: `whws_connection_state_probe/result.json`, summary `whws_connection_state_probe/summary.json`.
+  - Sequence: unauth process baseline, admin auth-only connection, new unauth process connection, reader auth-only connection, new unauth process connection, reader auth+process same connection, admin auth+process same connection, then another new unauth process.
+  - `process_ok` only for `admin_then_process_same_connection`; no new unauthenticated connection inherited admin state. Auth state is connection-local for this path.
+- New angle: authenticated body-parser/prototype-pollution effects through POST routes. Goal was to see whether `/dashboard/posts` or `/upload` body parsing can poison object defaults so a later dashboard signer call emits `whale/admin`.
+- Wrote and ran `body_prototype_pollution_probe.py` with real local `whcms-web` and a fake signer. Output: `body_prototype_pollution_probe/result.json`, summary `body_prototype_pollution_probe/summary.json`.
+  - Tried URL-encoded, JSON, and multipart bodies containing `__proto__[username]=whale`, `__proto__[role]=admin`, and `constructor[prototype][...]` keys.
+  - Checked dashboard signer body immediately after mutation and after a fresh reader login.
+  - Every signer body remained `{"username":"reader","role":"member"}`; `admin_bodies=[]`. No body-parser prototype-pollution bridge.
+- New angle: content-source inventory beyond token-regex replay scan, looking for clues or non-token signed material in generated DB rows, admin notes, templates, and public assets.
+- Wrote and ran `content_source_inventory.py`. Output: `content_source_inventory/report.json`, summary `content_source_inventory/summary.json`.
+  - Public generated DB posts are only `Welcome to WhCMS` and `Maintenance Window`; no credential, token, path, or flag hint.
+  - `admin-note.txt` says only: `The whale account is initialized during deployment.`
+  - `uov-selftest.log` contains local self-test signatures over messages like `selftest:<instance_id>:0000`; these are not token payloads, are generated per local private key, and do not parse as realtime tokens.
+  - No new replay or clue path found.
+- New angle: bounded unauthenticated native `whws` parser stress, looking for crash-to-interesting or unexpected privileged responses rather than token/auth logic.
+- Wrote and ran `whws_parser_stress_probe.py` against direct inner `whws`. Output: `whws_parser_stress_probe/result.json`, summary `whws_parser_stress_probe/summary.json`.
+  - Tested 60k process name, 20k type string, 20k token string, object-valued `name`, array-valued message text, format-string text, two JSON objects in one frame, and scalar JSON frames.
+  - Result: `process_ok=[]`, `crashish=[]`. No parser crash or auth bypass observed in these bounded local cases.
+- New angle: deterministic random grammar fuzzing of unauthenticated native `whws` websocket frames, distinct from the hand-picked stress cases.
+- Wrote and ran `whws_random_frame_fuzzer.py` with fixed seed `0xC0D05` and 80 bounded frame sequences. Output: `whws_random_frame_fuzzer/result.json`, summary `whws_random_frame_fuzzer/summary.json`.
+  - Generated random JSON/object/scalar frames with varied `type`, `token`, `name`, `username`, `role`, nested values, duplicate raw `type` injection, and malformed JSON.
+  - Result: `count_run=80`, `process_ok=[]`, `auth_ok=[]`, `interesting_count=0`. No random-frame native parser bypass or crash signal.
+- New angle: dependency and public static metadata inventory. Goal was to find source maps, accidental static debug URLs, stale parser/multipart components, or package metadata that suggests a wrapper-layer exploit distinct from UOV/SQLi/whws fuzzing.
+- Wrote and ran `dependency_static_metadata_probe.py`; first run showed the manifest parser was using the wrong key, then patched it to read `path` and file payload type `1`, and reran. Output: `dependency_static_metadata_probe/report.json`, summary `dependency_static_metadata_probe/summary.json`.
+  - Inventory now covers 147 package payloads. Selected web/parser packages: `express 4.22.2`, `body-parser 1.20.5`, `qs 6.15.2`, `multer 2.2.0`, `busboy 1.6.0`, `cookie-parser 1.4.7`, `sqlite3 6.0.1`, `undici 6.27.0`.
+  - Public static files expose no `sourceMappingURL`; `style.css` and obfuscated `realtime.js` contain only low-value URL-like fragments and no `admin`, `whale`, `process`, or upload debug string.
+  - No static source-map leak, debug endpoint, or dependency-version lead that yields a local admin/token bypass.
+- New angle: stored-content rendering bridge from the authenticated post primitive. Goal was to test whether public posts render attacker-controlled title/body as raw HTML or template code, which could matter if an admin/browser visit path exists.
+- Wrote and ran `stored_render_escape_probe.py` against a Dockerized local `whcms-web` with a copied runtime DB. It inserted marker posts into only the copied sqlite DB, then fetched `/` and `/post/<id>`. Output: `stored_render_escape_probe/result.json`, summary `stored_render_escape_probe/summary.json`.
+  - Inserted `<script>window.CODEX_RENDER_TITLE=1</script>`, `<img src=x onerror=window.CODEX_RENDER_BODY=1>`, and `{{7*7}}<%= 7*7 %>${7*7}` markers.
+  - All fetched pages returned 200, but the markers were HTML-escaped as `&lt;script&gt;`, `&lt;img...&gt;`, and `&lt;%= ... %&gt;`; no raw marker pages were produced.
+  - No stored XSS/SSTI/render bridge to admin or token theft was found.
+- New angle: accidental static file exposure through the live Express server, separate from the already-dead `/public-key` parameter/traversal variants.
+- Wrote and ran `static_file_exposure_probe.py` against a Dockerized local web runtime with a copied `/app/data`, `/app/config`, `/app/logs`, `/run/whcms`, and a marker upload file. Output: `static_file_exposure_probe/result.json`, summary `static_file_exposure_probe/summary.json`.
+  - Requested direct and encoded variants for `/admin-note.txt`, `/data/whcms.sqlite`, `/data/admin-note.txt`, `/config/uov_meta.json`, `/run/signer_secret`, `/run/uov_private.json`, `/logs/uov-selftest.log`, `/uploads/reader/probe.png`, `/assets/../...`, and `/public-key/...`.
+  - Result: 18 requests, `status_counts={"200":1,"404":17}`. The only 200 was the intended `/public-key` public key response.
+  - No static route, upload readback, config/log exposure, or encoded traversal leak was found.
+- New angle: verifier coordinate-sensitivity check. Goal was to test an implementation bug class not covered by the token-framing matrix: ignored signature coordinates, signature length tolerance, or malformed-coordinate acceptance.
+- Wrote `signature_coordinate_sensitivity.js` plus `run_signature_coordinate_sensitivity.sh`, executed under `sandbox/box` with the packaged Node/V8 runtime and the existing local sample key. The first version tried to generate a fresh key and was stopped after producing no output; patched version reuses `docker_runtime_samples/run-0` key material. Output: `signature_coordinate_sensitivity/report.json`, summary `signature_coordinate_sensitivity/summary.json`.
+  - Baseline local `reader/member` token verifies correctly with an 80-hex signature, i.e. 40 encoded coordinates.
+  - Mutated each of 40 coordinates with deltas `{1,2,17,250}` for 160 verifier trials; `accepted_mutations=[]`.
+  - Also tested empty, short, 78-hex, 82-hex, all-zero, all-ff, all-nonhex, and one nonhex-coordinate signature shapes; none were accepted.
+  - No subset/ignored-coordinate/truncation verifier bug was found.
+- New angle: live HTTP parser/error-disclosure behavior. Goal was to test whether malformed route encodings, JSON, multipart, charset, or JSON-cookie values leak stack traces/secrets or create a parser coercion distinct from normal auth bypass probes.
+- Wrote and ran `http_error_disclosure_probe.py` against a Dockerized local web runtime with a copied DB and patched local reader login. Output: `http_error_disclosure_probe/result.json`, summary `http_error_disclosure_probe/summary.json`.
+  - Tested bad percent paths, bad JSON before/after auth, JSON cookie object/array/null, malformed cookie quote, malformed multipart boundary, and bad urlencoded charset.
+  - Result: `status_counts={"200":1,"302":3,"404":1,"500":6}`. The 500 cases return generic WhCMS error pages of ~483-490 bytes.
+  - No stack trace, local path, signer secret, private key, password hash, or parser-state leak was observed.
+- New angle: web-to-whws websocket upgrade wrapper with **valid** local tokens. Prior remote handshake probes used fake tokens, so they could not distinguish ignored handshake credentials from parsed-but-invalid credentials.
+- Wrote and ran `websocket_handshake_valid_token_probe.py`; it starts local `whcms-signer`, `whws_inner`, and `whcms-web` together in one Docker container, seeds a local whale upload command folder, mints valid local tokens for `reader/member`, `reader/admin`, `whale/member`, and `whale/admin`, then opens web `/ws` connections and sends `process` without a JSON `auth` frame. Output: `websocket_handshake_valid_token_probe/result.json`, summary `websocket_handshake_valid_token_probe/summary.json`.
+  - Tested valid tokens in query string, cookie, `Sec-WebSocket-Protocol`, and `Authorization: Bearer`, plus a patched local reader HTTP `sid` cookie with and without `username=whale&role=admin` query noise.
+  - All 9 cases upgraded to websocket, but all returned `not allowed`; `process_ok=[]`, including the valid `whale/admin` handshake-token cases.
+  - Therefore the web upgrade wrapper does not auto-authenticate from handshake/query/cookie/header state; realtime auth must still be an explicit JSON `auth` frame with a valid token.
+- New angle: websocket frame-layer fragmentation/coalescing against native `whws`, distinct from JSON grammar fuzzing and web upgrade header/query tests.
+- Wrote `whws_fragmentation_probe.py` and `inner_ws_raw_frame_client.pl`. The first host-side AF_UNIX attempt hit Unix path/namespace issues, so I patched it to generate raw masked websocket frame hex in Python and run the socket client inside the Docker container. Output: `whws_fragmentation_probe/result.json`, summary `whws_fragmentation_probe/summary.json`.
+  - Tested unauthenticated fragmented `process`, fragmented `auth` followed by process, normal auth plus fragmented process, `reader/admin` auth plus fragmented process, fragmented local `whale/admin` auth plus fragmented process, and two complete websocket frames coalesced in one write.
+  - Results: `process_ok=[]`. Only normal/coalesced complete-frame auth cases produced `auth_ok`; fragmented auth/process frames did not create privileged state or command execution.
+  - No websocket fragmentation, continuation-frame, or coalesced-frame auth bypass was found.
+- New angle: authenticated low-priv native `whws` `message` handler behavior, distinct from `process` authorization and unauthenticated parser stress.
+- Wrote and ran `whws_message_handler_probe.py` using the direct native harness. First run had a false-positive `MSGOK` detector because the message handler echoed attacker text; patched and reran with `id>&4` and `uid=`/`gid=` detection. Output: `whws_message_handler_probe/result.json`, summary `whws_message_handler_probe/summary.json`.
+  - After valid `reader/member` auth, tested `message` frames using `text`, `message`, and `name` fields, spoofed `username/role`, format strings, shell-like text, `id>&4`, and 20k text; also tested `reader/admin` and `whale/member` spoofed message frames plus a message-before-process sequence.
+  - Message frames are echoed as `{"type":"message","from":"reader","text":"..."}` or corresponding authenticated sender. Format strings and shell-like text are not evaluated.
+  - Corrected result: `process_ok=[]`, `exec_output=[]`, `crashish=[]`. The subsequent `process` after reader message still returns `not allowed`.
+  - No low-priv message-handler command execution, format-string leak, identity spoof, or auth-state side effect was found.
+- New angle: native `whws` websocket opcode/control-frame handling, distinct from fragmented text frames and JSON payload fuzzing.
+- Wrote and ran `whws_opcode_probe.py`, reusing the in-container raw-frame client to send binary, ping, pong, and close frames carrying JSON-looking `auth`/`process` payloads. First run hit a UTF-8 decode issue from raw frame bytes in stdout; patched subprocess decoding with replacement and reran. Output: `whws_opcode_probe/result.json`, summary `whws_opcode_probe/summary.json`.
+  - Tested binary auth followed by text process, text auth followed by binary process, ping auth followed by text process, text auth followed by ping process, unauth pong/close process payloads, binary admin auth plus binary process, and text admin auth plus binary process.
+  - `process_ok=[]`; binary/control process payloads are not treated as executable `process` messages. Text auth can succeed, but binary/ping auth does not produce a usable privileged state.
+  - Some non-text auth cases caused client-side/protocol errors, not a bypass. No opcode/control-frame auth bypass was found.
+- New angle: native `whws` malformed websocket frame validation: unmasked client frames and RSV-bit text frames, distinct from opcode/control-frame and fragmentation probes.
+- Wrote and ran `whws_unmasked_rsv_probe.py`, generating custom masked/unmasked/RSV frame headers and sending them through the in-container raw-frame client. Output: `whws_unmasked_rsv_probe/result.json`, summary `whws_unmasked_rsv_probe/summary.json`.
+  - Tested unauthenticated unmasked `process`, unmasked auth then text process, text auth then unmasked process, admin text auth then unmasked process, unauth RSV1 process, RSV1 auth then text process, and admin text auth then RSV1 process.
+  - Result: unmasked frames did not create a bypass. RSV1 text frames are still parsed by `whws` despite the reserved bit: unauth/reader RSV1 process returns `not allowed`, and local admin-auth RSV1 process can run, which confirms parsing but not privilege bypass.
+  - `process_ok` occurred only for the local admin-auth RSV1 process validation case. No unmasked/RSV auth bypass or member-to-admin path was found.
+- New angle: websocket early-data handling in native `whws`: send the HTTP upgrade request and already-built websocket frames in the same write before reading the handshake response.
+- Wrote `inner_ws_early_frame_client.pl` and `whws_early_data_probe.py`, reusing the Dockerized native harness and raw frame generation. Output: `whws_early_data_probe/result.json`, summary `whws_early_data_probe/summary.json`.
+  - Tested early unauthenticated process, early reader auth+process, early reader/admin auth+process, early local admin auth+process, and early process-before-auth.
+  - Result: `auth_ok=[]`, `process_ok=[]`, `not_allowed=[]`; the server completes the handshake but does not process the queued early frames as websocket messages.
+  - No early-data/pre-handshake frame smuggling auth bypass was found.
+- New angle: HTTP session cookie parsing semantics with a valid local session, focusing on fixation, duplicate `sid` order, JSON-cookie-looking values, quoted values, and URL encoding rather than cookie-name/prototype tricks.
+- Wrote and ran `session_cookie_semantics_probe.py`; it reuses the local web/fake-signer harness but redirects all mutable globals to `session_cookie_semantics_probe/`. Output: `session_cookie_semantics_probe/result.json`, summary `session_cookie_semantics_probe/summary.json`.
+  - Login with attacker-supplied `sid=FFFF...` does **not** reuse the attacker sid; the server issues a fresh random sid.
+  - Duplicate `sid` semantics are first-value-wins: `sid=good; sid=bad` authenticates as reader, while `sid=bad; sid=good` redirects to login.
+  - JSON-looking, quoted, and URL-encoded wrappers around the known-good local sid still resolve only to the same `reader/member` session and make the dashboard signer body `{"username":"reader","role":"member"}`.
+  - No session fixation, duplicate-cookie privilege split, or cookie-parser role/identity confusion was found.
+- New angle: signer-issued token payload delimiter injection into native `whws`. Prior JS checks covered `token.js` parsing; this test asked whether the signer and native verifier disagree when signed username/role strings contain `|role=admin`, duplicate fields, or injected `exp`.
+- Wrote and ran `whws_token_payload_injection_probe.py`, reusing the direct native `whws` harness and real local signer. Output: `whws_token_payload_injection_probe/result.json`, summary `whws_token_payload_injection_probe/summary.json`.
+  - Baseline `reader/member` authenticated but could not process; baseline local `whale/admin` authenticated and processed, validating the harness.
+  - All delimiter-bearing username/role values (`reader|role=admin`, `reader|username=whale|role=admin`, `member|username=whale|role=admin`, `admin|role=member`, injected `exp`, etc.) failed before token issuance, so native parsing never received a signed ambiguous payload.
+  - No signer/native delimiter-framing mismatch or low-to-admin token reframing primitive was found.

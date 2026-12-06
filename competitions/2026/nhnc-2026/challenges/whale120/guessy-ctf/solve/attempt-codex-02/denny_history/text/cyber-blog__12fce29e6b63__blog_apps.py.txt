@@ -1,0 +1,12 @@
+<!-- repo=cyber-blog path=blog/apps.py sha=12fce29e6b63ccab3a5f0c86fb815c1ffb55a6a6 reason=head_or_interesting_path -->
+# blog/apps.py
+from django.apps import AppConfig
+from django.contrib.auth.signals import user_logged_in
+
+class BlogConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField'
+    name = 'blog'
+
+    def ready(self):
+        # 匯入並連接訊號
+        from . import signals

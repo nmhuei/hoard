@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-media-metadata-payloads/20260706-031701/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP106_MEDIA"
+  ],
+  "first": [
+    {
+      "body_len": 2376,
+      "body_sha256": "3ff2b92cf1d2f2df905ecb8ea2ea4f2da74a2639564080df81142e6ca94277e2",
+      "fieldset": "inner",
+      "inner_len": 1188,
+      "inner_media_metadata_rank": 1,
+      "inner_media_metadata_score": 668,
+      "label": "43526_media_meta_media_full_inner_duplicate_valid_then_rce_inner_wave_info_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_media_metadata",
+      "media_kind": "wave_info",
+      "note": "valid signed sample and RCE material are embedded in RIFF/WebP/AIFF/ID3 metadata to target media parser selection bugs",
+      "pattern": "media_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-media-metadata-payloads/20260706-031701/payloads/43526_media_meta_media_full_inner_duplicate_valid_then_rce_inner_wave_info_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2376,
+      "body_sha256": "d9a648edac89056217674441f8503e827820976b0d9d5f3cbd1626431d78a990",
+      "fieldset": "inner",
+      "inner_len": 1188,
+      "inner_media_metadata_rank": 2,
+      "inner_media_metadata_score": 668,
+      "label": "43545_media_meta_media_full_inner_duplicate_valid_then_rce_inner_wave_info_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_media_metadata",
+      "media_kind": "wave_info",
+      "note": "valid signed sample and RCE material are embedded in RIFF/WebP/AIFF/ID3 metadata to target media parser selection bugs",
+      "pattern": "media_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-media-metadata-payloads/20260706-031701/payloads/43545_media_meta_media_full_inner_duplicate_valid_then_rce_inner_wave_info_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2400,
+      "body_sha256": "bdd045cb854b70dec85b7d2ef183092e0fccac81bfad6ddde3016e1bfd4e32f6",
+      "fieldset": "inner",
+      "inner_len": 1200,
+      "inner_media_metadata_rank": 3,
+      "inner_media_metadata_score": 668,
+      "label": "43525_media_meta_media_full_inner_valid_then_rce_groups_inner_wave_info_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_media_metadata",
+      "media_kind": "wave_info",
+      "note": "valid signed sample and RCE material are embedded in RIFF/WebP/AIFF/ID3 metadata to target media parser selection bugs",
+      "pattern": "media_full_inner_valid_then_rce_groups",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-media-metadata-payloads/20260706-031701/payloads/43525_media_meta_media_full_inner_valid_then_rce_groups_inner_wave_info_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2400,
+      "body_sha256": "51e605076c2844f2505cc931f3e293e6178d8eaeec45e884dfc430f771ddcca3",
+      "fieldset": "inner",
+      "inner_len": 1200,
+      "inner_media_metadata_rank": 4,
+      "inner_media_metadata_score": 668,
+      "label": "43544_media_meta_media_full_inner_valid_then_rce_groups_inner_wave_info_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_media_metadata",
+      "media_kind": "wave_info",
+      "note": "valid signed sample and RCE material are embedded in RIFF/WebP/AIFF/ID3 metadata to target media parser selection bugs",
+      "pattern": "media_full_inner_valid_then_rce_groups",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-media-metadata-payloads/20260706-031701/payloads/43544_media_meta_media_full_inner_valid_then_rce_groups_inner_wave_info_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2400,
+      "body_sha256": "bb9621f0247055e64fa6c63e16d9a6d1ec3796039d04417fbf2c20195872b46c",
+      "fieldset": "inner",
+      "inner_len": 1200,
+      "inner_media_metadata_rank": 5,
+      "inner_media_metadata_score": 668,
+      "label": "43640_media_meta_media_full_inner_duplicate_valid_then_rce_inner_webp_xmp_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_media_metadata",
+      "media_kind": "webp_xmp",
+      "note": "valid signed sample and RCE material are embedded in RIFF/WebP/AIFF/ID3 metadata to target media parser selection bugs",
+      "pattern": "media_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-media-metadata-payloads/20260706-031701/payloads/43640_media_meta_media_full_inner_duplicate_valid_then_rce_inner_webp_xmp_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    }
+  ]
+}

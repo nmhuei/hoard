@@ -1,0 +1,6 @@
+name: "Minecraftsint"
+category: "OSINT"
+status: solved
+tier: T1
+flag: "boroCTF{minecraft_snowy_slopes}"
+solved_by: user

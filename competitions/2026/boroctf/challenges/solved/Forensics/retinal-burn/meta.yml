@@ -1,0 +1,6 @@
+name: "Retinal Burn"
+category: "Forensics"
+status: solved
+tier: T2
+flag: "boroCTF{0W_^MY_E7ES!}"
+solved_by: user

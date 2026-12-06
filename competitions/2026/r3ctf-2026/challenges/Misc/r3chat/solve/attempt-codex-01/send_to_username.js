@@ -1,0 +1,4 @@
+const { ChatClient } = require('./asar/electron/chat-client.js');
+function sleep(ms){return new Promise(r=>setTimeout(r,ms));}
+async function main(){const [host,portS,user,pass,target,...parts]=process.argv.slice(2); const c=new ChatClient({host,port:Number(portS)}); const body=parts.join(' '); await c.login(user,pass); const contacts=await c.getContacts(); const t=contacts.find(x=>x.username===target); console.log('target', JSON.stringify(t)); if(!t) throw new Error('no target'); c._connectWS(); await sleep(1000); const mid=Date.now()&0x7fffffff; console.log('send', mid, body); c.sendDM(t.id, body, mid); await sleep(3000); c.requestHistory(t.id,0,20); c.on('history', x=>console.log('hist', JSON.stringify(x).slice(0,4000))); await sleep(3000); process.exit(0);}
+main().catch(e=>{console.error(e.stack||e); process.exit(1);});

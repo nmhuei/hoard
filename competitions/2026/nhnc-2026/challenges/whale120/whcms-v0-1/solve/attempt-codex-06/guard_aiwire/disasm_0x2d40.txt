@@ -1,0 +1,31 @@
+            ; XREFS(266)
+┌ 93: fcn.00002d40 (uint32_t arg1, int64_t arg2);
+│ `- args(rdi, rsi)
+│           0x00002d40      4889f0         mov rax, rsi                ; arg2
+│           0x00002d43      4885ff         test rdi, rdi               ; arg1
+│       ┌─< 0x00002d46      7454           je 0x2d9c
+│       │   0x00002d48      488b35d1f2..   mov rsi, qword [0x00012020] ; [0x12020:8]=0x9e3779b97f4a7c15
+│       │   0x00002d4f      488d5703       lea rdx, [rdi + 3]          ; arg1
+│       │   0x00002d53      4831c6         xor rsi, rax
+│       │   0x00002d56      4831fe         xor rsi, rdi                ; arg1
+│       │   ; CODE XREF from fcn.00002d40 @ 0x2d7c(x)
+│      ┌──> 0x00002d59      0fb607         movzx eax, byte [rdi]       ; arg1
+│      ╎│   0x00002d5c      84c0           test al, al
+│     ┌───< 0x00002d5e      741e           je 0x2d7e
+│     │╎│   0x00002d60      4889f0         mov rax, rsi
+│     │╎│   0x00002d63      48c1ee03       shr rsi, 3
+│     │╎│   0x00002d67      4883c701       add rdi, 1                  ; arg1
+│     │╎│   0x00002d6b      48c1e007       shl rax, 7
+│     │╎│   0x00002d6f      4831f0         xor rax, rsi
+│     │╎│   0x00002d72      0fb677ff       movzx esi, byte [rdi - 1]   ; arg1
+│     │╎│   0x00002d76      4831c6         xor rsi, rax
+│     │╎│   0x00002d79      4839d7         cmp rdi, rdx                ; arg1
+│     │└──< 0x00002d7c      75db           jne 0x2d59
+│     │ │   ; CODE XREF from fcn.00002d40 @ 0x2d5e(x)
+│     └───> 0x00002d7e      488b059bf2..   mov rax, qword [0x00012020] ; [0x12020:8]=0x9e3779b97f4a7c15
+│       │   0x00002d85      48ba09c9bc..   movabs rdx, 0x6a09e667f3bcc909
+│       │   0x00002d8f      4801d6         add rsi, rdx
+│       │   0x00002d92      4831c6         xor rsi, rax
+│       │   0x00002d95      48893584f2..   mov qword [0x00012020], rsi ; [0x12020:8]=0x9e3779b97f4a7c15
+│       │   ; CODE XREF from fcn.00002d40 @ 0x2d46(x)
+└       └─> 0x00002d9c      c3             ret

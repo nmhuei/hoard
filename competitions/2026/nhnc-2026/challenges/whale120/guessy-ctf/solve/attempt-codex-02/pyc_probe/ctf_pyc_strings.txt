@@ -1,0 +1,203 @@
+commands
+tasksz
+ctf_data.jsonc
+CTFc
+	load_data
+ctftime_daily_check
+start
+ctf_hourly_reminder)
+selfr	
+&/Users/user/Documents/RCEs/cogs/ctf.py
+__init__z
+CTF.__init__
+	sent_ctfs
+upcoming)	
+path
+exists
+	DATA_FILE
+open
+json
+load
+data
+JSONDecodeError
+CTF.load_data
+indent)
+dumpr
+	save_dataz
+CTF.save_data
+User-AgentzuMozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+daysz2https://ctftime.org/api/v1/events/?limit=10&start=z
+&finish=)
+headers
+datetime
+timezone
+	timestamp
+	timedelta
+aiohttp
+ClientSession
+statusr
+start_timestamp
+finish_timestamp
+session
+responses	
+         r
+fetch_upcoming_ctfsz
+CTF.fetch_upcoming_ctfs 
+B'E=
+hoursz
+%Y-%m-%dT%H:%M:%S%z)
+%H:%Mu
+ Days z
+ Hoursz
+ Days)
+strptime
+astimezone
+weekday
+strftime
+month
+dayr)
+secondsr1
+	start_str
+end_str
+tw_tzr
+zh_weekdays
+zh_start_week
+zh_end_week
+en_start_week
+en_end_week
+en_start_month
+en_end_month
+zh_start
+zh_end
+en_start
+en_end
+deltar)
+zh_total
+en_totals
+                      r
+format_ctf_timez
+CTF.format_ctf_time2
+interactionc
+	custom_id
+	join_ctf:T)
+	ephemeral
+name
+color
+mentionablez
+============SPECIAL============)
+positionu
+[^a-z0-9\-]z
+CTF CompetitionF)
+read_messages)
+overwritesu
+ `u 
+ <#u
+type
+discord
+InteractionType
+	componentr
+startswithr;
+defer
+split
+guild
+utils
+roles
+create_role
+Color
+editrl
+	Exception
+followup
+send
+user
+	add_roles
+lower
+replace
+text_channels
+categories
+create_category
+default_role
+PermissionOverwrite
+create_text_channel
+ctf_namerz
+role
+special_role
+raw_channel_name
+channel_name
+channel
+categoryrq
+             r
+on_interactionz
+CTF.on_interactionM
+>	L;
+titlez
+Unknown CTF
+ctftime_urlrb
+logor
+finishri
+ (UTC+8)u
+**: u
+**: u
+**: F)
+value
+inlinez
+Global Timez
+**Start**: z
+**End**: z
+**Total**: z
+ctf-competitionrg
+timeoutu
+ Joinrc
+label
+stylera
+embed
+view)
+start_time
+notifiedr
+wait_until_readyr<
+strr5
+Embedr~
+set_thumbnail
+	add_field
+guildsr{
+View
+Button
+ButtonStyle
+success
+add_itemr
+	Forbidden
+appendr&
+events
+event
+ctf_idr
+ctf_url
+logo_urlrW
+start_tsr
+buttons
+                   r
+CTF.ctftime_daily_check~
+minutesc
+|	j"
+**"u
+"** 
+**"z
+"** Start in 1hrT)
+itemsr
+mentionr
+now_tsr
+infor
+ping_msgs
+           r
+CTF.ctf_hourly_reminder
+A%F1
+B-F1
+',F1
+__name__
+__module__
+__qualname__r
+listenerrt
+Interactionr
+loopr
+add_cogr
+setupr
+discord.extr
+<module>r

@@ -1,0 +1,849 @@
+/usr/bin/objdump: Warning: Corrupt unit length (got 0x7fffffffffffffff expected at most 0x1008) in section .debug_info
+
+/work/solve/attempt-codex-01/whws_static/extract/dist/bin/whws:     file format elf64-x86-64
+
+
+Disassembly of section .init:
+
+0000000000001000 <.init>:
+    1000:	f3 0f 1e fa          	endbr64 
+    1004:	48 83 ec 08          	sub    rsp,0x8
+    1008:	48 8b 05 c9 8f 00 00 	mov    rax,QWORD PTR [rip+0x8fc9]        # 9fd8 <__gmon_start__@Base>
+    100f:	48 85 c0             	test   rax,rax
+    1012:	74 02                	je     1016 <__environ@GLIBC_2.2.5-0x9002>
+    1014:	ff d0                	call   rax
+    1016:	48 83 c4 08          	add    rsp,0x8
+    101a:	c3                   	ret    
+
+Disassembly of section .plt:
+
+0000000000001020 <.plt>:
+    1020:	ff 35 d2 8e 00 00    	push   QWORD PTR [rip+0x8ed2]        # 9ef8 <__environ@GLIBC_2.2.5-0x120>
+    1026:	ff 25 d4 8e 00 00    	jmp    QWORD PTR [rip+0x8ed4]        # 9f00 <__environ@GLIBC_2.2.5-0x118>
+    102c:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+    1030:	f3 0f 1e fa          	endbr64 
+    1034:	68 00 00 00 00       	push   0x0
+    1039:	e9 e2 ff ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    103e:	66 90                	xchg   ax,ax
+    1040:	f3 0f 1e fa          	endbr64 
+    1044:	68 01 00 00 00       	push   0x1
+    1049:	e9 d2 ff ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    104e:	66 90                	xchg   ax,ax
+    1050:	f3 0f 1e fa          	endbr64 
+    1054:	68 02 00 00 00       	push   0x2
+    1059:	e9 c2 ff ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    105e:	66 90                	xchg   ax,ax
+    1060:	f3 0f 1e fa          	endbr64 
+    1064:	68 03 00 00 00       	push   0x3
+    1069:	e9 b2 ff ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    106e:	66 90                	xchg   ax,ax
+    1070:	f3 0f 1e fa          	endbr64 
+    1074:	68 04 00 00 00       	push   0x4
+    1079:	e9 a2 ff ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    107e:	66 90                	xchg   ax,ax
+    1080:	f3 0f 1e fa          	endbr64 
+    1084:	68 05 00 00 00       	push   0x5
+    1089:	e9 92 ff ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    108e:	66 90                	xchg   ax,ax
+    1090:	f3 0f 1e fa          	endbr64 
+    1094:	68 06 00 00 00       	push   0x6
+    1099:	e9 82 ff ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    109e:	66 90                	xchg   ax,ax
+    10a0:	f3 0f 1e fa          	endbr64 
+    10a4:	68 07 00 00 00       	push   0x7
+    10a9:	e9 72 ff ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    10ae:	66 90                	xchg   ax,ax
+    10b0:	f3 0f 1e fa          	endbr64 
+    10b4:	68 08 00 00 00       	push   0x8
+    10b9:	e9 62 ff ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    10be:	66 90                	xchg   ax,ax
+    10c0:	f3 0f 1e fa          	endbr64 
+    10c4:	68 09 00 00 00       	push   0x9
+    10c9:	e9 52 ff ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    10ce:	66 90                	xchg   ax,ax
+    10d0:	f3 0f 1e fa          	endbr64 
+    10d4:	68 0a 00 00 00       	push   0xa
+    10d9:	e9 42 ff ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    10de:	66 90                	xchg   ax,ax
+    10e0:	f3 0f 1e fa          	endbr64 
+    10e4:	68 0b 00 00 00       	push   0xb
+    10e9:	e9 32 ff ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    10ee:	66 90                	xchg   ax,ax
+    10f0:	f3 0f 1e fa          	endbr64 
+    10f4:	68 0c 00 00 00       	push   0xc
+    10f9:	e9 22 ff ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    10fe:	66 90                	xchg   ax,ax
+    1100:	f3 0f 1e fa          	endbr64 
+    1104:	68 0d 00 00 00       	push   0xd
+    1109:	e9 12 ff ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    110e:	66 90                	xchg   ax,ax
+    1110:	f3 0f 1e fa          	endbr64 
+    1114:	68 0e 00 00 00       	push   0xe
+    1119:	e9 02 ff ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    111e:	66 90                	xchg   ax,ax
+    1120:	f3 0f 1e fa          	endbr64 
+    1124:	68 0f 00 00 00       	push   0xf
+    1129:	e9 f2 fe ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    112e:	66 90                	xchg   ax,ax
+    1130:	f3 0f 1e fa          	endbr64 
+    1134:	68 10 00 00 00       	push   0x10
+    1139:	e9 e2 fe ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    113e:	66 90                	xchg   ax,ax
+    1140:	f3 0f 1e fa          	endbr64 
+    1144:	68 11 00 00 00       	push   0x11
+    1149:	e9 d2 fe ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    114e:	66 90                	xchg   ax,ax
+    1150:	f3 0f 1e fa          	endbr64 
+    1154:	68 12 00 00 00       	push   0x12
+    1159:	e9 c2 fe ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    115e:	66 90                	xchg   ax,ax
+    1160:	f3 0f 1e fa          	endbr64 
+    1164:	68 13 00 00 00       	push   0x13
+    1169:	e9 b2 fe ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    116e:	66 90                	xchg   ax,ax
+    1170:	f3 0f 1e fa          	endbr64 
+    1174:	68 14 00 00 00       	push   0x14
+    1179:	e9 a2 fe ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    117e:	66 90                	xchg   ax,ax
+    1180:	f3 0f 1e fa          	endbr64 
+    1184:	68 15 00 00 00       	push   0x15
+    1189:	e9 92 fe ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    118e:	66 90                	xchg   ax,ax
+    1190:	f3 0f 1e fa          	endbr64 
+    1194:	68 16 00 00 00       	push   0x16
+    1199:	e9 82 fe ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    119e:	66 90                	xchg   ax,ax
+    11a0:	f3 0f 1e fa          	endbr64 
+    11a4:	68 17 00 00 00       	push   0x17
+    11a9:	e9 72 fe ff ff       	jmp    1020 <__environ@GLIBC_2.2.5-0x8ff8>
+    11ae:	66 90                	xchg   ax,ax
+
+Disassembly of section .plt.got:
+
+00000000000011b0 <.plt.got>:
+    11b0:	f3 0f 1e fa          	endbr64 
+    11b4:	ff 25 2e 8e 00 00    	jmp    QWORD PTR [rip+0x8e2e]        # 9fe8 <__cxa_finalize@GLIBC_2.2.5>
+    11ba:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+
+Disassembly of section .plt.sec:
+
+00000000000011c0 <.plt.sec>:
+    11c0:	f3 0f 1e fa          	endbr64 
+    11c4:	ff 25 3e 8d 00 00    	jmp    QWORD PTR [rip+0x8d3e]        # 9f08 <getenv@GLIBC_2.2.5>
+    11ca:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    11d0:	f3 0f 1e fa          	endbr64 
+    11d4:	ff 25 36 8d 00 00    	jmp    QWORD PTR [rip+0x8d36]        # 9f10 <__errno_location@GLIBC_2.2.5>
+    11da:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    11e0:	f3 0f 1e fa          	endbr64 
+    11e4:	ff 25 2e 8d 00 00    	jmp    QWORD PTR [rip+0x8d2e]        # 9f18 <unlink@GLIBC_2.2.5>
+    11ea:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    11f0:	f3 0f 1e fa          	endbr64 
+    11f4:	ff 25 26 8d 00 00    	jmp    QWORD PTR [rip+0x8d26]        # 9f20 <write@GLIBC_2.2.5>
+    11fa:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1200:	f3 0f 1e fa          	endbr64 
+    1204:	ff 25 1e 8d 00 00    	jmp    QWORD PTR [rip+0x8d1e]        # 9f28 <getpid@GLIBC_2.2.5>
+    120a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1210:	f3 0f 1e fa          	endbr64 
+    1214:	ff 25 16 8d 00 00    	jmp    QWORD PTR [rip+0x8d16]        # 9f30 <fclose@GLIBC_2.2.5>
+    121a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1220:	f3 0f 1e fa          	endbr64 
+    1224:	ff 25 0e 8d 00 00    	jmp    QWORD PTR [rip+0x8d0e]        # 9f38 <__stack_chk_fail@GLIBC_2.4>
+    122a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1230:	f3 0f 1e fa          	endbr64 
+    1234:	ff 25 06 8d 00 00    	jmp    QWORD PTR [rip+0x8d06]        # 9f40 <mmap@GLIBC_2.2.5>
+    123a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1240:	f3 0f 1e fa          	endbr64 
+    1244:	ff 25 fe 8c 00 00    	jmp    QWORD PTR [rip+0x8cfe]        # 9f48 <lseek@GLIBC_2.2.5>
+    124a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1250:	f3 0f 1e fa          	endbr64 
+    1254:	ff 25 f6 8c 00 00    	jmp    QWORD PTR [rip+0x8cf6]        # 9f50 <close@GLIBC_2.2.5>
+    125a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1260:	f3 0f 1e fa          	endbr64 
+    1264:	ff 25 ee 8c 00 00    	jmp    QWORD PTR [rip+0x8cee]        # 9f58 <fgets@GLIBC_2.2.5>
+    126a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1270:	f3 0f 1e fa          	endbr64 
+    1274:	ff 25 e6 8c 00 00    	jmp    QWORD PTR [rip+0x8ce6]        # 9f60 <fexecve@GLIBC_2.2.5>
+    127a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1280:	f3 0f 1e fa          	endbr64 
+    1284:	ff 25 de 8c 00 00    	jmp    QWORD PTR [rip+0x8cde]        # 9f68 <syscall@GLIBC_2.2.5>
+    128a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1290:	f3 0f 1e fa          	endbr64 
+    1294:	ff 25 d6 8c 00 00    	jmp    QWORD PTR [rip+0x8cd6]        # 9f70 <prctl@GLIBC_2.2.5>
+    129a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    12a0:	f3 0f 1e fa          	endbr64 
+    12a4:	ff 25 ce 8c 00 00    	jmp    QWORD PTR [rip+0x8cce]        # 9f78 <time@GLIBC_2.2.5>
+    12aa:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    12b0:	f3 0f 1e fa          	endbr64 
+    12b4:	ff 25 c6 8c 00 00    	jmp    QWORD PTR [rip+0x8cc6]        # 9f80 <__isoc23_strtol@GLIBC_2.38>
+    12ba:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    12c0:	f3 0f 1e fa          	endbr64 
+    12c4:	ff 25 be 8c 00 00    	jmp    QWORD PTR [rip+0x8cbe]        # 9f88 <mkstemp@GLIBC_2.2.5>
+    12ca:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    12d0:	f3 0f 1e fa          	endbr64 
+    12d4:	ff 25 b6 8c 00 00    	jmp    QWORD PTR [rip+0x8cb6]        # 9f90 <munmap@GLIBC_2.2.5>
+    12da:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    12e0:	f3 0f 1e fa          	endbr64 
+    12e4:	ff 25 ae 8c 00 00    	jmp    QWORD PTR [rip+0x8cae]        # 9f98 <fchmod@GLIBC_2.2.5>
+    12ea:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    12f0:	f3 0f 1e fa          	endbr64 
+    12f4:	ff 25 a6 8c 00 00    	jmp    QWORD PTR [rip+0x8ca6]        # 9fa0 <madvise@GLIBC_2.2.5>
+    12fa:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1300:	f3 0f 1e fa          	endbr64 
+    1304:	ff 25 9e 8c 00 00    	jmp    QWORD PTR [rip+0x8c9e]        # 9fa8 <mprotect@GLIBC_2.2.5>
+    130a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1310:	f3 0f 1e fa          	endbr64 
+    1314:	ff 25 96 8c 00 00    	jmp    QWORD PTR [rip+0x8c96]        # 9fb0 <fopen@GLIBC_2.2.5>
+    131a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1320:	f3 0f 1e fa          	endbr64 
+    1324:	ff 25 8e 8c 00 00    	jmp    QWORD PTR [rip+0x8c8e]        # 9fb8 <sysconf@GLIBC_2.2.5>
+    132a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1330:	f3 0f 1e fa          	endbr64 
+    1334:	ff 25 86 8c 00 00    	jmp    QWORD PTR [rip+0x8c86]        # 9fc0 <__ctype_b_loc@GLIBC_2.3>
+    133a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+
+Disassembly of section .text:
+
+0000000000001340 <.text>:
+    1340:	f3 0f 1e fa          	endbr64 
+    1344:	41 57                	push   r15
+    1346:	41 56                	push   r14
+    1348:	41 55                	push   r13
+    134a:	41 54                	push   r12
+    134c:	55                   	push   rbp
+    134d:	53                   	push   rbx
+    134e:	48 83 ec 28          	sub    rsp,0x28
+    1352:	64 48 8b 04 25 28 00 	mov    rax,QWORD PTR fs:0x28
+    1359:	00 00 
+    135b:	48 89 44 24 18       	mov    QWORD PTR [rsp+0x18],rax
+    1360:	31 c0                	xor    eax,eax
+    1362:	85 ff                	test   edi,edi
+    1364:	0f 8e f7 02 00 00    	jle    1661 <__environ@GLIBC_2.2.5-0x89b7>
+    136a:	48 89 f3             	mov    rbx,rsi
+    136d:	48 85 f6             	test   rsi,rsi
+    1370:	0f 84 eb 02 00 00    	je     1661 <__environ@GLIBC_2.2.5-0x89b7>
+    1376:	31 d2                	xor    edx,edx
+    1378:	45 31 c0             	xor    r8d,r8d
+    137b:	31 c9                	xor    ecx,ecx
+    137d:	31 f6                	xor    esi,esi
+    137f:	bf 04 00 00 00       	mov    edi,0x4
+    1384:	e8 07 ff ff ff       	call   1290 <__environ@GLIBC_2.2.5-0x8d88>
+    1389:	e8 22 07 00 00       	call   1ab0 <__environ@GLIBC_2.2.5-0x8568>
+    138e:	89 c2                	mov    edx,eax
+    1390:	b8 71 00 00 00       	mov    eax,0x71
+    1395:	85 d2                	test   edx,edx
+    1397:	0f 85 c9 02 00 00    	jne    1666 <__environ@GLIBC_2.2.5-0x89b2>
+    139d:	bf 1e 00 00 00       	mov    edi,0x1e
+    13a2:	e8 79 ff ff ff       	call   1320 <__environ@GLIBC_2.2.5-0x8cf8>
+    13a7:	49 89 c6             	mov    r14,rax
+    13aa:	48 85 c0             	test   rax,rax
+    13ad:	0f 8e d6 02 00 00    	jle    1689 <__environ@GLIBC_2.2.5-0x898f>
+    13b3:	45 31 c9             	xor    r9d,r9d
+    13b6:	41 83 c8 ff          	or     r8d,0xffffffff
+    13ba:	b9 22 00 00 00       	mov    ecx,0x22
+    13bf:	4c 89 f6             	mov    rsi,r14
+    13c2:	ba 03 00 00 00       	mov    edx,0x3
+    13c7:	31 ff                	xor    edi,edi
+    13c9:	e8 62 fe ff ff       	call   1230 <__environ@GLIBC_2.2.5-0x8de8>
+    13ce:	49 89 c4             	mov    r12,rax
+    13d1:	48 83 f8 ff          	cmp    rax,0xffffffffffffffff
+    13d5:	0f 84 37 01 00 00    	je     1512 <__environ@GLIBC_2.2.5-0x8b06>
+    13db:	4c 89 f6             	mov    rsi,r14
+    13de:	ba 10 00 00 00       	mov    edx,0x10
+    13e3:	48 89 c7             	mov    rdi,rax
+    13e6:	31 ed                	xor    ebp,ebp
+    13e8:	e8 03 ff ff ff       	call   12f0 <__environ@GLIBC_2.2.5-0x8d28>
+    13ed:	e8 0e fe ff ff       	call   1200 <__environ@GLIBC_2.2.5-0x8e18>
+    13f2:	31 ff                	xor    edi,edi
+    13f4:	35 df 9b 57 13       	xor    eax,0x13579bdf
+    13f9:	41 89 c5             	mov    r13d,eax
+    13fc:	e8 9f fe ff ff       	call   12a0 <__environ@GLIBC_2.2.5-0x8d78>
+    1401:	4c 8d 15 98 0d 00 00 	lea    r10,[rip+0xd98]        # 21a0 <__environ@GLIBC_2.2.5-0x7e78>
+    1408:	4c 8d 0d 71 0c 00 00 	lea    r9,[rip+0xc71]        # 2080 <__environ@GLIBC_2.2.5-0x7f98>
+    140f:	49 b8 cd cc cc cc cc 	movabs r8,0xcccccccccccccccd
+    1416:	cc cc cc 
+    1419:	48 be 65 9d 2b 0f 48 	movabs rsi,0xf2b9d6480f2b9d65
+    1420:	d6 b9 f2 
+    1423:	41 89 c3             	mov    r11d,eax
+    1426:	41 81 f3 e0 ac 68 24 	xor    r11d,0x2468ace0
+    142d:	0f 1f 00             	nop    DWORD PTR [rax]
+    1430:	48 89 e8             	mov    rax,rbp
+    1433:	49 f7 e0             	mul    r8
+    1436:	48 c1 ea 05          	shr    rdx,0x5
+    143a:	48 8d 04 92          	lea    rax,[rdx+rdx*4]
+    143e:	48 89 ea             	mov    rdx,rbp
+    1441:	48 c1 e0 03          	shl    rax,0x3
+    1445:	48 29 c2             	sub    rdx,rax
+    1448:	41 0f b6 3c 12       	movzx  edi,BYTE PTR [r10+rdx*1]
+    144d:	01 ef                	add    edi,ebp
+    144f:	44 01 ef             	add    edi,r13d
+    1452:	e8 29 06 00 00       	call   1a80 <__environ@GLIBC_2.2.5-0x8598>
+    1457:	41 89 c5             	mov    r13d,eax
+    145a:	48 89 e8             	mov    rax,rbp
+    145d:	48 f7 e6             	mul    rsi
+    1460:	48 89 e8             	mov    rax,rbp
+    1463:	48 c1 ea 08          	shr    rdx,0x8
+    1467:	48 69 d2 0e 01 00 00 	imul   rdx,rdx,0x10e
+    146e:	48 29 d0             	sub    rax,rdx
+    1471:	41 0f be 3c 01       	movsx  edi,BYTE PTR [r9+rax*1]
+    1476:	44 89 e8             	mov    eax,r13d
+    1479:	44 31 d8             	xor    eax,r11d
+    147c:	31 c7                	xor    edi,eax
+    147e:	e8 fd 05 00 00       	call   1a80 <__environ@GLIBC_2.2.5-0x8598>
+    1483:	41 31 c3             	xor    r11d,eax
+    1486:	44 89 d8             	mov    eax,r11d
+    1489:	c1 e8 09             	shr    eax,0x9
+    148c:	44 31 e8             	xor    eax,r13d
+    148f:	41 88 04 2c          	mov    BYTE PTR [r12+rbp*1],al
+    1493:	48 83 c5 01          	add    rbp,0x1
+    1497:	49 39 ee             	cmp    r14,rbp
+    149a:	75 94                	jne    1430 <__environ@GLIBC_2.2.5-0x8be8>
+    149c:	45 31 c0             	xor    r8d,r8d
+    149f:	31 ff                	xor    edi,edi
+    14a1:	66 66 2e 0f 1f 84 00 	data16 cs nop WORD PTR [rax+rax*1+0x0]
+    14a8:	00 00 00 00 
+    14ac:	66 66 2e 0f 1f 84 00 	data16 cs nop WORD PTR [rax+rax*1+0x0]
+    14b3:	00 00 00 00 
+    14b7:	66 0f 1f 84 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+    14be:	00 00 
+    14c0:	4c 89 c0             	mov    rax,r8
+    14c3:	31 d2                	xor    edx,edx
+    14c5:	89 f9                	mov    ecx,edi
+    14c7:	48 8b 35 42 8b 00 00 	mov    rsi,QWORD PTR [rip+0x8b42]        # a010 <__environ@GLIBC_2.2.5-0x8>
+    14ce:	83 e1 07             	and    ecx,0x7
+    14d1:	48 83 c7 01          	add    rdi,0x1
+    14d5:	49 81 c0 83 00 00 00 	add    r8,0x83
+    14dc:	48 f7 f5             	div    rbp
+    14df:	c1 e1 03             	shl    ecx,0x3
+    14e2:	41 0f b6 04 14       	movzx  eax,BYTE PTR [r12+rdx*1]
+    14e7:	48 d3 e0             	shl    rax,cl
+    14ea:	48 31 f0             	xor    rax,rsi
+    14ed:	48 89 05 1c 8b 00 00 	mov    QWORD PTR [rip+0x8b1c],rax        # a010 <__environ@GLIBC_2.2.5-0x8>
+    14f4:	48 83 ff 28          	cmp    rdi,0x28
+    14f8:	75 c6                	jne    14c0 <__environ@GLIBC_2.2.5-0x8b58>
+    14fa:	48 89 ee             	mov    rsi,rbp
+    14fd:	4c 89 e7             	mov    rdi,r12
+    1500:	31 d2                	xor    edx,edx
+    1502:	e8 f9 fd ff ff       	call   1300 <__environ@GLIBC_2.2.5-0x8d18>
+    1507:	48 89 ee             	mov    rsi,rbp
+    150a:	4c 89 e7             	mov    rdi,r12
+    150d:	e8 be fd ff ff       	call   12d0 <__environ@GLIBC_2.2.5-0x8d48>
+    1512:	45 31 c9             	xor    r9d,r9d
+    1515:	41 83 c8 ff          	or     r8d,0xffffffff
+    1519:	b9 22 00 00 00       	mov    ecx,0x22
+    151e:	31 ff                	xor    edi,edi
+    1520:	ba 03 00 00 00       	mov    edx,0x3
+    1525:	be 32 5f 00 00       	mov    esi,0x5f32
+    152a:	e8 01 fd ff ff       	call   1230 <__environ@GLIBC_2.2.5-0x8de8>
+    152f:	45 31 c9             	xor    r9d,r9d
+    1532:	41 83 c8 ff          	or     r8d,0xffffffff
+    1536:	31 ff                	xor    edi,edi
+    1538:	b9 22 00 00 00       	mov    ecx,0x22
+    153d:	ba 03 00 00 00       	mov    edx,0x3
+    1542:	be 00 3f 01 00       	mov    esi,0x13f00
+    1547:	48 89 c5             	mov    rbp,rax
+    154a:	e8 e1 fc ff ff       	call   1230 <__environ@GLIBC_2.2.5-0x8de8>
+    154f:	49 89 c4             	mov    r12,rax
+    1552:	48 83 fd ff          	cmp    rbp,0xffffffffffffffff
+    1556:	0f 84 38 01 00 00    	je     1694 <__environ@GLIBC_2.2.5-0x8984>
+    155c:	48 83 f8 ff          	cmp    rax,0xffffffffffffffff
+    1560:	0f 84 2e 01 00 00    	je     1694 <__environ@GLIBC_2.2.5-0x8984>
+    1566:	ba 10 00 00 00       	mov    edx,0x10
+    156b:	be 32 5f 00 00       	mov    esi,0x5f32
+    1570:	48 89 ef             	mov    rdi,rbp
+    1573:	49 bf 25 23 22 84 e4 	movabs r15,0xcbf29ce484222325
+    157a:	9c f2 cb 
+    157d:	e8 6e fd ff ff       	call   12f0 <__environ@GLIBC_2.2.5-0x8d28>
+    1582:	ba 10 00 00 00       	mov    edx,0x10
+    1587:	4c 89 e7             	mov    rdi,r12
+    158a:	be 00 3f 01 00       	mov    esi,0x13f00
+    158f:	e8 5c fd ff ff       	call   12f0 <__environ@GLIBC_2.2.5-0x8d28>
+    1594:	4c 8d 35 65 85 00 00 	lea    r14,[rip+0x8565]        # 9b00 <__environ@GLIBC_2.2.5-0x518>
+    159b:	49 bd b3 01 00 00 00 	movabs r13,0x100000001b3
+    15a2:	01 00 00 
+    15a5:	66 66 2e 0f 1f 84 00 	data16 cs nop WORD PTR [rax+rax*1+0x0]
+    15ac:	00 00 00 00 
+    15b0:	41 8b 76 0c          	mov    esi,DWORD PTR [r14+0xc]
+    15b4:	45 8b 46 08          	mov    r8d,DWORD PTR [r14+0x8]
+    15b8:	4a 8d 3c 06          	lea    rdi,[rsi+r8*1]
+    15bc:	48 89 f2             	mov    rdx,rsi
+    15bf:	48 81 ff 32 5f 00 00 	cmp    rdi,0x5f32
+    15c6:	0f 87 3b 02 00 00    	ja     1807 <__environ@GLIBC_2.2.5-0x8811>
+    15cc:	44 89 c0             	mov    eax,r8d
+    15cf:	41 33 56 10          	xor    edx,DWORD PTR [r14+0x10]
+    15d3:	c1 e0 07             	shl    eax,0x7
+    15d6:	31 c2                	xor    edx,eax
+    15d8:	4c 89 f8             	mov    rax,r15
+    15db:	45 85 c0             	test   r8d,r8d
+    15de:	0f 84 ef 00 00 00    	je     16d3 <__environ@GLIBC_2.2.5-0x8945>
+    15e4:	4d 8b 0e             	mov    r9,QWORD PTR [r14]
+    15e7:	31 c9                	xor    ecx,ecx
+    15e9:	48 01 ee             	add    rsi,rbp
+    15ec:	eb 2e                	jmp    161c <__environ@GLIBC_2.2.5-0x89fc>
+    15ee:	66 90                	xchg   ax,ax
+    15f0:	41 89 d2             	mov    r10d,edx
+    15f3:	41 89 d3             	mov    r11d,edx
+    15f6:	41 c1 ea 0b          	shr    r10d,0xb
+    15fa:	41 c1 eb 17          	shr    r11d,0x17
+    15fe:	41 31 d2             	xor    r10d,edx
+    1601:	41 0f b6 04 09       	movzx  eax,BYTE PTR [r9+rcx*1]
+    1606:	44 29 d8             	sub    eax,r11d
+    1609:	44 31 d0             	xor    eax,r10d
+    160c:	88 04 0e             	mov    BYTE PTR [rsi+rcx*1],al
+    160f:	48 83 c1 01          	add    rcx,0x1
+    1613:	49 39 c8             	cmp    r8,rcx
+    1616:	0f 84 84 00 00 00    	je     16a0 <__environ@GLIBC_2.2.5-0x8978>
+    161c:	8d 84 0a f5 79 2b 6d 	lea    eax,[rdx+rcx*1+0x6d2b79f5]
+    1623:	89 c2                	mov    edx,eax
+    1625:	c1 ea 10             	shr    edx,0x10
+    1628:	31 c2                	xor    edx,eax
+    162a:	69 d2 2d 35 eb 7f    	imul   edx,edx,0x7feb352d
+    1630:	89 d0                	mov    eax,edx
+    1632:	c1 e8 0f             	shr    eax,0xf
+    1635:	31 d0                	xor    eax,edx
+    1637:	69 c0 8b a6 6c 84    	imul   eax,eax,0x846ca68b
+    163d:	41 89 c2             	mov    r10d,eax
+    1640:	41 c1 ea 10          	shr    r10d,0x10
+    1644:	44 89 d2             	mov    edx,r10d
+    1647:	31 c2                	xor    edx,eax
+    1649:	41 39 c2             	cmp    r10d,eax
+    164c:	75 a2                	jne    15f0 <__environ@GLIBC_2.2.5-0x8a28>
+    164e:	41 ba df ff ff ff    	mov    r10d,0xffffffdf
+    1654:	41 bb 9a ff ff ff    	mov    r11d,0xffffff9a
+    165a:	ba f4 5d 59 4d       	mov    edx,0x4d595df4
+    165f:	eb a0                	jmp    1601 <__environ@GLIBC_2.2.5-0x8a17>
+    1661:	b8 70 00 00 00       	mov    eax,0x70
+    1666:	48 8b 54 24 18       	mov    rdx,QWORD PTR [rsp+0x18]
+    166b:	64 48 2b 14 25 28 00 	sub    rdx,QWORD PTR fs:0x28
+    1672:	00 00 
+    1674:	0f 85 e5 02 00 00    	jne    195f <__environ@GLIBC_2.2.5-0x86b9>
+    167a:	48 83 c4 28          	add    rsp,0x28
+    167e:	5b                   	pop    rbx
+    167f:	5d                   	pop    rbp
+    1680:	41 5c                	pop    r12
+    1682:	41 5d                	pop    r13
+    1684:	41 5e                	pop    r14
+    1686:	41 5f                	pop    r15
+    1688:	c3                   	ret    
+    1689:	41 be 00 10 00 00    	mov    r14d,0x1000
+    168f:	e9 1f fd ff ff       	jmp    13b3 <__environ@GLIBC_2.2.5-0x8c65>
+    1694:	b8 72 00 00 00       	mov    eax,0x72
+    1699:	eb cb                	jmp    1666 <__environ@GLIBC_2.2.5-0x89b2>
+    169b:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+    16a0:	48 01 ef             	add    rdi,rbp
+    16a3:	4c 89 f8             	mov    rax,r15
+    16a6:	66 66 2e 0f 1f 84 00 	data16 cs nop WORD PTR [rax+rax*1+0x0]
+    16ad:	00 00 00 00 
+    16b1:	66 66 2e 0f 1f 84 00 	data16 cs nop WORD PTR [rax+rax*1+0x0]
+    16b8:	00 00 00 00 
+    16bc:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+    16c0:	0f b6 16             	movzx  edx,BYTE PTR [rsi]
+    16c3:	48 83 c6 01          	add    rsi,0x1
+    16c7:	48 31 d0             	xor    rax,rdx
+    16ca:	49 0f af c5          	imul   rax,r13
+    16ce:	48 39 f7             	cmp    rdi,rsi
+    16d1:	75 ed                	jne    16c0 <__environ@GLIBC_2.2.5-0x8958>
+    16d3:	49 39 46 18          	cmp    QWORD PTR [r14+0x18],rax
+    16d7:	0f 85 34 01 00 00    	jne    1811 <__environ@GLIBC_2.2.5-0x8807>
+    16dd:	49 83 c6 20          	add    r14,0x20
+    16e1:	48 8d 05 18 86 00 00 	lea    rax,[rip+0x8618]        # 9d00 <__environ@GLIBC_2.2.5-0x318>
+    16e8:	4c 39 f0             	cmp    rax,r14
+    16eb:	0f 85 bf fe ff ff    	jne    15b0 <__environ@GLIBC_2.2.5-0x8a68>
+    16f1:	48 b9 25 23 22 84 e4 	movabs rcx,0xcbf29ce484222325
+    16f8:	9c f2 cb 
+    16fb:	31 c0                	xor    eax,eax
+    16fd:	48 be b3 01 00 00 00 	movabs rsi,0x100000001b3
+    1704:	01 00 00 
+    1707:	0f b6 54 05 00       	movzx  edx,BYTE PTR [rbp+rax*1+0x0]
+    170c:	48 83 c0 01          	add    rax,0x1
+    1710:	48 31 ca             	xor    rdx,rcx
+    1713:	48 89 d1             	mov    rcx,rdx
+    1716:	48 0f af ce          	imul   rcx,rsi
+    171a:	48 3d 32 5f 00 00    	cmp    rax,0x5f32
+    1720:	75 e5                	jne    1707 <__environ@GLIBC_2.2.5-0x8911>
+    1722:	48 b9 27 5a 7d ef d0 	movabs rcx,0xbdfdfbd0ef7d5a27
+    1729:	fb fd bd 
+    172c:	b8 75 00 00 00       	mov    eax,0x75
+    1731:	48 39 ca             	cmp    rdx,rcx
+    1734:	0f 85 2c ff ff ff    	jne    1666 <__environ@GLIBC_2.2.5-0x89b2>
+    173a:	31 c0                	xor    eax,eax
+    173c:	31 f6                	xor    esi,esi
+    173e:	44 0f b6 54 35 00    	movzx  r10d,BYTE PTR [rbp+rsi*1+0x0]
+    1744:	31 ff                	xor    edi,edi
+    1746:	48 83 c6 01          	add    rsi,0x1
+    174a:	eb 3b                	jmp    1787 <__environ@GLIBC_2.2.5-0x8891>
+    174c:	48 81 fe 32 5f 00 00 	cmp    rsi,0x5f32
+    1753:	0f 84 c2 00 00 00    	je     181b <__environ@GLIBC_2.2.5-0x87fd>
+    1759:	0f b6 54 35 00       	movzx  edx,BYTE PTR [rbp+rsi*1+0x0]
+    175e:	48 83 c6 01          	add    rsi,0x1
+    1762:	41 88 14 04          	mov    BYTE PTR [r12+rax*1],dl
+    1766:	48 83 c0 01          	add    rax,0x1
+    176a:	83 c7 01             	add    edi,0x1
+    176d:	48 3d 00 3f 01 00    	cmp    rax,0x13f00
+    1773:	0f 95 c2             	setne  dl
+    1776:	83 ff 08             	cmp    edi,0x8
+    1779:	0f 84 a6 00 00 00    	je     1825 <__environ@GLIBC_2.2.5-0x87f3>
+    177f:	84 d2                	test   dl,dl
+    1781:	0f 84 9e 00 00 00    	je     1825 <__environ@GLIBC_2.2.5-0x87f3>
+    1787:	41 0f a3 fa          	bt     r10d,edi
+    178b:	72 bf                	jb     174c <__environ@GLIBC_2.2.5-0x88cc>
+    178d:	48 8d 56 01          	lea    rdx,[rsi+0x1]
+    1791:	48 81 fa 31 5f 00 00 	cmp    rdx,0x5f31
+    1798:	0f 87 7d 00 00 00    	ja     181b <__environ@GLIBC_2.2.5-0x87fd>
+    179e:	0f b6 54 15 00       	movzx  edx,BYTE PTR [rbp+rdx*1+0x0]
+    17a3:	0f b6 4c 35 00       	movzx  ecx,BYTE PTR [rbp+rsi*1+0x0]
+    17a8:	48 83 c6 02          	add    rsi,0x2
+    17ac:	49 89 d0             	mov    r8,rdx
+    17af:	48 c1 e1 04          	shl    rcx,0x4
+    17b3:	83 e2 0f             	and    edx,0xf
+    17b6:	49 c1 e8 04          	shr    r8,0x4
+    17ba:	4c 8d 4a 03          	lea    r9,[rdx+0x3]
+    17be:	41 83 e0 0f          	and    r8d,0xf
+    17c2:	4c 09 c1             	or     rcx,r8
+    17c5:	48 8d 51 ff          	lea    rdx,[rcx-0x1]
+    17c9:	48 39 c2             	cmp    rdx,rax
+    17cc:	73 4d                	jae    181b <__environ@GLIBC_2.2.5-0x87fd>
+    17ce:	4d 89 e0             	mov    r8,r12
+    17d1:	31 d2                	xor    edx,edx
+    17d3:	49 29 c8             	sub    r8,rcx
+    17d6:	eb 14                	jmp    17ec <__environ@GLIBC_2.2.5-0x882c>
+    17d8:	0f 1f 84 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+    17df:	00 
+    17e0:	48 3d 00 3f 01 00    	cmp    rax,0x13f00
+    17e6:	0f 84 7e ff ff ff    	je     176a <__environ@GLIBC_2.2.5-0x88ae>
+    17ec:	41 0f b6 0c 00       	movzx  ecx,BYTE PTR [r8+rax*1]
+    17f1:	48 83 c2 01          	add    rdx,0x1
+    17f5:	41 88 0c 04          	mov    BYTE PTR [r12+rax*1],cl
+    17f9:	48 83 c0 01          	add    rax,0x1
+    17fd:	4c 39 ca             	cmp    rdx,r9
+    1800:	72 de                	jb     17e0 <__environ@GLIBC_2.2.5-0x8838>
+    1802:	e9 63 ff ff ff       	jmp    176a <__environ@GLIBC_2.2.5-0x88ae>
+    1807:	b8 73 00 00 00       	mov    eax,0x73
+    180c:	e9 55 fe ff ff       	jmp    1666 <__environ@GLIBC_2.2.5-0x89b2>
+    1811:	b8 74 00 00 00       	mov    eax,0x74
+    1816:	e9 4b fe ff ff       	jmp    1666 <__environ@GLIBC_2.2.5-0x89b2>
+    181b:	b8 76 00 00 00       	mov    eax,0x76
+    1820:	e9 41 fe ff ff       	jmp    1666 <__environ@GLIBC_2.2.5-0x89b2>
+    1825:	48 81 fe 32 5f 00 00 	cmp    rsi,0x5f32
+    182c:	74 08                	je     1836 <__environ@GLIBC_2.2.5-0x87e2>
+    182e:	84 d2                	test   dl,dl
+    1830:	0f 85 08 ff ff ff    	jne    173e <__environ@GLIBC_2.2.5-0x88da>
+    1836:	48 3d 00 3f 01 00    	cmp    rax,0x13f00
+    183c:	75 dd                	jne    181b <__environ@GLIBC_2.2.5-0x87fd>
+    183e:	48 b9 25 23 22 84 e4 	movabs rcx,0xcbf29ce484222325
+    1845:	9c f2 cb 
+    1848:	31 c0                	xor    eax,eax
+    184a:	48 be b3 01 00 00 00 	movabs rsi,0x100000001b3
+    1851:	01 00 00 
+    1854:	41 0f b6 14 04       	movzx  edx,BYTE PTR [r12+rax*1]
+    1859:	48 83 c0 01          	add    rax,0x1
+    185d:	48 31 ca             	xor    rdx,rcx
+    1860:	48 89 d1             	mov    rcx,rdx
+    1863:	48 0f af ce          	imul   rcx,rsi
+    1867:	48 3d 00 3f 01 00    	cmp    rax,0x13f00
+    186d:	75 e5                	jne    1854 <__environ@GLIBC_2.2.5-0x87c4>
+    186f:	48 b9 e4 80 7c c9 54 	movabs rcx,0xd6bb0454c97c80e4
+    1876:	04 bb d6 
+    1879:	b8 77 00 00 00       	mov    eax,0x77
+    187e:	48 39 ca             	cmp    rdx,rcx
+    1881:	0f 85 df fd ff ff    	jne    1666 <__environ@GLIBC_2.2.5-0x89b2>
+    1887:	31 f6                	xor    esi,esi
+    1889:	89 f7                	mov    edi,esi
+    188b:	e8 f0 01 00 00       	call   1a80 <__environ@GLIBC_2.2.5-0x8598>
+    1890:	30 44 35 00          	xor    BYTE PTR [rbp+rsi*1+0x0],al
+    1894:	48 83 c6 01          	add    rsi,0x1
+    1898:	48 81 fe 32 5f 00 00 	cmp    rsi,0x5f32
+    189f:	75 e8                	jne    1889 <__environ@GLIBC_2.2.5-0x878f>
+    18a1:	ba 01 00 00 00       	mov    edx,0x1
+    18a6:	48 8d 35 81 07 00 00 	lea    rsi,[rip+0x781]        # 202e <__environ@GLIBC_2.2.5-0x7fea>
+    18ad:	bf 3f 01 00 00       	mov    edi,0x13f
+    18b2:	31 c0                	xor    eax,eax
+    18b4:	e8 c7 f9 ff ff       	call   1280 <__environ@GLIBC_2.2.5-0x8d98>
+    18b9:	41 89 c5             	mov    r13d,eax
+    18bc:	85 c0                	test   eax,eax
+    18be:	0f 89 80 00 00 00    	jns    1944 <__environ@GLIBC_2.2.5-0x86d4>
+    18c4:	66 0f 6f 05 a4 07 00 	movdqa xmm0,XMMWORD PTR [rip+0x7a4]        # 2070 <__environ@GLIBC_2.2.5-0x7fa8>
+    18cb:	00 
+    18cc:	48 89 e7             	mov    rdi,rsp
+    18cf:	66 c7 44 24 10 58 00 	mov    WORD PTR [rsp+0x10],0x58
+    18d6:	0f 29 04 24          	movaps XMMWORD PTR [rsp],xmm0
+    18da:	e8 e1 f9 ff ff       	call   12c0 <__environ@GLIBC_2.2.5-0x8d58>
+    18df:	41 89 c5             	mov    r13d,eax
+    18e2:	85 c0                	test   eax,eax
+    18e4:	79 3d                	jns    1923 <__environ@GLIBC_2.2.5-0x86f5>
+    18e6:	31 c0                	xor    eax,eax
+    18e8:	48 8b 15 21 87 00 00 	mov    rdx,QWORD PTR [rip+0x8721]        # a010 <__environ@GLIBC_2.2.5-0x8>
+    18ef:	41 30 14 04          	xor    BYTE PTR [r12+rax*1],dl
+    18f3:	48 83 c0 01          	add    rax,0x1
+    18f7:	48 3d 00 3f 01 00    	cmp    rax,0x13f00
+    18fd:	75 e9                	jne    18e8 <__environ@GLIBC_2.2.5-0x8730>
+    18ff:	be 00 3f 01 00       	mov    esi,0x13f00
+    1904:	4c 89 e7             	mov    rdi,r12
+    1907:	e8 c4 f9 ff ff       	call   12d0 <__environ@GLIBC_2.2.5-0x8d48>
+    190c:	be 32 5f 00 00       	mov    esi,0x5f32
+    1911:	48 89 ef             	mov    rdi,rbp
+    1914:	e8 b7 f9 ff ff       	call   12d0 <__environ@GLIBC_2.2.5-0x8d48>
+    1919:	b8 78 00 00 00       	mov    eax,0x78
+    191e:	e9 43 fd ff ff       	jmp    1666 <__environ@GLIBC_2.2.5-0x89b2>
+    1923:	48 89 e7             	mov    rdi,rsp
+    1926:	e8 b5 f8 ff ff       	call   11e0 <__environ@GLIBC_2.2.5-0x8e38>
+    192b:	4c 89 e6             	mov    rsi,r12
+    192e:	44 89 ef             	mov    edi,r13d
+    1931:	e8 aa 02 00 00       	call   1be0 <__environ@GLIBC_2.2.5-0x8438>
+    1936:	85 c0                	test   eax,eax
+    1938:	74 2a                	je     1964 <__environ@GLIBC_2.2.5-0x86b4>
+    193a:	44 89 ef             	mov    edi,r13d
+    193d:	e8 0e f9 ff ff       	call   1250 <__environ@GLIBC_2.2.5-0x8dc8>
+    1942:	eb a2                	jmp    18e6 <__environ@GLIBC_2.2.5-0x8732>
+    1944:	4c 89 e6             	mov    rsi,r12
+    1947:	89 c7                	mov    edi,eax
+    1949:	e8 92 02 00 00       	call   1be0 <__environ@GLIBC_2.2.5-0x8438>
+    194e:	85 c0                	test   eax,eax
+    1950:	74 1f                	je     1971 <__environ@GLIBC_2.2.5-0x86a7>
+    1952:	44 89 ef             	mov    edi,r13d
+    1955:	e8 f6 f8 ff ff       	call   1250 <__environ@GLIBC_2.2.5-0x8dc8>
+    195a:	e9 65 ff ff ff       	jmp    18c4 <__environ@GLIBC_2.2.5-0x8754>
+    195f:	e8 bc f8 ff ff       	call   1220 <__environ@GLIBC_2.2.5-0x8df8>
+    1964:	48 89 de             	mov    rsi,rbx
+    1967:	44 89 ef             	mov    edi,r13d
+    196a:	e8 e1 02 00 00       	call   1c50 <__environ@GLIBC_2.2.5-0x83c8>
+    196f:	eb c9                	jmp    193a <__environ@GLIBC_2.2.5-0x86de>
+    1971:	48 89 de             	mov    rsi,rbx
+    1974:	44 89 ef             	mov    edi,r13d
+    1977:	e8 d4 02 00 00       	call   1c50 <__environ@GLIBC_2.2.5-0x83c8>
+    197c:	eb d4                	jmp    1952 <__environ@GLIBC_2.2.5-0x86c6>
+    197e:	66 90                	xchg   ax,ax
+    1980:	f3 0f 1e fa          	endbr64 
+    1984:	31 ed                	xor    ebp,ebp
+    1986:	49 89 d1             	mov    r9,rdx
+    1989:	5e                   	pop    rsi
+    198a:	48 89 e2             	mov    rdx,rsp
+    198d:	48 83 e4 f0          	and    rsp,0xfffffffffffffff0
+    1991:	50                   	push   rax
+    1992:	54                   	push   rsp
+    1993:	45 31 c0             	xor    r8d,r8d
+    1996:	31 c9                	xor    ecx,ecx
+    1998:	48 8d 3d a1 f9 ff ff 	lea    rdi,[rip+0xfffffffffffff9a1]        # 1340 <__environ@GLIBC_2.2.5-0x8cd8>
+    199f:	ff 15 23 86 00 00    	call   QWORD PTR [rip+0x8623]        # 9fc8 <__libc_start_main@GLIBC_2.34>
+    19a5:	f4                   	hlt    
+    19a6:	66 2e 0f 1f 84 00 00 	cs nop WORD PTR [rax+rax*1+0x0]
+    19ad:	00 00 00 
+    19b0:	48 8d 3d 61 86 00 00 	lea    rdi,[rip+0x8661]        # a018 <__environ@GLIBC_2.2.5>
+    19b7:	48 8d 05 5a 86 00 00 	lea    rax,[rip+0x865a]        # a018 <__environ@GLIBC_2.2.5>
+    19be:	48 39 f8             	cmp    rax,rdi
+    19c1:	74 15                	je     19d8 <__environ@GLIBC_2.2.5-0x8640>
+    19c3:	48 8b 05 06 86 00 00 	mov    rax,QWORD PTR [rip+0x8606]        # 9fd0 <_ITM_deregisterTMCloneTable@Base>
+    19ca:	48 85 c0             	test   rax,rax
+    19cd:	74 09                	je     19d8 <__environ@GLIBC_2.2.5-0x8640>
+    19cf:	ff e0                	jmp    rax
+    19d1:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    19d8:	c3                   	ret    
+    19d9:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    19e0:	48 8d 3d 31 86 00 00 	lea    rdi,[rip+0x8631]        # a018 <__environ@GLIBC_2.2.5>
+    19e7:	48 8d 35 2a 86 00 00 	lea    rsi,[rip+0x862a]        # a018 <__environ@GLIBC_2.2.5>
+    19ee:	48 29 fe             	sub    rsi,rdi
+    19f1:	48 89 f0             	mov    rax,rsi
+    19f4:	48 c1 ee 3f          	shr    rsi,0x3f
+    19f8:	48 c1 f8 03          	sar    rax,0x3
+    19fc:	48 01 c6             	add    rsi,rax
+    19ff:	48 d1 fe             	sar    rsi,1
+    1a02:	74 14                	je     1a18 <__environ@GLIBC_2.2.5-0x8600>
+    1a04:	48 8b 05 d5 85 00 00 	mov    rax,QWORD PTR [rip+0x85d5]        # 9fe0 <_ITM_registerTMCloneTable@Base>
+    1a0b:	48 85 c0             	test   rax,rax
+    1a0e:	74 08                	je     1a18 <__environ@GLIBC_2.2.5-0x8600>
+    1a10:	ff e0                	jmp    rax
+    1a12:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1a18:	c3                   	ret    
+    1a19:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    1a20:	f3 0f 1e fa          	endbr64 
+    1a24:	80 3d f5 85 00 00 00 	cmp    BYTE PTR [rip+0x85f5],0x0        # a020 <__environ@GLIBC_2.2.5+0x8>
+    1a2b:	75 2b                	jne    1a58 <__environ@GLIBC_2.2.5-0x85c0>
+    1a2d:	55                   	push   rbp
+    1a2e:	48 83 3d b2 85 00 00 	cmp    QWORD PTR [rip+0x85b2],0x0        # 9fe8 <__cxa_finalize@GLIBC_2.2.5>
+    1a35:	00 
+    1a36:	48 89 e5             	mov    rbp,rsp
+    1a39:	74 0c                	je     1a47 <__environ@GLIBC_2.2.5-0x85d1>
+    1a3b:	48 8b 3d c6 85 00 00 	mov    rdi,QWORD PTR [rip+0x85c6]        # a008 <__environ@GLIBC_2.2.5-0x10>
+    1a42:	e8 69 f7 ff ff       	call   11b0 <__environ@GLIBC_2.2.5-0x8e68>
+    1a47:	e8 64 ff ff ff       	call   19b0 <__environ@GLIBC_2.2.5-0x8668>
+    1a4c:	c6 05 cd 85 00 00 01 	mov    BYTE PTR [rip+0x85cd],0x1        # a020 <__environ@GLIBC_2.2.5+0x8>
+    1a53:	5d                   	pop    rbp
+    1a54:	c3                   	ret    
+    1a55:	0f 1f 00             	nop    DWORD PTR [rax]
+    1a58:	c3                   	ret    
+    1a59:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    1a60:	f3 0f 1e fa          	endbr64 
+    1a64:	e9 77 ff ff ff       	jmp    19e0 <__environ@GLIBC_2.2.5-0x8638>
+    1a69:	66 2e 0f 1f 84 00 00 	cs nop WORD PTR [rax+rax*1+0x0]
+    1a70:	00 00 00 
+    1a73:	66 2e 0f 1f 84 00 00 	cs nop WORD PTR [rax+rax*1+0x0]
+    1a7a:	00 00 00 
+    1a7d:	0f 1f 00             	nop    DWORD PTR [rax]
+    1a80:	89 f8                	mov    eax,edi
+    1a82:	c1 e8 10             	shr    eax,0x10
+    1a85:	31 f8                	xor    eax,edi
+    1a87:	69 c0 2d 35 eb 7f    	imul   eax,eax,0x7feb352d
+    1a8d:	89 c2                	mov    edx,eax
+    1a8f:	c1 ea 0f             	shr    edx,0xf
+    1a92:	31 c2                	xor    edx,eax
+    1a94:	69 d2 8b a6 6c 84    	imul   edx,edx,0x846ca68b
+    1a9a:	89 d1                	mov    ecx,edx
+    1a9c:	c1 e9 10             	shr    ecx,0x10
+    1a9f:	89 c8                	mov    eax,ecx
+    1aa1:	31 d0                	xor    eax,edx
+    1aa3:	39 d1                	cmp    ecx,edx
+    1aa5:	ba f4 5d 59 4d       	mov    edx,0x4d595df4
+    1aaa:	0f 44 c2             	cmove  eax,edx
+    1aad:	c3                   	ret    
+    1aae:	66 90                	xchg   ax,ax
+    1ab0:	41 54                	push   r12
+    1ab2:	48 8d 3d 58 05 00 00 	lea    rdi,[rip+0x558]        # 2011 <__environ@GLIBC_2.2.5-0x8007>
+    1ab9:	55                   	push   rbp
+    1aba:	53                   	push   rbx
+    1abb:	48 81 ec 10 01 00 00 	sub    rsp,0x110
+    1ac2:	64 48 8b 34 25 28 00 	mov    rsi,QWORD PTR fs:0x28
+    1ac9:	00 00 
+    1acb:	48 89 b4 24 08 01 00 	mov    QWORD PTR [rsp+0x108],rsi
+    1ad2:	00 
+    1ad3:	48 8d 35 35 05 00 00 	lea    rsi,[rip+0x535]        # 200f <__environ@GLIBC_2.2.5-0x8009>
+    1ada:	e8 31 f8 ff ff       	call   1310 <__environ@GLIBC_2.2.5-0x8d08>
+    1adf:	48 85 c0             	test   rax,rax
+    1ae2:	0f 84 83 00 00 00    	je     1b6b <__environ@GLIBC_2.2.5-0x84ad>
+    1ae8:	49 bc 54 72 61 63 65 	movabs r12,0x6950726563617254
+    1aef:	72 50 69 
+    1af2:	48 89 c5             	mov    rbp,rax
+    1af5:	48 89 e3             	mov    rbx,rsp
+    1af8:	0f 1f 84 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+    1aff:	00 
+    1b00:	48 89 ea             	mov    rdx,rbp
+    1b03:	be 00 01 00 00       	mov    esi,0x100
+    1b08:	48 89 df             	mov    rdi,rbx
+    1b0b:	e8 50 f7 ff ff       	call   1260 <__environ@GLIBC_2.2.5-0x8db8>
+    1b10:	48 85 c0             	test   rax,rax
+    1b13:	74 4e                	je     1b63 <__environ@GLIBC_2.2.5-0x84b5>
+    1b15:	4c 39 23             	cmp    QWORD PTR [rbx],r12
+    1b18:	75 e6                	jne    1b00 <__environ@GLIBC_2.2.5-0x8518>
+    1b1a:	66 81 7b 08 64 3a    	cmp    WORD PTR [rbx+0x8],0x3a64
+    1b20:	75 de                	jne    1b00 <__environ@GLIBC_2.2.5-0x8518>
+    1b22:	0f b6 5c 24 0a       	movzx  ebx,BYTE PTR [rsp+0xa]
+    1b27:	84 db                	test   bl,bl
+    1b29:	0f 84 9c 00 00 00    	je     1bcb <__environ@GLIBC_2.2.5-0x844d>
+    1b2f:	e8 fc f7 ff ff       	call   1330 <__environ@GLIBC_2.2.5-0x8ce8>
+    1b34:	48 8d 7c 24 0a       	lea    rdi,[rsp+0xa]
+    1b39:	48 8b 00             	mov    rax,QWORD PTR [rax]
+    1b3c:	eb 0e                	jmp    1b4c <__environ@GLIBC_2.2.5-0x84cc>
+    1b3e:	66 90                	xchg   ax,ax
+    1b40:	0f b6 5f 01          	movzx  ebx,BYTE PTR [rdi+0x1]
+    1b44:	48 83 c7 01          	add    rdi,0x1
+    1b48:	84 db                	test   bl,bl
+    1b4a:	74 07                	je     1b53 <__environ@GLIBC_2.2.5-0x84c5>
+    1b4c:	f6 44 58 01 20       	test   BYTE PTR [rax+rbx*2+0x1],0x20
+    1b51:	75 ed                	jne    1b40 <__environ@GLIBC_2.2.5-0x84d8>
+    1b53:	31 f6                	xor    esi,esi
+    1b55:	ba 0a 00 00 00       	mov    edx,0xa
+    1b5a:	e8 51 f7 ff ff       	call   12b0 <__environ@GLIBC_2.2.5-0x8d68>
+    1b5f:	85 c0                	test   eax,eax
+    1b61:	75 59                	jne    1bbc <__environ@GLIBC_2.2.5-0x845c>
+    1b63:	48 89 ef             	mov    rdi,rbp
+    1b66:	e8 a5 f6 ff ff       	call   1210 <__environ@GLIBC_2.2.5-0x8e08>
+    1b6b:	48 8d 1d 56 7f 00 00 	lea    rbx,[rip+0x7f56]        # 9ac8 <__environ@GLIBC_2.2.5-0x550>
+    1b72:	48 8d 3d 8b 04 00 00 	lea    rdi,[rip+0x48b]        # 2004 <__environ@GLIBC_2.2.5-0x8014>
+    1b79:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    1b80:	e8 3b f6 ff ff       	call   11c0 <__environ@GLIBC_2.2.5-0x8e58>
+    1b85:	48 85 c0             	test   rax,rax
+    1b88:	74 05                	je     1b8f <__environ@GLIBC_2.2.5-0x8489>
+    1b8a:	80 38 00             	cmp    BYTE PTR [rax],0x0
+    1b8d:	75 35                	jne    1bc4 <__environ@GLIBC_2.2.5-0x8454>
+    1b8f:	48 8b 3b             	mov    rdi,QWORD PTR [rbx]
+    1b92:	48 83 c3 08          	add    rbx,0x8
+    1b96:	48 85 ff             	test   rdi,rdi
+    1b99:	75 e5                	jne    1b80 <__environ@GLIBC_2.2.5-0x8498>
+    1b9b:	31 c0                	xor    eax,eax
+    1b9d:	48 8b 94 24 08 01 00 	mov    rdx,QWORD PTR [rsp+0x108]
+    1ba4:	00 
+    1ba5:	64 48 2b 14 25 28 00 	sub    rdx,QWORD PTR fs:0x28
+    1bac:	00 00 
+    1bae:	75 22                	jne    1bd2 <__environ@GLIBC_2.2.5-0x8446>
+    1bb0:	48 81 c4 10 01 00 00 	add    rsp,0x110
+    1bb7:	5b                   	pop    rbx
+    1bb8:	5d                   	pop    rbp
+    1bb9:	41 5c                	pop    r12
+    1bbb:	c3                   	ret    
+    1bbc:	48 89 ef             	mov    rdi,rbp
+    1bbf:	e8 4c f6 ff ff       	call   1210 <__environ@GLIBC_2.2.5-0x8e08>
+    1bc4:	b8 01 00 00 00       	mov    eax,0x1
+    1bc9:	eb d2                	jmp    1b9d <__environ@GLIBC_2.2.5-0x847b>
+    1bcb:	48 8d 7c 24 0a       	lea    rdi,[rsp+0xa]
+    1bd0:	eb 81                	jmp    1b53 <__environ@GLIBC_2.2.5-0x84c5>
+    1bd2:	e8 49 f6 ff ff       	call   1220 <__environ@GLIBC_2.2.5-0x8df8>
+    1bd7:	66 0f 1f 84 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+    1bde:	00 00 
+    1be0:	41 56                	push   r14
+    1be2:	45 31 f6             	xor    r14d,r14d
+    1be5:	41 55                	push   r13
+    1be7:	49 89 f5             	mov    r13,rsi
+    1bea:	41 54                	push   r12
+    1bec:	41 bc 00 3f 01 00    	mov    r12d,0x13f00
+    1bf2:	55                   	push   rbp
+    1bf3:	89 fd                	mov    ebp,edi
+    1bf5:	53                   	push   rbx
+    1bf6:	48 89 f3             	mov    rbx,rsi
+    1bf9:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    1c00:	4c 89 e2             	mov    rdx,r12
+    1c03:	48 89 de             	mov    rsi,rbx
+    1c06:	89 ef                	mov    edi,ebp
+    1c08:	4c 29 f2             	sub    rdx,r14
+    1c0b:	e8 e0 f5 ff ff       	call   11f0 <__environ@GLIBC_2.2.5-0x8e28>
+    1c10:	48 85 c0             	test   rax,rax
+    1c13:	78 1b                	js     1c30 <__environ@GLIBC_2.2.5-0x83e8>
+    1c15:	74 23                	je     1c3a <__environ@GLIBC_2.2.5-0x83de>
+    1c17:	49 01 c6             	add    r14,rax
+    1c1a:	49 81 fe ff 3e 01 00 	cmp    r14,0x13eff
+    1c21:	77 1c                	ja     1c3f <__environ@GLIBC_2.2.5-0x83d9>
+    1c23:	4b 8d 5c 35 00       	lea    rbx,[r13+r14*1+0x0]
+    1c28:	eb d6                	jmp    1c00 <__environ@GLIBC_2.2.5-0x8418>
+    1c2a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1c30:	e8 9b f5 ff ff       	call   11d0 <__environ@GLIBC_2.2.5-0x8e48>
+    1c35:	83 38 04             	cmp    DWORD PTR [rax],0x4
+    1c38:	74 c6                	je     1c00 <__environ@GLIBC_2.2.5-0x8418>
+    1c3a:	83 c8 ff             	or     eax,0xffffffff
+    1c3d:	eb 02                	jmp    1c41 <__environ@GLIBC_2.2.5-0x83d7>
+    1c3f:	31 c0                	xor    eax,eax
+    1c41:	5b                   	pop    rbx
+    1c42:	5d                   	pop    rbp
+    1c43:	41 5c                	pop    r12
+    1c45:	41 5d                	pop    r13
+    1c47:	41 5e                	pop    r14
+    1c49:	c3                   	ret    
+    1c4a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+    1c50:	55                   	push   rbp
+    1c51:	31 d2                	xor    edx,edx
+    1c53:	48 89 f5             	mov    rbp,rsi
+    1c56:	31 f6                	xor    esi,esi
+    1c58:	53                   	push   rbx
+    1c59:	89 fb                	mov    ebx,edi
+    1c5b:	48 83 ec 08          	sub    rsp,0x8
+    1c5f:	e8 dc f5 ff ff       	call   1240 <__environ@GLIBC_2.2.5-0x8dd8>
+    1c64:	48 85 c0             	test   rax,rax
+    1c67:	78 20                	js     1c89 <__environ@GLIBC_2.2.5-0x838f>
+    1c69:	89 df                	mov    edi,ebx
+    1c6b:	be c0 01 00 00       	mov    esi,0x1c0
+    1c70:	e8 6b f6 ff ff       	call   12e0 <__environ@GLIBC_2.2.5-0x8d38>
+    1c75:	48 8b 15 9c 83 00 00 	mov    rdx,QWORD PTR [rip+0x839c]        # a018 <__environ@GLIBC_2.2.5>
+    1c7c:	48 89 ee             	mov    rsi,rbp
+    1c7f:	59                   	pop    rcx
+    1c80:	89 df                	mov    edi,ebx
+    1c82:	5b                   	pop    rbx
+    1c83:	5d                   	pop    rbp
+    1c84:	e9 e7 f5 ff ff       	jmp    1270 <__environ@GLIBC_2.2.5-0x8da8>
+    1c89:	58                   	pop    rax
+    1c8a:	5b                   	pop    rbx
+    1c8b:	5d                   	pop    rbp
+    1c8c:	c3                   	ret    
+
+Disassembly of section .fini:
+
+0000000000001c90 <.fini>:
+    1c90:	f3 0f 1e fa          	endbr64 
+    1c94:	48 83 ec 08          	sub    rsp,0x8
+    1c98:	48 83 c4 08          	add    rsp,0x8
+    1c9c:	c3                   	ret    

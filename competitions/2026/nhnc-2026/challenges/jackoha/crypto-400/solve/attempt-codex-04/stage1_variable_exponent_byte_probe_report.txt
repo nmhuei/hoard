@@ -1,0 +1,12 @@
+rows=896
+direct_exponents=793
+decrypt_exponents=2628
+direct_rows_with_hits=0
+decrypt_rows_with_small_m=0
+top_exponents=[]
+top_messages=[]
+rough_direct_byte_stream=........................................................................................................................................................................................................
+
+DIRECT_HITS:
+
+DECRYPT_SMALL_HITS:

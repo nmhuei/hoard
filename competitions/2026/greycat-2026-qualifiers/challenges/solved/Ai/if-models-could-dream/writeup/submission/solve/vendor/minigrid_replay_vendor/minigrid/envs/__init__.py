@@ -1,0 +1,1 @@
+"""MiniGrid envs package."""

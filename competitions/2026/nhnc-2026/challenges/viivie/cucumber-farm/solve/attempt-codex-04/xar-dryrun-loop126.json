@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-xar-payloads/20260706-045003/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP126_XAR"
+  ],
+  "first": [
+    {
+      "body_len": 1140,
+      "body_sha256": "c4f7dc82b245ac45d97d0f5f2145a58862617764d0733a70e15b6f4f69b59824",
+      "container_kind": "toc_comment_values",
+      "fieldset": "save_digest",
+      "inner_len": 570,
+      "inner_xar_rank": 1,
+      "inner_xar_score": 671,
+      "label": "49953_xar_xar_duplicate_fields_valid_then_rce_save_digest_toc_comment_values_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_xar",
+      "note": "valid signed sample and RCE material are embedded in XAR zlib-compressed XML TOCs and heap file data to target XAR parser selection bugs",
+      "pattern": "xar_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-xar-payloads/20260706-045003/payloads/49953_xar_xar_duplicate_fields_valid_then_rce_save_digest_toc_comment_values_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 1142,
+      "body_sha256": "0e0ee27b6ae331ab47085924647cc71497ea776235629115543f53d9813775b2",
+      "container_kind": "toc_comment_values",
+      "fieldset": "data_hash",
+      "inner_len": 571,
+      "inner_xar_rank": 2,
+      "inner_xar_score": 671,
+      "label": "49963_xar_xar_duplicate_fields_valid_then_rce_data_hash_toc_comment_values_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_xar",
+      "note": "valid signed sample and RCE material are embedded in XAR zlib-compressed XML TOCs and heap file data to target XAR parser selection bugs",
+      "pattern": "xar_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-xar-payloads/20260706-045003/payloads/49963_xar_xar_duplicate_fields_valid_then_rce_data_hash_toc_comment_values_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 1142,
+      "body_sha256": "5434a06210f7e948a5a889d457d999a01a3e77115fb1f83d632f5ba77e0f3a33",
+      "container_kind": "toc_comment_values",
+      "fieldset": "inner",
+      "inner_len": 571,
+      "inner_xar_rank": 3,
+      "inner_xar_score": 671,
+      "label": "49967_xar_xar_full_inner_duplicate_valid_then_rce_inner_toc_comment_values_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_xar",
+      "note": "valid signed sample and RCE material are embedded in XAR zlib-compressed XML TOCs and heap file data to target XAR parser selection bugs",
+      "pattern": "xar_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-xar-payloads/20260706-045003/payloads/49967_xar_xar_full_inner_duplicate_valid_then_rce_inner_toc_comment_values_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 1144,
+      "body_sha256": "3375295d6e1c193ca7cb48e38a9c4f76bb18605c4330200f8b6398df3d014c79",
+      "container_kind": "toc_comment_values",
+      "fieldset": "save_digest",
+      "inner_len": 572,
+      "inner_xar_rank": 4,
+      "inner_xar_score": 671,
+      "label": "49972_xar_xar_duplicate_fields_valid_then_rce_save_digest_toc_comment_values_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_xar",
+      "note": "valid signed sample and RCE material are embedded in XAR zlib-compressed XML TOCs and heap file data to target XAR parser selection bugs",
+      "pattern": "xar_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-xar-payloads/20260706-045003/payloads/49972_xar_xar_duplicate_fields_valid_then_rce_save_digest_toc_comment_values_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 1146,
+      "body_sha256": "d44143b91dff3a404410abf486a5888f5cb364606551f4cbd193abc96cce9cbf",
+      "container_kind": "toc_comment_values",
+      "fieldset": "payload_sig",
+      "inner_len": 573,
+      "inner_xar_rank": 5,
+      "inner_xar_score": 671,
+      "label": "49958_xar_xar_duplicate_fields_valid_then_rce_payload_sig_toc_comment_values_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_xar",
+      "note": "valid signed sample and RCE material are embedded in XAR zlib-compressed XML TOCs and heap file data to target XAR parser selection bugs",
+      "pattern": "xar_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-xar-payloads/20260706-045003/payloads/49958_xar_xar_duplicate_fields_valid_then_rce_payload_sig_toc_comment_values_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    }
+  ]
+}

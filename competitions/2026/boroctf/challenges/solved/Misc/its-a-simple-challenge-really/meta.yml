@@ -1,0 +1,6 @@
+name: "Its a Simple Challenge Really"
+category: "Misc"
+status: solved
+tier: T1
+flag: "boroCTF{simple_osint}"
+solved_by: user

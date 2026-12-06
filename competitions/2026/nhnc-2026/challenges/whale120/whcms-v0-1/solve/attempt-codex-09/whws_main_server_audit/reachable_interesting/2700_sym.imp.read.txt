@@ -1,0 +1,5 @@
+            ; CALL XREF from fcn.00003b80 @ 0x3bbe(x)
+            ; CALL XREFS from fcn.00004150 @ 0x41d0(x), 0x5015(x), 0x50bf(x)
+┌ 10: ssize_t sym.imp.read (int fildes, void *buf, size_t nbyte);
+│           0x00002700      endbr64
+└           0x00002704      jmp qword [reloc.read]                     ; [0x11f30:8]=0x22f0

@@ -1,0 +1,9 @@
+services:
+  polys:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "1337:1337"
+    environment:
+      - FLAG=${FLAG:-flag{polys_demo_flag}}

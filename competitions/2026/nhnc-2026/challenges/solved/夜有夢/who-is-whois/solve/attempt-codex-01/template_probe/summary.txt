@@ -1,0 +1,111 @@
+### SET tdot {{.}}
+200
++OK
+
+
+### SAVE tdot
+200
++OK
+
+
+### render tdot
+status=500
+preview=template error: unexpected '.'
+
+interesting=template error: unexpected '.'
+
+### SET tnum {{7}}
+200
++OK
+
+
+### SAVE tnum
+200
++OK
+
+
+### render tnum
+status=500
+preview=template error: unexpected '.'
+
+interesting=template error: unexpected '.'
+
+### SET tbad {{nosuchfunc}}
+200
++OK
+
+
+### SAVE tbad
+200
++OK
+
+
+### render tbad
+status=500
+preview=template error: unexpected '.'
+
+interesting=template error: unexpected '.'
+
+### SET tflag {{flag}}
+400
+blocked by whois input jail: forbidden token 'flag'
+
+
+### SAVE tflag
+200
++OK
+
+
+### render tflag
+status=404
+preview=template not found: /app/tpl/tflag.tpl
+
+interesting=template not found: /app/tpl/tflag.tpl
+
+### SET texec {{exec}}
+400
+blocked by whois input jail: forbidden token 'exec'
+
+
+### SAVE texec
+200
++OK
+
+
+### render texec
+status=404
+preview=template not found: /app/tpl/texec.tpl
+
+interesting=template not found: /app/tpl/texec.tpl
+
+### SET tenv {{env}}
+200
++OK
+
+
+### SAVE tenv
+200
++OK
+
+
+### render tenv
+status=500
+preview=template error: unexpected '.'
+
+interesting=template error: unexpected '.'
+
+### SET tprintf {{printf}}
+200
++OK
+
+
+### SAVE tprintf
+200
++OK
+
+
+### render tprintf
+status=500
+preview=template error: unexpected '.'
+
+interesting=template error: unexpected '.'

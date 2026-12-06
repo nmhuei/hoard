@@ -1,0 +1,39 @@
+base=http://chal3.teagod.tech:34116
+/                                code=200 bytes=340 
+/robots.txt                      code=404 bytes=10 
+/favicon.ico                     code=404 bytes=10 
+/assets/                         code=404 bytes=16 
+/static/                         code=404 bytes=10 
+/component                       code=404 bytes=10 
+/components                      code=404 bytes=10 
+/component/                      code=404 bytes=10 
+/components/                     code=404 bytes=10 
+/preview                         code=200 bytes=87 
+/preview/                        code=404 bytes=10 
+/preview?path=/                  code=200 bytes=87 
+/preview?path=/                  code=200 bytes=87 
+/preview?file=/                  code=200 bytes=53 
+/preview?component=/             code=200 bytes=87 
+/load                            code=404 bytes=10 
+/load/                           code=404 bytes=10 
+/loader                          code=404 bytes=10 
+/loader/                         code=404 bytes=10 
+/api                             code=404 bytes=10 
+/api/                            code=404 bytes=10 
+/api/preview                     code=404 bytes=10 
+/api/component                   code=404 bytes=10 
+/api/components                  code=404 bytes=10 
+/package.json                    code=404 bytes=10 
+/vite.svg                        code=404 bytes=10 
+/src/App.jsx                     code=404 bytes=10 
+/src/App.tsx                     code=404 bytes=10 
+/src/main.jsx                    code=404 bytes=10 
+/src/main.tsx                    code=404 bytes=10 
+
+Interesting body snippets:
+
+== body__.txt ==
+3:<head><meta charset="utf-8"><title>Component Vault</title></head>
+5:<h1>Component Vault</h1>
+6:<p>Service status:<br><code>/api/info</code></p>
+7:<p>Asset previewer:<br><code>/preview?file=/assets/manual.css;handler=static</code></p>

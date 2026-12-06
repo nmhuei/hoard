@@ -1,0 +1,946 @@
+{
+  "approach": "bounded cross-attempt artifact sweep for missed candidate flags and live chal3 hosts",
+  "record_count": 1048,
+  "flags": [],
+  "hosts": [
+    "http://0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/",
+    "http://3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001/",
+    "http://9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001/",
+    "http://b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/",
+    "http://chal3.teagod.tech/",
+    "http://chal3.teagod.tech:14514/",
+    "http://chal3.teagod.tech:8000/",
+    "http://chal3.teagod.tech:8001/",
+    "http://chal3.teagod.tech:9000/",
+    "https://chal3.teagod.tech/"
+  ],
+  "probes": [
+    {
+      "base": "http://0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/",
+      "status": 404,
+      "body_preview": "404 page not found",
+      "live": false
+    },
+    {
+      "base": "http://3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001/",
+      "status": 404,
+      "body_preview": "404 page not found",
+      "live": false
+    },
+    {
+      "base": "http://9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001/",
+      "status": 404,
+      "body_preview": "404 page not found",
+      "live": false
+    },
+    {
+      "base": "http://b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/",
+      "status": 404,
+      "body_preview": "404 page not found",
+      "live": false
+    },
+    {
+      "base": "http://chal3.teagod.tech/",
+      "status": 0,
+      "error": "URLError:<urlopen error timed out>",
+      "body_preview": "",
+      "live": false
+    },
+    {
+      "base": "http://chal3.teagod.tech:14514/",
+      "status": 404,
+      "body_preview": "404 page not found",
+      "live": false
+    },
+    {
+      "base": "http://chal3.teagod.tech:8000/",
+      "status": 404,
+      "body_preview": "404 page not found",
+      "live": false
+    },
+    {
+      "base": "http://chal3.teagod.tech:8001/",
+      "status": 404,
+      "body_preview": "404 page not found",
+      "live": false
+    },
+    {
+      "base": "http://chal3.teagod.tech:9000/",
+      "status": 404,
+      "body_preview": "404 page not found",
+      "live": false
+    },
+    {
+      "base": "https://chal3.teagod.tech/",
+      "status": 0,
+      "error": "URLError:<urlopen error timed out>",
+      "body_preview": "",
+      "live": false
+    }
+  ],
+  "live": [],
+  "flag_records": [],
+  "host_source_sample_count": 40,
+  "host_source_samples": [
+    {
+      "path": "solve/attempt-codex-01/instance_liveness_check.md",
+      "hosts": [
+        "http://0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/",
+        "http://3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001/",
+        "http://b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/",
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 5,
+          "text": "## http://chal3.teagod.tech:8001"
+        },
+        {
+          "line": 6,
+          "text": "- `/` status=200 len=2281 class=instancer sha256=f12b243cd4dd3fda saved=instance_liveness_bodies/chal3.teagod.tech_8001.body flags=[]"
+        },
+        {
+          "line": 15,
+          "text": "## http://<redacted:33 chars>.chal3.teagod.tech:8001"
+        },
+        {
+          "line": 16,
+          "text": "- `/` status=200 len=2281 class=instancer sha256=f12b243cd4dd3fda saved=instance_liveness_bodies/<redacted:33 chars>.chal3.teagod.tech_8001.body flags=[]"
+        },
+        {
+          "line": 25,
+          "text": "## http://<redacted:33 chars>.chal3.teagod.tech:8001"
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-01/instance_liveness_check.py",
+      "hosts": [
+        "http://0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/",
+        "http://3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001/",
+        "http://b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/",
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 26,
+          "text": "\"http://chal3.teagod.tech:8001\","
+        },
+        {
+          "line": 27,
+          "text": "\"http://<redacted:33 chars>.chal3.teagod.tech:8001\","
+        },
+        {
+          "line": 28,
+          "text": "\"http://<redacted:33 chars>.chal3.teagod.tech:8001\","
+        },
+        {
+          "line": 29,
+          "text": "\"http://<redacted:33 chars>.chal3.teagod.tech:8001\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-01/source_disclosure_probe.md",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 3,
+          "text": "Targets: http://chal3.teagod.tech:8001"
+        },
+        {
+          "line": 6,
+          "text": "- `http://chal3.teagod.tech:8001` `urllib` `/` status=200 len=2281 class=other-200 type='text/html; charset=utf-8' saved=source_probe_bodies/chal3.teagod.tech_8001_urllib.body flags=[]"
+        },
+        {
+          "line": 7,
+          "text": "- `http://chal3.teagod.tech:8001` `raw` `/..%2fapp.py` status=400 len=15 class=http-400 type='text/plain; charset=utf-8' saved=None flags=[]"
+        },
+        {
+          "line": 8,
+          "text": "- `http://chal3.teagod.tech:8001` `raw` `/%2e%2e/app.py` status=400 len=15 class=http-400 type='text/plain; charset=utf-8' saved=None flags=[]"
+        },
+        {
+          "line": 9,
+          "text": "- `http://chal3.teagod.tech:8001` `raw` `/....//app.py` status=400 len=15 class=http-400 type='text/plain; charset=utf-8' saved=None flags=[]"
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-01/source_disclosure_probe.py",
+      "hosts": [
+        "http://0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/",
+        "http://3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001/",
+        "http://b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/",
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 36,
+          "text": "\"http://chal3.teagod.tech:8001\","
+        },
+        {
+          "line": 37,
+          "text": "\"http://<redacted:33 chars>.chal3.teagod.tech:8001\","
+        },
+        {
+          "line": 38,
+          "text": "\"http://<redacted:33 chars>.chal3.teagod.tech:8001\","
+        },
+        {
+          "line": 39,
+          "text": "\"http://<redacted:33 chars>.chal3.teagod.tech:8001\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-01/spawn_cucumber_instance.md",
+      "hosts": [
+        "http://9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001/",
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 3,
+          "text": "Instancer: `http://chal3.teagod.tech:8001`"
+        },
+        {
+          "line": 6,
+          "text": "Candidate URLs: ['https://cdn.simplecss.org', 'http://<redacted:33 chars>.chal3.teagod.tech:8001']"
+        },
+        {
+          "line": 32,
+          "text": "- `http://<redacted:33 chars>.chal3.teagod.tech:8001/` status=200 len=8287 class=game-html sha256=88f3e971b1ca74df saved=spawn_instance_bodies/<redacted:33 chars>.chal3.teagod.tech_8001.body err=''"
+        },
+        {
+          "line": 33,
+          "text": "- `http://<redacted:33 chars>.chal3.teagod.tech:8001/api/state` status=200 len=21902 class=source-like sha256=854d42f6e52c26aa saved=spawn_instance_bodies/<redacted:33 chars>.chal3.teagod.tech_8001__api_state.body err=''"
+        },
+        {
+          "line": 34,
+          "text": "- `http://<redacted:33 chars>.chal3.teagod.tech:8001/game.js` status=200 len=23155 class=game-html sha256=eac8331fc9ad8279 saved=spawn_instance_bodies/<redacted:33 chars>.chal3.teagod.tech_8001__game.js.body err=''"
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-01/spawn_cucumber_instance.py",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 29,
+          "text": "INSTANCER = \"http://chal3.teagod.tech:8001\""
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-03/pickle_oracle_probe.py",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 18,
+          "text": "DEFAULT_BASE = \"http://chal3.teagod.tech:8001/\""
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-03/prompt.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 13,
+          "text": "- **Remote (challenge's OWN service — solving it is allowed, this is not a platform attack):** `http://chal3.teagod.tech:8001/`. Server is Python stdlib `http.server`/`SimpleHTTPRequestHandler` with `/api/*` overrides. Flat static root; NO source disclosure, NO `/data` read, NO traversal, NO file-read primitive (all VERIFIED dead live)."
+        },
+        {
+          "line": 23,
+          "text": "6. **Verify:** reproduce the whole chain twice on two fresh instances/saves, each with a distinct injected nonce echoed alongside the flag. Only then set `meta.flag` and ping the operator (fenced flag + exact length + ambiguous glyphs). Flag format is `NHNC{...}`."
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/dns-liveness-output/20260705-230001/summary.json",
+      "hosts": [
+        "http://0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/",
+        "http://3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001/",
+        "http://9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001/",
+        "http://b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 9,
+          "text": "\"url\": \"http://<redacted:33 chars>.chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 10,
+          "text": "\"host\": \"<redacted:33 chars>.chal3.teagod.tech\","
+        },
+        {
+          "line": 75,
+          "text": "\"url\": \"http://<redacted:33 chars>.chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 76,
+          "text": "\"host\": \"<redacted:33 chars>.chal3.teagod.tech\","
+        },
+        {
+          "line": 141,
+          "text": "\"url\": \"http://<redacted:33 chars>.chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/dns-liveness-output/20260705-230001/summary.md",
+      "hosts": [
+        "http://0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/",
+        "http://3fde99a1e0bf4be8ba3de33d3a6265e50.chal3.teagod.tech:8001/",
+        "http://9f3700970a214334be8045de7253c5b40.chal3.teagod.tech:8001/",
+        "http://b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 9,
+          "text": "- `http://<redacted:33 chars>.chal3.teagod.tech:8001/` class=`no-game-api` addrs=['160.30.99.158']"
+        },
+        {
+          "line": 17,
+          "text": "- `http://<redacted:33 chars>.chal3.teagod.tech:8001/` class=`no-game-api` addrs=['160.30.99.158']"
+        },
+        {
+          "line": 25,
+          "text": "- `http://<redacted:33 chars>.chal3.teagod.tech:8001/` class=`no-game-api` addrs=['160.30.99.158']"
+        },
+        {
+          "line": 33,
+          "text": "- `http://<redacted:33 chars>.chal3.teagod.tech:8001/` class=`no-game-api` addrs=['160.30.99.158']"
+        },
+        {
+          "line": 41,
+          "text": "- `http://example.chal3.teagod.tech:8001/` class=`no-game-api` addrs=['160.30.99.158']"
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/findings.md",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 23,
+          "text": "- Full live oracle is ready but not yet fireable without a fresh instance URL. Use `solve/attempt-codex-04/run_oracle_on_instance.sh http://<fresh>.chal3.teagod.tech:8001/` immediately after launch."
+        },
+        {
+          "line": 35,
+          "text": "- Implemented `live_payload_manifest_probe.py` and ran it in `--dry-run` mode. It found the selected manifest and is ready to POST the 40-payload battery to a fresh live host. Example command once live: `python3 solve/attempt-codex-04/live_payload_manifest_probe.py --base http://<fresh>.chal3.teagod.tech:8001/`."
+        },
+        {
+          "line": 103,
+          "text": "- Added and ran `live_result_harvester.py` in the sandbox with marker `CDX04_VERIFY_20260705_LOOP13`. It scanned attempt output directories, found only local nonce/self-test markers in planning and gadget-generation artifacts, and found no `NHNC{...}` candidate."
+        },
+        {
+          "line": 115,
+          "text": "- Result: no live hosts. All known per-instance URLs now serve the instancer page at root and plain `404 page not found` at `/api/state`; `http://chal3.teagod.tech:8001/` is the instancer and not a game host."
+        },
+        {
+          "line": 173,
+          "text": "- Added and ran `prior_attempt_signal_miner.py` in the sandbox. First run found one `NHNC{...}`-shaped string, but inspection showed it was the literal placeholder `NHNC{...}` from prior prompt/findings files, not a candidate flag."
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260705-232834/battery.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 3,
+          "text": "base: `http://chal3.teagod.tech:8001/`"
+        },
+        {
+          "line": 6,
+          "text": "1. `/usr/bin/python3 /work/solve/attempt-codex-04/live_logic_bypass_oracle.py --base http://chal3.teagod.tech:8001/ --timeout 8.0`"
+        },
+        {
+          "line": 7,
+          "text": "2. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest live-superqueue-payloads/20260705-232215/manifest.json --limit 160 --timeout 8.0 --marker <redacted:34 chars> --marker <redacted:42 chars>`"
+        },
+        {
+          "line": 8,
+          "text": "3. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest hit-escalation-payloads/20260705-232215/manifest.json --limit 64 --timeout 8.0 --marker <redacted:34 chars> --marker <redacted:42 chars>`"
+        },
+        {
+          "line": 9,
+          "text": "4. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest coverage-guided-queue-payloads/20260705-232214/manifest.json --limit 24 --timeout 8.0 --marker <redacted:34 chars> --marker <redacted:42 chars>`"
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260705-232834/summary.json",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 2,
+          "text": "\"base\": \"http://chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 12,
+          "text": "\"http://chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260705-232834/summary.md",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 3,
+          "text": "base: `http://chal3.teagod.tech:8001/`"
+        },
+        {
+          "line": 6,
+          "text": "- `battery` rc=1 success_text=True cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_full_battery_runner.py --base http://chal3.teagod.tech:8001/ --timeout 8.0 --marker <redacted:34 chars> --continue-after-error`"
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260705-232859/battery.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 3,
+          "text": "base: `http://chal3.teagod.tech:8001/`"
+        },
+        {
+          "line": 6,
+          "text": "1. `/usr/bin/python3 /work/solve/attempt-codex-04/live_logic_bypass_oracle.py --base http://chal3.teagod.tech:8001/ --timeout 8.0`"
+        },
+        {
+          "line": 7,
+          "text": "2. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest live-superqueue-payloads/20260705-232215/manifest.json --limit 160 --timeout 8.0 --marker <redacted:40 chars> --marker <redacted:42 chars>`"
+        },
+        {
+          "line": 8,
+          "text": "3. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest hit-escalation-payloads/20260705-232215/manifest.json --limit 64 --timeout 8.0 --marker <redacted:40 chars> --marker <redacted:42 chars>`"
+        },
+        {
+          "line": 9,
+          "text": "4. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest coverage-guided-queue-payloads/20260705-232214/manifest.json --limit 24 --timeout 8.0 --marker <redacted:40 chars> --marker <redacted:42 chars>`"
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260705-232859/mac_determinism.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 2,
+          "text": "\"base\": \"http://chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260705-232859/summary.json",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 2,
+          "text": "\"base\": \"http://chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 12,
+          "text": "\"http://chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 30,
+          "text": "\"http://chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 45,
+          "text": "\"http://chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260705-232859/summary.md",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 3,
+          "text": "base: `http://chal3.teagod.tech:8001/`"
+        },
+        {
+          "line": 6,
+          "text": "- `battery` rc=1 success_text=False cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_full_battery_runner.py --base http://chal3.teagod.tech:8001/ --timeout 8.0 --marker <redacted:40 chars> --continue-after-error`"
+        },
+        {
+          "line": 7,
+          "text": "- `mac_determinism` rc=2 success_text=False cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_mac_determinism_probe.py --base http://chal3.teagod.tech:8001/ --timeout 8.0`"
+        },
+        {
+          "line": 8,
+          "text": "- `traceback_leak` rc=2 success_text=False cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_traceback_leak_probe.py --base http://chal3.teagod.tech:8001/ --timeout 8.0`"
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260705-232859/traceback_leak.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 2,
+          "text": "\"base\": \"http://chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-002433/battery.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 3,
+          "text": "base: `http://chal3.teagod.tech:8001/`"
+        },
+        {
+          "line": 6,
+          "text": "1. `/usr/bin/python3 /work/solve/attempt-codex-04/live_logic_bypass_oracle.py --base http://chal3.teagod.tech:8001/ --timeout 12.0`"
+        },
+        {
+          "line": 7,
+          "text": "2. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest response-native-payloads/20260706-000956/manifest.json --limit 48 --timeout 12.0 --marker <redacted:46 chars> --marker <redacted:42 chars>`"
+        },
+        {
+          "line": 8,
+          "text": "3. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest surface-safe-payloads/20260706-000736/manifest.json --limit 48 --timeout 12.0 --marker <redacted:46 chars> --marker <redacted:42 chars>`"
+        },
+        {
+          "line": 9,
+          "text": "4. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest first-strike-payloads/20260706-000730/manifest.json --limit 48 --timeout 12.0 --marker <redacted:46 chars> --marker <redacted:42 chars>`"
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-002433/mac_determinism.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 2,
+          "text": "\"base\": \"http://chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-002433/summary.json",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 2,
+          "text": "\"base\": \"http://chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 12,
+          "text": "\"http://chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 30,
+          "text": "\"http://chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 45,
+          "text": "\"http://chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-002433/summary.md",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 3,
+          "text": "base: `http://chal3.teagod.tech:8001/`"
+        },
+        {
+          "line": 6,
+          "text": "- `battery` rc=1 success_text=False cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_full_battery_runner.py --base http://chal3.teagod.tech:8001/ --timeout 12.0 --marker <redacted:46 chars> --continue-after-error`"
+        },
+        {
+          "line": 7,
+          "text": "- `mac_determinism` rc=2 success_text=False cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_mac_determinism_probe.py --base http://chal3.teagod.tech:8001/ --timeout 12.0`"
+        },
+        {
+          "line": 8,
+          "text": "- `traceback_leak` rc=2 success_text=False cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_traceback_leak_probe.py --base http://chal3.teagod.tech:8001/ --timeout 12.0`"
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-002433/traceback_leak.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 2,
+          "text": "\"base\": \"http://chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-002828/battery.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 3,
+          "text": "base: `http://chal3.teagod.tech:8001/`"
+        },
+        {
+          "line": 6,
+          "text": "1. `/usr/bin/python3 /work/solve/attempt-codex-04/live_logic_bypass_oracle.py --base http://chal3.teagod.tech:8001/ --timeout 12.0`"
+        },
+        {
+          "line": 7,
+          "text": "2. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest response-native-payloads/20260706-000956/manifest.json --limit 48 --timeout 12.0 --marker <redacted:46 chars> --marker <redacted:42 chars>`"
+        },
+        {
+          "line": 8,
+          "text": "3. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest surface-safe-payloads/20260706-000736/manifest.json --limit 48 --timeout 12.0 --marker <redacted:46 chars> --marker <redacted:42 chars>`"
+        },
+        {
+          "line": 9,
+          "text": "4. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest first-strike-payloads/20260706-000730/manifest.json --limit 48 --timeout 12.0 --marker <redacted:46 chars> --marker <redacted:42 chars>`"
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-002828/mac_determinism.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 2,
+          "text": "\"base\": \"http://chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-002828/summary.json",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 2,
+          "text": "\"base\": \"http://chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 12,
+          "text": "\"http://chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 30,
+          "text": "\"http://chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 45,
+          "text": "\"http://chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-002828/summary.md",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 3,
+          "text": "base: `http://chal3.teagod.tech:8001/`"
+        },
+        {
+          "line": 6,
+          "text": "- `battery` rc=1 success_text=False cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_full_battery_runner.py --base http://chal3.teagod.tech:8001/ --timeout 12.0 --marker <redacted:46 chars> --continue-after-error`"
+        },
+        {
+          "line": 7,
+          "text": "- `mac_determinism` rc=2 success_text=False cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_mac_determinism_probe.py --base http://chal3.teagod.tech:8001/ --timeout 12.0`"
+        },
+        {
+          "line": 8,
+          "text": "- `traceback_leak` rc=2 success_text=False cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_traceback_leak_probe.py --base http://chal3.teagod.tech:8001/ --timeout 12.0`"
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-002828/traceback_leak.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 2,
+          "text": "\"base\": \"http://chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-003152/battery.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 3,
+          "text": "base: `http://chal3.teagod.tech:8001/`"
+        },
+        {
+          "line": 6,
+          "text": "1. `/usr/bin/python3 /work/solve/attempt-codex-04/live_logic_bypass_oracle.py --base http://chal3.teagod.tech:8001/ --timeout 12.0`"
+        },
+        {
+          "line": 7,
+          "text": "2. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest response-native-payloads/20260706-000956/manifest.json --limit 48 --timeout 12.0 --marker <redacted:48 chars> --marker <redacted:42 chars>`"
+        },
+        {
+          "line": 8,
+          "text": "3. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest surface-safe-payloads/20260706-000736/manifest.json --limit 48 --timeout 12.0 --marker <redacted:48 chars> --marker <redacted:42 chars>`"
+        },
+        {
+          "line": 9,
+          "text": "4. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest first-strike-payloads/20260706-000730/manifest.json --limit 48 --timeout 12.0 --marker <redacted:48 chars> --marker <redacted:42 chars>`"
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-003152/mac_determinism.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 2,
+          "text": "\"base\": \"http://chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-003152/summary.json",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 2,
+          "text": "\"base\": \"http://chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 12,
+          "text": "\"http://chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 30,
+          "text": "\"http://chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 45,
+          "text": "\"http://chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-003152/summary.md",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 3,
+          "text": "base: `http://chal3.teagod.tech:8001/`"
+        },
+        {
+          "line": 6,
+          "text": "- `battery` rc=1 success_text=False cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_full_battery_runner.py --base http://chal3.teagod.tech:8001/ --timeout 12.0 --marker <redacted:48 chars> --continue-after-error`"
+        },
+        {
+          "line": 7,
+          "text": "- `mac_determinism` rc=2 success_text=False cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_mac_determinism_probe.py --base http://chal3.teagod.tech:8001/ --timeout 12.0`"
+        },
+        {
+          "line": 8,
+          "text": "- `traceback_leak` rc=2 success_text=False cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_traceback_leak_probe.py --base http://chal3.teagod.tech:8001/ --timeout 12.0`"
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-003152/traceback_leak.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 2,
+          "text": "\"base\": \"http://chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-003512/battery.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 3,
+          "text": "base: `http://chal3.teagod.tech:8001/`"
+        },
+        {
+          "line": 6,
+          "text": "1. `/usr/bin/python3 /work/solve/attempt-codex-04/live_logic_bypass_oracle.py --base http://chal3.teagod.tech:8001/ --timeout 12.0`"
+        },
+        {
+          "line": 7,
+          "text": "2. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest response-native-payloads/20260706-000956/manifest.json --limit 48 --timeout 12.0 --marker <redacted:43 chars> --marker <redacted:42 chars>`"
+        },
+        {
+          "line": 8,
+          "text": "3. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest surface-safe-payloads/20260706-000736/manifest.json --limit 48 --timeout 12.0 --marker <redacted:43 chars> --marker <redacted:42 chars>`"
+        },
+        {
+          "line": 9,
+          "text": "4. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest first-strike-payloads/20260706-000730/manifest.json --limit 48 --timeout 12.0 --marker <redacted:43 chars> --marker <redacted:42 chars>`"
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-003512/mac_determinism.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 2,
+          "text": "\"base\": \"http://chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-003512/summary.json",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 2,
+          "text": "\"base\": \"http://chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 12,
+          "text": "\"http://chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 30,
+          "text": "\"http://chal3.teagod.tech:8001/\","
+        },
+        {
+          "line": 45,
+          "text": "\"http://chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-003512/summary.md",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 3,
+          "text": "base: `http://chal3.teagod.tech:8001/`"
+        },
+        {
+          "line": 6,
+          "text": "- `battery` rc=1 success_text=False cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_full_battery_runner.py --base http://chal3.teagod.tech:8001/ --timeout 12.0 --marker <redacted:43 chars> --continue-after-error`"
+        },
+        {
+          "line": 7,
+          "text": "- `mac_determinism` rc=2 success_text=False cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_mac_determinism_probe.py --base http://chal3.teagod.tech:8001/ --timeout 12.0`"
+        },
+        {
+          "line": 8,
+          "text": "- `traceback_leak` rc=2 success_text=False cmd=`/usr/bin/python3 /work/solve/attempt-codex-04/live_traceback_leak_probe.py --base http://chal3.teagod.tech:8001/ --timeout 12.0`"
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-003512/traceback_leak.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 2,
+          "text": "\"base\": \"http://chal3.teagod.tech:8001/\","
+        }
+      ]
+    },
+    {
+      "path": "solve/attempt-codex-04/fresh-host-suite-output/20260706-004022/battery.stdout.txt",
+      "hosts": [
+        "http://chal3.teagod.tech:8001/"
+      ],
+      "line_hits": [
+        {
+          "line": 3,
+          "text": "base: `http://chal3.teagod.tech:8001/`"
+        },
+        {
+          "line": 6,
+          "text": "1. `/usr/bin/python3 /work/solve/attempt-codex-04/live_logic_bypass_oracle.py --base http://chal3.teagod.tech:8001/ --timeout 12.0`"
+        },
+        {
+          "line": 7,
+          "text": "2. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest response-native-payloads/20260706-000956/manifest.json --limit 48 --timeout 12.0 --marker <redacted:46 chars> --marker <redacted:42 chars>`"
+        },
+        {
+          "line": 8,
+          "text": "3. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest surface-safe-payloads/20260706-000736/manifest.json --limit 48 --timeout 12.0 --marker <redacted:46 chars> --marker <redacted:42 chars>`"
+        },
+        {
+          "line": 9,
+          "text": "4. `/usr/bin/python3 /work/solve/attempt-codex-04/live_rce_exfil_probe.py --base http://chal3.teagod.tech:8001/ --manifest first-strike-payloads/20260706-000730/manifest.json --limit 48 --timeout 12.0 --marker <redacted:46 chars> --marker <redacted:42 chars>`"
+        }
+      ]
+    }
+  ]
+}

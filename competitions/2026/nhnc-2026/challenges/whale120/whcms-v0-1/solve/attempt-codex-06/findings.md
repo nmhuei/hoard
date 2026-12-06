@@ -1,0 +1,107 @@
+---
+model: gpt-5.5
+approach: Native binary exploitation of the extracted inner `whws` websocket engine: map stack-local auth/process state, audit bounded frame/JSON/token parsers, then dynamically probe malformed raw JSON and exact stack-buffer length boundaries for auth-state corruption or process-gate bypass.
+outcome: aborted
+phase: stuck
+---
+
+## Notes
+
+- Re-read `solve/INBOX.md` at start and again before close. Binding steer still says SQLi->admin and UOV forge are dead; this attempt stayed on the native `whws` parser/state lane. No governor jobs were submitted.
+- Reused the already extracted inner ELF from `attempt-codex-03`, copied to `solve/attempt-codex-06/whws_inner.elf` (sha256 `036a81c49277543042a5853d19032f53c9ad30ca09d11cd6a5235372082c5d78`). All ELF inspection was done through the sandbox scripts in this attempt.
+- Wrote and ran `static_whws_pwn_audit.sh`, `analyze_static_whws.py`, `disasm_whws_helpers.sh`, and `summarize_whws_helpers.py`. Outputs live under `static/`.
+  - `checksec`: amd64 PIE, full RELRO, canary, NX, FORTIFY, SHSTK, IBT.
+  - The single client handler is still centered at `0x4150`. Websocket frame payloads are masked-client text frames only, reject 64-bit length form, and cap payload length at `0x1000`.
+  - Auth state is stack-local in the client handler, not heap/global: `auth_flag` at the `var_60h` slot, username at `var_64h`, role at `var_84h`. Auth success writes those only after token decode, payload reconstruction, expiry check, UOV verify, and role validation.
+  - The process gate is exactly `auth_flag && role == admin && username == whale`; `decode_whws_type_table.py` decoded the native comparator table: id 1 `auth`, 2 `message`, 4 `process`, 5 `admin`, 6 `whale`, 7 `member`.
+  - The JSON field helper `fcn.00003710` is custom/lax (`strstr("\"field\"")`, no full JSON validation), but bounded: type max 0x20, token max 0x200, name max 0x400; backslashes terminate as parse failure, and it NUL-terminates only if length is `< bound`.
+  - The token payload field helper `fcn.00003c80` is also substring-based (`username=`, `role=`, `exp=`) but bounded and followed by an exact reconstructed-payload `strcmp`, expiry, signature length/hex checks, and UOV verify.
+- Wrote and ran `whws_native_state_probe.py` plus copied `inner_ws_client.pl` into this attempt. It starts the inner ELF and signer inside the local challenge Docker image and drives raw websocket frames. Output: `native_state_probe/result.json`, summary: `native_state_probe/summary.json`.
+  - Baselines matched prior evidence: unauthenticated `process` -> `not allowed`; valid `reader/member` auth -> `process` denied; valid local `whale/admin` auth -> `process ok:true` against the seeded malicious whale upload folder.
+  - Exact boundary probes did not crash or flip state: type length 31/32, token length 511/512, name length 1023/1024, frame payload length 4096/4097, and long authenticated message text.
+  - Found one real native parser quirk: invalid raw JSON such as `{"pad":""type":"auth",...}` still dispatches as `auth` because the parser searches raw substrings instead of validating JSON. This is not a bypass: with a signed `reader/member` token, a following `process` is still `not allowed`; with a signed `whale/admin` token, it works only as the expected admin baseline. Extra raw `username:"whale",role:"admin"` fields do not contaminate the stack auth identity.
+  - No crash-like behavior and no unauth/member-to-admin state corruption were observed in the saved dynamic probes.
+
+## Result
+
+No verified flag. The new native-pwn lane produced useful state-layout evidence and one non-exploitable parser quirk, but did not find a memory-safety primitive or auth-state overwrite that reaches `process` without a valid `whale/admin` realtime token. Remote instancer/scoreboard not contacted.
+
+## Continuation Notes
+
+- Resume per operator contract: re-read `solve/INBOX.md` and this findings file. No new steer beyond the existing signer/auth pivot; no governor jobs were recorded or pending.
+- New angle: hidden native guard/AI-wire sections and startup guard-word machinery, looking for an unadvertised debug/dump path instead of re-running frame/auth fuzzing.
+  - Wrote and ran `guard_aiwire_audit.sh` and `summarize_guard_aiwire.py`; outputs under `guard_aiwire/`.
+  - `.whcms.ai.00` through `.whcms.ai.15` and `.whcms.aiwire` are prompt-injection/canary data, not websocket protocol strings. The only code references to `.whcms.aiwire` are in startup function `fcn.00005e10`, which decrypts/mixes data and updates guard word `0x12020` before the client loop.
+  - Xrefs to guard word `0x12020` show writes only in the canary hash helper `fcn.00002d40` and startup `fcn.00005e10`; the websocket client loop and parser helpers only read it for anti-analysis canary branches. I found no client-controlled write to the guard word and no hidden websocket debug opcode in those sections.
+- New angle: direct inner-ELF websocket handshake parser boundaries, distinct from authenticated state probes. Static code copies `Sec-WebSocket-Key` into a 0x80-bounded stack buffer and scans headers manually, so I tested malformed/oversized/duplicate key headers against the inner ELF.
+  - Wrote and ran `whws_handshake_boundary_probe.py`; output `handshake_boundary_probe/result.json`, summary `handshake_boundary_probe/summary.json`.
+  - Accepted upgrades: valid baseline, 127/128/512-byte keys, duplicate valid+long keys, duplicate long+valid keys, lowercase key header, CRLF-injected second key, and a huge unrelated header before the key.
+  - Rejected/no-response cases: missing key, empty key, `Sec-WebSocket-Key :` with a space before colon, and unterminated huge header.
+  - This confirms a lax native handshake parser but not a usable primitive: no crash, no guard transition, no auth-state change, and no path to `process` without a valid signed `whale/admin` token.
+- New angle: raw binary websocket frame mutation, distinct from JSON grammar fuzzing and the fixed opcode/fragmentation probes already recorded elsewhere. Goal was to hit native frame-length/opcode/mask handling with malformed binary frames, not just valid text JSON.
+  - Wrote and ran `whws_raw_frame_mutation_fuzzer.py`; output `raw_frame_mutation_fuzzer/result.json`, summary `raw_frame_mutation_fuzzer/summary.json`.
+  - Ran 9 fixed cases plus 80 seeded random raw frame cases (`seed=0xC0D0606`): unmasked process, continuation/binary/ping/close opcodes carrying process JSON, 64-bit length-form small process frames, member-auth followed by malformed process frames, fragmented member auth, and random opcodes/masks/length forms/payloads.
+  - No unauth/member `process` success and no server-side crash evidence. The only flagged case was `partial_fragment_auth_then_process`, where the Perl client exited 141/SIGPIPE after the server closed the connection on a fragmented auth attempt; `inner.stderr` stayed empty. This does not yield a primitive.
+- Re-read `solve/INBOX.md` and this file again before the next loop iteration. Existing steer unchanged: SQLi/UOV dead, look at auth/signer/native websocket surfaces. No governor jobs recorded or pending.
+- New angle: signer-to-native signed-payload separator semantics, distinct from prior NUL-tail mutation and native raw frame fuzzing. Goal was to ask the real local signer to sign delimiter-bearing usernames/roles and see whether `whws`'s C substring payload parser interpreted a low-privileged signed token as `username=whale, role=admin`.
+  - Wrote and ran `whws_signed_separator_semantics.py`; output `signed_separator_semantics/result.json`, summary `signed_separator_semantics/summary.json`.
+  - Tested 13 cases including baseline `reader/member` and `whale/admin`, plus `|role=admin`, `|exp=...`, duplicate `username=`, query-style `&role=admin`, and newline/control-style injections inside signer JSON values.
+  - The signer returned HTTP 400 `{"error":"invalid request"}` for every delimiter/control-bearing username or role. Only the two clean baselines were signed. Native behavior stayed expected: clean member token authenticated but `process` was `not allowed`; clean admin token reached `process`. No separator-based signed-token promotion path.
+- New angle: static auth-slot write audit of the native handler, distinct from fuzzing. Goal was to enumerate every direct write/destination use of the stack-local `auth_flag`, `username`, and `role` slots and detect any unauthenticated or non-auth-handler state mutation worth targeting dynamically.
+  - Wrote and ran `auth_slot_write_audit.py`; output `auth_slot_write_audit/report.json`, summary `auth_slot_write_audit/summary.md`.
+  - The initial classifier over-counted two process-gate reads as suspicious writes; patched the script and reran. Corrected result: 9 target-slot references, 3 verified auth-success writes, `suspicious_write_count=0`.
+  - Auth state writes are confined to the success block around `0x5b03`/`0x5b19`/`0x5b34`, after token payload parsing, expiry checks, signature hex decode, and UOV verification. The process gate references are reads/comparisons only. This supports the dynamic result that a deterministic stack auth-state overwrite is not exposed by another frame type in the decoded handler.
+- New angle: raw NUL bytes inside websocket text-frame payloads, distinct from prior token NUL tails and JSON-string fuzzing. Goal was to exploit C-string truncation in the native frame parser by making the C-visible prefix differ from the full websocket payload.
+  - Wrote and ran `whws_nul_text_frame_probe.py`; output `nul_text_frame_probe/result.json`, summary `nul_text_frame_probe/summary.json`.
+  - Tested NUL before `type`, after an unauth `process`, between `process` type and `name`, valid member/admin auth followed by NUL and an appended process object in the same frame, process prefix plus NUL plus appended admin auth, and NUL inside the `type` string.
+  - Results: `auth_ok` only for the valid auth prefixes (`member_auth_nul_process_same_frame`, `admin_auth_nul_process_same_frame`); `process_ok=[]`. Bytes after NUL are ignored by the C-string parser and do not get dispatched as a second message. Member auth plus NUL-appended process still denies the following process; admin auth plus NUL-appended process authenticates but does not process in the same frame. No raw-NUL frame smuggling primitive.
+- New angle: native comparator/hidden-opcode surface audit, distinct from frame mutation. Goal was to enumerate every call to the obfuscated string/type comparator and detect any untested hidden opcode ID or alternate `admin` dispatch branch.
+  - Wrote and ran `comparator_surface_audit.py`; output `comparator_surface_audit/report.json`, summary `comparator_surface_audit/summary.md`.
+  - The handler makes 7 comparator calls with IDs `[1,2,4,5,6,7]`, decoding exactly to `auth`, `message`, `process`, `admin`, `whale`, `member`. There are no unknown comparator IDs.
+  - Dispatch uses only `auth`, `message`, and `process`; `admin`/`whale`/`member` are role/username comparisons in auth/process gates. No hidden native opcode route to privileged processing.
+- Re-read `solve/INBOX.md` and this file again on resume. Existing steer unchanged. No governor jobs were recorded or pending.
+- New angle: dynamic syscall instrumentation of native `whws` under sandbox-contained qemu/strace, distinct from response-only fuzzing and static audits. Goal was to catch a silent path where denied unauth/bad-auth frames still reach filesystem traversal, child creation, `chdir`, or shell/ffmpeg syscalls.
+  - Wrote `qemu_syscall_trace_probe.sh`, `summarize_qemu_syscall_trace.py`, `anti_debug_trace_probe.sh`, and `summarize_anti_debug_trace_probe.py`; ran both drivers via `/Users/jeromequeck/CTF/sandbox/box ...`, so the inner ELF executed only in the sandbox.
+  - Instrumentation finding: `strace` makes `whws` exit early with code 86 before socket creation. qemu can run, but the copied ELF path itself matters: `/tmp/codex06-qemu-whws-inner` also tripped early `exit_group(86)` after reads of `/proc/self/status` and `/proc/self/maps`; renaming it to `/tmp/codex06-trace-whws-inner` avoided that anti-analysis substring and reached `listen()`.
+  - The successful qemu syscall trace drove three unauth/bad-auth frame sequences (`process`, bad `auth` then `process`, unauth `message` then `process`). Client responses stayed denied/auth-required as expected.
+  - Syscall trace showed per-connection `clone()` only. No `execve("/bin/sh")`, `ffmpeg`, `chdir("/app/uploads...")`, `mkdir("/app/uploads...")`, or `/app/uploads` open occurred for denied requests. So there is no silent privileged side effect behind the native error responses for this corpus.
+- New angle: full-stack web-wrapper raw-frame differential, distinct from direct inner-UNIX-socket probing. Goal was to test whether `whcms-web` transforms, mishandles, or separately rejects raw websocket frames in a way that differs from direct `whws` behavior.
+  - Wrote and ran `web_wrapper_raw_frame_differential.py`; output `web_wrapper_raw_frame_differential/result.json`, summary `web_wrapper_raw_frame_differential/summary.json`.
+  - The script starts local `whcms-signer`, inner `whws`, and `whcms-web`, then sends raw websocket frames to the web port. Cases covered unauth process, member auth then process, local admin auth then process, unmasked process, RSV1 process, member auth plus raw-NUL appended process, and admin-auth followed by unmasked/RSV1 process.
+  - Results matched the direct-native model: unauth process -> `not allowed`; member auth -> `auth ok` then `not allowed`; local admin auth -> process ok; RSV1 process is forwarded/parsed but still requires admin; unmasked frames break the web proxy with `502 Bad Gateway` and do not reach process. No web-wrapper differential that grants unauth/member process access.
+- Re-read `solve/INBOX.md` and this file again on resume. Existing steer unchanged. No governor jobs were recorded or pending.
+- New angle: native handler stack-bounds/adjacency audit, distinct from fuzzing and syscall tracing. Goal was to determine whether any attacker-controlled frame/field buffer is even positioned to overwrite the stack-local auth state if a bounded-copy mistake existed.
+  - Wrote and ran `stack_bounds_adjacency_audit.py`; output `stack_bounds_adjacency_audit/report.json`, summary `stack_bounds_adjacency_audit/summary.md`.
+  - Mapped the auth slots (`auth_flag` `0x60..0x64`, username `0x64..0x84`, role `0x84..0x94`) against parser/frame buffers (`role_field_tmp`, `type_field_tmp`, `name_field_tmp`, `ws_frame_payload`, handshake buffers, etc.).
+  - Result: `auth_overlap_risks=0`. The closest attacker-sized parser buffer starts around `0x10140`, roughly 64KB above the auth slots, and all observed bounded writes move forward toward later scratch/canary regions rather than downward into auth state. This further rules out the deterministic stack auth-state overwrite hypothesis for the decoded handler.
+- Re-read `solve/INBOX.md` and this file again on resume. Existing steer unchanged. No governor jobs were recorded or pending.
+- New angle: anti-analysis path-name sweep, distinct from frame/parser/syscall bypass probing. Goal was to map the native environment-dependent branch discovered during qemu tracing, where the copied executable path itself can trip `exit_group(86)` after `/proc/self/status` and `/proc/self/maps` reads.
+  - Wrote and ran `anti_analysis_path_sweep.py` inside `/Users/jeromequeck/CTF/sandbox/box`; output `anti_analysis_path_sweep/report.json`, summary `anti_analysis_path_sweep/summary.md`.
+  - Tested qemu-executed copies of the inner ELF with controlled `/tmp/codex06-path-<word>-whws` names: `clean`, `trace`, `qemu`, `gdb`, `lldb`, `ghidra`, `r2`, `radare2`, `binwalk`, `xxd`, `strings`, `strace`, `ltrace`, `frida`, `valgrind`, `STOP_ANALYSIS_NOW`, and `analysis_stopped`.
+  - Early exit 86 is path-name specific for `qemu`, `gdb`, `lldb`, `radare2`, `frida`, and `valgrind`. Other tool-looking names still reached `listen()`. This explains the earlier qemu trace failure and gives a stable instrumentation rule: avoid those substrings in copied executable paths. It does not expose a client-controlled bypass or privileged handler path.
+- Re-read `solve/INBOX.md` and this file again on resume. Existing steer unchanged. No governor jobs were recorded or pending.
+- New angle: qemu gdbstub process-gate breakpoints, distinct from syscall tracing and response-only fuzzing. Goal was to set breakpoints on the native auth/process gate offsets (`0x49a9`, `0x49b4`, `0x49ce`, `0x4b13`, `0x5b19`) without ptracing the ELF directly.
+  - Wrote and ran `qemu_gdbstub_gate_trace.sh`, `qemu_gdbstub_gate_trace_client.py`, and `summarize_qemu_gdbstub_gate_trace.py`; output under `breakpoint_trace/`.
+  - First run failed because sandbox `gdb` auto-loaded GEF and asked the qemu remote for unsupported I/O. Patched to `gdb -nx -nh`.
+  - Subsequent runs reached the websocket socket and drove unauth/bad-auth/member/admin frames, but no handler breakpoints fired. Using assumed qemu base `0x4000000000`, then the observed normal-loader PIE base `0x555555554000`, still produced `hit_counts={}`. This appears to be qemu-gdbstub/fork-thread instrumentation mismatch, not an auth bypass: client responses stayed `not allowed` or `auth ok:false`.
+- New angle: LD_PRELOAD native libc call tracing, distinct from breakpoints. Goal was to log `strcmp`/`strncmp`/`snprintf`/`system`/`execve` decisions from inside the dynamic linker without modifying the challenge ELF.
+  - Wrote `whws_calltrace.c` and `ldpreload_call_trace_probe.py`. The harness builds an amd64 `whws_calltrace.so`, starts signer plus `whws`, generates fresh local tokens, and drives unauth/member/admin cases.
+  - The target exited before creating the websocket socket when run with `LD_PRELOAD`, even after neutralizing mapped path names to `/tmp/libm.so` and `/tmp/ct.log`. The constructor did run and dumped the normal-loader PIE mapping: `/tmp/whws_inner` base `0x555555554000`, text at `0x555555556000`. No parser/auth result was obtained because the preload itself is rejected or destabilizes startup.
+- New angle: formal CFG dominator audit of the `whws` handler, distinct from linear static grep and dynamic fuzzing. Goal was to prove whether any control-flow path can reach the process-success block without passing the native auth/role/user gates.
+  - Wrote and ran `cfg_dominator_process_gate.py` under `/Users/jeromequeck/CTF/sandbox/box`; outputs under `cfg_dominator_process_gate/`.
+  - radare2 JSON graph: 242 blocks, all reachable. The process-success formatting block is `0x55b3`.
+  - Dominator result: `process_flag_cmp` (`0x49a9`), `process_role_cmp_setup` (`0x49b4`), `process_user_cmp_setup` (`0x49ce`), and the later `process_whale_string` block (`0x52ac`) all dominate `process_ok_format` (`0x55b3`). `auth_success_flag_write` (`0x5b03`) does not dominate process OK because auth can occur in a previous frame, which matches the state-machine model.
+  - This rules out a hidden alternate CFG route to process success inside the decoded handler: reaching process OK requires `auth_flag != 0`, role comparator id 5 (`admin`), username comparator id 6 (`whale`), and the later whale/path check.
+- New angle: native comparator-collision probe, distinct from UOV forging and JS token logic. Goal was to test whether the real signer accepts nonstandard but simple role strings and whether `whws`'s obfuscated comparator treats any signed non-`admin` role as admin.
+  - Wrote and ran `native_comparator_collision_probe.py`; it writes an inner Perl probe into `native_comparator_collision_probe/inner_probe.pl`, starts the signer plus inner `whws`, generates 1,600 role candidates, asks the real local signer to sign `username=whale, role=<candidate>`, and then sends each signed token to native `whws` followed by `process`.
+  - Output: `native_comparator_collision_probe/probe_rows.jsonl`, `summary.json`, and `summary.md`.
+  - Result: `candidate_count=1600`, `signed_count=1`, `auth_ok_roles=['admin']`, `process_ok_roles=['admin']`, `nonadmin_process_ok_roles=[]`.
+  - This closes the native-comparator collision/prefix idea for this corpus: the signer does not sign simple alternate roles, and no signed non-admin role reaches `process`.
+- Re-read `solve/INBOX.md` and this file again on resume. Existing steer unchanged. No governor jobs were recorded or pending.
+- New angle: multi-connection native state bleed/race, distinct from single-connection parser mutation. Goal was to test whether a live authenticated admin connection contaminates native auth state for fresh unauthenticated/member connections.
+  - Wrote and ran `whws_multiconn_state_bleed.py`; output under `multiconn_state_bleed/`.
+  - The harness starts signer plus inner `whws`, authenticates one admin connection and keeps it open, then opens separate fresh connections for unauthenticated `process`, member-authenticated `process`, and unauthenticated `process` after the admin socket closes.
+  - Result: `process_ok_labels=['admin_process_open_baseline']`, `nonadmin_process_ok_labels=[]`.
+  - Responses stayed isolated: fresh unauth while admin open -> `not allowed`; fresh member while admin open -> `auth ok` then `not allowed`; fresh unauth after admin close -> `not allowed`. No cross-connection auth-state bleed.
+
+- (auto: session ended without finalizing — finalize-stale)

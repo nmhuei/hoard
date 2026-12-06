@@ -1,0 +1,1812 @@
+{
+  "base_counts": {
+    "chal3": 856,
+    "local-selftest": 38
+  },
+  "finding_count": 894,
+  "findings": [
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-012554/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-043130/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-043130/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-045039/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-045039/results.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-045039/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-033026/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-033026/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-023240/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-023240/results.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-023240/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260705-232146/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260705-232146/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-015346/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-015346/results.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-015346/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-004008/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-004008/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-000000/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-000000/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-003152/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-003152/results.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-003152/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260705-224738/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260705-224738/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-005851/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-005851/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-031856/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-031856/results.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-031856/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-010947/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-010947/results.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-010947/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-022840/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-022840/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-004349/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-004349/results.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-004349/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-010544/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-010544/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-013903/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-013903/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260705-222601/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260705-222601/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-025436/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-025436/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-034312/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-034312/results.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-034312/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-035234/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-035234/results.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-035234/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260705-225221/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260705-225221/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-031832/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260706-031832/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260705-222032/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260705-222032/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260705-234534/plan.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/full-battery-output/20260705-234534/plan.md",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-033948/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-003520/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-002439/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-002835/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-004358/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-013924/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-034335/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-010959/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-032724/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-021905/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-031305/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-022323/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-011902/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-020017/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-022924/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-015705/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-024045/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-042244/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-005910/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-021523/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-031921/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260705-232521/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-004034/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-011328/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-020345/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-040253/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-013504/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-033550/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-035806/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-004718/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-023301/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-042721/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-044621/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-023720/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-025047/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-041132/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-025817/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-020820/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260705-232902/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-012311/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-003200/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-025504/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-040707/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-014226/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-041827/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-043745/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-030415/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-010258/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-032334/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-005348/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-030858/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-013020/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-024658/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-014604/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-010602/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-021205/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-034723/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-044205/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-045111/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-015039/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-005052/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-033107/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-012614/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-035258/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-043213/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/mac-determinism-output/20260706-015401/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-013925/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-033948/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-004359/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-003520/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-002835/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-034335/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-010959/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-032724/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-021905/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-012312/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-011902/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-020017/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-022324/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-022924/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-015705/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-024045/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-021523/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-011329/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-042245/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-004034/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-005911/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-020345/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-040254/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-002440/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-035807/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-004719/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-033550/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-015402/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-013505/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-023301/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-042721/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-044621/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-023720/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-025047/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-041132/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-025817/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-031306/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-014227/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-003200/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-025504/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-040707/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-041827/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260705-232903/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-043745/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-030415/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-020821/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-013021/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-030859/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-010603/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260705-232727/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-010258/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-032334/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-031922/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-005348/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-024658/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-014604/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-021205/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-034723/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-044205/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-045111/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-015039/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-012614/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-005053/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-035258/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-043214/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-04/traceback-leak-output/20260706-033108/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-05/attempt-artifact-flag-host-sweep/20260705-214455/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-06/state-machine-probe/20260705-220400/summary.json",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-06/state-machine-probe/20260705-220400/host-http_b722f3b52ca342aabdb6a6ba9c2ebe490_chal3_teagod_tech_8001_/http_trace.jsonl",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-06/state-machine-probe/20260705-220400/host-http_example_chal3_teagod_tech_8001_/http_trace.jsonl",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-06/state-machine-probe/20260705-220400/host-http_0581bf3c71cb4601a2010860c8e3ba490_chal3_teagod_tech_8001_/http_trace.jsonl",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-06/state-machine-probe/20260705-220400/host-http_chal3_teagod_tech_8001_/http_trace.jsonl",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-06/state-machine-probe/20260705-220400/host-https_chal3_teagod_tech_/http_trace.jsonl",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    },
+    {
+      "bases": [
+        "chal3"
+      ],
+      "file": "solve/attempt-codex-06/state-machine-probe/20260705-220400/instancer/http_trace.jsonl",
+      "flags": [],
+      "has_chal3": true,
+      "local_selftest": false
+    }
+  ],
+  "flag_candidates": {},
+  "note": "local-selftest means 127.0.0.1/localhost or Codex04Matrix, not remote challenge evidence",
+  "scanned_files": 9276
+}

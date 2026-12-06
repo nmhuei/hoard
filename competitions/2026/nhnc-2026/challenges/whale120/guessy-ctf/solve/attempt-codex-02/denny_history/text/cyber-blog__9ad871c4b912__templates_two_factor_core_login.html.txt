@@ -1,0 +1,127 @@
+<!-- repo=cyber-blog path=templates/two_factor/core/login.html sha=9ad871c4b9121e333cb647976901bdfc63467611 reason=head_or_interesting_path -->
+{% load i18n static %}
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Login </title>
+    <link rel="stylesheet" href="{% static 'blog/css/style.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23fcee0a'/><path d='M32 8 L8 32 L32 56 L56 32 Z' fill='none' stroke='%23000' stroke-width='4'/><rect x='24' y='24' width='16' height='16' fill='%23000'/><path d='M32 8 V16 M8 32 H16 M32 56 V48 M56 32 H48' stroke='%23000' stroke-width='4'/></svg>">
+    <style>
+        /* 沿用原本的 CSS */
+        body {
+            display: flex; align-items: center; justify-content: center;
+            min-height: 100vh; background: #0b0b0b; overflow: hidden;
+        }
+        .login-wrapper { width: 100%; max-width: 400px; padding: 20px; position: relative; z-index: 10; }
+        .captcha { border: 2px solid var(--cp-yellow); margin: 10px 0; display: block; cursor: pointer; width: 100%; height: auto; transition: opacity 0.3s; }
+        .captcha:hover { opacity: 0.8; border-color: #fff; }
+        .help-text { display: none; }
+        .errorlist { color: #ff003c; list-style: none; padding: 10px; margin-bottom: 15px; border: 1px dashed #ff003c; background: rgba(255, 0, 60, 0.1); font-size: 0.9rem; }
+        input { width: 100%; background: #141414; border: 1px solid #333; color: #fff; padding: 10px; margin-bottom: 15px; font-family: 'Rajdhani', sans-serif; outline: none; transition: 0.3s; }
+        input:focus { border-color: var(--cp-cyan); box-shadow: 0 0 10px rgba(0, 240, 255, 0.2); }
+        .btn-submit { width: 100%; padding: 12px; background: var(--cp-yellow); color: #000; font-weight: bold; border: none; cursor: pointer; clip-path: polygon(0 0, 100% 0, 95% 100%, 5% 100%); transition: 0.3s; font-size: 1.1rem; margin-top: 10px; }
+        .btn-submit:hover { background: #fff; letter-spacing: 2px; }
+        label { color: var(--cp-yellow); margin-bottom: 5px; display: block; }
+    </style>
+</head>
+<body>
+
+    <div class="noise-bg"></div>
+    <div class="scanlines"></div>
+    <div class="cursor"></div>
+
+    <div class="login-wrapper">
+        <div class="cyber-box" style="border-top: 4px solid var(--cp-cyan);">
+            <h2 class="cyan-text" style="text-align: center; margin-bottom: 20px;">>> 
+                {% if wizard.steps.current == 'auth' %}SYSTEM_ACCESS{% elif wizard.steps.current == 'token' %}2FA_VERIFICATION{% else %}BACKUP_LOGIN{% endif %}
+            </h2>
+            
+            <form action="" method="post">
+                {% csrf_token %}
+                {{ wizard.management_form }}
+                
+                {% if wizard.form.errors %}
+                    <ul class="errorlist"><li>>> ERROR: ACCESS DENIED</li></ul>
+                {% endif %}
+
+                {% if wizard.steps.current == 'auth' %}
+                    <label>> 帳號</label>
+                    {{ wizard.form.username }}
+                    
+                    <label>> 密碼</label>
+                    {{ wizard.form.password }}
+                    
+                    <div style="margin-top: 15px;">
+                        <label class="magenta-text">> SECURITY_CODE (Click to Refresh)</label>
+                        {{ wizard.form.captcha }}
+                    </div>
+
+                {% elif wizard.steps.current == 'token' %}
+                    <p style="color: #888; text-align: center; font-size: 0.9rem; margin-bottom: 20px;">
+                        Please enter the 6-digit code from your authenticator app.
+                    </p>
+                    <label class="cyan-text">> AUTH_TOKEN</label>
+                    {{ wizard.form.otp_token }}
+                
+                {% else %}
+                    {{ wizard.form }}
+                {% endif %}
+
+                <div style="margin-top: 25px;">
+                    <button type="submit" class="btn-submit">
+                        {% if wizard.steps.current == 'token' %}VERIFY_IDENTITY{% else %}INITIALIZE_SESSION{% endif %}
+                    </button>
+                </div>
+            </form>
+        </div>
+        
+        <div style="text-align: center; margin-top: 20px; color: #555; font-size: 0.8rem;">
+            SECURE CONNECTION ESTABLISHED
+        </div>
+    </div>
+
+    <script src="{% static 'blog/js/script.js' %}"></script>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const captchaImg = document.querySelector('.captcha');
+            
+            if (captchaImg) {
+                captchaImg.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    captchaImg.style.opacity = '0.5';
+
+                    fetch('/captcha/refresh/', {
+                        headers: { 'X-Requested-With': 'XMLHttpRequest' }
+                    })
+                    .then(r => r.json())
+                    .then(data => {
+                        // 1. 更新圖片
+                        captchaImg.src = data.image_url;
+
+                        // 2. 更新隱藏欄位 (這是正確的動作)
+                        // Wizard 的隱藏欄位名稱通常是 auth-captcha_0
+                        let hiddenKeyInput = document.querySelector('input[name$="captcha_0"]');
+                        if(hiddenKeyInput) {
+                            hiddenKeyInput.value = data.key;
+                        }
+
+                        // 3. ★★★ 修正點：清空輸入框，而不是填入亂碼 ★★★
+                        // Wizard 的輸入框名稱通常是 auth-captcha_1
+                        let textInput = document.querySelector('input[name$="captcha_1"]');
+                        if(textInput) {
+                            textInput.value = ''; // 清空讓使用者重新輸入
+                            textInput.focus();    // 游標自動跳進去
+                        }
+                    })
+                    .catch(err => console.error(err))
+                    .finally(() => captchaImg.style.opacity = '1');
+                });
+            }
+        });
+    </script>
+</body>
+</html>

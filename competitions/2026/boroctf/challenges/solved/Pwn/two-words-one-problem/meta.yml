@@ -1,0 +1,6 @@
+name: "Two words, One problem"
+category: "Pwn"
+status: solved
+tier: T1
+flag: "boroCTF{I_c@n_7ix_tH%s}"
+solved_by: user

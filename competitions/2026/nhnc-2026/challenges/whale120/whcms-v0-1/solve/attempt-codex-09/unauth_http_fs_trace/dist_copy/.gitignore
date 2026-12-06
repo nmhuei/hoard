@@ -1,0 +1,8 @@
+node_modules/
+data/
+config/
+logs/
+uploads/
+*.log
+.gdb_history
+**/.gdb_history

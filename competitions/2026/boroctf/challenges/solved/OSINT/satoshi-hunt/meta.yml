@@ -1,0 +1,6 @@
+name: "Satoshi Hunt"
+category: "OSINT"
+status: solved
+tier: T1
+flag: "boroCTF{Mount_Fuji}"
+solved_by: "user"

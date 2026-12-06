@@ -1,0 +1,19 @@
+<!-- repo=cyber-blog path=blog/urls.py sha=e46ffc90b95f2bcfc6080e52da958ecb4b0646f2 reason=head_or_interesting_path -->
+# blog/urls.py
+from django.urls import path
+# ★★★ 這裡才需要這行，因為 views.py 就在這個檔案旁邊 ★★★
+from . import views 
+
+urlpatterns = [
+    # 首頁與文章內頁
+    path('', views.post_list, name='post_list'),
+    path('post/<int:pk>/', views.post_detail, name='post_detail'),
+    
+    # ★★★ 圖表數據 API ★★★
+    path('api/chart-data/', views.chart_data, name='chart_data'),
+    
+    # 私密專區
+    path('secret/login/', views.secret_login, name='secret_login'),
+    path('secret/', views.secret_index, name='secret_index'),
+    path('secret/gallery/<int:pk>/', views.secret_detail, name='secret_detail'),
+]

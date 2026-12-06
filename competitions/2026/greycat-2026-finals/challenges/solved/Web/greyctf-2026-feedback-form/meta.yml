@@ -1,0 +1,6 @@
+name: GreyCTF 2026 Feedback Form
+category: Web
+status: solved
+tier: T1
+flag: "grey{please_tell_the_truth_in_the_actual_feedback_form}"
+solved_by: "user"

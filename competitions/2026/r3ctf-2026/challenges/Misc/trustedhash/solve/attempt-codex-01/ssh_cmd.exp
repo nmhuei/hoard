@@ -1,0 +1,23 @@
+#!/usr/bin/expect -f
+set timeout 900
+set passfile "solve/attempt-codex-01/start_vm.json"
+set cmd [lindex $argv 0]
+set pw [exec python3 -c "import json;print(json.load(open('$passfile')).get('credentials').get('root_password'))"]
+spawn ssh -tt -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o PreferredAuthentications=password,keyboard-interactive -o PubkeyAuthentication=no -p 30976 root@challenge.ctf2026.r3kapig.com
+expect {
+  -re "(?i)password:" { send -- "$pw\r" }
+  timeout { exit 124 }
+}
+expect {
+  -re "#|%|\\$" {}
+  timeout { exit 124 }
+}
+send -- "$cmd\r"
+send -- "echo __CMD_DONE__:$?\r"
+expect {
+  -re "__CMD_DONE__:(\\d+)" { set rc $expect_out(1,string) }
+  timeout { exit 124 }
+}
+send -- "exit\r"
+expect eof
+exit $rc

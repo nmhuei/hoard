@@ -1,0 +1,73 @@
+    3ac /lib64/ld-linux-x86-64.so.2
+    651 setvbuf
+    659 stdin
+    65f putc
+    664 puts
+    669 __stack_chk_fail
+    67a free
+    67f exit
+    684 __isoc23_scanf
+    693 getc
+    698 fflush
+    69f fopen
+    6a5 read
+    6aa stdout
+    6b1 malloc
+    6b8 __libc_start_main
+    6ca stderr
+    6d1 __cxa_finalize
+    6e0 fclose
+    6e7 printf
+    6ee fwrite
+    6f5 libc.so.6
+    6ff GLIBC_2.38
+    70a GLIBC_2.4
+    714 GLIBC_2.34
+    71f GLIBC_2.2.5
+    72b _ITM_deregisterTMCloneTable
+    747 __gmon_start__
+    756 _ITM_registerTMCloneTable
+   1141 PTE1
+   11db u3UH
+   2004 1. register
+   2010 2. show
+   2018 3. login
+   2021 4. update
+   202b 5. delete
+   2035 6. exit
+   2045 /dev/null
+   204f registered at slot %d
+   2066 full
+   206b slot: 
+   2072 invalid
+   207a login
+   2081 welcome!
+   208a new username: 
+   216f ;*3$"
+   3010 GCC: (GNU) 16.1.1 20260625
+   302c .shstrtab
+   3036 .note.gnu.build-id
+   3049 .interp
+   3051 .gnu.hash
+   305b .dynsym
+   3063 .dynstr
+   306b .gnu.version
+   3078 .gnu.version_r
+   3087 .rela.dyn
+   3091 .rela.plt
+   309b .init
+   30a1 .text
+   30a7 .fini
+   30ad .rodata
+   30b5 .eh_frame_hdr
+   30c3 .eh_frame
+   30cd .sframe
+   30d5 .note.gnu.property
+   30e8 .note.ABI-tag
+   30f6 .init_array
+   3102 .fini_array
+   310e .dynamic
+   3117 .got
+   311c .data
+   3122 .bss
+   3127 .comment

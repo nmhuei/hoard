@@ -1,0 +1,1 @@
+{"handler":"static","normalized":"/assets/manual.css","requested":"/assets/manual.css"}

@@ -1,0 +1,4 @@
+00000000004bbd40 T php_exec
+0000000000531280 T php_handle_aborted_connection
+00000000005387b0 T sapi_read_post_block
+0000000000542f30 T php_output_write

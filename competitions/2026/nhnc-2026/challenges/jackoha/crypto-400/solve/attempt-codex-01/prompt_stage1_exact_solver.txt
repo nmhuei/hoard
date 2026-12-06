@@ -1,0 +1,107 @@
+Copy-paste and execute this exact Python program. Do not change it. Do not submit anything to CTFd.
+
+```python
+import ast, math, random, urllib.request
+
+s = urllib.request.urlopen("http://chal1:8000/output.txt", timeout=10).read().decode()
+pairs = ast.literal_eval(s)
+print("COUNT", len(pairs), "LEN", len(s))
+
+def is_probable_prime(n):
+    if n < 2:
+        return False
+    small = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37]
+    for p in small:
+        if n % p == 0:
+            return n == p
+    d = n - 1
+    r = 0
+    while d % 2 == 0:
+        r += 1
+        d //= 2
+    for a in [2, 325, 9375, 28178, 450775, 9780504, 1795265022]:
+        if a % n == 0:
+            continue
+        x = pow(a, d, n)
+        if x == 1 or x == n - 1:
+            continue
+        for _ in range(r - 1):
+            x = pow(x, 2, n)
+            if x == n - 1:
+                break
+        else:
+            return False
+    return True
+
+def pollard(n):
+    if n % 2 == 0:
+        return 2
+    if n % 3 == 0:
+        return 3
+    while True:
+        c = random.randrange(1, n - 1)
+        x = random.randrange(2, n - 1)
+        y = x
+        d = 1
+        while d == 1:
+            x = (pow(x, 2, n) + c) % n
+            y = (pow(y, 2, n) + c) % n
+            y = (pow(y, 2, n) + c) % n
+            d = math.gcd(abs(x - y), n)
+        if d != n:
+            return d
+
+def factor(n, out):
+    if n == 1:
+        return
+    if is_probable_prime(n):
+        out.append(n)
+        return
+    d = pollard(n)
+    factor(d, out)
+    factor(n // d, out)
+
+Ns = [n for _, n in pairs]
+shared = 0
+for i in range(len(Ns)):
+    for j in range(i + 1, len(Ns)):
+        g = math.gcd(Ns[i], Ns[j])
+        if 1 < g < Ns[i]:
+            shared += 1
+            print("SHARED", i, j, g)
+            if shared >= 5:
+                break
+    if shared >= 5:
+        break
+
+facts = []
+for c, n in pairs:
+    fs = []
+    factor(n, fs)
+    facts.append((c, n, fs))
+
+for e in [3, 5, 17, 257, 65537]:
+    chunks = []
+    small = []
+    ok = 0
+    for c, n, fs in facts:
+        phi = n
+        for p in fs:
+            phi = phi // p * (p - 1)
+        if math.gcd(e, phi) != 1:
+            chunks.append(b"?")
+            small.append(None)
+            continue
+        d = pow(e, -1, phi)
+        m = pow(c, d, n)
+        small.append(m)
+        b = m.to_bytes(max(1, (m.bit_length() + 7) // 8), "big")
+        chunks.append(b)
+        ok += 1
+    joined = b"".join(chunks)
+    printable = "".join(chr(x) if 32 <= x < 127 else "." for x in joined)
+    one_byte = "".join(chr(x) if isinstance(x, int) and 32 <= x < 127 else "." for x in small)
+    print("E", e, "OK", ok)
+    print("JOINED", printable[:1000])
+    print("ONEBYTE", one_byte[:1000])
+```

@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-pe-coff-payloads/20260706-040606/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP117_PECOFF"
+  ],
+  "first": [
+    {
+      "body_len": 4096,
+      "body_sha256": "fb0c1873d48e372be5416b44c2b40c9c194c9ba4b5c6f188f7435a1a9981eb0d",
+      "container_kind": "rdata_sections",
+      "fieldset": "save_digest",
+      "inner_len": 2048,
+      "inner_pe_coff_rank": 1,
+      "inner_pe_coff_score": 660,
+      "label": "37280_pe_coff_pe_duplicate_fields_valid_then_rce_save_digest_rdata_sections_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pe_coff",
+      "note": "valid signed sample and RCE material are embedded in PE/COFF sections, debug records, resources, and overlays to target parser selection bugs",
+      "pattern": "pe_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pe-coff-payloads/20260706-040606/payloads/37280_pe_coff_pe_duplicate_fields_valid_then_rce_save_digest_rdata_sections_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "bare"
+    },
+    {
+      "body_len": 4096,
+      "body_sha256": "025a0aa9774f31647e31c7f3014c1cec789c0aca1f7cb88c67eda0886ef56783",
+      "container_kind": "rdata_sections",
+      "fieldset": "inner",
+      "inner_len": 2048,
+      "inner_pe_coff_rank": 2,
+      "inner_pe_coff_score": 660,
+      "label": "37293_pe_coff_pe_full_inner_valid_then_rce_sections_inner_rdata_sections_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pe_coff",
+      "note": "valid signed sample and RCE material are embedded in PE/COFF sections, debug records, resources, and overlays to target parser selection bugs",
+      "pattern": "pe_full_inner_valid_then_rce_sections",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pe-coff-payloads/20260706-040606/payloads/37293_pe_coff_pe_full_inner_valid_then_rce_sections_inner_rdata_sections_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "bare"
+    },
+    {
+      "body_len": 4096,
+      "body_sha256": "2f1c254e5fc4e5bba64f01523093c8057bfdf42bc5dcaec7441a57b18ce35cd8",
+      "container_kind": "rdata_sections",
+      "fieldset": "inner",
+      "inner_len": 2048,
+      "inner_pe_coff_rank": 3,
+      "inner_pe_coff_score": 660,
+      "label": "37294_pe_coff_pe_full_inner_duplicate_valid_then_rce_inner_rdata_sections_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pe_coff",
+      "note": "valid signed sample and RCE material are embedded in PE/COFF sections, debug records, resources, and overlays to target parser selection bugs",
+      "pattern": "pe_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pe-coff-payloads/20260706-040606/payloads/37294_pe_coff_pe_full_inner_duplicate_valid_then_rce_inner_rdata_sections_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "bare"
+    },
+    {
+      "body_len": 4096,
+      "body_sha256": "56731a0069a13d7c67891f9bdf8c9f1f4a1e8f2c01198c138ff8a5d59d94ec50",
+      "container_kind": "rdata_sections",
+      "fieldset": "inner",
+      "inner_len": 2048,
+      "inner_pe_coff_rank": 4,
+      "inner_pe_coff_score": 660,
+      "label": "37295_pe_coff_pe_full_inner_active_next_inner_rdata_sections_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pe_coff",
+      "note": "valid signed sample and RCE material are embedded in PE/COFF sections, debug records, resources, and overlays to target parser selection bugs",
+      "pattern": "pe_full_inner_active_next",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pe-coff-payloads/20260706-040606/payloads/37295_pe_coff_pe_full_inner_active_next_inner_rdata_sections_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "bare"
+    },
+    {
+      "body_len": 4096,
+      "body_sha256": "1017e9c3478ffc03d0b6f2946110c22e249c67c5c157974a7aef6d971325e146",
+      "container_kind": "rdata_sections",
+      "fieldset": "inner",
+      "inner_len": 2048,
+      "inner_pe_coff_rank": 5,
+      "inner_pe_coff_score": 660,
+      "label": "37296_pe_coff_pe_full_inner_index_one_inner_rdata_sections_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pe_coff",
+      "note": "valid signed sample and RCE material are embedded in PE/COFF sections, debug records, resources, and overlays to target parser selection bugs",
+      "pattern": "pe_full_inner_index_one",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pe-coff-payloads/20260706-040606/payloads/37296_pe_coff_pe_full_inner_index_one_inner_rdata_sections_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "bare"
+    }
+  ]
+}

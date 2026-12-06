@@ -1,0 +1,255 @@
+
+solve/attempt-codex-02/courier_payload.elf:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+00000000004023f5 <main>:
+  4030c0: 46 e3 ff                     	jrcxz	0x4030c2 <main+0xccd>
+  4030c3: ff 48 39                     	dec	dword ptr [rax + 0x39]
+  4030c6: c5 75 13                     	<unknown>
+  4030c9: 48 8b 44 24 38               	mov	rax, qword ptr [rsp + 0x38]
+  4030ce: 49 39 84 24 46 01 00 00      	cmp	qword ptr [r12 + 0x146], rax
+  4030d6: 0f 84 20 01 00 00            	je	0x4031fc <main+0xe07>
+        ;; cache marker ok and next pointer absent -> tape loop
+  4030dc: 48 8d 3d 5b 10 00 00         	lea	rdi, [rip + 0x105b]     # 0x40413e <_IO_stdin_used+0x13e>
+  4030e3: e8 38 e1 ff ff               	call	0x401220 <strdup@plt>
+  4030e8: 48 89 c5                     	mov	rbp, rax
+  4030eb: 48 8b 35 1e 2f 00 00         	mov	rsi, qword ptr [rip + 0x2f1e] # 0x406010 <stdout@GLIBC_2.2.5>
+  4030f2: 48 89 c7                     	mov	rdi, rax
+  4030f5: e8 06 e0 ff ff               	call	0x401100 <fputs@plt>
+  4030fa: 48 89 ef                     	mov	rdi, rbp
+  4030fd: e8 3e df ff ff               	call	0x401040 <free@plt>
+  403102: 48 89 df                     	mov	rdi, rbx
+  403105: e8 36 df ff ff               	call	0x401040 <free@plt>
+  40310a: 48 8d bc 24 50 02 00 00      	lea	rdi, [rsp + 0x250]
+  403112: e8 9e e5 ff ff               	call	0x4016b5 <heap_scene_close>
+  403117: 4c 8b a4 24 68 16 00 00      	mov	r12, qword ptr [rsp + 0x1668]
+  40311f: 4c 8b ac 24 70 16 00 00      	mov	r13, qword ptr [rsp + 0x1670]
+  403127: 4c 8b b4 24 78 16 00 00      	mov	r14, qword ptr [rsp + 0x1678]
+  40312f: 4c 8b bc 24 80 16 00 00      	mov	r15, qword ptr [rsp + 0x1680]
+  403137: e9 80 f3 ff ff               	jmp	0x4024bc <main+0xc7>
+  40313c: 48 8d 3d fb 0f 00 00         	lea	rdi, [rip + 0xffb]      # 0x40413e <_IO_stdin_used+0x13e>
+  403143: e8 d8 e0 ff ff               	call	0x401220 <strdup@plt>
+  403148: 48 89 c5                     	mov	rbp, rax
+  40314b: 48 8b 35 be 2e 00 00         	mov	rsi, qword ptr [rip + 0x2ebe] # 0x406010 <stdout@GLIBC_2.2.5>
+  403152: 48 89 c7                     	mov	rdi, rax
+  403155: e8 a6 df ff ff               	call	0x401100 <fputs@plt>
+  40315a: 48 89 ef                     	mov	rdi, rbp
+  40315d: e8 de de ff ff               	call	0x401040 <free@plt>
+  403162: 48 89 df                     	mov	rdi, rbx
+  403165: e8 d6 de ff ff               	call	0x401040 <free@plt>
+  40316a: 48 8d bc 24 50 02 00 00      	lea	rdi, [rsp + 0x250]
+  403172: e8 3e e5 ff ff               	call	0x4016b5 <heap_scene_close>
+  403177: 4c 8b a4 24 68 16 00 00      	mov	r12, qword ptr [rsp + 0x1668]
+  40317f: 4c 8b ac 24 70 16 00 00      	mov	r13, qword ptr [rsp + 0x1670]
+  403187: 4c 8b b4 24 78 16 00 00      	mov	r14, qword ptr [rsp + 0x1678]
+  40318f: 4c 8b bc 24 80 16 00 00      	mov	r15, qword ptr [rsp + 0x1680]
+  403197: e9 20 f3 ff ff               	jmp	0x4024bc <main+0xc7>
+  40319c: 48 8d 3d 9b 0f 00 00         	lea	rdi, [rip + 0xf9b]      # 0x40413e <_IO_stdin_used+0x13e>
+        ;; diagnostic denied: pre-tape stage failed
+  4031a3: e8 78 e0 ff ff               	call	0x401220 <strdup@plt>
+  4031a8: 48 89 c5                     	mov	rbp, rax
+  4031ab: 48 8b 35 5e 2e 00 00         	mov	rsi, qword ptr [rip + 0x2e5e] # 0x406010 <stdout@GLIBC_2.2.5>
+  4031b2: 48 89 c7                     	mov	rdi, rax
+  4031b5: e8 46 df ff ff               	call	0x401100 <fputs@plt>
+  4031ba: 48 89 ef                     	mov	rdi, rbp
+  4031bd: e8 7e de ff ff               	call	0x401040 <free@plt>
+  4031c2: 48 89 df                     	mov	rdi, rbx
+  4031c5: e8 76 de ff ff               	call	0x401040 <free@plt>
+  4031ca: 48 8d bc 24 50 02 00 00      	lea	rdi, [rsp + 0x250]
+  4031d2: e8 de e4 ff ff               	call	0x4016b5 <heap_scene_close>
+  4031d7: 4c 8b a4 24 68 16 00 00      	mov	r12, qword ptr [rsp + 0x1668]
+  4031df: 4c 8b ac 24 70 16 00 00      	mov	r13, qword ptr [rsp + 0x1670]
+  4031e7: 4c 8b b4 24 78 16 00 00      	mov	r14, qword ptr [rsp + 0x1678]
+  4031ef: 4c 8b bc 24 80 16 00 00      	mov	r15, qword ptr [rsp + 0x1680]
+  4031f7: e9 c0 f2 ff ff               	jmp	0x4024bc <main+0xc7>
+  4031fc: 41 8b ac 24 3e 01 00 00      	mov	ebp, dword ptr [r12 + 0x13e]
+        ;; first tape-count bound setup
+  403204: 8d 45 ff                     	lea	eax, [rbp - 0x1]
+  403207: 3d de 00 00 00               	cmp	eax, 0xde
+  40320c: 77 73                        	ja	0x403281 <main+0xe8c>
+        ;; too many tape entries -> 0x403281
+  40320e: 41 8b 84 24 42 01 00 00      	mov	eax, dword ptr [r12 + 0x142]
+  403216: 41 89 c7                     	mov	r15d, eax
+  403219: 8b 44 24 30                  	mov	eax, dword ptr [rsp + 0x30]
+  40321d: 31 e8                        	xor	eax, ebp
+  40321f: 35 c5 9d 1c 81               	xor	eax, 0x811c9dc5
+  403224: 41 89 c6                     	mov	r14d, eax
+  403227: b8 00 00 00 00               	mov	eax, 0x0
+  40322c: 48 89 5c 24 18               	mov	qword ptr [rsp + 0x18], rbx
+  403231: 48 89 c3                     	mov	rbx, rax
+  403234: 89 e9                        	mov	ecx, ebp
+  403236: 89 da                        	mov	edx, ebx
+  403238: 48 8b 74 24 08               	mov	rsi, qword ptr [rsp + 0x8]
+  40323d: 48 8d 7c 24 50               	lea	rdi, [rsp + 0x50]
+  403242: e8 e4 e6 ff ff               	call	0x40192b <tape_stream>
+        ;; tape_stream call for body/control qwords
+  403247: 89 c2                        	mov	edx, eax
+  403249: 41 0f b6 84 1c 56 01 00 00   	movzx	eax, byte ptr [r12 + rbx + 0x156]
+  403252: 0f b6 d2                     	movzx	edx, dl
+  403255: 01 d0                        	add	eax, edx
+  403257: 44 31 f0                     	xor	eax, r14d
+  40325a: 69 c0 93 01 00 01            	imul	eax, eax, 0x1000193
+  403260: 89 c2                        	mov	edx, eax
+  403262: c1 ea 0d                     	shr	edx, 0xd
+  403265: 31 d0                        	xor	eax, edx
+  403267: 41 89 c6                     	mov	r14d, eax
+  40326a: 48 83 c3 01                  	add	rbx, 0x1
+  40326e: 39 eb                        	cmp	ebx, ebp
+  403270: 72 c2                        	jb	0x403234 <main+0xe3f>
+        ;; tape loop continue
+  403272: 48 8b 5c 24 18               	mov	rbx, qword ptr [rsp + 0x18]
+  403277: 35 f5 79 2b 6d               	xor	eax, 0x6d2b79f5
+  40327c: 41 39 c7                     	cmp	r15d, eax
+  40327f: 74 60                        	je	0x4032e1 <main+0xeec>
+        ;; first tape loop complete -> second tape block
+  403281: 48 8d 3d b6 0e 00 00         	lea	rdi, [rip + 0xeb6]      # 0x40413e <_IO_stdin_used+0x13e>
+        ;; diagnostic tape hash failed
+  403288: e8 93 df ff ff               	call	0x401220 <strdup@plt>
+  40328d: 48 89 c5                     	mov	rbp, rax
+  403290: 48 8b 35 79 2d 00 00         	mov	rsi, qword ptr [rip + 0x2d79] # 0x406010 <stdout@GLIBC_2.2.5>
+  403297: 48 89 c7                     	mov	rdi, rax
+  40329a: e8 61 de ff ff               	call	0x401100 <fputs@plt>
+  40329f: 48 89 ef                     	mov	rdi, rbp
+  4032a2: e8 99 dd ff ff               	call	0x401040 <free@plt>
+  4032a7: 48 89 df                     	mov	rdi, rbx
+  4032aa: e8 91 dd ff ff               	call	0x401040 <free@plt>
+  4032af: 48 8d bc 24 50 02 00 00      	lea	rdi, [rsp + 0x250]
+  4032b7: e8 f9 e3 ff ff               	call	0x4016b5 <heap_scene_close>
+  4032bc: 4c 8b a4 24 68 16 00 00      	mov	r12, qword ptr [rsp + 0x1668]
+  4032c4: 4c 8b ac 24 70 16 00 00      	mov	r13, qword ptr [rsp + 0x1670]
+  4032cc: 4c 8b b4 24 78 16 00 00      	mov	r14, qword ptr [rsp + 0x1678]
+  4032d4: 4c 8b bc 24 80 16 00 00      	mov	r15, qword ptr [rsp + 0x1680]
+  4032dc: e9 db f1 ff ff               	jmp	0x4024bc <main+0xc7>
+  4032e1: b8 00 00 00 00               	mov	eax, 0x0
+  4032e6: 49 89 de                     	mov	r14, rbx
+  4032e9: 48 89 c3                     	mov	rbx, rax
+  4032ec: 89 e9                        	mov	ecx, ebp
+  4032ee: 89 da                        	mov	edx, ebx
+  4032f0: 48 8b 74 24 08               	mov	rsi, qword ptr [rsp + 0x8]
+  4032f5: 48 8d 7c 24 50               	lea	rdi, [rsp + 0x50]
+  4032fa: e8 2c e6 ff ff               	call	0x40192b <tape_stream>
+        ;; second tape_stream call
+  4032ff: 89 c2                        	mov	edx, eax
+  403301: b8 17 00 00 00               	mov	eax, 0x17
+  403306: 0f af c3                     	imul	eax, ebx
+  403309: 83 e8 59                     	sub	eax, 0x59
+  40330c: 31 d0                        	xor	eax, edx
+  40330e: 41 32 84 1c 56 01 00 00      	xor	al, byte ptr [r12 + rbx + 0x156]
+  403316: 88 84 1c 50 04 00 00         	mov	byte ptr [rsp + rbx + 0x450], al
+  40331d: 48 83 c3 01                  	add	rbx, 0x1
+  403321: 39 eb                        	cmp	ebx, ebp
+  403323: 72 c7                        	jb	0x4032ec <main+0xef7>
+        ;; second tape loop continue
+  403325: 4c 89 f3                     	mov	rbx, r14
+  403328: 41 89 ef                     	mov	r15d, ebp
+  40332b: 42 c6 84 3c 50 04 00 00 00   	mov	byte ptr [rsp + r15 + 0x450], 0x0
+  403334: 45 8b b4 24 42 01 00 00      	mov	r14d, dword ptr [r12 + 0x142]
+  40333c: 4d 8b a4 24 4e 01 00 00      	mov	r12, qword ptr [r12 + 0x14e]
+  403344: 48 8d 7c 24 50               	lea	rdi, [rsp + 0x50]
+  403349: e8 71 e0 ff ff               	call	0x4013bf <marker_cookie>
+        ;; marker_cookie in final dispatch material
+  40334e: 48 89 c7                     	mov	rdi, rax
+  403351: 48 8b 44 24 28               	mov	rax, qword ptr [rsp + 0x28]
+  403356: 48 c1 e0 1c                  	shl	rax, 0x1c
+  40335a: 48 31 c7                     	xor	rdi, rax
+  40335d: 44 89 f0                     	mov	eax, r14d
+  403360: 48 c1 e0 11                  	shl	rax, 0x11
+  403364: 48 31 c7                     	xor	rdi, rax
+  403367: 4c 89 f8                     	mov	rax, r15
+  40336a: 48 c1 e0 31                  	shl	rax, 0x31
+  40336e: 48 31 c7                     	xor	rdi, rax
+  403371: 48 b8 93 fd 59 66 b8 fe e8 d6	movabs	rax, -0x2917014799a6026d
+  40337b: 4c 89 e9                     	mov	rcx, r13
+  40337e: 48 0f af c8                  	imul	rcx, rax
+  403382: 48 31 cf                     	xor	rdi, rcx
+  403385: 4c 8b 7c 24 08               	mov	r15, qword ptr [rsp + 0x8]
+  40338a: 4c 89 f8                     	mov	rax, r15
+  40338d: 48 c1 c0 09                  	rol	rax, 0x9
+  403391: 48 31 c7                     	xor	rdi, rax
+  403394: 48 b8 31 49 47 43 ce fa ed fe	movabs	rax, -0x1120531bcb8b6cf
+  40339e: 48 31 c7                     	xor	rdi, rax
+  4033a1: e8 64 e0 ff ff               	call	0x40140a <mix64>
+  4033a6: 48 89 c2                     	mov	rdx, rax
+  4033a9: 48 c1 c8 11                  	ror	rax, 0x11
+  4033ad: 4c 31 e0                     	xor	rax, r12
+  4033b0: 48 b9 07 86 c8 61 4e 98 a9 e9	movabs	rcx, -0x165667b19e3779f9
+  4033ba: 48 01 c8                     	add	rax, rcx
+  4033bd: 44 89 f1                     	mov	ecx, r14d
+  4033c0: 31 e9                        	xor	ecx, ebp
+  4033c2: 8b 74 24 14                  	mov	esi, dword ptr [rsp + 0x14]
+  4033c6: 31 f1                        	xor	ecx, esi
+  4033c8: 44 31 f9                     	xor	ecx, r15d
+  4033cb: 83 e1 1f                     	and	ecx, 0x1f
+  4033ce: 83 c1 0d                     	add	ecx, 0xd
+  4033d1: 48 d3 c8                     	ror	rax, cl
+  4033d4: 48 31 d0                     	xor	rax, rdx
+  4033d7: 48 8d 90 00 00 ff ff         	lea	rdx, [rax - 0x10000]
+  4033de: 48 b9 ff ff fe ff ff 7f 00 00	movabs	rcx, 0x7ffffffeffff
+  4033e8: 48 39 d1                     	cmp	rcx, rdx
+  4033eb: 72 5e                        	jb	0x40344b <main+0x1056>
+        ;; final function pointer compare failed -> 0x40344b
+  4033ed: 48 8d bc 24 50 04 00 00      	lea	rdi, [rsp + 0x450]
+  4033f5: ff d0                        	call	rax
+  4033f7: 48 89 c5                     	mov	rbp, rax
+  4033fa: 48 8b 35 0f 2c 00 00         	mov	rsi, qword ptr [rip + 0x2c0f] # 0x406010 <stdout@GLIBC_2.2.5>
+  403401: 48 89 c7                     	mov	rdi, rax
+  403404: e8 f7 dc ff ff               	call	0x401100 <fputs@plt>
+  403409: 48 89 ef                     	mov	rdi, rbp
+  40340c: e8 2f dc ff ff               	call	0x401040 <free@plt>
+  403411: 48 89 df                     	mov	rdi, rbx
+  403414: e8 27 dc ff ff               	call	0x401040 <free@plt>
+  403419: 48 8d bc 24 50 02 00 00      	lea	rdi, [rsp + 0x250]
+  403421: e8 8f e2 ff ff               	call	0x4016b5 <heap_scene_close>
+  403426: 4c 8b a4 24 68 16 00 00      	mov	r12, qword ptr [rsp + 0x1668]
+  40342e: 4c 8b ac 24 70 16 00 00      	mov	r13, qword ptr [rsp + 0x1670]
+  403436: 4c 8b b4 24 78 16 00 00      	mov	r14, qword ptr [rsp + 0x1678]
+  40343e: 4c 8b bc 24 80 16 00 00      	mov	r15, qword ptr [rsp + 0x1680]
+  403446: e9 71 f0 ff ff               	jmp	0x4024bc <main+0xc7>
+  40344b: 48 8d 3d ec 0c 00 00         	lea	rdi, [rip + 0xcec]      # 0x40413e <_IO_stdin_used+0x13e>
+        ;; diagnostic final function pointer failed
+  403452: e8 c9 dd ff ff               	call	0x401220 <strdup@plt>
+  403457: 48 89 c5                     	mov	rbp, rax
+  40345a: 48 8b 35 af 2b 00 00         	mov	rsi, qword ptr [rip + 0x2baf] # 0x406010 <stdout@GLIBC_2.2.5>
+  403461: 48 89 c7                     	mov	rdi, rax
+  403464: e8 97 dc ff ff               	call	0x401100 <fputs@plt>
+  403469: 48 89 ef                     	mov	rdi, rbp
+  40346c: e8 cf db ff ff               	call	0x401040 <free@plt>
+  403471: 48 89 df                     	mov	rdi, rbx
+  403474: e8 c7 db ff ff               	call	0x401040 <free@plt>
+  403479: 48 8d bc 24 50 02 00 00      	lea	rdi, [rsp + 0x250]
+  403481: e8 2f e2 ff ff               	call	0x4016b5 <heap_scene_close>
+  403486: 4c 8b a4 24 68 16 00 00      	mov	r12, qword ptr [rsp + 0x1668]
+  40348e: 4c 8b ac 24 70 16 00 00      	mov	r13, qword ptr [rsp + 0x1670]
+  403496: 4c 8b b4 24 78 16 00 00      	mov	r14, qword ptr [rsp + 0x1678]
+  40349e: 4c 8b bc 24 80 16 00 00      	mov	r15, qword ptr [rsp + 0x1680]
+  4034a6: e9 11 f0 ff ff               	jmp	0x4024bc <main+0xc7>
+  4034ab: 48 8d 3d f9 0b 00 00         	lea	rdi, [rip + 0xbf9]      # 0x4040ab <_IO_stdin_used+0xab>
+  4034b2: e8 c9 db ff ff               	call	0x401080 <puts@plt>
+  4034b7: 4c 8b a4 24 68 16 00 00      	mov	r12, qword ptr [rsp + 0x1668]
+  4034bf: e9 f8 ef ff ff               	jmp	0x4024bc <main+0xc7>
+  4034c4: 48 8d bc 24 50 02 00 00      	lea	rdi, [rsp + 0x250]
+  4034cc: 48 8d 35 85 0c 00 00         	lea	rsi, [rip + 0xc85]      # 0x404158 <_IO_stdin_used+0x158>
+  4034d3: e8 08 dd ff ff               	call	0x4011e0 <fopen@plt>
+  4034d8: 48 89 c5                     	mov	rbp, rax
+  4034db: 48 85 c0                     	test	rax, rax
+  4034de: 0f 84 ee f4 ff ff            	je	0x4029d2 <main+0x5dd>
+  4034e4: 48 8d 9c 24 50 04 00 00      	lea	rbx, [rsp + 0x450]
+  4034ec: e9 16 f5 ff ff               	jmp	0x402a07 <main+0x612>
+  4034f1: 48 8d 3d 28 0b 00 00         	lea	rdi, [rip + 0xb28]      # 0x404020 <_IO_stdin_used+0x20>
+  4034f8: e8 33 db ff ff               	call	0x401030 <getenv@plt>
+  4034fd: 48 8d 1d 04 0b 00 00         	lea	rbx, [rip + 0xb04]      # 0x404008 <_IO_stdin_used+0x8>
+  403504: 48 85 c0                     	test	rax, rax
+  403507: 0f 85 1f f0 ff ff            	jne	0x40252c <main+0x137>
+  40350d: c6 84 24 50 14 00 00 2f      	mov	byte ptr [rsp + 0x1450], 0x2f
+  403515: c6 84 24 51 14 00 00 00      	mov	byte ptr [rsp + 0x1451], 0x0
+  40351d: 4c 8d 25 1d 0b 00 00         	lea	r12, [rip + 0xb1d]      # 0x404041 <_IO_stdin_used+0x41>
+  403524: e9 76 f0 ff ff               	jmp	0x40259f <main+0x1aa>
+
+Disassembly of section .fini:
+
+000000000040352c <_fini>:
+  40352c: f3 0f 1e fa                  	endbr64
+  403530: 48 83 ec 08                  	sub	rsp, 0x8
+  403534: 48 83 c4 08                  	add	rsp, 0x8
+  403538: c3                           	ret

@@ -1,0 +1,6 @@
+name: "Nutella"
+category: "OSINT"
+status: solved
+tier: T2
+flag: "boroCTF{Brian_Bergen_hazelnut}"
+solved_by: "user"

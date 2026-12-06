@@ -1,0 +1,39 @@
+│           0x0000329b      sub esp, 0x1000
+│           0x000032a1      or qword [rsp], 0
+│           0x000032a6      sub rsp, 0x608
+│           0x000032ad      mov rcx, qword fs:[0x28]
+│           0x000032b6      mov qword [var_35f8h], rcx                 ; [0x35f8:8]=0x841f0f
+│           0x000032be      mov rcx, rdi                               ; arg1
+│           0x000032c1      mov rax, qword [0x00012020]                ; [0x12020:8]=0x9e3779b97f4a7c15
+│           0x000032c8      and eax, 0x3e0
+│           0x000032cd      cmp rax, 0x220
+│       ┌─< 0x000032d3      je 0x3424
+│       │   ; CODE XREF from fcn.00003280 @ 0x349b(x)
+│       │   0x000032d9      lea rsi, [0x0000d2f6]                      ; "rb" ; const char *mode
+│       │   0x000032e0      mov rdi, rcx                               ; const char *filename
+│       │   0x000032e3      call sym.imp.fopen                         ; file*fopen(const char *filename, const char *mode)
+│       │   0x000032e8      mov rbx, rax
+│       │   0x000032eb      test rax, rax
+│      ┌──< 0x000032ee      je 0x3322
+│      ││   0x000032f0      mov rdi, rsp                               ; void *ptr
+│      ││   0x000032f3      mov rcx, rax                               ; FILE *stream
+│      ││   0x000032f6      mov edx, 0x35f8                            ; size_t nmemb
+│      ││   0x000032fb      mov esi, 1                                 ; size_t size
+│      ││   0x00003300      call sym.imp.fread                         ; size_t fread(void *ptr, size_t size, size_t nmemb, FILE *stream)
+│      ││   0x00003305      mov rdi, rbx                               ; FILE *stream
+│      ││   0x00003308      mov rbp, rax
+│      ││   0x0000330b      call sym.imp.fclose                        ; int fclose(FILE *stream)
+│      ││   0x00003310      cmp rbp, 0x35f8
+│     ┌───< 0x00003317      jne 0x3322
+│     │││   0x00003319      cmp dword [rsp], 0x4f554857                ; 'WHUO'
+│    ┌────< 0x00003320      je 0x3354
+│    ││││   ; CODE XREFS from fcn.00003280 @ 0x32ee(x), 0x3317(x), 0x335c(x), 0x3380(x), 0x3387(x)
+│    │└└──> 0x00003322      or r9d, 0xffffffff                         ; -1
+│    │  │   0x00003326      nop word cs:[rax + rax]
+│    │  │   ; CODE XREF from fcn.00003280 @ 0x341f(x)
+│    │  │   0x00003330      mov rax, qword [var_35f8h]
+│    │  │   0x00003338      sub rax, qword fs:[0x28]
+│    │ ┌──< 0x00003341      jne 0x34a0
+│    │ ││   0x00003347      add rsp, 0x3608
+│    │ ││   0x0000334e      mov eax, r9d
+│    │ ││   0x00003351      pop rbx

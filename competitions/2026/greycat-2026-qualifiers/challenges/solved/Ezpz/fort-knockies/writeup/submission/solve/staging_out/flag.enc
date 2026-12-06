@@ -1,0 +1,9 @@
+{
+  "version": "FKENC0",
+  "kdf": "PBKDF2-HMAC-SHA1",
+  "iterations": 64000,
+  "cipher": "AES-256-CBC",
+  "salt_b64": "QHnJytBv7kHWmy4ucaSW4Q==",
+  "iv_b64": "TVdBoXTOdAfwkiMwRV/ocg==",
+  "ciphertext_b64": "T0Wo9Bu7wNP+v+RJYUHBOpK0xo8OQaQwtBI0zXPS/TQNQs3gMRVZ9NVBEiMWAoMC"
+}

@@ -1,0 +1,6 @@
+name: "Looking through Windows"
+category: "Forensics"
+status: solved
+tier: T2
+flag: "boroCTF{f!l3_f0r3nsics_FTW!!}"
+solved_by: user

@@ -1,0 +1,8 @@
+<!-- repo=2026-denny.li-new-blog path=src/content/experiences/pico.md sha=de3989dd992241cafd6a819e624710921d939e50 reason=head_or_interesting_path -->
+---
+title: "pico CTF 2026"
+organization: "pico"
+pubDate: 2026-03-10
+result: "全球 382/8747"
+---
+

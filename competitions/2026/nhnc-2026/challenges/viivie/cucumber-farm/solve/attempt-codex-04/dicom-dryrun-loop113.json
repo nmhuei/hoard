@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-dicom-payloads/20260706-034624/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP113_DICOM"
+  ],
+  "first": [
+    {
+      "body_len": 2508,
+      "body_sha256": "7bcd842543d1c300cab448aa2645b063f92cb9257e8e81f5a94e45f873fb7d04",
+      "container_kind": "comment_blob",
+      "fieldset": "inner",
+      "inner_dicom_rank": 1,
+      "inner_dicom_score": 668,
+      "inner_len": 1254,
+      "label": "31328_dicom_dicom_full_inner_duplicate_valid_then_rce_inner_comment_blob_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_dicom",
+      "note": "valid signed sample and RCE material are embedded in DICOM explicit-VR metadata to target DICOM parser selection bugs",
+      "pattern": "dicom_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-dicom-payloads/20260706-034624/payloads/31328_dicom_dicom_full_inner_duplicate_valid_then_rce_inner_comment_blob_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2508,
+      "body_sha256": "90c3c6770a806faf7b5c5cc8ab2de24f4ed6fe884b60feb4b0a7b713527fcd53",
+      "container_kind": "comment_blob",
+      "fieldset": "inner",
+      "inner_dicom_rank": 2,
+      "inner_dicom_score": 668,
+      "inner_len": 1254,
+      "label": "31347_dicom_dicom_full_inner_duplicate_valid_then_rce_inner_comment_blob_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_dicom",
+      "note": "valid signed sample and RCE material are embedded in DICOM explicit-VR metadata to target DICOM parser selection bugs",
+      "pattern": "dicom_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-dicom-payloads/20260706-034624/payloads/31347_dicom_dicom_full_inner_duplicate_valid_then_rce_inner_comment_blob_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2520,
+      "body_sha256": "37964793d2049b8e43e9097faaa755068a93b6cb1410af9b27383f87119b516e",
+      "container_kind": "standard_dataset",
+      "fieldset": "inner",
+      "inner_dicom_rank": 3,
+      "inner_dicom_score": 668,
+      "inner_len": 1260,
+      "label": "31099_dicom_dicom_full_inner_valid_then_rce_groups_inner_standard_dataset_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_dicom",
+      "note": "valid signed sample and RCE material are embedded in DICOM explicit-VR metadata to target DICOM parser selection bugs",
+      "pattern": "dicom_full_inner_valid_then_rce_groups",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-dicom-payloads/20260706-034624/payloads/31099_dicom_dicom_full_inner_valid_then_rce_groups_inner_standard_dataset_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2520,
+      "body_sha256": "eb0ddea2422cb8d130719c1848f3faca91d16bb5c1197a04433627f5df568aac",
+      "container_kind": "standard_dataset",
+      "fieldset": "inner",
+      "inner_dicom_rank": 4,
+      "inner_dicom_score": 668,
+      "inner_len": 1260,
+      "label": "31118_dicom_dicom_full_inner_valid_then_rce_groups_inner_standard_dataset_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_dicom",
+      "note": "valid signed sample and RCE material are embedded in DICOM explicit-VR metadata to target DICOM parser selection bugs",
+      "pattern": "dicom_full_inner_valid_then_rce_groups",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-dicom-payloads/20260706-034624/payloads/31118_dicom_dicom_full_inner_valid_then_rce_groups_inner_standard_dataset_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2520,
+      "body_sha256": "bb6c8d0dcc22f0c57fcdeb38ff9d7381dafd5a38d15858184624aca85875fe72",
+      "container_kind": "mixed_standard_private",
+      "fieldset": "inner",
+      "inner_dicom_rank": 5,
+      "inner_dicom_score": 668,
+      "inner_len": 1260,
+      "label": "31270_dicom_dicom_full_inner_valid_then_rce_groups_inner_mixed_standard_private_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_dicom",
+      "note": "valid signed sample and RCE material are embedded in DICOM explicit-VR metadata to target DICOM parser selection bugs",
+      "pattern": "dicom_full_inner_valid_then_rce_groups",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-dicom-payloads/20260706-034624/payloads/31270_dicom_dicom_full_inner_valid_then_rce_groups_inner_mixed_standard_private_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    }
+  ]
+}

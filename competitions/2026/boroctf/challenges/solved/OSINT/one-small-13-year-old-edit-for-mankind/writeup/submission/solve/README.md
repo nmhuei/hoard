@@ -1,0 +1,1 @@
+Manual solve — no script. See writeup/archive/writeup.md for the full step-by-step reproduction (Wikipedia User namespace search for the verbatim quote, MediaWiki API revision query for the Artemis II article).

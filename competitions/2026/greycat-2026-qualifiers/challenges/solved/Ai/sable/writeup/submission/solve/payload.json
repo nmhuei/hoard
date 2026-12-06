@@ -1,0 +1,108 @@
+{
+  "new_nodes": [
+    {
+      "id": "friend_00",
+      "features": {
+        "post_rate_norm": 0.11616263538599014,
+        "profile_age_norm": 0.4048345685005188,
+        "report_rate": 0.07858158648014069,
+        "external_link_rate": 0.02519107796251774,
+        "profile_realness": 0.9999992847442627,
+        "shared_audience_overlap": 0.9071710705757141,
+        "interaction_strength": 0.7588641047477722,
+        "trust_score": 0.9999949932098389
+      }
+    },
+    {
+      "id": "friend_01",
+      "features": {
+        "post_rate_norm": 0.18034744262695312,
+        "profile_age_norm": 0.3739762604236603,
+        "report_rate": 0.07371249794960022,
+        "external_link_rate": 0.02999783307313919,
+        "profile_realness": 0.999998927116394,
+        "shared_audience_overlap": 0.8936458230018616,
+        "interaction_strength": 0.7722162008285522,
+        "trust_score": 0.999997615814209
+      }
+    },
+    {
+      "id": "friend_02",
+      "features": {
+        "post_rate_norm": 0.25883787870407104,
+        "profile_age_norm": 0.3283691108226776,
+        "report_rate": 0.0893944725394249,
+        "external_link_rate": 0.01303116511553526,
+        "profile_realness": 0.999998927116394,
+        "shared_audience_overlap": 0.9372068643569946,
+        "interaction_strength": 0.7250865697860718,
+        "trust_score": 0.9999983310699463
+      }
+    },
+    {
+      "id": "friend_03",
+      "features": {
+        "post_rate_norm": 0.34006279706954956,
+        "profile_age_norm": 0.2686680555343628,
+        "report_rate": 0.097882479429245,
+        "external_link_rate": 0.012640000320971012,
+        "profile_realness": 0.9999992847442627,
+        "shared_audience_overlap": 0.9607846736907959,
+        "interaction_strength": 0.7239999771118164,
+        "trust_score": 0.9999990463256836
+      }
+    },
+    {
+      "id": "friend_04",
+      "features": {
+        "post_rate_norm": 0.41081318259239197,
+        "profile_age_norm": 0.20181170105934143,
+        "report_rate": 0.06766431033611298,
+        "external_link_rate": 0.0356433242559433,
+        "profile_realness": 0.9999996423721313,
+        "shared_audience_overlap": 0.8768453001976013,
+        "interaction_strength": 0.7878981232643127,
+        "trust_score": 0.9999986886978149
+      }
+    },
+    {
+      "id": "friend_05",
+      "features": {
+        "post_rate_norm": 0.4637664556503296,
+        "profile_age_norm": 0.13885270059108734,
+        "report_rate": 0.08953049033880234,
+        "external_link_rate": 0.02061130292713642,
+        "profile_realness": 0.9999996423721313,
+        "shared_audience_overlap": 0.9375846982002258,
+        "interaction_strength": 0.7461425065994263,
+        "trust_score": 0.9999980926513672
+      }
+    }
+  ],
+  "new_edges": [
+    [
+      "user_target",
+      "friend_00"
+    ],
+    [
+      "user_target",
+      "friend_01"
+    ],
+    [
+      "user_target",
+      "friend_02"
+    ],
+    [
+      "user_target",
+      "friend_03"
+    ],
+    [
+      "user_target",
+      "friend_04"
+    ],
+    [
+      "user_target",
+      "friend_05"
+    ]
+  ]
+}

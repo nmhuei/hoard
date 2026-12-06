@@ -1,0 +1,95 @@
+{
+  "base": "https://nhnc.ic3dt3a.org",
+  "token_source": "/work/.token",
+  "token": "<redacted:69 chars>",
+  "records": [
+    {
+      "path": "/api/v1/challenges/17",
+      "status": 200,
+      "content_type": "application/json",
+      "raw_file": "asset_00.txt",
+      "flags": [],
+      "snippets": [
+        "{\"success\": true, \"data\": {\"id\": 17, \"name\": \"cucumber farm\", \"value\": 500, \"description\": \"I love Mutsumi, and she likes eating cucumbers, so I built a cucumber farm for her \\u2764\\ufe0f!![](https://truth.bahamut.",
+        "com.tw/s01/202501/forum/47099/6a10a59affc2898f06f6fff7943c6091.GIF)\", \"attribution\": null, \"connection_info\": \"http://chal3.teagod.tech:8001/\", \"next_id\": null, \"category\": \"viivie\", \"state\": \"visible\", \"max_attempts\": 0, \"position\": 0, \"logic\": \"any\", \"initial\"",
+        ": 500, \"decay\": 110, \"minimum\": 100, \"function\": \"logarithmic\", \"type\": \"dynamic\", \"type_data\": {\"id\": \"dynamic\", \"name\": \"dynamic\", \"templates\": {\"create\": \"/plugins/dynamic_challenges/assets/create.html\", \"update\": \"/plugins/dynamic_chall",
+        "enges/assets/update.html\", \"view\": \"/plugins/dynamic_challenges/assets/view.html\"}, \"scripts\": {\"create\": \"/plugins/dynamic_challenges/assets/create.js\", \"update\": \"/plugins/dynamic_challenges/assets/update.js\", \"view\": \"/",
+        "plugins/dynamic_challenges/assets/view.js\"}}, \"solves\": 3, \"solved_by_me\": false, \"attempts\": 1, \"files\": [], \"tags\": [], \"hints\": [], \"rating\": null, \"ratings\": {\"up\": 0, \"down\": 0, \"c",
+        "ount\": 0}, \"solution_id\": null, \"solution_state\": \"hidden\", \"view\": \"<div :class=\\\"getStyles()\\\" role=\\\"document\\\" x-data=\\\"Challenge\\\" x-init='id = 17; max_attempts = 0; attempts = 1; ratingValue = nu",
+        "n <li class=\\\"nav-item\\\">\\n <button class=\\\"nav-link active\\\" data-bs-target=\\\"#challenge\\\" @click=\\\"showChallenge()\\\">\\n Challenge\\n </button>\\n </li>\\n\\n \\n \\n \\n\\n \\n ",
+        " <li class=\\\"nav-item\\\" x-show=\\\"getSolutionId()\\\">\\n <button class=\\\"nav-link challenge-solution\\\" data-bs-target=\\\"#solution\\\" @click=\\\"showSolution()\\\">\\n Solution\\n </button>\\n </li>\\n \\n\\n ",
+        " \\n \\n <li class=\\\"nav-item\\\">\\n <button class=\\\"nav-link challenge-solves\\\" data-bs-target=\\\"#solves\\\" @click=\\\"showSolves()\\\">\\n 3 Solves\\n </button>\\n </li>\\n \\n \\",
+        "v class=\\\"tab-content\\\">\\n <div role=\\\"tabpanel\\\" class=\\\"tab-pane fade show active\\\" id=\\\"challenge\\\">\\n <h2 class=\\\"challenge-name text-center pt-3\\\">\\n cucumber farm\\n </h2>\\n <h3 class=\\\"challenge-value text-ce",
+        "nter\\\">\\n 500\\n </h3>\\n\\n\\n \\n\\n <small class=\\\"challenge-attribution text-center text-muted\\\">\\n \\n </small>\\n\\n \\n <small class=\\\"challenge-ratings text-center text-mute",
+        "\\n \\n \\n </small>\\n \\n\\n <span class=\\\"challenge-desc\\\"><p>I love Mutsumi, and she likes eating cucumbers, so I built a cucumber farm for her \\u2764\\ufe0f!<img src=\\\"https://truth.bahamut.com.tw/s01/202501/fo",
+        " /></p>\\n</span>\\n\\n \\n <div class=\\\"mb-2\\\">\\n <span class=\\\"challenge-connection-info\\\">\\n \\n \\n \\n <a href=\\\"http://chal3.teagod.tech:8001/\\\" rel=\\\"noop",
+        "ener\\\" target=\\\"_blank\\\">http://chal3.teagod.tech:8001/</a>\\n \\n \\n </span>\\n </div>\\n \\n\\n \\n\\n \\n\\",
+        " class=\\\"col-12 col-sm-8\\\">\\n \\n <input\\n id=\\\"challenge-id\\\" class=\\\"challenge-id\\\" type=\\\"hidden\\\"\\n value=\\\"17\\\"\\n >\\n <input\\n id=\\\"chal",
+        "lenge-input\\\" class=\\\"challenge-input form-control\\\"\\n type=\\\"text\\\" name=\\\"submission\\\"\\n @keyup.enter=\\\"submitChallenge()\\\"\\n ",
+        "placeholder=\\\"Flag\\\" x-model=\\\"submission\\\"\\n >\\n \\n </div>\\n\\n <div class=\\\"col-12 col-sm-4 mt-3 mt-sm-0 key-submit\\\">\\",
+        "n \\n <button\\n id=\\\"challenge-submit\\\"\\n class=\\\"challenge-submit btn btn-outline-secondary w-100 h-100\\\" type=\\\"submit\\\"\\n @click.debounce.500ms=\\",
+        "\"submitChallenge()\\\"\\n >\\n Submit\\n </button>\\n \\n </div>\\n </div>\\n\\n <d",
+        ">\\n <div x-show=\\\"getNextId()\\\">\\n <button @click=\\\"nextChallenge()\\\" class=\\\"btn btn-info mt-3\\\">\\n Next Challenge\\n </button>\\n </div>\\n\\n "
+      ]
+    },
+    {
+      "path": "/plugins/challenges/assets/view.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "asset_01.txt",
+      "flags": [],
+      "snippets": [
+        "{% extends \"challenge.html\" %}"
+      ]
+    },
+    {
+      "path": "/plugins/challenges/assets/view.js",
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "raw_file": "asset_02.txt",
+      "flags": [],
+      "snippets": [
+        "CTFd._internal.challenge.data = undefined; // TODO: Remove in CTFd v4.0 CTFd._internal.challenge.renderer = null; CTFd._internal.challenge.preRender = function() {}; // TODO: Remove in CTFd v4.0 CTFd._internal.challenge.render = null; CTFd._internal.cha",
+        "llenge.postRender = function() {}; CTFd._internal.challenge.submit = function(preview) { var challenge_id = parseInt(CTFd.lib.$(\"#challenge-id\").val()); var submission = CTFd.lib.$(\"#challenge-input\").val(); var body = { challenge_id: challenge_id, ",
+        " }; var params = {}; if (preview) { params[\"preview\"] = true; } return CTFd.api.post_challenge_attempt(params, body).then(function(response) { if (response.status === 429) { // User was ratelimited but process response return response; "
+      ]
+    },
+    {
+      "path": "/plugins/dynamic_challenges/assets/view.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "asset_03.txt",
+      "flags": [],
+      "snippets": [
+        "{% extends \"challenge.html\" %}"
+      ]
+    },
+    {
+      "path": "/plugins/dynamic_challenges/assets/view.js",
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "raw_file": "asset_04.txt",
+      "flags": [],
+      "snippets": [
+        "CTFd._internal.challenge.data = undefined; // TODO: Remove in CTFd v4.0 CTFd._internal.challenge.renderer = null; CTFd._internal.challenge.preRender = function() {}; // TODO: Remove in CTFd v4.0 CTFd._internal.challenge.render = null; CTFd._internal.cha",
+        "llenge.postRender = function() {}; CTFd._internal.challenge.submit = function(preview) { var challenge_id = parseInt(CTFd.lib.$(\"#challenge-id\").val()); var submission = CTFd.lib.$(\"#challenge-input\").val(); var body = { challenge_id: challenge_id, ",
+        " }; var params = {}; if (preview) { params[\"preview\"] = true; } return CTFd.api.post_challenge_attempt(params, body).then(function(response) { if (response.status === 429) { // User was ratelimited but process response return response; "
+      ]
+    }
+  ],
+  "flags": [],
+  "challenge_summary": {
+    "id": 17,
+    "name": "cucumber farm",
+    "category": "viivie",
+    "type": "dynamic",
+    "value": 500,
+    "script": null,
+    "template": null,
+    "connection_info": "http://chal3.teagod.tech:8001/",
+    "solution_id": null,
+    "solution_state": "hidden",
+    "files": []
+  },
+  "nonempty_snippets": 5
+}

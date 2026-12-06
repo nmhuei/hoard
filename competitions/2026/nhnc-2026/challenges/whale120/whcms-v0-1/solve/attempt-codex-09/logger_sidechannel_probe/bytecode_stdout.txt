@@ -1,0 +1,180 @@
+{
+  "nonce": "LOGGER_HARNESS_NONCE_1783278654127",
+  "loadError": null,
+  "exportedKeys": [
+    "appendLog",
+    "requestLogger"
+  ],
+  "hasRequestLogger": true,
+  "hasAppendLog": true,
+  "runs": [
+    {
+      "label": "normal-404",
+      "nextCalled": true,
+      "error": null,
+      "resEvents": [
+        [
+          "on",
+          "finish",
+          "function"
+        ],
+        [
+          "emitFinish"
+        ],
+        [
+          "finish-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/logger.js\n    at Object.emitFinish (/work/solve/attempt-codex-09/logger_sidechannel_probe/generated_logger_harness.js:368:15)\n    at /work/solve/attempt-codex-09/logger_sidechannel_probe/generated_logger_harness.js:418:11\n    at Object.<anonymous> (/work/solve/attempt-codex-09/logger_sidechannel_probe/generated_logger_harness.js:450:3)\n    at Module._compile (node:internal/modules/cjs/loader:1833:14)\n    at Object..js (node:internal/modules/cjs/loader:1964:10)\n    at Module.load (node:internal/modules/cjs/loader:1556:32)\n    at Module._load (node:internal/modules/cjs/loader:1358:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)"
+        ]
+      ]
+    },
+    {
+      "label": "slash-readflag",
+      "nextCalled": true,
+      "error": null,
+      "resEvents": [
+        [
+          "on",
+          "finish",
+          "function"
+        ],
+        [
+          "emitFinish"
+        ],
+        [
+          "finish-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/logger.js\n    at Object.emitFinish (/work/solve/attempt-codex-09/logger_sidechannel_probe/generated_logger_harness.js:368:15)\n    at /work/solve/attempt-codex-09/logger_sidechannel_probe/generated_logger_harness.js:418:11\n    at Object.<anonymous> (/work/solve/attempt-codex-09/logger_sidechannel_probe/generated_logger_harness.js:450:3)\n    at Module._compile (node:internal/modules/cjs/loader:1833:14)\n    at Object..js (node:internal/modules/cjs/loader:1964:10)\n    at Module.load (node:internal/modules/cjs/loader:1556:32)\n    at Module._load (node:internal/modules/cjs/loader:1358:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)"
+        ]
+      ]
+    },
+    {
+      "label": "flag-traversal",
+      "nextCalled": true,
+      "error": null,
+      "resEvents": [
+        [
+          "on",
+          "finish",
+          "function"
+        ],
+        [
+          "emitFinish"
+        ],
+        [
+          "finish-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/logger.js\n    at Object.emitFinish (/work/solve/attempt-codex-09/logger_sidechannel_probe/generated_logger_harness.js:368:15)\n    at /work/solve/attempt-codex-09/logger_sidechannel_probe/generated_logger_harness.js:418:11\n    at Object.<anonymous> (/work/solve/attempt-codex-09/logger_sidechannel_probe/generated_logger_harness.js:450:3)\n    at Module._compile (node:internal/modules/cjs/loader:1833:14)\n    at Object..js (node:internal/modules/cjs/loader:1964:10)\n    at Module.load (node:internal/modules/cjs/loader:1556:32)\n    at Module._load (node:internal/modules/cjs/loader:1358:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)"
+        ]
+      ]
+    },
+    {
+      "label": "header-newline-sim",
+      "nextCalled": true,
+      "error": null,
+      "resEvents": [
+        [
+          "on",
+          "finish",
+          "function"
+        ],
+        [
+          "emitFinish"
+        ],
+        [
+          "finish-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/logger.js\n    at Object.emitFinish (/work/solve/attempt-codex-09/logger_sidechannel_probe/generated_logger_harness.js:368:15)\n    at /work/solve/attempt-codex-09/logger_sidechannel_probe/generated_logger_harness.js:418:11\n    at Object.<anonymous> (/work/solve/attempt-codex-09/logger_sidechannel_probe/generated_logger_harness.js:450:3)\n    at Module._compile (node:internal/modules/cjs/loader:1833:14)\n    at Object..js (node:internal/modules/cjs/loader:1964:10)\n    at Module.load (node:internal/modules/cjs/loader:1556:32)\n    at Module._load (node:internal/modules/cjs/loader:1358:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)"
+        ]
+      ]
+    }
+  ],
+  "appendRuns": [
+    {
+      "args": [
+        "manual-LOGGER_HARNESS_NONCE_1783278654127",
+        "plain message /readflag /flag.txt LOGGER_HARNESS_NONCE_1783278654127"
+      ],
+      "ret": null
+    },
+    {
+      "args": [
+        "access",
+        "[object Object]"
+      ],
+      "ret": null
+    },
+    {
+      "args": [
+        "/tmp/LOGGER_HARNESS_NONCE_1783278654127.log",
+        "path-looking channel LOGGER_HARNESS_NONCE_1783278654127"
+      ],
+      "ret": null
+    }
+  ],
+  "fsLog": [
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/app/logs",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "appendFileSync",
+      "args": [
+        "/app/logs/manual-LOGGER_HARNESS_NONCE_1783278654127",
+        "\"plain message /readflag /flag.txt LOGGER_HARNESS_NONCE_1783278654127\"\n",
+        "utf8"
+      ]
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/app/logs",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "appendFileSync",
+      "args": [
+        "/app/logs/access",
+        "{\"url\":\"/flag.txt\",\"marker\":\"LOGGER_HARNESS_NONCE_1783278654127\",\"nested\":{\"cmd\":\"/readflag\"}}\n",
+        "utf8"
+      ]
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/app/logs",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "appendFileSync",
+      "args": [
+        "/app/logs/tmp/LOGGER_HARNESS_NONCE_1783278654127.log",
+        "\"path-looking channel LOGGER_HARNESS_NONCE_1783278654127\"\n",
+        "utf8"
+      ]
+    }
+  ],
+  "requireLog": [
+    {
+      "from": "/snapshot/chal/src/logger.js",
+      "request": "fs",
+      "resolved": "fs"
+    },
+    {
+      "from": "/snapshot/chal/src/logger.js",
+      "request": "path",
+      "resolved": "path"
+    },
+    {
+      "from": "/snapshot/chal/src/logger.js",
+      "request": "./config",
+      "resolved": "/snapshot/chal/src/config.js"
+    },
+    {
+      "from": "/snapshot/chal/src/config.js",
+      "request": "path",
+      "resolved": "path"
+    }
+  ]
+}

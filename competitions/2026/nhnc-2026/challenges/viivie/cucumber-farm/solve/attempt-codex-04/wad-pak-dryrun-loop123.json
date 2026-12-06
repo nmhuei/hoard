@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-wad-pak-payloads/20260706-043635/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP123_WADPAK"
+  ],
+  "first": [
+    {
+      "body_len": 2282,
+      "body_sha256": "07bcd1c0dfd8d4318a6a31b8a2b2b6e3d5612e750cc184245dccff3003cd50d6",
+      "container_kind": "wad_duplicate_lumps",
+      "fieldset": "inner",
+      "inner_len": 1141,
+      "inner_wad_pak_rank": 1,
+      "inner_wad_pak_score": 672,
+      "label": "80918_wad_pak_game_full_inner_duplicate_valid_then_rce_inner_wad_duplicate_lumps_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_wad_pak",
+      "note": "valid signed sample and RCE material are embedded in Doom WAD / Quake PAK directory structures to target game-archive parser selection bugs",
+      "pattern": "game_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-wad-pak-payloads/20260706-043635/payloads/80918_wad_pak_game_full_inner_duplicate_valid_then_rce_inner_wad_duplicate_lumps_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2282,
+      "body_sha256": "6d261a6bab7368eae20445d2201aa2c771cbc6315c7ee8490471679d0302b670",
+      "container_kind": "wad_duplicate_lumps",
+      "fieldset": "inner",
+      "inner_len": 1141,
+      "inner_wad_pak_rank": 2,
+      "inner_wad_pak_score": 672,
+      "label": "80937_wad_pak_game_full_inner_duplicate_valid_then_rce_inner_wad_duplicate_lumps_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_wad_pak",
+      "note": "valid signed sample and RCE material are embedded in Doom WAD / Quake PAK directory structures to target game-archive parser selection bugs",
+      "pattern": "game_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-wad-pak-payloads/20260706-043635/payloads/80937_wad_pak_game_full_inner_duplicate_valid_then_rce_inner_wad_duplicate_lumps_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2282,
+      "body_sha256": "07a9865561cd564cc176f3eca6e8cff5082bd3a3642737dc576053e57fef2721",
+      "container_kind": "wad_current_next",
+      "fieldset": "inner",
+      "inner_len": 1141,
+      "inner_wad_pak_rank": 3,
+      "inner_wad_pak_score": 672,
+      "label": "81032_wad_pak_game_full_inner_duplicate_valid_then_rce_inner_wad_current_next_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_wad_pak",
+      "note": "valid signed sample and RCE material are embedded in Doom WAD / Quake PAK directory structures to target game-archive parser selection bugs",
+      "pattern": "game_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-wad-pak-payloads/20260706-043635/payloads/81032_wad_pak_game_full_inner_duplicate_valid_then_rce_inner_wad_current_next_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2282,
+      "body_sha256": "e60de0d137d4e3ad5112865c84b63f19ef1d5ae1a797136115919e137d3d90c7",
+      "container_kind": "wad_current_next",
+      "fieldset": "inner",
+      "inner_len": 1141,
+      "inner_wad_pak_rank": 4,
+      "inner_wad_pak_score": 672,
+      "label": "81051_wad_pak_game_full_inner_duplicate_valid_then_rce_inner_wad_current_next_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_wad_pak",
+      "note": "valid signed sample and RCE material are embedded in Doom WAD / Quake PAK directory structures to target game-archive parser selection bugs",
+      "pattern": "game_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-wad-pak-payloads/20260706-043635/payloads/81051_wad_pak_game_full_inner_duplicate_valid_then_rce_inner_wad_current_next_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2302,
+      "body_sha256": "12408e9dcbd9efc39bca1d305d10cc2ff96e824cf5b5d95826cd4247a087cb2a",
+      "container_kind": "wad_duplicate_lumps",
+      "fieldset": "data_hash",
+      "inner_len": 1151,
+      "inner_wad_pak_rank": 5,
+      "inner_wad_pak_score": 672,
+      "label": "80914_wad_pak_game_duplicate_fields_valid_then_rce_data_hash_wad_duplicate_lumps_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_wad_pak",
+      "note": "valid signed sample and RCE material are embedded in Doom WAD / Quake PAK directory structures to target game-archive parser selection bugs",
+      "pattern": "game_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-wad-pak-payloads/20260706-043635/payloads/80914_wad_pak_game_duplicate_fields_valid_then_rce_data_hash_wad_duplicate_lumps_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    }
+  ]
+}

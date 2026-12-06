@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-macho-payloads/20260706-041029/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP118_MACHO"
+  ],
+  "first": [
+    {
+      "body_len": 10394,
+      "body_sha256": "c8c1c5f66e28d7b9bcbb0048026d3b84f795229b91a6367852ef1f531be513a0",
+      "container_kind": "lc_note",
+      "fieldset": "inner",
+      "inner_len": 5197,
+      "inner_macho_rank": 1,
+      "inner_macho_score": 656,
+      "label": "43735_macho_macho_full_inner_duplicate_valid_then_rce_inner_lc_note_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_macho",
+      "note": "valid signed sample and RCE material are embedded in Mach-O load commands, sections, notes, and overlays to target parser selection bugs",
+      "pattern": "macho_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-macho-payloads/20260706-041029/payloads/43735_macho_macho_full_inner_duplicate_valid_then_rce_inner_lc_note_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "bare"
+    },
+    {
+      "body_len": 10396,
+      "body_sha256": "1c9ca3a5223f1c3dc92a9131a2c68e0d04db892c1d35c09b022ca97d91b6a83c",
+      "container_kind": "cstring_sections",
+      "fieldset": "inner",
+      "inner_len": 5198,
+      "inner_macho_rank": 2,
+      "inner_macho_score": 656,
+      "label": "43507_macho_macho_full_inner_duplicate_valid_then_rce_inner_cstring_sections_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_macho",
+      "note": "valid signed sample and RCE material are embedded in Mach-O load commands, sections, notes, and overlays to target parser selection bugs",
+      "pattern": "macho_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-macho-payloads/20260706-041029/payloads/43507_macho_macho_full_inner_duplicate_valid_then_rce_inner_cstring_sections_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "bare"
+    },
+    {
+      "body_len": 10398,
+      "body_sha256": "a02feebf163399635a84a3cee11703f3a44904bac9d1983cbd4bdbd8601af8b7",
+      "container_kind": "lc_note",
+      "fieldset": "save_digest",
+      "inner_len": 5199,
+      "inner_macho_rank": 3,
+      "inner_macho_score": 656,
+      "label": "43721_macho_macho_duplicate_fields_valid_then_rce_save_digest_lc_note_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_macho",
+      "note": "valid signed sample and RCE material are embedded in Mach-O load commands, sections, notes, and overlays to target parser selection bugs",
+      "pattern": "macho_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-macho-payloads/20260706-041029/payloads/43721_macho_macho_duplicate_fields_valid_then_rce_save_digest_lc_note_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "bare"
+    },
+    {
+      "body_len": 10400,
+      "body_sha256": "5429b2dde916b2eaa8074578ea1f92f99d92e265f035119a07b2183def7e3fc5",
+      "container_kind": "cstring_sections",
+      "fieldset": "save_digest",
+      "inner_len": 5200,
+      "inner_macho_rank": 4,
+      "inner_macho_score": 656,
+      "label": "43493_macho_macho_duplicate_fields_valid_then_rce_save_digest_cstring_sections_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_macho",
+      "note": "valid signed sample and RCE material are embedded in Mach-O load commands, sections, notes, and overlays to target parser selection bugs",
+      "pattern": "macho_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-macho-payloads/20260706-041029/payloads/43493_macho_macho_duplicate_fields_valid_then_rce_save_digest_cstring_sections_bare_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "bare"
+    },
+    {
+      "body_len": 10418,
+      "body_sha256": "0359c684aa91242425ba676404a95898b7cf789622ff6d11297f781245115fff",
+      "container_kind": "lc_note",
+      "fieldset": "inner",
+      "inner_len": 5209,
+      "inner_macho_rank": 5,
+      "inner_macho_score": 656,
+      "label": "43754_macho_macho_full_inner_duplicate_valid_then_rce_inner_lc_note_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_macho",
+      "note": "valid signed sample and RCE material are embedded in Mach-O load commands, sections, notes, and overlays to target parser selection bugs",
+      "pattern": "macho_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-macho-payloads/20260706-041029/payloads/43754_macho_macho_full_inner_duplicate_valid_then_rce_inner_lc_note_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    }
+  ]
+}

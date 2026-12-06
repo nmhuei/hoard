@@ -1,0 +1,102 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-png-text-payloads/20260706-030313/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP103_PNGTEXT"
+  ],
+  "first": [
+    {
+      "body_len": 1830,
+      "body_sha256": "5378dcf2fcd3b70de050ff4ccb18f6cf3d56b1746eae489d69adac2c0d08f619",
+      "crc_mode": "valid",
+      "fieldset": "inner",
+      "inner_len": 915,
+      "inner_png_text_rank": 1,
+      "inner_png_text_score": 687,
+      "label": "49833_png_text_png_full_inner_duplicate_valid_then_rce_inner_ztxt_before_idat_valid_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_png_text",
+      "note": "valid signed sample and RCE material are embedded in PNG tEXt/iTXt/zTXt chunks to target image-metadata parser selection bugs",
+      "pattern": "png_full_inner_duplicate_valid_then_rce",
+      "placement": "before_idat",
+      "png_codec": "ztxt",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-png-text-payloads/20260706-030313/payloads/49833_png_text_png_full_inner_duplicate_valid_then_rce_inner_ztxt_before_idat_valid_p0_manual_noeval_flagonly_subprocess_getoutput.bak"
+    },
+    {
+      "body_len": 1830,
+      "body_sha256": "f323c3036ff7f7ad5f557d96cfee31a25293888d314b23c0575f2ee856c69507",
+      "crc_mode": "valid",
+      "fieldset": "inner",
+      "inner_len": 915,
+      "inner_png_text_rank": 2,
+      "inner_png_text_score": 687,
+      "label": "49909_png_text_png_full_inner_duplicate_valid_then_rce_inner_ztxt_split_idat_valid_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_png_text",
+      "note": "valid signed sample and RCE material are embedded in PNG tEXt/iTXt/zTXt chunks to target image-metadata parser selection bugs",
+      "pattern": "png_full_inner_duplicate_valid_then_rce",
+      "placement": "split_idat",
+      "png_codec": "ztxt",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-png-text-payloads/20260706-030313/payloads/49909_png_text_png_full_inner_duplicate_valid_then_rce_inner_ztxt_split_idat_valid_p0_manual_noeval_flagonly_subprocess_getoutput.bak"
+    },
+    {
+      "body_len": 1842,
+      "body_sha256": "330764c4def7c47a0505b9cc8b2f183a4c1e7eec8832356585b1ac02d903e611",
+      "crc_mode": "valid",
+      "fieldset": "inner",
+      "inner_len": 921,
+      "inner_png_text_rank": 3,
+      "inner_png_text_score": 687,
+      "label": "50061_png_text_png_full_inner_duplicate_valid_then_rce_inner_itxt_compressed_before_idat_valid_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_png_text",
+      "note": "valid signed sample and RCE material are embedded in PNG tEXt/iTXt/zTXt chunks to target image-metadata parser selection bugs",
+      "pattern": "png_full_inner_duplicate_valid_then_rce",
+      "placement": "before_idat",
+      "png_codec": "itxt_compressed",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-png-text-payloads/20260706-030313/payloads/50061_png_text_png_full_inner_duplicate_valid_then_rce_inner_itxt_compressed_before_idat_valid_p0_manual_noeval_flagonly_subprocess_getoutput.bak"
+    },
+    {
+      "body_len": 1842,
+      "body_sha256": "523756820cc4a92e0ed65a34dd3c18d669269446b54b4647dfe76d76a98aed54",
+      "crc_mode": "valid",
+      "fieldset": "inner",
+      "inner_len": 921,
+      "inner_png_text_rank": 4,
+      "inner_png_text_score": 687,
+      "label": "50137_png_text_png_full_inner_duplicate_valid_then_rce_inner_itxt_compressed_split_idat_valid_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_png_text",
+      "note": "valid signed sample and RCE material are embedded in PNG tEXt/iTXt/zTXt chunks to target image-metadata parser selection bugs",
+      "pattern": "png_full_inner_duplicate_valid_then_rce",
+      "placement": "split_idat",
+      "png_codec": "itxt_compressed",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-png-text-payloads/20260706-030313/payloads/50137_png_text_png_full_inner_duplicate_valid_then_rce_inner_itxt_compressed_split_idat_valid_p0_manual_noeval_flagonly_subprocess_getoutput.bak"
+    },
+    {
+      "body_len": 1902,
+      "body_sha256": "2291e30cdec9632d141e7233b355b62ac3106c7779041f73520e898b710ef6b1",
+      "crc_mode": "valid",
+      "fieldset": "inner",
+      "inner_len": 951,
+      "inner_png_text_rank": 5,
+      "inner_png_text_score": 687,
+      "label": "49836_png_text_png_full_inner_index_one_inner_ztxt_before_idat_valid_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_png_text",
+      "note": "valid signed sample and RCE material are embedded in PNG tEXt/iTXt/zTXt chunks to target image-metadata parser selection bugs",
+      "pattern": "png_full_inner_index_one",
+      "placement": "before_idat",
+      "png_codec": "ztxt",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-png-text-payloads/20260706-030313/payloads/49836_png_text_png_full_inner_index_one_inner_ztxt_before_idat_valid_p0_manual_noeval_flagonly_subprocess_getoutput.bak"
+    }
+  ]
+}

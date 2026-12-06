@@ -1,0 +1,633 @@
+{
+  "queries": [
+    "\"cucumber farm\" NHNC",
+    "\"cucumber farm\" CTF",
+    "\"flag-cucumber\"",
+    "\"chal3.teagod.tech\"",
+    "\"No Hack No CTF\" \"cucumber\"",
+    "\"NHNC 2026\" \"viivie\"",
+    "\"nhnc2026\" \"cucumber\"",
+    "\"itsneversun\" \"cucumber\"",
+    "\"金色小黃瓜\"",
+    "\"神秘功能的金色小黃瓜\""
+  ],
+  "flags": [],
+  "results": [
+    {
+      "query": "\"cucumber farm\" NHNC",
+      "kind": "repositories",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "00_repositories.json",
+        "stderr_file": "00_repositories.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"cucumber farm\" NHNC",
+      "kind": "issues",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "00_issues.json",
+        "stderr_file": "00_issues.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[],\"search_type\":\"lexical\"}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"cucumber farm\" NHNC",
+      "kind": "commits",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "00_commits.json",
+        "stderr_file": "00_commits.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"cucumber farm\" CTF",
+      "kind": "repositories",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "01_repositories.json",
+        "stderr_file": "01_repositories.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"cucumber farm\" CTF",
+      "kind": "issues",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "01_issues.json",
+        "stderr_file": "01_issues.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[],\"search_type\":\"lexical\"}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"cucumber farm\" CTF",
+      "kind": "commits",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "01_commits.json",
+        "stderr_file": "01_commits.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"flag-cucumber\"",
+      "kind": "repositories",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "02_repositories.json",
+        "stderr_file": "02_repositories.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"flag-cucumber\"",
+      "kind": "issues",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "02_issues.json",
+        "stderr_file": "02_issues.stderr.txt",
+        "stdout_preview": "{\"total_count\":1657,\"incomplete_results\":false,\"items\":[{\"url\":\"https://api.github.com/repos/thlcodes/zed-extension-cucumber/issues/12\",\"repository_url\":\"https://api.github.com/repos/thlcodes/zed-extension-cucumber\",\"labels_url\":\"https://api.github.com/repos/thlcodes/zed-extension-cucumber/issues/12/labels{/name}\",\"comments_url\":\"https://api.github.com/repos/thlcodes/zed-extension-cucumber/issues/12/comments\",\"events_url\":\"https://api.github.com/repos/thlcodes/zed-extension-cucumber/issues/12/events\",\"html_url\":\"https://github.com/thlcodes/zed-extension-cucumber/issues/12\",\"id\":4708401646,\"nod",
+        "stderr_preview": ""
+      },
+      "total_count": 1657,
+      "items": [
+        {
+          "title": "Tree-sitter grammar .wasm not found → 0 step definitions extracted → all steps flagged cucumber.undefined-step",
+          "url": "https://github.com/thlcodes/zed-extension-cucumber/issues/12",
+          "state": "open",
+          "repo": "zed-extension-cucumber",
+          "created_at": "2026-06-20T21:21:53Z",
+          "body": "### Summary\n\nThe Cucumber language server finds feature files and glue files correctly, but fails to load the tree-sitter grammar `.wasm` files. This causes every JavaScript glue file to throw `Parsing failed`, resulting in **0 step definitions extracted** and **every feature step reported as undefi"
+        },
+        {
+          "title": "chore(deps): update dependency @form8ion/commitlint-config to v2.0.18 (master)",
+          "url": "https://github.com/form8ion/cucumber-scaffolder/pull/1457",
+          "state": "open",
+          "repo": "cucumber-scaffolder",
+          "created_at": "2026-07-03T17:16:19Z",
+          "body": "This PR contains the following updates:\n\n| Package | Type | Update | Change | OpenSSF |\n|---|---|---|---|---|\n| [@form8ion/commitlint-config](https://npm.im/@form8ion/commitlint-config) ([source](https://redirect.github.com/form8ion/commitlint-config)) | devDependencies | patch | [`2.0.17` → `2.0.18"
+        },
+        {
+          "title": "chore(deps): update dependency @cucumber/cucumber to v13 (master)",
+          "url": "https://github.com/form8ion/cucumber-scaffolder/pull/1436",
+          "state": "open",
+          "repo": "cucumber-scaffolder",
+          "created_at": "2026-06-05T08:28:06Z",
+          "body": "This PR contains the following updates:\n\n| Package | Type | Update | Change | OpenSSF |\n|---|---|---|---|---|\n| [@cucumber/cucumber](https://redirect.github.com/cucumber/cucumber-js) | devDependencies | major | [`11.3.0` → `13.0.0`](https://renovatebot.com/diffs/npm/@cucumber%2fcucumber/11.3.0/13.0."
+        },
+        {
+          "title": "feat: method-level / @Tag-aware test selection (today: class-level only)",
+          "url": "https://github.com/vedanthvdev/affected-tests/issues/113",
+          "state": "open",
+          "repo": "affected-tests",
+          "created_at": "2026-05-24T20:33:55Z",
+          "body": "## Feature gap\n\nToday the plugin selects entire test classes via `--tests <class FQN>`. There is no method-level, JUnit-`@Tag`-level, or `@TestTemplate`-aware selection. A single changed line in a 5000-line test class re-runs the whole class.\n\n## Concrete state\n\n`AffectedTestTask.executeTests(...)` "
+        },
+        {
+          "title": "Consider using Etaoin instead of unmaintained clj-webdriver",
+          "url": "https://github.com/luminus-framework/luminus-template/issues/320",
+          "state": "open",
+          "repo": "luminus-template",
+          "created_at": "2017-10-14T22:14:13Z",
+          "body": "Using the `+cucumber` flag adds `clj-webdriver to the user's new Luminus project.` But the [clj-webdriver](https://github.com/semperos/clj-webdriver) library has been unmaintained since 2015. Would you consider checking out the new pure-clojure webdriver library [Etaoin](https://github.com/igrishaev"
+        },
+        {
+          "title": "Planner: bed totals, overflow flag, companion hints, and trellis callouts",
+          "url": "https://github.com/kmay89/lawngarden/pull/38",
+          "state": "closed",
+          "repo": "lawngarden",
+          "created_at": "2026-06-20T09:47:56Z",
+          "body": "Builds on the accurate spacing with live, layout-aware guidance under the legend (all of it updates as you paint).\n\n## 🔢 Bed totals\nA headline count: **\"about N plants across S of T squares.\"**\n\n## ⚠️ Kit-overflow flag\nWarns when a goal's ideal footprint exceeds the chosen bed size — e.g. the Pickli"
+        },
+        {
+          "title": "api: Test Debug Flag / Pause between tests among other behaviors",
+          "url": "https://github.com/cucumber/cucumber-js/issues/2269",
+          "state": "open",
+          "repo": "cucumber-js",
+          "created_at": "2023-03-24T13:59:02Z",
+          "body": "### 🤔 What's the problem you're trying to solve?\r\n\r\nWhile tests are being developed they sometimes need some debugging, especially when a browser driver is in play. At my last job I installed such a feature that was invoked using an npm config flag, but I think this feature is a good candidate to be"
+        },
+        {
+          "title": "chore(deps): update dependency ls-engines to v0.10.1 (master)",
+          "url": "https://github.com/form8ion/cucumber-scaffolder/pull/1351",
+          "state": "open",
+          "repo": "cucumber-scaffolder",
+          "created_at": "2025-12-26T05:57:11Z",
+          "body": "This PR contains the following updates:\n\n| Package | Type | Update | Change | OpenSSF |\n|---|---|---|---|---|\n| [ls-engines](https://redirect.github.com/ljharb/ls-engines) | devDependencies | minor | [`0.9.4` → `0.10.1`](https://renovatebot.com/diffs/npm/ls-engines/0.9.4/0.10.1) | [![OpenSSF Scoreca"
+        },
+        {
+          "title": "Add InMemory Provider and Basic E2E Tests",
+          "url": "https://github.com/open-feature/kotlin-sdk/issues/208",
+          "state": "open",
+          "repo": "kotlin-sdk",
+          "created_at": "2026-01-16T17:07:00Z",
+          "body": "**Specification References:**\n- [In-memory provider](https://openfeature.dev/specification/appendix-a#in-memory-provider): In-memory provider.\n- [E2E testing](https://openfeature.dev/specification/appendix-a#sdk-end-to-end-testing)\n- [Gherkin suite](https://openfeature.dev/specification/appendix-b)\n"
+        },
+        {
+          "title": "Feature: Fail when no scenarios found",
+          "url": "https://github.com/cucumber/cucumber-js/issues/2296",
+          "state": "open",
+          "repo": "cucumber-js",
+          "created_at": "2023-06-29T05:33:26Z",
+          "body": "```gherkin\r\nFeature: Fail when no scenarios were found\r\n\r\n  As a test automation developer\r\n  I would like cucumber js to fail when it does not detect any scenarios\r\n  To make sure that cucumber-js does not falsely report that everything is ok\r\n```\r\n\r\nCurrent state:\r\n\r\n```gherkin\r\nExample: Bad confi"
+        }
+      ]
+    },
+    {
+      "query": "\"flag-cucumber\"",
+      "kind": "commits",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "02_commits.json",
+        "stderr_file": "02_commits.stderr.txt",
+        "stdout_preview": "{\"total_count\":9,\"incomplete_results\":false,\"items\":[{\"url\":\"https://api.github.com/repos/health-connector/enroll/commits/7c2946fa30b162f2ebffc61783954f82c6911b70\",\"sha\":\"7c2946fa30b162f2ebffc61783954f82c6911b70\",\"node_id\":\"MDY6Q29tbWl0ODY3NDM0NTQ6N2MyOTQ2ZmEzMGIxNjJmMmViZmZjNjE3ODM5NTRmODJjNjkxMWI3MA==\",\"html_url\":\"https://github.com/health-connector/enroll/commit/7c2946fa30b162f2ebffc61783954f82c6911b70\",\"comments_url\":\"https://api.github.com/repos/health-connector/enroll/commits/7c2946fa30b162f2ebffc61783954f82c6911b70/comments\",\"commit\":{\"url\":\"https://api.github.com/repos/health-connector",
+        "stderr_preview": ""
+      },
+      "total_count": 9,
+      "items": [
+        {
+          "sha": "7c2946fa30b162f2ebffc61783954f82c6911b70",
+          "url": "https://github.com/health-connector/enroll/commit/7c2946fa30b162f2ebffc61783954f82c6911b70",
+          "message": "Add plan year filters and status tags (#3102)\n\n* adds starting soon and renewal logic\n\n* adds filter JS and new tags in the benefits page\n\n* adds specs\n\n* adds translations\n\n* fixes cucumber and add feature flag\n\n* cucumber fix\n\n* add renewal change reasons and translations",
+          "author_date": "2026-03-27T11:14:25.000-04:00",
+          "repo": "health-connector/enroll"
+        },
+        {
+          "sha": "5ab5be1057afb42849bedb58b98ac878a121b594",
+          "url": "https://github.com/suhel-rehman-S5/qa-automation-suhel/commit/5ab5be1057afb42849bedb58b98ac878a121b594",
+          "message": "fix(config): convert playwright.config.js from ESM to CommonJS\n\n- Replace `export default` with `module.exports` to match package.json \"type\": \"commonjs\"\n- Load dotenv at the top so BASE_URL and other env vars are available\n- Read baseURL from process.env.BASE_URL with fallback to QA URL\n- Remove fu",
+          "author_date": "2026-04-14T15:04:22.000+05:30",
+          "repo": "suhel-rehman-S5/qa-automation-suhel"
+        },
+        {
+          "sha": "9ca20d111a8893bf4a7789e409468a911d19de98",
+          "url": "https://github.com/drt2009/todoApp/commit/9ca20d111a8893bf4a7789e409468a911d19de98",
+          "message": "Added Feature Flags, Cucumber, and first failing cucumber test",
+          "author_date": "2024-05-17T08:58:53.000-04:00",
+          "repo": "drt2009/todoApp"
+        },
+        {
+          "sha": "b7c956b7131950b98e95a13da587908c600fd8e8",
+          "url": "https://github.com/jenkinsci/acceptance-test-harness/commit/b7c956b7131950b98e95a13da587908c600fd8e8",
+          "message": "Flag cucumber deprecated",
+          "author_date": "2017-02-20T15:24:51.000+01:00",
+          "repo": "jenkinsci/acceptance-test-harness"
+        },
+        {
+          "sha": "a006778eda8f4292af2e4437d1549121d09e3f4c",
+          "url": "https://github.com/utle23/mcq-mirrabooka/commit/a006778eda8f4292af2e4437d1549121d09e3f4c",
+          "message": "Kind-aware temperature logic + per-food notes (WA Food Code 2°C / 60°C rule)\n\nRULE\n- Cold food must be held at or below 5°C — unsafe if reading > 5°C\n- Hot food must be held at or above 60°C — unsafe if reading < 60°C\n- Old logic treated every reading inside 5-60°C as unsafe regardless of\n  food typ",
+          "author_date": "2026-06-03T18:53:52.000+08:00",
+          "repo": "utle23/mcq-mirrabooka"
+        },
+        {
+          "sha": "6de12d4f1ffab299db6ffff5787d591585164104",
+          "url": "https://github.com/angzarr-io/angzarr-examples-cpp/commit/6de12d4f1ffab299db6ffff5787d591585164104",
+          "message": "refactor(proto): read protos directly from angzarr-project submodule (#6)\n\n* refactor(proto): read protos directly from angzarr-project submodule\n\nDrops the `buf export → cp → mv` proto staging dance. CMake now reads\n.proto files directly from `angzarr-project/proto/` (the spec\ncontract) instead of ",
+          "author_date": "2026-05-01T20:58:24.000-05:00",
+          "repo": "angzarr-io/angzarr-examples-cpp"
+        },
+        {
+          "sha": "15f7e602e6d6524318f7daf8b539d559cc7c4eeb",
+          "url": "https://github.com/polographer/enroll/commit/15f7e602e6d6524318f7daf8b539d559cc7c4eeb",
+          "message": "force log out for admins with concurrent login sessions (#3364)\n\n* force log out for admins with concurrent login sessions\r\n\r\n* remove flash keep from application controller\r\n\r\n* Add check for User class to prevent spec Doubles breaking\r\n\r\n* fix rubocop\r\n\r\n* Add multi-session Cucumber config and ste",
+          "author_date": "2023-12-13T10:26:17.000-05:00",
+          "repo": "polographer/enroll"
+        },
+        {
+          "sha": "76a3ad7b4876e79b2c748b42697a380bf71099b0",
+          "url": "https://github.com/hlounent/rego/commit/76a3ad7b4876e79b2c748b42697a380bf71099b0",
+          "message": "Add a BDD framework\n\nUse cucumber as a testing framework for executing Gherkin scenarios, and\ncucumber-cpp for integrating C++ step definitions in order to test C++ code\n(e.g. libraries) standalone.\n\ncucumber-cpp is a snapshot based on a rather old upstream commit\n515e3980471d710e4f50ba1277828493640",
+          "author_date": "2016-04-26T20:22:31.000+03:00",
+          "repo": "hlounent/rego"
+        },
+        {
+          "sha": "0a87b0bd5435e79615406c9af8f7a9c528ad6728",
+          "url": "https://github.com/cupakromer/tao-of-tdd/commit/0a87b0bd5435e79615406c9af8f7a9c528ad6728",
+          "message": "Start with a high level feature specification.\n\nAgain, we start with some general BDD. We add a high level spec to get all of\nour parts wired up. The goal here is to make sure we have Cucumber working and\nthe executable tool setup.\n\nAruba is kind enough to provide us with all of the Cucumber steps t",
+          "author_date": "2013-12-17T22:57:53.000-05:00",
+          "repo": "cupakromer/tao-of-tdd"
+        }
+      ]
+    },
+    {
+      "query": "\"chal3.teagod.tech\"",
+      "kind": "repositories",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "03_repositories.json",
+        "stderr_file": "03_repositories.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"chal3.teagod.tech\"",
+      "kind": "issues",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "03_issues.json",
+        "stderr_file": "03_issues.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[],\"search_type\":\"lexical\"}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"chal3.teagod.tech\"",
+      "kind": "commits",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "03_commits.json",
+        "stderr_file": "03_commits.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"No Hack No CTF\" \"cucumber\"",
+      "kind": "repositories",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "04_repositories.json",
+        "stderr_file": "04_repositories.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"No Hack No CTF\" \"cucumber\"",
+      "kind": "issues",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "04_issues.json",
+        "stderr_file": "04_issues.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[],\"search_type\":\"lexical\"}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"No Hack No CTF\" \"cucumber\"",
+      "kind": "commits",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "04_commits.json",
+        "stderr_file": "04_commits.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"NHNC 2026\" \"viivie\"",
+      "kind": "repositories",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "05_repositories.json",
+        "stderr_file": "05_repositories.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"NHNC 2026\" \"viivie\"",
+      "kind": "issues",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "05_issues.json",
+        "stderr_file": "05_issues.stderr.txt",
+        "stdout_preview": "{\"total_count\":20539,\"incomplete_results\":false,\"items\":[{\"url\":\"https://api.github.com/repos/heartcombo/devise/issues/2026\",\"repository_url\":\"https://api.github.com/repos/heartcombo/devise\",\"labels_url\":\"https://api.github.com/repos/heartcombo/devise/issues/2026/labels{/name}\",\"comments_url\":\"https://api.github.com/repos/heartcombo/devise/issues/2026/comments\",\"events_url\":\"https://api.github.com/repos/heartcombo/devise/issues/2026/events\",\"html_url\":\"https://github.com/heartcombo/devise/issues/2026\",\"id\":6284375,\"node_id\":\"MDU6SXNzdWU2Mjg0Mzc1\",\"number\":2026,\"title\":\"Incorrect views created ",
+        "stderr_preview": ""
+      },
+      "total_count": 20539,
+      "items": [
+        {
+          "title": "Incorrect views created in devise 2.1.2 rails 3.2.7",
+          "url": "https://github.com/heartcombo/devise/issues/2026",
+          "state": "closed",
+          "repo": "devise",
+          "created_at": "2012-08-17T08:13:48Z",
+          "body": "[I reported this issue yesterday - issue #2024.  I accidentally typed  1.2.1 (for devise version), but I meant to type 2.1.2.  So I created this new issue so it could be re-opened as a current issue.]\n\nI created a user model with \"rails generate devise User\"\n\nThen transferred the views with \"rails g"
+        },
+        {
+          "title": "auto-create OpenShift Routes when a Service is created (if there's metadata/annotations on the service)?",
+          "url": "https://github.com/openshift/origin/issues/2026",
+          "state": "closed",
+          "repo": "origin",
+          "created_at": "2015-05-01T14:30:27Z",
+          "body": "One of the awesome things about Kubernetes is that the Service, Pods, Replication Controller JSON/YAML can be run on any environment and namespace/project. \n\nRight now Routes are completely environment and namespace specific since they refer to the globally unique host name to expose the service. Ho"
+        },
+        {
+          "title": "Update CSRF token generator to create a new token for each request",
+          "url": "https://github.com/silverstripe/silverstripe-framework/issues/2026",
+          "state": "open",
+          "repo": "silverstripe-framework",
+          "created_at": "2013-05-28T21:50:43Z",
+          "body": "Status quo: CSRF tokens are generated once per session, and regenerated each time a user logs out.\n\nIt would be harder to trigger CSRF-hijacking attacks if the following were true:\n- Each CSRF token would only be used for a specific destination URL.\n- Each request generated a new CSRF token.\n- To al"
+        },
+        {
+          "title": "Why are scikit-image documentation files .txt files (instead of .rst)?",
+          "url": "https://github.com/scikit-image/scikit-image/issues/2026",
+          "state": "closed",
+          "repo": "scikit-image",
+          "created_at": "2016-03-27T14:19:34Z",
+          "body": "Since sphinx promotes the use of .rst by default, I'm wondering why we are using .txt and not .rst for our (ReST) documentation files. It looks like a non-standard choice, but maybe there was a good reason at some point to prefer the .txt extension?\n\nI ran into this issue when trying use sphinx-gall"
+        },
+        {
+          "title": "JS client has hard-coded service URL",
+          "url": "https://github.com/swagger-api/swagger-codegen/issues/2026",
+          "state": "closed",
+          "repo": "swagger-codegen",
+          "created_at": "2016-02-03T19:35:13Z",
+          "body": "My swagger spec has something like\n\n```\nbasePath: \"/foo/bar\"\n```\n\nBased on this, the JS client generator produces this code in ApiClient.js\n\n``` javascript\nthis.basePath = 'http://localhost/foo/bar'.replace(/\\/+$/, '');\n```\n\nIt would be much nicer if the service URL was not hard-coded into the gener"
+        },
+        {
+          "title": "[XFCE] locked xscreensaver displays sensitive notifications",
+          "url": "https://github.com/QubesOS/qubes-issues/issues/2026",
+          "state": "closed",
+          "repo": "qubes-issues",
+          "created_at": "2016-05-24T19:53:42Z",
+          "body": "#### Qubes OS version (e.g., `R3.1`):\n\nR3.1\n#### Affected TemplateVMs (e.g., `fedora-23`, if applicable):\n\nxscreensaver on XFCE \n\n---\n### Expected behavior:\n\nsensitive notifications are not displayed when the screen is locked.\n### Actual behavior:\n\nsensitive notifications are displayed when the scre"
+        },
+        {
+          "title": "Compiling C extension with php7 fatal error: ext/standard/php_smart_str.h no file",
+          "url": "https://github.com/twigphp/Twig/issues/2026",
+          "state": "closed",
+          "repo": "Twig",
+          "created_at": "2016-04-26T14:30:35Z",
+          "body": "in php 7 php_smart_str.h has been renamed to php_smart_string.h thus the compiler fails at this point.\nI wish this was as easy as fixing the name, however after changing the file to the correct php7 named file another compile error:\n/usr/include/php/Zend/zend_variables.h:112:15: note: expected 'zval"
+        },
+        {
+          "title": "Akka.Persistence journal fails to start in tests",
+          "url": "https://github.com/akkadotnet/akka.net/issues/2026",
+          "state": "closed",
+          "repo": "akka.net",
+          "created_at": "2016-06-01T08:32:04Z",
+          "body": "I've found the strange problem. In tests if I set `akka.test.calling-thread-dispatcher` as default dispatcher the default `inmem` journal (along with any other) will fail to start.\n\nEven if I use the default dispatcher but will send to journal some custom message for example like this:\n`Persistence."
+        },
+        {
+          "title": "main.py not executed, but can be imported.",
+          "url": "https://github.com/micropython/micropython/issues/2026",
+          "state": "closed",
+          "repo": "micropython",
+          "created_at": "2016-05-02T12:07:34Z",
+          "body": "Hi, \ncat scripts/main.py \nimport webrepl\nwebrepl.start()\n\nBut on boot:\ncould not open file 'main.py' for reading\n#5 ets_task(401002d8, 3, 3fff5180, 4)\n\nMicroPython v1.7-257-g26fd0ac-dirty on 2016-05-02; ESP module with ESP8266\nType \"help()\" for more information.\n\nHowever I can import main... \n\n> > >"
+        },
+        {
+          "title": "Adv. Search: add the ability to make specific nodes in a graph not searchable (they're searchable by default)",
+          "url": "https://github.com/archesproject/arches/issues/2026",
+          "state": "closed",
+          "repo": "arches",
+          "created_at": "2017-05-03T18:54:24Z",
+          "body": "Right now the ability to limit searchability is enforced at the **datatype** level.  We'd like to extend this to the node level.\r\n\r\nThis setting would be managed either in the graph manager, or the card manager (I think the card manager is preferable)\r\n\r\nThis should be easy to incorporate into Adv. "
+        }
+      ]
+    },
+    {
+      "query": "\"NHNC 2026\" \"viivie\"",
+      "kind": "commits",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "05_commits.json",
+        "stderr_file": "05_commits.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"nhnc2026\" \"cucumber\"",
+      "kind": "repositories",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "06_repositories.json",
+        "stderr_file": "06_repositories.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"nhnc2026\" \"cucumber\"",
+      "kind": "issues",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "06_issues.json",
+        "stderr_file": "06_issues.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[],\"search_type\":\"lexical\"}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"nhnc2026\" \"cucumber\"",
+      "kind": "commits",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "06_commits.json",
+        "stderr_file": "06_commits.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"itsneversun\" \"cucumber\"",
+      "kind": "repositories",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "07_repositories.json",
+        "stderr_file": "07_repositories.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"itsneversun\" \"cucumber\"",
+      "kind": "issues",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "07_issues.json",
+        "stderr_file": "07_issues.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[],\"search_type\":\"lexical\"}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"itsneversun\" \"cucumber\"",
+      "kind": "commits",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "07_commits.json",
+        "stderr_file": "07_commits.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"金色小黃瓜\"",
+      "kind": "repositories",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "08_repositories.json",
+        "stderr_file": "08_repositories.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"金色小黃瓜\"",
+      "kind": "issues",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "08_issues.json",
+        "stderr_file": "08_issues.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[],\"search_type\":\"lexical\"}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"金色小黃瓜\"",
+      "kind": "commits",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "08_commits.json",
+        "stderr_file": "08_commits.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"神秘功能的金色小黃瓜\"",
+      "kind": "repositories",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "09_repositories.json",
+        "stderr_file": "09_repositories.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"神秘功能的金色小黃瓜\"",
+      "kind": "issues",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "09_issues.json",
+        "stderr_file": "09_issues.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[],\"search_type\":\"lexical\"}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "query": "\"神秘功能的金色小黃瓜\"",
+      "kind": "commits",
+      "record": {
+        "returncode": 0,
+        "stdout_file": "09_commits.json",
+        "stderr_file": "09_commits.stderr.txt",
+        "stdout_preview": "{\"total_count\":0,\"incomplete_results\":false,\"items\":[]}",
+        "stderr_preview": ""
+      },
+      "total_count": 0,
+      "items": []
+    }
+  ]
+}

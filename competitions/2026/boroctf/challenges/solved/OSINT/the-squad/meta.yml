@@ -1,0 +1,6 @@
+name: "The Squad"
+category: "OSINT"
+status: solved
+tier: T0
+flag: "boroCTF{KyteBytes}"
+solved_by: user

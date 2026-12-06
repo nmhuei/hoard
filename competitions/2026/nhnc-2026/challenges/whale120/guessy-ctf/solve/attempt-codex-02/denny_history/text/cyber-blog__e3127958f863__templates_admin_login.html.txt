@@ -1,0 +1,192 @@
+<!-- repo=cyber-blog path=templates/admin/login.html sha=e3127958f863d94d398606e6fd61101b06959891 reason=head_or_interesting_path -->
+{% load i18n static %}
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Cyber System</title>
+    <link rel="stylesheet" href="{% static 'blog/css/style.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23fcee0a'/><path d='M32 8 L8 32 L32 56 L56 32 Z' fill='none' stroke='%23000' stroke-width='4'/><rect x='24' y='24' width='16' height='16' fill='%23000'/><path d='M32 8 V16 M8 32 H16 M32 56 V48 M56 32 H48' stroke='%23000' stroke-width='4'/></svg>">
+    
+    <style>
+        /* 針對登入頁面的版面修正 */
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: #0b0b0b;
+            overflow: hidden;
+        }
+        .login-wrapper {
+            width: 100%;
+            max-width: 400px;
+            padding: 20px;
+            position: relative;
+            z-index: 10;
+        }
+        /* 驗證碼圖片樣式 */
+        .captcha {
+            border: 2px solid var(--cp-yellow);
+            margin: 10px 0;
+            display: block;
+            cursor: pointer;
+            width: 100%;
+            height: auto;
+            transition: opacity 0.3s;
+        }
+        .captcha:hover {
+            opacity: 0.8;
+            border-color: #fff;
+        }
+        /* 隱藏 Django 預設的說明文字 */
+        .help-text { display: none; }
+        
+        /* 錯誤訊息 */
+        .errorlist {
+            color: #ff003c;
+            list-style: none;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px dashed #ff003c;
+            background: rgba(255, 0, 60, 0.1);
+            font-size: 0.9rem;
+        }
+        
+        input {
+            width: 100%;
+            background: #141414;
+            border: 1px solid #333;
+            color: #fff;
+            padding: 10px;
+            margin-bottom: 15px;
+            font-family: 'Rajdhani', sans-serif;
+            outline: none;
+            transition: 0.3s;
+        }
+        input:focus {
+            border-color: var(--cp-cyan);
+            box-shadow: 0 0 10px rgba(0, 240, 255, 0.2);
+        }
+        
+        .btn-submit {
+            width: 100%;
+            padding: 12px;
+            background: var(--cp-yellow);
+            color: #000;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            clip-path: polygon(0 0, 100% 0, 95% 100%, 5% 100%);
+            transition: 0.3s;
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+        .btn-submit:hover {
+            background: #fff;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="noise-bg"></div>
+    <div class="scanlines"></div>
+    <div class="cursor"></div>
+
+    <div class="login-wrapper">
+        <div class="cyber-box" style="border-top: 4px solid var(--cp-cyan);">
+            <h2 class="cyan-text" style="text-align: center; margin-bottom: 20px;">>> SYSTEM_ACCESS</h2>
+            
+            <form action="{{ app_path }}" method="post">
+                {% csrf_token %}
+                
+                {% if form.errors %}
+                    <ul class="errorlist">
+                        <li>>> ERROR: ACCESS DENIED (帳號、密碼或驗證碼錯誤)</li>
+                    </ul>
+                {% endif %}
+
+                <label class="yellow-text">> USERNAME</label>
+                {{ form.username }}
+
+                <label class="yellow-text">> PASSWORD</label>
+                {{ form.password }}
+
+                <div style="margin-top: 15px;">
+                    <label class="magenta-text">> SECURITY_CODE (點圖刷新)</label>
+                    {{ form.captcha }}
+                </div>
+
+                <div style="margin-top: 25px;">
+                    <button type="submit" class="btn-submit">INITIALIZE_SESSION</button>
+                </div>
+            </form>
+        </div>
+        
+        <div style="text-align: center; margin-top: 20px; color: #555; font-size: 0.8rem;">
+            SECURE CONNECTION ESTABLISHED Copyright © 2025 by Denny. All rights reserved.
+        </div>
+    </div>
+
+    <script src="{% static 'blog/js/script.js' %}"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // 找到驗證碼圖片
+            const captchaImg = document.querySelector('.captcha');
+            
+            if (captchaImg) {
+                // 綁定點擊事件
+                captchaImg.addEventListener('click', function(e) {
+                    e.preventDefault(); // 防止任何預設行為
+                    
+                    console.log('Attempting to refresh captcha...');
+                    const originalSrc = captchaImg.src;
+                    
+                    // 暫時把圖片變半透明，讓使用者知道正在刷新
+                    captchaImg.style.opacity = '0.5';
+
+                    // 發送請求
+                    fetch('/captcha/refresh/', {
+                        headers: {
+                            // ★★★ 關鍵：加上這個 Header，Django 才知道這是 AJAX ★★★
+                            'X-Requested-With': 'XMLHttpRequest'
+                        }
+                    })
+                    .then(response => {
+                        if (!response.ok) {
+                            throw new Error('Network response was not ok');
+                        }
+                        return response.json();
+                    })
+                    .then(data => {
+                        console.log('Refresh successful:', data);
+                        // 1. 更新圖片
+                        captchaImg.src = data.image_url;
+                        // 2. 更新隱藏欄位 (Key)
+                        const hiddenInput = document.querySelector('#id_captcha_0');
+                        if (hiddenInput) {
+                            hiddenInput.value = data.key;
+                        } else {
+                            console.error('找不到隱藏欄位 #id_captcha_0');
+                        }
+                    })
+                    .catch(error => {
+                        console.error('Refresh failed:', error);
+                        alert('>> SYSTEM ERROR: 無法刷新驗證碼，請檢查網路或重新整理頁面。');
+                    })
+                    .finally(() => {
+                        // 恢復透明度
+                        captchaImg.style.opacity = '1';
+                    });
+                });
+            } else {
+                console.error('找不到 .captcha 圖片元素');
+            }
+        });
+    </script>
+</body>
+</html>

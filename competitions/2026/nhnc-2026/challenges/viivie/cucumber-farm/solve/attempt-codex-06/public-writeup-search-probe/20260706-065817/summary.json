@@ -1,0 +1,834 @@
+{
+  "queries": [
+    "\"cucumber farm\" \"No Hack No CTF\"",
+    "\"cucumber farm\" \"NHNC 2026\"",
+    "\"cucumber farm\" \"viivie\"",
+    "\"flag-cucumber\" \"cucumber farm\"",
+    "\"chal3.teagod.tech\" \"NHNC\"",
+    "\"神秘功能的金色小黃瓜\"",
+    "\"I love Mutsumi\" \"cucumber farm\"",
+    "\"NHNC{\". \"cucumber\""
+  ],
+  "records": [
+    {
+      "query": "\"cucumber farm\" \"No Hack No CTF\"",
+      "engine": "bing",
+      "url": "https://www.bing.com/search?q=%22cucumber+farm%22+%22No+Hack+No+CTF%22",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "bing_00.html",
+      "flags": [],
+      "links": [
+        {
+          "url": "a1L2ltYWdlcy9zZWFyY2g_cT0lMjJjdWN1bWJlcitmYXJtJTIyKyUyMk5vK0hhY2srTm8rQ1RGJTIyJkZPUk09SERSU0My",
+          "title": "Images"
+        },
+        {
+          "url": "a1L3ZpZGVvcy9zZWFyY2g_cT0lMjJjdWN1bWJlcitmYXJtJTIyKyUyMk5vK0hhY2srTm8rQ1RGJTIyJkZPUk09SERSU0Mz",
+          "title": "Videos"
+        },
+        {
+          "url": "a1L21hcHM_cT0lMjJjdWN1bWJlcitmYXJtJTIyKyUyMk5vK0hhY2srTm8rQ1RGJTIyJkZPUk09SERSU0M0",
+          "title": "Maps"
+        },
+        {
+          "url": "a1L25ld3Mvc2VhcmNoP3E9JTIyY3VjdW1iZXIrZmFybSUyMislMjJObytIYWNrK05vK0NURiUyMiZGT1JNPUhEUlNDNg",
+          "title": "News"
+        },
+        {
+          "url": "a1L3RyYXZlbC9zZWFyY2g_cT0lMjJjdWN1bWJlcitmYXJtJTIyKyUyMk5vK0hhY2srTm8rQ1RGJTIyJm09ZmxpZ2h0cyZGT1JNPUZCU0NPUA",
+          "title": "Flights"
+        },
+        {
+          "url": "a1L3RyYXZlbC9zZWFyY2g_cT0lMjJjdWN1bWJlcitmYXJtJTIyKyUyMk5vK0hhY2srTm8rQ1RGJTIyJm09dHJhdmVsJkZPUk09VEhTQ09Q",
+          "title": "Travel"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQ3VjdW1iZXI",
+          "title": "wikipedia.org https:// en.wikipedia.org › wiki"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9teWhlYWx0aG9wZWRpYS5jb20vY3VjdW1iZXItYmVuZWZpdHMtbnV0cml0aW9uLXNpZGUtZWZmZWN0cy11c2VzLw",
+          "title": "myhealthopedia.com https://myhealthopedia.com"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cuaGVhbHRobGluZS5jb20vbnV0cml0aW9uLzctaGVhbHRoLWJlbmVmaXRzLW9mLWN1Y3VtYmVy",
+          "title": "healthline.com https:// www.healthline.com"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cudmVyeXdlbGxoZWFsdGguY29tL2N1Y3VtYmVyLTExNzI0MDk5",
+          "title": "verywellhealth.com https://www.verywellhealth.com"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9jdWN1bWJlci5pby8",
+          "title": "cucumber.io https:// cucumber .io"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9nYXJkZW5pbmdzZy5ucGFya3MuZ292LnNnL3BhZ2UtaW5kZXgvZWRpYmxlLXBsYW50cy9jdWN1bWJlci8",
+          "title": "nparks.gov.sg https://gardeningsg.nparks.gov.sg › page-index › edible-plants"
+        }
+      ],
+      "preview": "<!DOCTYPE html><html dir=\"ltr\" lang=\"en\" xml:lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:Web=\"http://schemas.live.com/Web/\"><script type=\"text/javascript\" nonce=\"x/JG07DsIFrxQkcuqe1jOwHmk/aR2MRtvt50mx0tyrA=\" >//<![CDATA[\r\nsi_ST=new Date\r\n//]]></script><head><!--pc--><title>&quot;cucumber farm&quot; &quot;No Hack No CTF&quot; - Search</title><meta content=\"text/html; charset=utf-8\" http-equiv=\"content-type\" /><meta name=\"referrer\" content=\"origin-when-cross-origin\" /><meta property=\"og:description\" content=\"Intelligent search from Bing makes it easier to quickly find what you’re looking for and rewards you.\" /><meta property=\"og:site_name\" content=\"Bing\" /><meta property=\"og:title\" content=\"&quot;cucumber farm&quot; &quot;No Hack No CTF&quot; - Bing\" /><meta property=\"og:url\" content=\"https://www.bing.com/search?q=&quot;cucumber+farm&quot;+&quot;No+Hack+No+CTF&quot;\" /><meta property=\"fb:app_id\" content=\"3732605936979161\" /><meta property=\"og:image\" content=\"http://www.bing.com"
+    },
+    {
+      "query": "\"cucumber farm\" \"No Hack No CTF\"",
+      "engine": "brave",
+      "url": "https://search.brave.com/search?q=%22cucumber+farm%22+%22No+Hack+No+CTF%22&source=web",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "brave_01.html",
+      "flags": [],
+      "links": [
+        {
+          "url": "https://ctftime.org/event/2818/",
+          "title": "CTFtime.org ctftime.org › event › 2818 CTFtime.org / No Hack No CTF 2025"
+        },
+        {
+          "url": "https://www.reddit.com/r/dayz/comments/1i16dj9/cucumber_farm_destroyed/",
+          "title": "Reddit reddit.com › r/dayz › cucumber farm destroyed r/dayz on Reddit: Cucumber Farm Destroyed"
+        },
+        {
+          "url": "https://blog.whale-tw.com/2024/11/17/nhnc-2024-wp/",
+          "title": "Whale120's Blog blog.whale-tw.com › 2024 › 11 › 17 › nhnc-2024-wp My Writeups for some challenges in No Hack No CTF 2024"
+        },
+        {
+          "url": "https://www.reddit.com/r/vegetablegardening/comments/12yu6ck/cucumber_farming/",
+          "title": "Reddit reddit.com › r/vegetablegardening › cucumber farming r/vegetablegardening on Reddit: Cucumber farming"
+        },
+        {
+          "url": "https://ctftime.org/event/2574/",
+          "title": "CTFtime.org ctftime.org › event › 2574 CTFtime.org / No Hack No CTF 2024"
+        },
+        {
+          "url": "https://github.com/cucumber-rs/cucumber/security",
+          "title": "GitHub github.com › cucumber-rs › cucumber › security Security Overview · cucumber-rs/cucumber · GitHub"
+        },
+        {
+          "url": "https://farmtogether.fandom.com/wiki/Cucumber",
+          "title": "Fandom farmtogether.fandom.com › wiki › Cucumber Cucumber | Farm Together Wiki | Fandom"
+        },
+        {
+          "url": "https://www.xn--noh-vla.com/blogs/cucumber-secret-writeup",
+          "title": "Xn--noh-vla xn--noh-vla.com › blogs › cucumber-secret-writeup The Cucumber's Secret – CTF Write-up | Noah's Blog"
+        },
+        {
+          "url": "https://www.sustainablemarketfarming.com/2023/12/27/success-with-growing-cucumbers/",
+          "title": "Sustainable Market Farming sustainablemarketfarming.com › 2023 › 12 › 27 › success-with-growing-cucumbers Success with Growing Cucumbers – Sustainable Market Farming"
+        },
+        {
+          "url": "https://www.appropedia.org/Farm_Hack_Guide",
+          "title": "Appropedia appropedia.org › Farm_Hack_Guide Farm Hack Guide - Appropedia, the sustainability wiki"
+        },
+        {
+          "url": "https://www.tiktok.com/tag/cucumberhack",
+          "title": "TikTok tiktok.com › tag › cucumberhack TikTok - Make Your Day"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1xnMxdfYOG0",
+          "title": "YouTube youtube.com › andy li Unhacked CTF - Reaper - YouTube"
+        }
+      ],
+      "preview": "<!doctype html>\n<html class=\"\" lang=\"en-us\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <!-- Register error handler before SvelteKit loads. See $lib/errorHandler/errorHandler.ts -->\n    <script nonce=\"7syyk01wAH8werAgQycknQ==\">\n      \"use strict\";(()=>{var s=e=>{var n,t;try{let r=e instanceof ErrorEvent?(n=e.error)!=null?n:\"\".concat(e.message,\" (\").concat(e.filename,\":\").concat(e.lineno,\":\").concat(e.colno,\")\"):e instanceof PromiseRejectionEvent?e.reason:e,i;if(r instanceof Error)i=(t=r.stack)!=null?t:\"\".concat(r.name,\": \").concat(r.message);else if(typeof r==\"string\")i=r;else try{i=JSON.stringify(r)}catch(o){i=String(r)}if(!i.includes(\"_app/immutable/\"))return;fetch(\"/api/metrics/serpkit-errors\",{method:\"POST\",keepalive:!0,headers:{\"Content-Type\":\"application/json\"},body:JSON.stringify({stack:i})})}catch(r){}};addEventListener(\"error\",s);addEventListener(\"unhandledrejection\",s);})();\n\n    </script>\n    <link href=\"https://cdn.search.brave.com\" rel=\"preconnect\" crossorigin=\"anonymous\" /"
+    },
+    {
+      "query": "\"cucumber farm\" \"No Hack No CTF\"",
+      "engine": "mojeek",
+      "url": "https://www.mojeek.com/search?q=%22cucumber+farm%22+%22No+Hack+No+CTF%22",
+      "status": 200,
+      "content_type": null,
+      "raw_file": "mojeek_02.html",
+      "flags": [],
+      "links": [
+        {
+          "url": "https://www.mojeek.com/",
+          "title": ""
+        },
+        {
+          "url": "https://blog.mojeek.com/",
+          "title": "Blog"
+        },
+        {
+          "url": "https://community.mojeek.com/",
+          "title": "Community"
+        },
+        {
+          "url": "https://buttondown.email/Mojeek",
+          "title": "Newsletter"
+        }
+      ],
+      "preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"referrer\" content=\"origin\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n<meta name=\"apple-mobile-web-app-capable\" content=\"yes\" />\n<meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black-translucent\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n<meta name=\"monetization\" content=\"$ilp.uphold.com/PF2P3yiD7Q3F\" />\n<link rel=\"me\" href=\"https://mastodon.social/@Mojeek\" />\n<title>Captcha</title>\n<link id=\"theme\" rel=\"stylesheet\" type=\"text/css\" href=\"/css/style.css?v=2.118\" />\n<link rel=\"shortcut icon\" href=\"/favicon.ico\" />\n<link rel=\"search\" type=\"application/opensearchdescription+xml\" title=\"Mojeek\" href=\"https://www.mojeek.com/opensearch.xml\" />\n<link rel=\"canonical\" href=\"https://www.mojeek.com/search\">\n</head>\n<body data-theme=\"light\" class=\"home\">\n<div class=\"header\">\n<div class=\"left\"><a href=\"https://www.mojeek.com/\"><img src=\"/logos/logo_cc.svg\" alt=\"Moj"
+    },
+    {
+      "query": "\"cucumber farm\" \"NHNC 2026\"",
+      "engine": "bing",
+      "url": "https://www.bing.com/search?q=%22cucumber+farm%22+%22NHNC+2026%22",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "bing_03.html",
+      "flags": [],
+      "links": [
+        {
+          "url": "a1L2ltYWdlcy9zZWFyY2g_cT0lMjJjdWN1bWJlcitmYXJtJTIyKyUyMk5ITkMrMjAyNiUyMiZGT1JNPUhEUlNDMg",
+          "title": "Images"
+        },
+        {
+          "url": "a1L3ZpZGVvcy9zZWFyY2g_cT0lMjJjdWN1bWJlcitmYXJtJTIyKyUyMk5ITkMrMjAyNiUyMiZGT1JNPUhEUlNDMw",
+          "title": "Videos"
+        },
+        {
+          "url": "a1L21hcHM_cT0lMjJjdWN1bWJlcitmYXJtJTIyKyUyMk5ITkMrMjAyNiUyMiZGT1JNPUhEUlNDNA",
+          "title": "Maps"
+        },
+        {
+          "url": "a1L25ld3Mvc2VhcmNoP3E9JTIyY3VjdW1iZXIrZmFybSUyMislMjJOSE5DKzIwMjYlMjImRk9STT1IRFJTQzY",
+          "title": "News"
+        },
+        {
+          "url": "a1L3RyYXZlbC9zZWFyY2g_cT0lMjJjdWN1bWJlcitmYXJtJTIyKyUyMk5ITkMrMjAyNiUyMiZtPWZsaWdodHMmRk9STT1GQlNDT1A",
+          "title": "Flights"
+        },
+        {
+          "url": "a1L3RyYXZlbC9zZWFyY2g_cT0lMjJjdWN1bWJlcitmYXJtJTIyKyUyMk5ITkMrMjAyNiUyMiZtPXRyYXZlbCZGT1JNPVRIU0NPUA",
+          "title": "Travel"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQ3VjdW1iZXI",
+          "title": "wikipedia.org https:// en.wikipedia.org › wiki"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9teWhlYWx0aG9wZWRpYS5jb20vY3VjdW1iZXItYmVuZWZpdHMtbnV0cml0aW9uLXNpZGUtZWZmZWN0cy11c2VzLw",
+          "title": "myhealthopedia.com https://myhealthopedia.com"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cuaGVhbHRobGluZS5jb20vbnV0cml0aW9uLzctaGVhbHRoLWJlbmVmaXRzLW9mLWN1Y3VtYmVy",
+          "title": "healthline.com https:// www.healthline.com"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cudmVyeXdlbGxoZWFsdGguY29tL2N1Y3VtYmVyLTExNzI0MDk5",
+          "title": "verywellhealth.com https://www.verywellhealth.com"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9jdWN1bWJlci5pby8",
+          "title": "cucumber.io https:// cucumber .io"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9nYXJkZW5pbmdzZy5ucGFya3MuZ292LnNnL3BhZ2UtaW5kZXgvZWRpYmxlLXBsYW50cy9jdWN1bWJlci8",
+          "title": "nparks.gov.sg https://gardeningsg.nparks.gov.sg › page-index › edible-plants"
+        }
+      ],
+      "preview": "<!DOCTYPE html><html dir=\"ltr\" lang=\"en\" xml:lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:Web=\"http://schemas.live.com/Web/\"><script type=\"text/javascript\" nonce=\"mxhP9z5W77INfA3ooCnQWqrNin6HP+Chdb6io3S7HwE=\" >//<![CDATA[\r\nsi_ST=new Date\r\n//]]></script><head><!--pc--><title>&quot;cucumber farm&quot; &quot;NHNC 2026&quot; - Search</title><meta content=\"text/html; charset=utf-8\" http-equiv=\"content-type\" /><meta name=\"referrer\" content=\"origin-when-cross-origin\" /><meta property=\"og:description\" content=\"Intelligent search from Bing makes it easier to quickly find what you’re looking for and rewards you.\" /><meta property=\"og:site_name\" content=\"Bing\" /><meta property=\"og:title\" content=\"&quot;cucumber farm&quot; &quot;NHNC 2026&quot; - Bing\" /><meta property=\"og:url\" content=\"https://www.bing.com/search?q=&quot;cucumber+farm&quot;+&quot;NHNC+2026&quot;\" /><meta property=\"fb:app_id\" content=\"3732605936979161\" /><meta property=\"og:image\" content=\"http://www.bing.com/sa/simg/facebo"
+    },
+    {
+      "query": "\"cucumber farm\" \"NHNC 2026\"",
+      "engine": "brave",
+      "url": "https://search.brave.com/search?q=%22cucumber+farm%22+%22NHNC+2026%22&source=web",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "brave_04.html",
+      "flags": [],
+      "links": [
+        {
+          "url": "https://www.pickyourown.org/cucumber-farms/NC-cucumbers.php",
+          "title": "Pick your own pickyourown.org › cucumber-farms › NC-cucumbers.php 2026 North Carolina Cucumber U-Pick Farms and Orchards"
+        },
+        {
+          "url": "https://blog.ncagr.gov/2026/01/06/discovering-nc-agriculture-4/",
+          "title": "Ncagr blog.ncagr.gov › 2026 › 01 › 06 › discovering-nc-agriculture-4 Discovering NC Agriculture: Growing Cucumbers at Strickland Farming | In the Field"
+        },
+        {
+          "url": "https://www.agriculture.nh.gov/farms-businesses/agricultural-development/find-nh-agriculture/nh-farmstand-directory",
+          "title": "New Hampshire Department of Agriculture agriculture.nh.gov › farms-businesses › agricultural-development › find-nh-agriculture › nh-farmstand-directory NH Farmstand Directory | New Hampshire Departmen"
+        },
+        {
+          "url": "https://www.localharvest.org/manchester-nh/cucumber",
+          "title": "Local Harvest localharvest.org › manchester-nh › cucumber Manchester, NH - Farmers Markets / Family Farms / CSA / Organic ..."
+        },
+        {
+          "url": "https://www.pickyourown.org/cucumber-farms/NJ-cucumbers.php",
+          "title": "Pick your own pickyourown.org › cucumber-farms › NJ-cucumbers.php 2026 New Jersey Cucumber U-Pick Farms and Orchards"
+        },
+        {
+          "url": "https://mm.nh.gov/files/uploads/agriculture/documents/nh-farmers-market-directory-2026-summer.pdf",
+          "title": "Nh mm.nh.gov › files › uploads › agriculture › documents › nh-farmers-market-directory-2026-summer.pdf pdf 2 0 2 6 F a r m e r s ’ M a r k e t s P a g e | 1"
+        },
+        {
+          "url": "https://www.ncagr.gov/news/press-releases/2026/04/14/regional-interest-news-roundup-ncdacs",
+          "title": "North Carolina Agriculture ncagr.gov › news › press-releases › 2026 › 04 › 14 › regional-interest-news-roundup-ncdacs Regional interest news roundup from NCDA&CS | NC Agriculture"
+        },
+        {
+          "url": "https://www.mapquest.com/us/rhode-island/cucumber-hill-farm-264448196",
+          "title": "MapQuest mapquest.com › us › rhode-island › cucumber-hill-farm-264448196 Cucumber Hill Farm, 39 Cucumber Hill Rd, Foster, RI 02825, US - MapQuest"
+        },
+        {
+          "url": "https://ncfieldfamily.org/farm/farm-facts-cucumbers/",
+          "title": "North Carolina Field and Family ncfieldfamily.org › farm › farm-facts-cucumbers Farm Facts About Cucumbers"
+        },
+        {
+          "url": "https://www.pickyourown.org/cucumber-farms/IL-cucumbers.php",
+          "title": "Pick your own pickyourown.org › cucumber-farms › IL-cucumbers.php 2026 Illinois Cucumber U-Pick Farms and Orchards"
+        },
+        {
+          "url": "https://cucurbits.ces.ncsu.edu/",
+          "title": "Cucurbits cucurbits.ces.ncsu.edu Cucurbits | NC State Extension"
+        },
+        {
+          "url": "https://ncfieldfamily.org/farm/southeastern-north-carolina-thrives-on-cucumbers-and-pickles/",
+          "title": "North Carolina Field and Family ncfieldfamily.org › home › southeastern north carolina thrives on cucumbers and pickles Southeastern North Carolina Thrives on Cucumbers and Pickles"
+        }
+      ],
+      "preview": "<!doctype html>\n<html class=\"\" lang=\"en-us\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <!-- Register error handler before SvelteKit loads. See $lib/errorHandler/errorHandler.ts -->\n    <script nonce=\"eJitxgA4JWumYQ/uxOEp8w==\">\n      \"use strict\";(()=>{var s=e=>{var n,t;try{let r=e instanceof ErrorEvent?(n=e.error)!=null?n:\"\".concat(e.message,\" (\").concat(e.filename,\":\").concat(e.lineno,\":\").concat(e.colno,\")\"):e instanceof PromiseRejectionEvent?e.reason:e,i;if(r instanceof Error)i=(t=r.stack)!=null?t:\"\".concat(r.name,\": \").concat(r.message);else if(typeof r==\"string\")i=r;else try{i=JSON.stringify(r)}catch(o){i=String(r)}if(!i.includes(\"_app/immutable/\"))return;fetch(\"/api/metrics/serpkit-errors\",{method:\"POST\",keepalive:!0,headers:{\"Content-Type\":\"application/json\"},body:JSON.stringify({stack:i})})}catch(r){}};addEventListener(\"error\",s);addEventListener(\"unhandledrejection\",s);})();\n\n    </script>\n    <link href=\"https://cdn.search.brave.com\" rel=\"preconnect\" crossorigin=\"anonymous\" /"
+    },
+    {
+      "query": "\"cucumber farm\" \"NHNC 2026\"",
+      "engine": "mojeek",
+      "url": "https://www.mojeek.com/search?q=%22cucumber+farm%22+%22NHNC+2026%22",
+      "error": "<HTTPError 403: 'Forbidden'>"
+    },
+    {
+      "query": "\"cucumber farm\" \"viivie\"",
+      "engine": "bing",
+      "url": "https://www.bing.com/search?q=%22cucumber+farm%22+%22viivie%22",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "bing_06.html",
+      "flags": [],
+      "links": [
+        {
+          "url": "a1L2ltYWdlcy9zZWFyY2g_cT0lMjJjdWN1bWJlcitmYXJtJTIyKyUyMnZpaXZpZSUyMiZGT1JNPUhEUlNDMg",
+          "title": "Images"
+        },
+        {
+          "url": "a1L3ZpZGVvcy9zZWFyY2g_cT0lMjJjdWN1bWJlcitmYXJtJTIyKyUyMnZpaXZpZSUyMiZGT1JNPUhEUlNDMw",
+          "title": "Videos"
+        },
+        {
+          "url": "a1L21hcHM_cT0lMjJjdWN1bWJlcitmYXJtJTIyKyUyMnZpaXZpZSUyMiZGT1JNPUhEUlNDNA",
+          "title": "Maps"
+        },
+        {
+          "url": "a1L25ld3Mvc2VhcmNoP3E9JTIyY3VjdW1iZXIrZmFybSUyMislMjJ2aWl2aWUlMjImRk9STT1IRFJTQzY",
+          "title": "News"
+        },
+        {
+          "url": "a1L3RyYXZlbC9zZWFyY2g_cT0lMjJjdWN1bWJlcitmYXJtJTIyKyUyMnZpaXZpZSUyMiZtPWZsaWdodHMmRk9STT1GQlNDT1A",
+          "title": "Flights"
+        },
+        {
+          "url": "a1L3RyYXZlbC9zZWFyY2g_cT0lMjJjdWN1bWJlcitmYXJtJTIyKyUyMnZpaXZpZSUyMiZtPXRyYXZlbCZGT1JNPVRIU0NPUA",
+          "title": "Travel"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQ3VjdW1iZXI",
+          "title": "wikipedia.org https:// en.wikipedia.org › wiki › Cucumber"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9teWhlYWx0aG9wZWRpYS5jb20vY3VjdW1iZXItYmVuZWZpdHMtbnV0cml0aW9uLXNpZGUtZWZmZWN0cy11c2VzLw",
+          "title": "myhealthopedia.com https://myhealthopedia.com › cucumber -benefits-nutrition-side..."
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cuaGVhbHRobGluZS5jb20vbnV0cml0aW9uLzctaGVhbHRoLWJlbmVmaXRzLW9mLWN1Y3VtYmVy",
+          "title": "healthline.com https:// www.healthline.com › nutrition"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cudmVyeXdlbGxoZWFsdGguY29tL2N1Y3VtYmVyLTExNzI0MDk5",
+          "title": "verywellhealth.com https://www.verywellhealth.com"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9jdWN1bWJlci5pby8",
+          "title": "cucumber.io https:// cucumber .io"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9nYXJkZW5pbmdzZy5ucGFya3MuZ292LnNnL3BhZ2UtaW5kZXgvZWRpYmxlLXBsYW50cy9jdWN1bWJlci8",
+          "title": "nparks.gov.sg https://gardeningsg.nparks.gov.sg › page-index › edible-plants › cucumber"
+        }
+      ],
+      "preview": "<!DOCTYPE html><html dir=\"ltr\" lang=\"en\" xml:lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:Web=\"http://schemas.live.com/Web/\"><script type=\"text/javascript\" nonce=\"+O5fNV0VBe6HTpD/OY4B/1DLdC3VzXUMWk8YbqwScBU=\" >//<![CDATA[\r\nsi_ST=new Date\r\n//]]></script><head><!--pc--><title>&quot;cucumber farm&quot; &quot;viivie&quot; - Search</title><meta content=\"text/html; charset=utf-8\" http-equiv=\"content-type\" /><meta name=\"referrer\" content=\"origin-when-cross-origin\" /><meta property=\"og:description\" content=\"Intelligent search from Bing makes it easier to quickly find what you’re looking for and rewards you.\" /><meta property=\"og:site_name\" content=\"Bing\" /><meta property=\"og:title\" content=\"&quot;cucumber farm&quot; &quot;viivie&quot; - Bing\" /><meta property=\"og:url\" content=\"https://www.bing.com/search?q=&quot;cucumber+farm&quot;+&quot;viivie&quot;\" /><meta property=\"fb:app_id\" content=\"3732605936979161\" /><meta property=\"og:image\" content=\"http://www.bing.com/sa/simg/facebook_sharin"
+    },
+    {
+      "query": "\"cucumber farm\" \"viivie\"",
+      "engine": "brave",
+      "url": "https://search.brave.com/search?q=%22cucumber+farm%22+%22viivie%22&source=web",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "query": "\"cucumber farm\" \"viivie\"",
+      "engine": "mojeek",
+      "url": "https://www.mojeek.com/search?q=%22cucumber+farm%22+%22viivie%22",
+      "error": "<HTTPError 403: 'Forbidden'>"
+    },
+    {
+      "query": "\"flag-cucumber\" \"cucumber farm\"",
+      "engine": "bing",
+      "url": "https://www.bing.com/search?q=%22flag-cucumber%22+%22cucumber+farm%22",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "bing_09.html",
+      "flags": [],
+      "links": [
+        {
+          "url": "a1L2ltYWdlcy9zZWFyY2g_cT0lMjJmbGFnLWN1Y3VtYmVyJTIyKyUyMmN1Y3VtYmVyK2Zhcm0lMjImRk9STT1IRFJTQzI",
+          "title": "Images"
+        },
+        {
+          "url": "a1L3ZpZGVvcy9zZWFyY2g_cT0lMjJmbGFnLWN1Y3VtYmVyJTIyKyUyMmN1Y3VtYmVyK2Zhcm0lMjImRk9STT1IRFJTQzM",
+          "title": "Videos"
+        },
+        {
+          "url": "a1L21hcHM_cT0lMjJmbGFnLWN1Y3VtYmVyJTIyKyUyMmN1Y3VtYmVyK2Zhcm0lMjImRk9STT1IRFJTQzQ",
+          "title": "Maps"
+        },
+        {
+          "url": "a1L25ld3Mvc2VhcmNoP3E9JTIyZmxhZy1jdWN1bWJlciUyMislMjJjdWN1bWJlcitmYXJtJTIyJkZPUk09SERSU0M2",
+          "title": "News"
+        },
+        {
+          "url": "a1L3RyYXZlbC9zZWFyY2g_cT0lMjJmbGFnLWN1Y3VtYmVyJTIyKyUyMmN1Y3VtYmVyK2Zhcm0lMjImbT1mbGlnaHRzJkZPUk09RkJTQ09Q",
+          "title": "Flights"
+        },
+        {
+          "url": "a1L3RyYXZlbC9zZWFyY2g_cT0lMjJmbGFnLWN1Y3VtYmVyJTIyKyUyMmN1Y3VtYmVyK2Zhcm0lMjImbT10cmF2ZWwmRk9STT1USFNDT1A",
+          "title": "Travel"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9mbGFncGVkaWEubmV0L2luZGV4",
+          "title": "flagpedia.net https:// flag pedia.net › index"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvRmxhZ19vZl9TaW5nYXBvcmU",
+          "title": "wikipedia.org https:// en.wikipedia.org › wiki › Flag_of_Singapore"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cuY291bnRyeWZsYWdzLmNvbS9mbGFncy1vZi10aGUtd29ybGQv",
+          "title": "countryflags.com https://www.country flags .com › flags -of-the-world"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9nby5nb3Yuc2cvc2dmbGFncw",
+          "title": "go.gov.sg https://go.gov.sg › sg flags"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cuY2hhbm5lbG5ld3Nhc2lhLmNvbS9zaW5nYXBvcmUvbmRwLTIwMjYtc3RhdGUtZmxhZy1mbHlwYXN0LWthbGxhbmctYmFzaW4tYmVoaW5kLXNjZW5lcy02MjI5OTUx",
+          "title": "channelnewsasia.com https://www.channelnewsasia.com › singapore"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvRmxhZ19vZl90aGVfVW5pdGVkX1N0YXRlcw",
+          "title": "wikipedia.org https:// en.wikipedia.org › wiki › Flag_of_the_United_States"
+        }
+      ],
+      "preview": "<!DOCTYPE html><html dir=\"ltr\" lang=\"en\" xml:lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:Web=\"http://schemas.live.com/Web/\"><script type=\"text/javascript\" nonce=\"FjzXS2XuuAi6bxT57h8OcGFrbRehz/70gBnt5FiMMuo=\" >//<![CDATA[\r\nsi_ST=new Date\r\n//]]></script><head><!--pc--><title>&quot;flag-cucumber&quot; &quot;cucumber farm&quot; - Search</title><meta content=\"text/html; charset=utf-8\" http-equiv=\"content-type\" /><meta name=\"referrer\" content=\"origin-when-cross-origin\" /><meta property=\"og:description\" content=\"Intelligent search from Bing makes it easier to quickly find what you’re looking for and rewards you.\" /><meta property=\"og:site_name\" content=\"Bing\" /><meta property=\"og:title\" content=\"&quot;flag-cucumber&quot; &quot;cucumber farm&quot; - Bing\" /><meta property=\"og:url\" content=\"https://www.bing.com/search?q=&quot;flag-cucumber&quot;+&quot;cucumber+farm&quot;\" /><meta property=\"fb:app_id\" content=\"3732605936979161\" /><meta property=\"og:image\" content=\"http://www.bing.com/sa"
+    },
+    {
+      "query": "\"flag-cucumber\" \"cucumber farm\"",
+      "engine": "brave",
+      "url": "https://search.brave.com/search?q=%22flag-cucumber%22+%22cucumber+farm%22&source=web",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "query": "\"flag-cucumber\" \"cucumber farm\"",
+      "engine": "mojeek",
+      "url": "https://www.mojeek.com/search?q=%22flag-cucumber%22+%22cucumber+farm%22",
+      "error": "<HTTPError 403: 'Forbidden'>"
+    },
+    {
+      "query": "\"chal3.teagod.tech\" \"NHNC\"",
+      "engine": "bing",
+      "url": "https://www.bing.com/search?q=%22chal3.teagod.tech%22+%22NHNC%22",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "bing_12.html",
+      "flags": [],
+      "links": [
+        {
+          "url": "a1L2ltYWdlcy9zZWFyY2g_cT0lMjJjaGFsMy50ZWFnb2QudGVjaCUyMislMjJOSE5DJTIyJkZPUk09SERSU0My",
+          "title": "Images"
+        },
+        {
+          "url": "a1L3ZpZGVvcy9zZWFyY2g_cT0lMjJjaGFsMy50ZWFnb2QudGVjaCUyMislMjJOSE5DJTIyJkZPUk09SERSU0Mz",
+          "title": "Videos"
+        },
+        {
+          "url": "a1L21hcHM_cT0lMjJjaGFsMy50ZWFnb2QudGVjaCUyMislMjJOSE5DJTIyJkZPUk09SERSU0M0",
+          "title": "Maps"
+        },
+        {
+          "url": "a1L25ld3Mvc2VhcmNoP3E9JTIyY2hhbDMudGVhZ29kLnRlY2glMjIrJTIyTkhOQyUyMiZGT1JNPUhEUlNDNg",
+          "title": "News"
+        },
+        {
+          "url": "a1L3RyYXZlbC9zZWFyY2g_cT0lMjJjaGFsMy50ZWFnb2QudGVjaCUyMislMjJOSE5DJTIyJm09ZmxpZ2h0cyZGT1JNPUZCU0NPUA",
+          "title": "Flights"
+        },
+        {
+          "url": "a1L3RyYXZlbC9zZWFyY2g_cT0lMjJjaGFsMy50ZWFnb2QudGVjaCUyMislMjJOSE5DJTIyJm09dHJhdmVsJkZPUk09VEhTQ09Q",
+          "title": "Travel"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cueWFob28uY28uanAv",
+          "title": "yahoo.co.jp https://www. yahoo .co.jp"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cueWFob28uY29tLw",
+          "title": "yahoo.com https://www. yahoo .com"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9zdXBwb3J0LnlhaG9vLW5ldC5qcC9zLw",
+          "title": "yahoo-net.jp https://support. yahoo -net.jp"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9wbGF5Lmdvb2dsZS5jb20vc3RvcmUvYXBwcy9kZXRhaWxzP2lkPWpwLmNvLnlhaG9vLmFuZHJvaWQueWp0b3AmaGw9amE",
+          "title": "google.com https://play.google.com"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9qYS53aWtpcGVkaWEub3JnL3dpa2kvWWFob28",
+          "title": "wikipedia.org https://ja.wikipedia.org"
+        },
+        {
+          "url": "a1aHR0cHM6Ly94LmNvbS9ZYWhvb19KQVBBTl9QUg",
+          "title": "x.com https://x.com"
+        }
+      ],
+      "preview": "<!DOCTYPE html><html dir=\"ltr\" lang=\"en\" xml:lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:Web=\"http://schemas.live.com/Web/\"><script type=\"text/javascript\" nonce=\"oNWS5kRGZh4WNgyJ2VcjuWuwURivRoPb/ig90ERWndo=\" >//<![CDATA[\r\nsi_ST=new Date\r\n//]]></script><head><!--pc--><title>&quot;chal3.teagod.tech&quot; &quot;NHNC&quot; - Search</title><meta content=\"text/html; charset=utf-8\" http-equiv=\"content-type\" /><meta name=\"referrer\" content=\"origin-when-cross-origin\" /><meta property=\"og:description\" content=\"Intelligent search from Bing makes it easier to quickly find what you’re looking for and rewards you.\" /><meta property=\"og:site_name\" content=\"Bing\" /><meta property=\"og:title\" content=\"&quot;chal3.teagod.tech&quot; &quot;NHNC&quot; - Bing\" /><meta property=\"og:url\" content=\"https://www.bing.com/search?q=&quot;chal3.teagod.tech&quot;+&quot;NHNC&quot;\" /><meta property=\"fb:app_id\" content=\"3732605936979161\" /><meta property=\"og:image\" content=\"http://www.bing.com/sa/simg/facebook_"
+    },
+    {
+      "query": "\"chal3.teagod.tech\" \"NHNC\"",
+      "engine": "brave",
+      "url": "https://search.brave.com/search?q=%22chal3.teagod.tech%22+%22NHNC%22&source=web",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "brave_13.html",
+      "flags": [
+        "NHNC{ .* }",
+        "NHNC{ .* }"
+      ],
+      "links": [
+        {
+          "url": "https://www.nslookup.io/domains/easylist.to/dns-records/",
+          "title": "Nslookup nslookup.io › domains › easylist.to › dns-records DNS records for easylist.to."
+        },
+        {
+          "url": "https://www.nslookup.io/txt-lookup/",
+          "title": "TXT Lookup"
+        },
+        {
+          "url": "https://www.nslookup.io/dns-checker/",
+          "title": "DNS Checker"
+        },
+        {
+          "url": "https://www.nslookup.io/reverse-ip-lookup/",
+          "title": "Reverse IP Lookup"
+        },
+        {
+          "url": "https://www.nslookup.io/website-to-ip-lookup/",
+          "title": "Website to IP Lookup"
+        },
+        {
+          "url": "https://lichess.org/@/TeaGod",
+          "title": "Lichess lichess.org › @ › TeaGod TeaGod : Activity • lichess.org"
+        },
+        {
+          "url": "https://github.com/fkt/36c3-junior-ctf-pub/tree/master/chal3",
+          "title": "GitHub github.com › fkt › 36c3-junior-ctf-pub › tree › master › chal3 36c3-junior-ctf-pub/chal3 at master · fkt/36c3-junior-ctf-pub"
+        },
+        {
+          "url": "https://leadiq.com/c/nhn-global/5a1da9ce23000053009e281c",
+          "title": "leadiq.com leadiq.com › c › nhn-global › 5a1da9ce23000053009e281c NHN Global Company Overview, Contact Details & Competitors | LeadIQ"
+        },
+        {
+          "url": "https://nhnc.ic3dt3a.org/",
+          "title": "Ic3dt3a nhnc.ic3dt3a.org No Hack No CTF 2026"
+        },
+        {
+          "url": "https://www.linkedin.com/company/nhn-techchorus/",
+          "title": "LinkedIn linkedin.com › company › nhn-techchorus NHN Techchorus | LinkedIn"
+        },
+        {
+          "url": "https://www.instagram.com/nhtechalliance/",
+          "title": "Instagram instagram.com › nhtechalliance NH Tech Alliance (@nhtechalliance) • Instagram photos and videos"
+        },
+        {
+          "url": "https://nhtechalliance.org/",
+          "title": "Nhtechalliance nhtechalliance.org › home Welcome to New Hampshire Tech Alliance"
+        }
+      ],
+      "preview": "<!doctype html>\n<html class=\"\" lang=\"en-us\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <!-- Register error handler before SvelteKit loads. See $lib/errorHandler/errorHandler.ts -->\n    <script nonce=\"ppAaTnsNrRgn1wrsI1UkUA==\">\n      \"use strict\";(()=>{var s=e=>{var n,t;try{let r=e instanceof ErrorEvent?(n=e.error)!=null?n:\"\".concat(e.message,\" (\").concat(e.filename,\":\").concat(e.lineno,\":\").concat(e.colno,\")\"):e instanceof PromiseRejectionEvent?e.reason:e,i;if(r instanceof Error)i=(t=r.stack)!=null?t:\"\".concat(r.name,\": \").concat(r.message);else if(typeof r==\"string\")i=r;else try{i=JSON.stringify(r)}catch(o){i=String(r)}if(!i.includes(\"_app/immutable/\"))return;fetch(\"/api/metrics/serpkit-errors\",{method:\"POST\",keepalive:!0,headers:{\"Content-Type\":\"application/json\"},body:JSON.stringify({stack:i})})}catch(r){}};addEventListener(\"error\",s);addEventListener(\"unhandledrejection\",s);})();\n\n    </script>\n    <link href=\"https://cdn.search.brave.com\" rel=\"preconnect\" crossorigin=\"anonymous\" /"
+    },
+    {
+      "query": "\"chal3.teagod.tech\" \"NHNC\"",
+      "engine": "mojeek",
+      "url": "https://www.mojeek.com/search?q=%22chal3.teagod.tech%22+%22NHNC%22",
+      "error": "<HTTPError 403: 'Forbidden'>"
+    },
+    {
+      "query": "\"神秘功能的金色小黃瓜\"",
+      "engine": "bing",
+      "url": "https://www.bing.com/search?q=%22%E7%A5%9E%E7%A7%98%E5%8A%9F%E8%83%BD%E7%9A%84%E9%87%91%E8%89%B2%E5%B0%8F%E9%BB%83%E7%93%9C%22",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "bing_15.html",
+      "flags": [],
+      "links": [
+        {
+          "url": "a1L2ltYWdlcy9zZWFyY2g_cT0lMjIlZTclYTUlOWUlZTclYTclOTglZTUlOGElOWYlZTglODMlYmQlZTclOWElODQlZTklODclOTElZTglODklYjIlZTUlYjAlOGYlZTklYmIlODMlZTclOTMlOWMlMjImRk9STT1IRFJTQzI",
+          "title": "Images"
+        },
+        {
+          "url": "a1L3ZpZGVvcy9zZWFyY2g_cT0lMjIlZTclYTUlOWUlZTclYTclOTglZTUlOGElOWYlZTglODMlYmQlZTclOWElODQlZTklODclOTElZTglODklYjIlZTUlYjAlOGYlZTklYmIlODMlZTclOTMlOWMlMjImRk9STT1IRFJTQzM",
+          "title": "Videos"
+        },
+        {
+          "url": "a1L21hcHM_cT0lMjIlZTclYTUlOWUlZTclYTclOTglZTUlOGElOWYlZTglODMlYmQlZTclOWElODQlZTklODclOTElZTglODklYjIlZTUlYjAlOGYlZTklYmIlODMlZTclOTMlOWMlMjImRk9STT1IRFJTQzQ",
+          "title": "Maps"
+        },
+        {
+          "url": "a1L25ld3Mvc2VhcmNoP3E9JTIyJWU3JWE1JTllJWU3JWE3JTk4JWU1JThhJTlmJWU4JTgzJWJkJWU3JTlhJTg0JWU5JTg3JTkxJWU4JTg5JWIyJWU1JWIwJThmJWU5JWJiJTgzJWU3JTkzJTljJTIyJkZPUk09SERSU0M2",
+          "title": "News"
+        },
+        {
+          "url": "a1L3RyYXZlbC9zZWFyY2g_cT0lMjIlZTclYTUlOWUlZTclYTclOTglZTUlOGElOWYlZTglODMlYmQlZTclOWElODQlZTklODclOTElZTglODklYjIlZTUlYjAlOGYlZTklYmIlODMlZTclOTMlOWMlMjImbT1mbGlnaHRzJkZPUk09RkJTQ09Q",
+          "title": "Flights"
+        },
+        {
+          "url": "a1L3RyYXZlbC9zZWFyY2g_cT0lMjIlZTclYTUlOWUlZTclYTclOTglZTUlOGElOWYlZTglODMlYmQlZTclOWElODQlZTklODclOTElZTglODklYjIlZTUlYjAlOGYlZTklYmIlODMlZTclOTMlOWMlMjImbT10cmF2ZWwmRk9STT1USFNDT1A",
+          "title": "Travel"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9zdXBwb3J0Lmdvb2dsZS5jb20veW91dHViZS9hbnN3ZXIvMTc0MDg0P2hsPWVuJmNvPUdFTklFLlBsYXRmb3JtJTNERGVza3RvcA",
+          "title": "google.com https://support.google.com › youtube › answer"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9zdXBwb3J0Lmdvb2dsZS5jb20veW91dHViZS9hbnN3ZXIvNzI4NTc_aGw9ZW4",
+          "title": "google.com https://support.google.com › youtube › answer"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cuemhpaHUuY29tL3F1ZXN0aW9uLzE5NDU2MjkwNjgyNDM0ODExODA",
+          "title": "zhihu.com https://www.zhihu.com › question"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cuemhpaHUuY29tL3F1ZXN0aW9uLzE5MDMyMzE3NzU5ODA5MTMwNTE",
+          "title": "zhihu.com https://www.zhihu.com › question"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9zdXBwb3J0Lmdvb2dsZS5jb20veW91dHViZS9hbnN3ZXIvMTcxNjY0P2hsPWVu",
+          "title": "google.com https://support.google.com › youtube › answer"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cuemhpaHUuY29tL3F1ZXN0aW9uLzE5NzM5OTA3",
+          "title": "zhihu.com https://www.zhihu.com › question"
+        }
+      ],
+      "preview": "<!DOCTYPE html><html dir=\"ltr\" lang=\"en\" xml:lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:Web=\"http://schemas.live.com/Web/\"><script type=\"text/javascript\" nonce=\"4oNDh0UyWwKncKPvOg7YS72PuRpZ3qY7ASWMzoGdaRs=\" >//<![CDATA[\r\nsi_ST=new Date\r\n//]]></script><head><!--pc--><title>&quot;神秘功能的金色小黃瓜&quot; - Search</title><meta content=\"text/html; charset=utf-8\" http-equiv=\"content-type\" /><meta name=\"referrer\" content=\"origin-when-cross-origin\" /><meta property=\"og:description\" content=\"Intelligent search from Bing makes it easier to quickly find what you’re looking for and rewards you.\" /><meta property=\"og:site_name\" content=\"Bing\" /><meta property=\"og:title\" content=\"&quot;神秘功能的金色小黃瓜&quot; - Bing\" /><meta property=\"og:url\" content=\"https://www.bing.com/search?q=&quot;神秘功能的金色小黃瓜&quot;\" /><meta property=\"fb:app_id\" content=\"3732605936979161\" /><meta property=\"og:image\" content=\"http://www.bing.com/sa/simg/facebook_sharing_5.png\" /><meta property=\"og:type\" content=\"website\" /><meta prop"
+    },
+    {
+      "query": "\"神秘功能的金色小黃瓜\"",
+      "engine": "brave",
+      "url": "https://search.brave.com/search?q=%22%E7%A5%9E%E7%A7%98%E5%8A%9F%E8%83%BD%E7%9A%84%E9%87%91%E8%89%B2%E5%B0%8F%E9%BB%83%E7%93%9C%22&source=web",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "query": "\"神秘功能的金色小黃瓜\"",
+      "engine": "mojeek",
+      "url": "https://www.mojeek.com/search?q=%22%E7%A5%9E%E7%A7%98%E5%8A%9F%E8%83%BD%E7%9A%84%E9%87%91%E8%89%B2%E5%B0%8F%E9%BB%83%E7%93%9C%22",
+      "error": "<HTTPError 403: 'Forbidden'>"
+    },
+    {
+      "query": "\"I love Mutsumi\" \"cucumber farm\"",
+      "engine": "bing",
+      "url": "https://www.bing.com/search?q=%22I+love+Mutsumi%22+%22cucumber+farm%22",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "bing_18.html",
+      "flags": [],
+      "links": [
+        {
+          "url": "a1L2ltYWdlcy9zZWFyY2g_cT0lMjJJK2xvdmUrTXV0c3VtaSUyMislMjJjdWN1bWJlcitmYXJtJTIyJkZPUk09SERSU0My",
+          "title": "Images"
+        },
+        {
+          "url": "a1L3ZpZGVvcy9zZWFyY2g_cT0lMjJJK2xvdmUrTXV0c3VtaSUyMislMjJjdWN1bWJlcitmYXJtJTIyJkZPUk09SERSU0Mz",
+          "title": "Videos"
+        },
+        {
+          "url": "a1L21hcHM_cT0lMjJJK2xvdmUrTXV0c3VtaSUyMislMjJjdWN1bWJlcitmYXJtJTIyJkZPUk09SERSU0M0",
+          "title": "Maps"
+        },
+        {
+          "url": "a1L25ld3Mvc2VhcmNoP3E9JTIySStsb3ZlK011dHN1bWklMjIrJTIyY3VjdW1iZXIrZmFybSUyMiZGT1JNPUhEUlNDNg",
+          "title": "News"
+        },
+        {
+          "url": "a1L3RyYXZlbC9zZWFyY2g_cT0lMjJJK2xvdmUrTXV0c3VtaSUyMislMjJjdWN1bWJlcitmYXJtJTIyJm09ZmxpZ2h0cyZGT1JNPUZCU0NPUA",
+          "title": "Flights"
+        },
+        {
+          "url": "a1L3RyYXZlbC9zZWFyY2g_cT0lMjJJK2xvdmUrTXV0c3VtaSUyMislMjJjdWN1bWJlcitmYXJtJTIyJm09dHJhdmVsJkZPUk09VEhTQ09Q",
+          "title": "Travel"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS8",
+          "title": "instagram.com https://www.instagram.com"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvJUMzJThE",
+          "title": "wikipedia.org https:// en.wikipedia.org › wiki"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvJUMzJThG",
+          "title": "wikipedia.org https:// en.wikipedia.org › wiki"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9pbnN0YWdyYW0v",
+          "title": "instagram.com https://www. instagram .com › instagram"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9pbGlmZWhhY2tzLmNvbS9pLXdpdGgtYWNjZW50Lw",
+          "title": "ilifehacks.com https:// i lifehacks.com › i -with-accent"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cuaWxpZ2h0c2luZ2Fwb3JlLmdvdi5zZy8",
+          "title": "ilightsingapore.gov.sg https://www. i lightsingapore.gov.sg"
+        }
+      ],
+      "preview": "<!DOCTYPE html><html dir=\"ltr\" lang=\"en\" xml:lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:Web=\"http://schemas.live.com/Web/\"><script type=\"text/javascript\" nonce=\"FgMaouGJaHeC9W+vfd5X6qnkWQi8pkMv5ICXhGEBl1U=\" >//<![CDATA[\r\nsi_ST=new Date\r\n//]]></script><head><!--pc--><title>&quot;I love Mutsumi&quot; &quot;cucumber farm&quot; - Search</title><meta content=\"text/html; charset=utf-8\" http-equiv=\"content-type\" /><meta name=\"referrer\" content=\"origin-when-cross-origin\" /><meta property=\"og:description\" content=\"Intelligent search from Bing makes it easier to quickly find what you’re looking for and rewards you.\" /><meta property=\"og:site_name\" content=\"Bing\" /><meta property=\"og:title\" content=\"&quot;I love Mutsumi&quot; &quot;cucumber farm&quot; - Bing\" /><meta property=\"og:url\" content=\"https://www.bing.com/search?q=&quot;I+love+Mutsumi&quot;+&quot;cucumber+farm&quot;\" /><meta property=\"fb:app_id\" content=\"3732605936979161\" /><meta property=\"og:image\" content=\"http://www.bing.com"
+    },
+    {
+      "query": "\"I love Mutsumi\" \"cucumber farm\"",
+      "engine": "brave",
+      "url": "https://search.brave.com/search?q=%22I+love+Mutsumi%22+%22cucumber+farm%22&source=web",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "brave_19.html",
+      "flags": [],
+      "links": [
+        {
+          "url": "https://www.reddit.com/r/BanGDream/comments/176z0h3/why_mutsumi_likes_cucumbers/",
+          "title": "Reddit reddit.com › r/bangdream › why mutsumi likes cucumbers? r/BanGDream on Reddit: Why Mutsumi likes cucumbers?"
+        },
+        {
+          "url": "https://bandori.fandom.com/wiki/Wakaba_Mutsumi",
+          "title": "Fandom bandori.fandom.com › wiki › Wakaba_Mutsumi Wakaba Mutsumi | BanG Dream! Wikia | Fandom"
+        },
+        {
+          "url": "https://bandori.miraheze.org/wiki/Wakaba_Mutsumi",
+          "title": "BanG Dream! Wiki bandori.miraheze.org › wiki › Wakaba_Mutsumi Wakaba Mutsumi - BanG Dream! Wiki"
+        },
+        {
+          "url": "https://www.tiktok.com/@iammutsumino1fan_fightme/video/7458324313196825872",
+          "title": "TikTok tiktok.com › @iammutsumino1fan_fightme › video › 7458324313196825872 • #MUTSUMIWAKABA •| I love this little cutie cucumber so much.. 😖💗#bandori #bandoriedit #avemujica #fyp #edit #mutsumi | Tik"
+        },
+        {
+          "url": "https://www.reddit.com/r/BanGDream/comments/166c5mo/bang_dream_its_mygo_episode_12_discussion/",
+          "title": "Reddit reddit.com › r/bangdream › 「bang dream! it's mygo!!!!!」 episode 12 discussion megathread! r/BanGDream on Reddit: 「BanG Dream! It's MyGO!!!!!」 Episode 12 Discussion Megathread!"
+        },
+        {
+          "url": "https://en.namu.wiki/w/%EC%99%80%EC%B9%B4%EB%B0%94%20%EB%AC%B4%EC%B8%A0%EB%AF%B8",
+          "title": "NamuWiki en.namu.wiki › w › 와카바 무츠미 Mutsumi Wakaba - NamuWiki"
+        },
+        {
+          "url": "https://xenodude.com/2025/04/25/bang-dream-its-mygo-ep-12/",
+          "title": "Xenodude xenodude.com › 2025 › 04 › 25 › bang-dream-its-mygo-ep-12 BanG Dream! It's MyGO!!!!! – Ep. 12 - Xenodude Scribbles"
+        },
+        {
+          "url": "https://www.reddit.com/r/BanGDream/comments/1axp61a/everything_good_about_43_mutsumi_wakaba_post/",
+          "title": "Reddit reddit.com › r/bangdream › everything good about (#43): mutsumi wakaba (post where you say nice things about bandori girls and show appreciation for them) r/BanGDream on Reddit: Everything good"
+        },
+        {
+          "url": "https://www.nexusmods.com/stardewvalley/mods/39202",
+          "title": "Nexus Mods nexusmods.com › stardewvalley › mods › 39202 Wakaba Mutsumi (Cucumber Girl) - English Translation at Stardew Valley Nexus - Mods and community"
+        },
+        {
+          "url": "https://www.facebook.com/groups/bdbandposting/posts/1688748568746642/",
+          "title": "Facebook facebook.com › groups › bdbandposting › posts › 1688748568746642 IYFYK 2: Mutsumi's Cucumber https://x(. )com/ssami0617/ ..."
+        },
+        {
+          "url": "https://imgur.com/a/mutsumis-cucumber-tIys3hr",
+          "title": "Imgur imgur.com › a › mutsumis-cucumber-tIys3hr Mutsumi's cucumber - Album on Imgur"
+        },
+        {
+          "url": "https://x.com/CucumberMutsumi/status/1875734735852589524",
+          "title": "X x.com › CucumberMutsumi › status › 1875734735852589524 Wakaba Mutsumi on X: \"a cucumber is unable to survive during the harsh winter months. When will you Lend me your warmth ?\" / X"
+        }
+      ],
+      "preview": "<!doctype html>\n<html class=\"\" lang=\"en-us\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <!-- Register error handler before SvelteKit loads. See $lib/errorHandler/errorHandler.ts -->\n    <script nonce=\"ojk4K+Ar43ZjoYMKmIlr8g==\">\n      \"use strict\";(()=>{var s=e=>{var n,t;try{let r=e instanceof ErrorEvent?(n=e.error)!=null?n:\"\".concat(e.message,\" (\").concat(e.filename,\":\").concat(e.lineno,\":\").concat(e.colno,\")\"):e instanceof PromiseRejectionEvent?e.reason:e,i;if(r instanceof Error)i=(t=r.stack)!=null?t:\"\".concat(r.name,\": \").concat(r.message);else if(typeof r==\"string\")i=r;else try{i=JSON.stringify(r)}catch(o){i=String(r)}if(!i.includes(\"_app/immutable/\"))return;fetch(\"/api/metrics/serpkit-errors\",{method:\"POST\",keepalive:!0,headers:{\"Content-Type\":\"application/json\"},body:JSON.stringify({stack:i})})}catch(r){}};addEventListener(\"error\",s);addEventListener(\"unhandledrejection\",s);})();\n\n    </script>\n    <link href=\"https://cdn.search.brave.com\" rel=\"preconnect\" crossorigin=\"anonymous\" /"
+    },
+    {
+      "query": "\"I love Mutsumi\" \"cucumber farm\"",
+      "engine": "mojeek",
+      "url": "https://www.mojeek.com/search?q=%22I+love+Mutsumi%22+%22cucumber+farm%22",
+      "error": "<HTTPError 403: 'Forbidden'>"
+    },
+    {
+      "query": "\"NHNC{\". \"cucumber\"",
+      "engine": "bing",
+      "url": "https://www.bing.com/search?q=%22NHNC%7B%22.+%22cucumber%22",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "raw_file": "bing_21.html",
+      "flags": [],
+      "links": [
+        {
+          "url": "a1L2ltYWdlcy9zZWFyY2g_cT0lMjJOSE5DJTdiJTIyLislMjJjdWN1bWJlciUyMiZGT1JNPUhEUlNDMg",
+          "title": "Images"
+        },
+        {
+          "url": "a1L3ZpZGVvcy9zZWFyY2g_cT0lMjJOSE5DJTdiJTIyLislMjJjdWN1bWJlciUyMiZGT1JNPUhEUlNDMw",
+          "title": "Videos"
+        },
+        {
+          "url": "a1L21hcHM_cT0lMjJOSE5DJTdiJTIyLislMjJjdWN1bWJlciUyMiZGT1JNPUhEUlNDNA",
+          "title": "Maps"
+        },
+        {
+          "url": "a1L25ld3Mvc2VhcmNoP3E9JTIyTkhOQyU3YiUyMi4rJTIyY3VjdW1iZXIlMjImRk9STT1IRFJTQzY",
+          "title": "News"
+        },
+        {
+          "url": "a1L3RyYXZlbC9zZWFyY2g_cT0lMjJOSE5DJTdiJTIyLislMjJjdWN1bWJlciUyMiZtPWZsaWdodHMmRk9STT1GQlNDT1A",
+          "title": "Flights"
+        },
+        {
+          "url": "a1L3RyYXZlbC9zZWFyY2g_cT0lMjJOSE5DJTdiJTIyLislMjJjdWN1bWJlciUyMiZtPXRyYXZlbCZGT1JNPVRIU0NPUA",
+          "title": "Travel"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9lbi11cz9tc29ja2lkPTJlZmFhZTQ5ZTk3YjY1NjUwYzBmYjljNGU4ZWY2NGZi",
+          "title": "microsoft.com https:// www.microsoft.com › en"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9hY2NvdW50Lm1pY3Jvc29mdC5jb20vYWNjb3VudA",
+          "title": "microsoft.com https://account. microsoft .com › account"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cub2ZmaWNlLmNvbS8",
+          "title": "office.com https:// www.office.com"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvTWljcm9zb2Z0",
+          "title": "wikipedia.org https:// en.wikipedia.org › wiki › Microsoft"
+        },
+        {
+          "url": "a1aHR0cHM6Ly9zaWdudXAubGl2ZS5jb20v",
+          "title": "live.com https:// signup.live.com"
+        },
+        {
+          "url": "a1aHR0cHM6Ly93d3cub3V0bG9vay5jb20v",
+          "title": "outlook.com https:// www.outlook.com"
+        }
+      ],
+      "preview": "<!DOCTYPE html><html dir=\"ltr\" lang=\"en\" xml:lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:Web=\"http://schemas.live.com/Web/\"><script type=\"text/javascript\" nonce=\"gaxXxN6ItKUMO9Cr54GZI8daHMGuvsCfP/A6p6de7hE=\" >//<![CDATA[\r\nsi_ST=new Date\r\n//]]></script><head><!--pc--><title>&quot;NHNC{&quot;. &quot;cucumber&quot; - Search</title><meta content=\"text/html; charset=utf-8\" http-equiv=\"content-type\" /><meta name=\"referrer\" content=\"origin-when-cross-origin\" /><meta property=\"og:description\" content=\"Intelligent search from Bing makes it easier to quickly find what you’re looking for and rewards you.\" /><meta property=\"og:site_name\" content=\"Bing\" /><meta property=\"og:title\" content=\"&quot;NHNC{&quot;. &quot;cucumber&quot; - Bing\" /><meta property=\"og:url\" content=\"https://www.bing.com/search?q=&quot;NHNC{&quot;.+&quot;cucumber&quot;\" /><meta property=\"fb:app_id\" content=\"3732605936979161\" /><meta property=\"og:image\" content=\"http://www.bing.com/sa/simg/facebook_sharing_5.png\" /><met"
+    },
+    {
+      "query": "\"NHNC{\". \"cucumber\"",
+      "engine": "brave",
+      "url": "https://search.brave.com/search?q=%22NHNC%7B%22.+%22cucumber%22&source=web",
+      "error": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+      "query": "\"NHNC{\". \"cucumber\"",
+      "engine": "mojeek",
+      "url": "https://www.mojeek.com/search?q=%22NHNC%7B%22.+%22cucumber%22",
+      "error": "<HTTPError 403: 'Forbidden'>"
+    }
+  ],
+  "flags": [
+    "NHNC{ .* }"
+  ]
+}

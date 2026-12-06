@@ -1,0 +1,234 @@
+{
+  "catalog": "/work/handout/captured-live/api_state.json",
+  "start_cucumbers_after_WELCOME": 10000.0,
+  "greedy_steps": 19,
+  "greedy_final_state": {
+    "cucumbers": 8.289506918402868,
+    "upgrades": {
+      "sprinkler": 12,
+      "basket": 1,
+      "gloves": 1,
+      "seed-pouch": 2
+    },
+    "badges": {
+      "water-badge": 3
+    },
+    "perClick": 5.0,
+    "cps": 63.6,
+    "totalUpgrades": 16,
+    "totalBadgeLevels": 3
+  },
+  "last_20_buys": [
+    {
+      "step": 0,
+      "kind": "badge",
+      "id": "water-badge",
+      "cost": 180.0,
+      "score": 40.0,
+      "cucumbers_after": 9820.0,
+      "cps_after": 0.0,
+      "perClick_after": 1.0
+    },
+    {
+      "step": 1,
+      "kind": "upgrade",
+      "id": "sprinkler",
+      "cost": 220.0,
+      "score": 187.5,
+      "cucumbers_after": 9600.0,
+      "cps_after": 3.75,
+      "perClick_after": 1.0
+    },
+    {
+      "step": 2,
+      "kind": "upgrade",
+      "id": "sprinkler",
+      "cost": 264.0,
+      "score": 187.5,
+      "cucumbers_after": 9336.0,
+      "cps_after": 7.5,
+      "perClick_after": 1.0
+    },
+    {
+      "step": 3,
+      "kind": "upgrade",
+      "id": "sprinkler",
+      "cost": 316.8,
+      "score": 187.5,
+      "cucumbers_after": 9019.2,
+      "cps_after": 11.25,
+      "perClick_after": 1.0
+    },
+    {
+      "step": 4,
+      "kind": "upgrade",
+      "id": "sprinkler",
+      "cost": 380.15999999999997,
+      "score": 187.5,
+      "cucumbers_after": 8639.04,
+      "cps_after": 15.0,
+      "perClick_after": 1.0
+    },
+    {
+      "step": 5,
+      "kind": "upgrade",
+      "id": "sprinkler",
+      "cost": 456.19199999999995,
+      "score": 187.5,
+      "cucumbers_after": 8182.848000000001,
+      "cps_after": 18.75,
+      "perClick_after": 1.0
+    },
+    {
+      "step": 6,
+      "kind": "upgrade",
+      "id": "sprinkler",
+      "cost": 547.4303999999998,
+      "score": 187.5,
+      "cucumbers_after": 7635.417600000001,
+      "cps_after": 22.5,
+      "perClick_after": 1.0
+    },
+    {
+      "step": 7,
+      "kind": "upgrade",
+      "id": "sprinkler",
+      "cost": 656.9164799999999,
+      "score": 187.5,
+      "cucumbers_after": 6978.501120000001,
+      "cps_after": 26.25,
+      "perClick_after": 1.0
+    },
+    {
+      "step": 8,
+      "kind": "upgrade",
+      "id": "sprinkler",
+      "cost": 788.2997759999998,
+      "score": 187.5,
+      "cucumbers_after": 6190.201344000001,
+      "cps_after": 30.0,
+      "perClick_after": 1.0
+    },
+    {
+      "step": 9,
+      "kind": "upgrade",
+      "id": "sprinkler",
+      "cost": 945.9597311999996,
+      "score": 187.5,
+      "cucumbers_after": 5244.241612800001,
+      "cps_after": 33.75,
+      "perClick_after": 1.0
+    },
+    {
+      "step": 10,
+      "kind": "upgrade",
+      "id": "sprinkler",
+      "cost": 1135.1516774399997,
+      "score": 187.5,
+      "cucumbers_after": 4109.089935360002,
+      "cps_after": 37.5,
+      "perClick_after": 1.0
+    },
+    {
+      "step": 11,
+      "kind": "upgrade",
+      "id": "sprinkler",
+      "cost": 1362.1820129279995,
+      "score": 187.5,
+      "cucumbers_after": 2746.907922432002,
+      "cps_after": 41.25,
+      "perClick_after": 1.0
+    },
+    {
+      "step": 12,
+      "kind": "upgrade",
+      "id": "sprinkler",
+      "cost": 1634.6184155135993,
+      "score": 187.5,
+      "cucumbers_after": 1112.2895069184028,
+      "cps_after": 45.0,
+      "perClick_after": 1.0
+    },
+    {
+      "step": 13,
+      "kind": "badge",
+      "id": "water-badge",
+      "cost": 342.0,
+      "score": 150.0,
+      "cucumbers_after": 770.2895069184028,
+      "cps_after": 54.0,
+      "perClick_after": 1.0
+    },
+    {
+      "step": 14,
+      "kind": "badge",
+      "id": "water-badge",
+      "cost": 649.8,
+      "score": 150.0,
+      "cucumbers_after": 120.48950691840287,
+      "cps_after": 63.0,
+      "perClick_after": 1.0
+    },
+    {
+      "step": 15,
+      "kind": "upgrade",
+      "id": "basket",
+      "cost": 60.0,
+      "score": 30.0,
+      "cucumbers_after": 60.48950691840287,
+      "cps_after": 63.6,
+      "perClick_after": 1.0
+    },
+    {
+      "step": 16,
+      "kind": "upgrade",
+      "id": "gloves",
+      "cost": 35.0,
+      "score": 2.0,
+      "cucumbers_after": 25.489506918402867,
+      "cps_after": 63.6,
+      "perClick_after": 3.0
+    },
+    {
+      "step": 17,
+      "kind": "upgrade",
+      "id": "seed-pouch",
+      "cost": 8.0,
+      "score": 1.0,
+      "cucumbers_after": 17.489506918402867,
+      "cps_after": 63.6,
+      "perClick_after": 4.0
+    },
+    {
+      "step": 18,
+      "kind": "upgrade",
+      "id": "seed-pouch",
+      "cost": 9.2,
+      "score": 1.0,
+      "cucumbers_after": 8.289506918402868,
+      "cps_after": 63.6,
+      "perClick_after": 5.0
+    }
+  ],
+  "flag_cost_as_float": 1e+20,
+  "max_float": 1.7976931348623157e+308,
+  "boom_multiplier": 10.0,
+  "rain_multiplier": 2.0,
+  "compound_multiplier_if_persisted": 20.0,
+  "wait_seconds": 3.0,
+  "cycles_to_flag_credit_if_stored_cps_multiplies_each_cycle": 14,
+  "cycles_to_float_overflow_if_stored_cps_multiplies_each_cycle": 236,
+  "request_shape_if_bug_exists": [
+    "GET /api/state",
+    "POST /api/redeem-code {code: WELCOME}",
+    "buy affordable CPS upgrades/badges until cps > 0",
+    "repeat: POST /api/trigger-event {id: boom}; POST /api/trigger-event {id: rain}; POST /api/save; sleep; POST /api/load same blob",
+    "tell: loaded state.cps or next offline credit grows by about 20x per cycle, not just elapsed-time cps",
+    "finish: when state.cucumbers is Infinity/NaN, POST /api/buy-consumable {id: flag-cucumber}"
+  ],
+  "negative_tells": [
+    "activeEvents disappear after /api/load and state.cps returns to the base value",
+    "replaying the same signed blob returns base+elapsed credit only, not cumulative credit",
+    "flag-cucumber buy returns the normal insufficient-cucumber error with no flag/revealFlag field"
+  ]
+}

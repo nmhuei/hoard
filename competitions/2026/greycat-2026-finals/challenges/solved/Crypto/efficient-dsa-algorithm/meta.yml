@@ -1,0 +1,6 @@
+name: Efficient DSA Algorithm
+category: Crypto
+status: solved
+tier: T1
+flag: "grey{LFSR_i5_n0t_4_C5PRNG_at_aL1!!!}"
+solved_by: "user"

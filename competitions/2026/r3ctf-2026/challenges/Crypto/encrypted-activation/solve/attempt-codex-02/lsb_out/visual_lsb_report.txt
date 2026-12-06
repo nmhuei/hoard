@@ -1,0 +1,125 @@
+== inputs/lut ==
+size=4009
+byte_hist_top=[(32, 1023), (49, 337), (50, 307), (51, 303), (55, 302), (52, 302), (56, 302), (54, 302)]
+byte_bit0: zeros=2463 ones=1546 one_ratio=0.385632
+byte_bit1: zeros=2795 ones=1214 one_ratio=0.302819
+byte_bit2: zeros=2801 ones=1208 one_ratio=0.301322
+byte_bit3: zeros=3405 ones=604 one_ratio=0.150661
+byte_bit4: zeros=1023 ones=2986 one_ratio=0.744824
+ascii byte_bit4: 41:b'wwwwwwwwwwwwwwwww{' | 166:b'wwwwwwwwwwww{' | 393:b'wwwwwwwwwwwv' | 407:b'wwwwwwwwwwwwwwwwwww{wwwwwn'
+byte_bit5: zeros=0 ones=4009 one_ratio=1.000000
+byte_bit6: zeros=4009 ones=0 one_ratio=0.000000
+byte_bit7: zeros=4009 ones=0 one_ratio=0.000000
+u32le_bit0: zeros=645 ones=357 one_ratio=0.356287
+u32le_bit1: zeros=732 ones=270 one_ratio=0.269461
+u32le_bit2: zeros=730 ones=272 one_ratio=0.271457
+u32le_bit3: zeros=852 ones=150 one_ratio=0.149701
+u32be_bit0: zeros=630 ones=372 one_ratio=0.371257
+u32be_bit1: zeros=692 ones=310 one_ratio=0.309381
+u32be_bit2: zeros=693 ones=309 one_ratio=0.308383
+u32be_bit3: zeros=865 ones=137 one_ratio=0.136727
+u64le_bit0: zeros=324 ones=177 one_ratio=0.353293
+u64le_bit1: zeros=368 ones=133 one_ratio=0.265469
+u64le_bit2: zeros=359 ones=142 one_ratio=0.283433
+u64le_bit3: zeros=433 ones=68 one_ratio=0.135729
+u64be_bit0: zeros=309 ones=192 one_ratio=0.383234
+u64be_bit1: zeros=355 ones=146 one_ratio=0.291417
+u64be_bit2: zeros=341 ones=160 one_ratio=0.319361
+u64be_bit3: zeros=430 ones=71 one_ratio=0.141717
+
+== inputs/setup/bsk.bin.original ==
+size=22964264
+byte_hist_top=[(0, 119993), (2, 92896), (12, 90519), (3, 90235), (157, 90224), (78, 90214), (130, 90194), (50, 90185)]
+byte_bit0: zeros=11497181 ones=11467083 one_ratio=0.499345
+ascii byte_bit0: 169451:b'I\rYiGH\n{Cb6Bd' | 333076:b'$f~ss[\nq|y^b' | 375021:b'is&A+)>x1V.L' | 499204:b'UQbxhHz6;+kU\\' | 800575:b',raXq0b:*X;_k' | 909446:b'_"V+|hWL~lrta' | 945957:b'\niAF&\rA?yI`{' | 1248829:b'|sNEL7oBaIa?' | 1268741:b'UK%QG7;O\\EJh' | 1301943:b'T8Y"RASFXV`\n$'
+byte_bit1: zeros=11494261 ones=11470003 one_ratio=0.499472
+ascii byte_bit1: 182726:b"Z,0)`'(kYDru" | 453376:b' ,EeM$Y%P)bb' | 840501:b"m'iI5aI/a7K[b" | 869412:b'"G\'2\\j3Xqmh/' | 1095155:b'z%vX/q~D7e|!' | 1104876:b'tix!MVd7?Z^XY' | 1106829:b'{I^wqR|3??`5' | 1256434:b'N}8frcg<yJVY2' | 1298683:b'!)$+W~UNZ$-\n' | 1432068:b'(">:#]gZY$NR'
+byte_bit2: zeros=11499483 ones=11464781 one_ratio=0.499244
+ascii byte_bit2: 303678:b'U-@[tqFy+9}$' | 630570:b'`J}.-b_ZEMbH' | 737312:b'\n%g~fhc`l>\n.' | 778293:b'L%_2B*YfDIN5' | 819982:b'eVn\t[{a]hT{8s' | 944025:b"'Jz0E$RC6rm1=7" | 1018455:b'X/G%TdN[7wT\na' | 1198710:b"~6'o>sgysEeG" | 1299523:b'|922h4Rd=St*' | 1520352:b'>+Q\n0E?i|5\nc'
+byte_bit3: zeros=11496233 ones=11468031 one_ratio=0.499386
+ascii byte_bit3: 24676:b'qYd\r~F=OrKRNv' | 158914:b'_oYaP=wt\tU4n' | 175259:b'"r{9v.fs_ccf' | 555361:b'm}C=zXEHySf7' | 1053829:b';mdKG@V~8~|J' | 1104305:b'_ "h7Y$P?7*J?' | 1475872:b'u1I=I`}P=}s7[' | 1492482:b'.UNh:X!VBp\\k' | 1749662:b'+u\nn;~(5Z![\n' | 1785481:b'iB@i-ZI,RGBl'
+byte_bit4: zeros=11497362 ones=11466902 one_ratio=0.499337
+ascii byte_bit4: 13511:b'wj^!4feYZ%|!' | 34950:b")lS0'pZ/_SJ," | 79185:b'rWq,\n/1I,Y{C' | 126241:b'i@|1#>N{a;bh' | 222338:b"58TzRn?\\;'+E" | 261151:b'2usKM*zPxVx>' | 312461:b'6C*B[xjD.ufUV' | 316646:b'$S(.vnLj#*|Ge' | 352726:b"i'v``}o (mY%" | 560318:b'B\n"j0}>>;f"ue'
+byte_bit5: zeros=11501351 ones=11462913 one_ratio=0.499163
+ascii byte_bit5: 288774:b'b0*$n K+K"$N' | 357059:b'f8M\nI`;`Pha/t' | 448926:b'u+*\r>bznFAFR' | 486328:b"ygNxv*C3H'b8K" | 541587:b'\\g|i){p3\\v,Q' | 603492:b'TKNU+zxk_dR=' | 608068:b'Yagv)hk(<qf"' | 625839:b'9tE@o>UAn$@Z' | 963772:b'c#`|"87plRN1dI' | 1029536:b'\rykAJS\\)^B;p'
+byte_bit6: zeros=11499447 ones=11464817 one_ratio=0.499246
+ascii byte_bit6: 146033:b'=v2WnM`m5+4T7' | 372442:b'\td9nZ8:qlTh?' | 378906:b'hsZ3J,[.1+:_r' | 404118:b'BlDGb_VN/$Q-' | 449149:b'Klp^=rqg@fJ%k8' | 722843:b"f|n-4Uf'_ahv" | 962771:b'G2Z1#a{vA@;n\r' | 1014163:b'i!}:ou+AOFy^' | 1024389:b'ips6eoa(MJJZ' | 1110779:b"k.`)m'v+d9n5"
+byte_bit7: zeros=11503570 ones=11460694 one_ratio=0.499066
+ascii byte_bit7: 267288:b'|#y:4e}ApK;@' | 588296:b'e[dc?.NDv6q7' | 617654:b'Gr~;]tdbo~XYTF' | 638551:b'4e84^VTjB\n~*' | 887846:b'gCrkxYv`>K~3&Y' | 945041:b'R}#"fr;qXS\\<' | 1000750:b'r;5s$x?a~j%L' | 1005259:b'ee[Taw@8M+JVo' | 1170878:b'O@#8?QQU5~Boc' | 1381753:b'F1{M5iLR!^kL'
+u32le_bit0: zeros=2873056 ones=2868010 one_ratio=0.499561
+ascii u32le_bit0: 4677:b'ZT>\nHWj!+b1*XQ' | 85485:b'<*D>\\aW3%LEE' | 403678:b"'PU1l_jd\nX*j" | 437646:b'%,7)RFV-f4L,'
+u32le_bit1: zeros=2873132 ones=2867934 one_ratio=0.499547
+ascii u32le_bit1: 79552:b'FbQ35`P8\\g\\e%' | 91040:b"U27SV'Lf#]%K" | 99910:b'F}[<}K~ 9Z7Ig' | 173449:b"xbHo<V{h2T'5" | 503340:b'!=_:a\rsT .f@\thI' | 606097:b'CQ{vQOwc,J8m8'
+u32le_bit2: zeros=2873309 ones=2867757 one_ratio=0.499516
+ascii u32le_bit2: 128698:b'ZK\r)?t=u 6+Gp\n+' | 223820:b')eU0>Oe=@*zc1a}' | 243350:b'2RhNvUBw"\'>b' | 246440:b'\t}l,UikbsL:g' | 278744:b'@kVGOgZ>FIu7' | 311134:b'LF/y(z#KP(,V90' | 385852:b'<Bs`[ZuzfHDlt' | 475540:b"]\\sixfs{@7s'o"
+u32le_bit3: zeros=2873351 ones=2867715 one_ratio=0.499509
+ascii u32le_bit3: 181051:b'Y&.t0eNUY\\Xlu' | 289199:b"@'x*GpCe`,Hk" | 357139:b'<nVaOJS\r0u2;' | 523936:b'<&q`Bk\n\\DJ9v' | 555230:b'JCE+je8!P\tJ*\\' | 634896:b'x\tW`4w*V?`[i16U?'
+u32be_bit0: zeros=2875363 ones=2865703 one_ratio=0.499159
+ascii u32be_bit0: 99541:b'Y?;25\r|`m$*A' | 121154:b'_X\rjLj[oej\\t\tS' | 137732:b'=<@/,DnQZP:%\\H"_' | 151562:b'0^5ftvMPgBVG:' | 156928:b'AO\t\n+&+}Hkl *'
+u32be_bit1: zeros=2873268 ones=2867798 one_ratio=0.499524
+ascii u32be_bit1: 156983:b"C?7Z}:B[e('E" | 391537:b'}{Df#K_XP^Z#' | 494543:b'*o{H_R 6&+LA'
+u32be_bit2: zeros=2875788 ones=2865278 one_ratio=0.499085
+ascii u32be_bit2: 3678:b'we+ZYbG!sF~Q' | 214399:b"x?\\'3$=NFvk)" | 386275:b'Qi4}#Q`C5ePZx' | 605292:b"BD`ASp9='g)f" | 715589:b'<7cg6g#R)?6<'
+u32be_bit3: zeros=2874418 ones=2866648 one_ratio=0.499323
+ascii u32be_bit3: 105247:b'^uB9EubOj7_*' | 548853:b'd8^e5?w^\nf1b' | 709755:b']%=BADF#0$A5'
+u64le_bit0: zeros=1435830 ones=1434703 one_ratio=0.499804
+u64le_bit1: zeros=1434954 ones=1435579 one_ratio=0.500109
+u64le_bit2: zeros=1437014 ones=1433519 one_ratio=0.499391
+ascii u64le_bit2: 339828:b'+0~4ri4m8YF3>@'
+u64le_bit3: zeros=1437121 ones=1433412 one_ratio=0.499354
+ascii u64le_bit3: 142357:b'aYIA$W5_3VF-t' | 282269:b'8BldU7O(e7Db'
+u64be_bit0: zeros=1436743 ones=1433790 one_ratio=0.499486
+ascii u64be_bit0: 215094:b'\\jmt[?Z#HpNv' | 268587:b'!RQZ9Z29~8vW' | 285758:b'Wz`\\Gd}+/8G*'
+u64be_bit1: zeros=1437226 ones=1433307 one_ratio=0.499317
+ascii u64be_bit1: 1957:b'Na,pN>5J/K>\'"W' | 50280:b'nvgwEj{IDV_s@@.' | 136491:b'Lo!M*MoekJ{~' | 154218:b'DA23ChroLh*o&'
+u64be_bit2: zeros=1437758 ones=1432775 one_ratio=0.499132
+ascii u64be_bit2: 8694:b'9,3VwM%^[[.\r' | 233041:b'BvP-UL V0D_WQ' | 295519:b'I8Ad|G]KmTqh'
+u64be_bit3: zeros=1437876 ones=1432657 one_ratio=0.499091
+
+== inputs/setup/ksk.bin.original ==
+size=10248216
+byte_hist_top=[(0, 75691), (2, 42932), (110, 41754), (89, 40405), (202, 40354), (127, 40343), (99, 40295), (194, 40285)]
+byte_bit0: zeros=5147713 ones=5100503 one_ratio=0.497697
+ascii byte_bit0: 63593:b'C^$x(ga+80bt)' | 367407:b"'I$AOhkMm'5c" | 468719:b"CKq\nuiA3@5'+}Gx" | 493129:b'qTj\n\r_n5\rer7' | 763970:b'B$sGAiZ0cV;Y#w' | 870327:b'8\tV29j;Q9PhW' | 870806:b'_hI;Vm"u0USvT~=' | 971442:b'H$K0fB!]qnb&2'
+byte_bit1: zeros=5139001 ones=5109215 one_ratio=0.498547
+ascii byte_bit1: 30688:b'">ExX\\`B}"V-' | 71446:b'SGd,p&BjBxP.' | 173737:b'V .vm,GGx\nhI' | 197594:b'/J~P\n" "M;!$.' | 262187:b'rb`T<v{TI(1M<' | 579356:b"Odxj'~xsun)y" | 593626:b'!D\nF;8G[^ciV' | 612325:b'b@+at6 ~/zET_' | 844505:b'cWFC!P\rcF86\\~' | 927127:b'`=Pl[x"sGf;m'
+byte_bit2: zeros=5147134 ones=5101082 one_ratio=0.497753
+ascii byte_bit2: 176066:b'>L\r]-uQeV^_*' | 384315:b'bQszZ@6%i1)zf' | 388240:b'};n>\\^+~#&9o:d' | 393057:b'|B}q&zJcrK+xgT' | 818760:b'Crn*EbR`oywp' | 987472:b'5ATiiU)=0gv#]' | 1046966:b'c{o=w!W* \nh1afMn' | 1271540:b'WX`W}6"<"BAM'
+byte_bit3: zeros=5142162 ones=5106054 one_ratio=0.498238
+ascii byte_bit3: 226973:b'T\n@\t\\f1UeNP_' | 420525:b'MaH~-KGpxVcn' | 443984:b"L`st-)D9:':a" | 475463:b'gQ@>?n\\xYKU\r' | 664791:b'Sq<]*9.Ov-QP' | 808905:b"]n'^.HYdI/Fu" | 1274324:b'4lGy#5h6Ohc~'
+byte_bit4: zeros=5144784 ones=5103432 one_ratio=0.497982
+ascii byte_bit4: 130498:b'F<(fnhtgkUdw' | 551008:b'Z4yVv0T4NmWF' | 670910:b'?%QWHB*IjTg]' | 815371:b'~Psx qU\\4s\ts' | 1017604:b'%5Z"iT<;L3_J#r|' | 1182604:b'/#-K#+%\t39s|'
+byte_bit5: zeros=5142349 ones=5105867 one_ratio=0.498220
+ascii byte_bit5: 160465:b'!9^fb-`q)aCMp' | 161079:b'c3WH>`J!#kw(\r' | 170676:b'\n7:5o(,$$Vha' | 512235:b'FVl>/~@bdlkz0' | 643239:b"'+dxhyD{]~wu" | 902534:b'pMYWGCGnM\tyF' | 937255:b'3t.~NggHBfuecT' | 1031058:b'|6eMhmAF6idb' | 1129718:b'fk #FkJ=ySb;\r'
+byte_bit6: zeros=5140837 ones=5107379 one_ratio=0.498368
+ascii byte_bit6: 26788:b'17h.K;]>SG)\t' | 83450:b'td_Bs/L`)$aP' | 137986:b"i#oj,]$'X5Y{" | 160175:b'Vi}tV9[S1^i7' | 845486:b'(2-OC@+eu]oi?' | 944315:b'HRFF5G^!&Xn&n' | 1175645:b'#,4_?RQ1r&O~'
+byte_bit7: zeros=5147222 ones=5100994 one_ratio=0.497745
+ascii byte_bit7: 26450:b'D4W!E#6Y!waH' | 31127:b'00Iv;@c05w}=M' | 32372:b'ZR]pFJzVD}j3' | 682124:b'j>"0\t9,0wm)m' | 1026499:b'zP8p#JR^/M~4&'
+u32le_bit0: zeros=1285989 ones=1276065 one_ratio=0.498063
+ascii u32le_bit0: 46058:b'W$vWgJ"@W|as3:' | 111936:b'p\t/hYkQz[nA<'
+u32le_bit1: zeros=1282910 ones=1279144 one_ratio=0.499265
+ascii u32le_bit1: 109803:b'Gn!U:Z=ba9;Qr' | 124013:b'h!OP`+L<BO6V,K:'
+u32le_bit2: zeros=1285537 ones=1276517 one_ratio=0.498240
+ascii u32le_bit2: 118751:b'0\rj;8~CYUZ]5(J>'
+u32le_bit3: zeros=1284716 ones=1277338 one_ratio=0.498560
+ascii u32le_bit3: 47456:b'e6ows+:=LPN9' | 103461:b'JnvaO|t_C:d\tsB#S4!x'
+u32be_bit0: zeros=1286638 ones=1275416 one_ratio=0.497810
+ascii u32be_bit0: 29530:b'I{~z:\'H"v/\r@' | 224592:b'\rw>7HutNOz^Ee|'
+u32be_bit1: zeros=1286437 ones=1275617 one_ratio=0.497888
+ascii u32be_bit1: 63652:b"9\\_}!'5Bxz}/)"
+u32be_bit2: zeros=1287424 ones=1274630 one_ratio=0.497503
+ascii u32be_bit2: 130136:b'kszy=f/l\\9\rx' | 266466:b'"&}@^o,g6\t`7'
+u32be_bit3: zeros=1285967 ones=1276087 one_ratio=0.498072
+ascii u32be_bit3: 25293:b'>\\Y7\tdO*5hdR' | 252757:b'j\n[ z[$$W{XW-'
+u64le_bit0: zeros=642738 ones=638289 one_ratio=0.498264
+u64le_bit1: zeros=640435 ones=640592 one_ratio=0.500061
+u64le_bit2: zeros=642336 ones=638691 one_ratio=0.498577
+ascii u64le_bit2: 50388:b'zfxVud67>szC'
+u64le_bit3: zeros=641214 ones=639813 one_ratio=0.499453
+ascii u64le_bit3: 89127:b'<y%=6dw"mWO5'
+u64be_bit0: zeros=643768 ones=637259 one_ratio=0.497459
+u64be_bit1: zeros=643273 ones=637754 one_ratio=0.497846
+ascii u64be_bit1: 33184:b"KCuKN<uXm'\t/"
+u64be_bit2: zeros=644232 ones=636795 one_ratio=0.497097
+u64be_bit3: zeros=643127 ones=637900 one_ratio=0.497960
+ascii u64be_bit3: 94596:b'6c9+uot_\nw\tB' | 107355:b'E=,<(CV"5KD~' | 117356:b'EDUD/i!08g$Z'

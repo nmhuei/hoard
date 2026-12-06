@@ -1,0 +1,15 @@
+/Users/jeromequeck/CTF/competitions/nhnc-2026/challenges/LemonTea/login-page/solve/attempt-codex-01/uri_test/bin/Debug/net9.0/UriTest
+/Users/jeromequeck/CTF/competitions/nhnc-2026/challenges/LemonTea/login-page/solve/attempt-codex-01/uri_test/bin/Debug/net9.0/UriTest.deps.json
+/Users/jeromequeck/CTF/competitions/nhnc-2026/challenges/LemonTea/login-page/solve/attempt-codex-01/uri_test/bin/Debug/net9.0/UriTest.runtimeconfig.json
+/Users/jeromequeck/CTF/competitions/nhnc-2026/challenges/LemonTea/login-page/solve/attempt-codex-01/uri_test/bin/Debug/net9.0/UriTest.dll
+/Users/jeromequeck/CTF/competitions/nhnc-2026/challenges/LemonTea/login-page/solve/attempt-codex-01/uri_test/bin/Debug/net9.0/UriTest.pdb
+/Users/jeromequeck/CTF/competitions/nhnc-2026/challenges/LemonTea/login-page/solve/attempt-codex-01/uri_test/obj/Debug/net9.0/UriTest.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeromequeck/CTF/competitions/nhnc-2026/challenges/LemonTea/login-page/solve/attempt-codex-01/uri_test/obj/Debug/net9.0/UriTest.AssemblyInfoInputs.cache
+/Users/jeromequeck/CTF/competitions/nhnc-2026/challenges/LemonTea/login-page/solve/attempt-codex-01/uri_test/obj/Debug/net9.0/UriTest.AssemblyInfo.cs
+/Users/jeromequeck/CTF/competitions/nhnc-2026/challenges/LemonTea/login-page/solve/attempt-codex-01/uri_test/obj/Debug/net9.0/UriTest.csproj.CoreCompileInputs.cache
+/Users/jeromequeck/CTF/competitions/nhnc-2026/challenges/LemonTea/login-page/solve/attempt-codex-01/uri_test/obj/Debug/net9.0/UriTest.sourcelink.json
+/Users/jeromequeck/CTF/competitions/nhnc-2026/challenges/LemonTea/login-page/solve/attempt-codex-01/uri_test/obj/Debug/net9.0/UriTest.dll
+/Users/jeromequeck/CTF/competitions/nhnc-2026/challenges/LemonTea/login-page/solve/attempt-codex-01/uri_test/obj/Debug/net9.0/refint/UriTest.dll
+/Users/jeromequeck/CTF/competitions/nhnc-2026/challenges/LemonTea/login-page/solve/attempt-codex-01/uri_test/obj/Debug/net9.0/UriTest.pdb
+/Users/jeromequeck/CTF/competitions/nhnc-2026/challenges/LemonTea/login-page/solve/attempt-codex-01/uri_test/obj/Debug/net9.0/UriTest.genruntimeconfig.cache
+/Users/jeromequeck/CTF/competitions/nhnc-2026/challenges/LemonTea/login-page/solve/attempt-codex-01/uri_test/obj/Debug/net9.0/ref/UriTest.dll

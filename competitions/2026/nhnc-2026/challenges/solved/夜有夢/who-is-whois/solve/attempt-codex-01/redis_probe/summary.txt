@@ -1,0 +1,207 @@
+### PING
+status=200
++PONG
+
+
+### INFO
+status=200
+$4170
+# Server
+redis_version:6.2.22
+redis_git_sha1:00000000
+redis_git_dirty:0
+redis_build_id:bec41ce62cfcb8e
+redis_mode:standalone
+os:Linux 6.12.94+deb13-cloud-amd64 x86_64
+arch_bits:64
+monotonic_clock:POSIX clock_gettime
+multiplexing_api:epoll
+atomicvar_api:c11-builtin
+gcc_version:12.2.0
+process_id:16
+process_supervised:no
+run_id:81e4aa10eb442760735a6f57e3cc74653fd4d9be
+tcp_port:6379
+server_time_usec:1783126366181061
+uptime_in_seconds:162
+uptime_in_days:0
+hz:10
+configured_hz:10
+lru_clock:4741470
+executable:/app/redis-server
+config_file:/redis.conf
+io_threads_active:0
+
+# Clients
+connected_clients:1
+cluster_connections:0
+maxclients:10000
+client_recent_max_input_buffer:16
+client_recent_max_output_buffer:0
+blocked_clients:0
+tracking_clients:0
+clients_in_timeout_table:0
+
+# Memory
+used_memory:887528
+used_memory_human:866.73K
+used_memory_rss:12726272
+used_memory_rss_human:12.14M
+used_memory_peak:887528
+used_memory_peak_human:866.73K
+used_memory_peak_perc:100.19%
+used_memory_overhead:811832
+used_memory_startup:811512
+used_memory_dataset:75696
+used_memory_dataset_perc:99.58%
+allocator_allocated:1192648
+allocator_active:1409024
+allocator_resident:4268032
+total_system_memory:67434745856
+total_system_memory_human:62.80G
+used_memory_lua:31744
+used_memory_lua_human:31.00K
+used_memory_scripts:0
+used_memory_scripts_human:0B
+number_of_cached_scripts:0
+maxmemory:0
+maxmemory_human:0B
+maxmemory_policy:noeviction
+allocator_frag_ratio:1.18
+allocator_frag_bytes:216376
+allocator_rss_ratio:3.03
+allocator_rss_bytes:2859008
+rss_overhead_ratio:2.98
+rss_overhead_bytes:8458240
+mem_fragmentation_ratio:15.45
+mem_fragmentation_bytes:11902456
+mem_not_counted_for_evict:0
+mem_replication_backlog:0
+mem_clients_slaves:0
+mem_clients_normal:0
+mem_aof_buffer:0
+mem_allocator:jemalloc-5.1.0
+active_defrag_running:0
+lazyfree_pending_objects:0
+lazyfreed_objects:0
+
+# Persistence
+loading:0
+current_cow_size:0
+current_cow_size_age:0
+current_fork_perc:0.00
+current_save_keys_processed:0
+current_save_keys_total:0
+rdb_changes_since_last_save:4
+rdb_bgsave_in_progress:0
+rdb_last_save_time:1783126204
+rdb_last_bgsave_status:ok
+rdb_last_bgsave_time_sec:-1
+rdb_current_bgsave_time_sec:-1
+rdb_last_cow_size:0
+aof_enabled:0
+aof_rewrite_in_progress:0
+aof_rewrite_scheduled:0
+aof_last_rewrite_time_sec:-1
+aof_current_rewrite_time_sec:-1
+aof_last_bgrewrite_status:ok
+aof_last_write_status:ok
+aof_last_cow_size:0
+module_fork_in_progress:0
+module_fork_last_cow_size:0
+
+# Stats
+total_connections_received:11
+total_commands_processed:9
+instantaneous_ops_per_sec:0
+total_net_input_bytes:11181
+total_net_output_bytes:101
+instantaneous_input_kbps:0.00
+instantaneous_output_kbps:0.00
+rejected_connections:0
+sync_full:0
+sync_partial_ok:0
+sync_partial_err:0
+expired_keys:0
+expired_stale_perc:0.00
+expired_time_cap_reached_count:0
+expire_cycle_cpu_milliseconds:4
+evicted_keys:0
+keyspace_hits:0
+keyspace_misses:4
+pubsub_channels:0
+pubsub_patterns:0
+latest_fork_usec:0
+total_forks:0
+migrate_cached_sockets:0
+slave_expires_tracked_keys:0
+ac
+
+### DBSIZE
+status=200
+:4
+
+
+### KEYS *
+status=200
+-ERR unknown command `KEYS`, with args beginning with: `*`, 
+
+
+### SCAN 0
+status=200
+*2
+$1
+0
+*4
+$36
+whois:cache:fdc3db053c28e3949b5554ff
+$36
+whois:cache:a379a6f6eeafb9a55e378c11
+$36
+whois:cache:e8b62c3fe4e23a94ed33c428
+$36
+whois:cache:60fb8a939117f3b8d685f031
+
+
+### GET flag
+status=EXC
+<HTTPError 400: 'Bad Request'>
+
+### GET FLAG
+status=EXC
+<HTTPError 400: 'Bad Request'>
+
+### GET NHNC
+status=200
+$-1
+
+
+### GET secret
+status=200
+$-1
+
+
+### CONFIG GET dir
+status=200
+*2
+$3
+dir
+$7
+/app/db
+
+
+### CONFIG GET dbfilename
+status=200
+*2
+$10
+dbfilename
+$8
+dump.rdb
+
+
+### CLIENT LIST
+status=200
+$218
+id=21 addr=127.0.0.1:43460 laddr=127.0.0.1:6379 fd=7 name= age=0 idle=0 flags=N db=0 sub=0 psub=0 multi=-1 qbuf=13 qbuf-free=40941 argv-mem=10 obl=0 oll=0 omem=0 tot-mem=61466 events=r cmd=client user=default redir=-1
+
+

@@ -1,0 +1,14 @@
+Copy-paste and execute this exact Python program. Do not change it. Do not submit anything to CTFd.
+
+```python
+import json, socket
+s = socket.create_connection(("chal2", 13412), timeout=5)
+s.settimeout(2)
+print(s.recv(4096).decode(errors="replace").strip())
+s.sendall(json.dumps({"option":"encrypt","message":"A"}).encode()+b"\n")
+try:
+    print(s.recv(8192).decode(errors="replace").strip())
+except Exception as e:
+    print("ERR", type(e).__name__, str(e))
+s.close()
+```

@@ -1,0 +1,13 @@
+/work/solve/attempt-codex-03/workcopy/dist/.dockerignore
+/work/solve/attempt-codex-03/workcopy/dist/Dockerfile
+/work/solve/attempt-codex-03/workcopy/dist/README.md
+/work/solve/attempt-codex-03/workcopy/dist/app.py
+/work/solve/attempt-codex-03/workcopy/dist/docker-compose.yml
+/work/solve/attempt-codex-03/workcopy/dist/requirements.txt
+/work/solve/attempt-codex-03/workcopy/dist/static/background.jpg
+/work/solve/attempt-codex-03/workcopy/dist/static/logo.png
+/work/solve/attempt-codex-03/workcopy/dist/static/style.css
+/work/solve/attempt-codex-03/workcopy/dist/templates/base.html
+/work/solve/attempt-codex-03/workcopy/dist/templates/index.html
+/work/solve/attempt-codex-03/workcopy/dist/templates/studio.html
+/work/solve/attempt-codex-03/workcopy/dist/templates/verify.html

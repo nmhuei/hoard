@@ -1,0 +1,39 @@
+│           0x00005060      add al, byte [rax]
+│           0x00005062  ~   add byte [rax - 0x7d], cl
+│           0x00005063      sub rbp, 1
+│           0x00005067      cmp rbp, 0x2ff
+│       ┌─< 0x0000506e      ja 0x5265
+│       │   0x00005074      cmp byte [rsp + 0x102a0], 0x2f             ; '/'
+│      ┌──< 0x0000507c      je 0x5265
+│      ││   0x00005082      mov rax, qword [0x00012020]                ; [0x12020:8]=0x9e3779b97f4a7c15
+│      ││   0x00005089      and eax, 0x3e0
+│      ││   0x0000508e      cmp rax, 0x220
+│     ┌───< 0x00005094      je 0x5690
+│     │││   ; CODE XREF from fcn.00004150 @ 0x5707(x)
+│     │││   0x0000509a      lea rdi, str._dev_urandom                  ; 0xd3e6 ; "/dev/urandom" ; const char *path
+│     │││   0x000050a1      mov esi, 0x80000                           ; int oflag
+│     │││   0x000050a6      xor eax, eax
+│     │││   0x000050a8      call sym.imp.open                          ; int open(const char *path, int oflag)
+│     │││   0x000050ad      mov edi, eax
+│     │││   0x000050af      test eax, eax
+│    ┌────< 0x000050b1      js 0x50d6
+│    ││││   0x000050b3      mov edx, 0x10                              ; size_t nbyte
+│    ││││   0x000050b8      mov rsi, r13                               ; void *buf
+│    ││││   0x000050bb      mov dword [fildes], eax
+│    ││││   0x000050bf      call sym.imp.read                          ; ssize_t read(int fildes, void *buf, size_t nbyte)
+│    ││││   0x000050c4      mov edi, dword [fildes]                    ; int fildes
+│    ││││   0x000050c8      mov rbp, rax
+│    ││││   0x000050cb      call sym.imp.close                         ; int close(int fildes)
+│    ││││   0x000050d0      cmp rbp, 0x10
+│   ┌─────< 0x000050d4      je 0x510b
+│   │││││   ; CODE XREF from fcn.00004150 @ 0x50b1(x)
+│   │└────> 0x000050d6      xor edi, edi                               ; time_t *timer
+│   │ │││   0x000050d8      call sym.imp.time                          ; time_t time(time_t *timer)
+│   │ │││   0x000050dd      mov rbp, rax
+│   │ │││   0x000050e0      call sym.imp.getpid                        ; int getpid(void)
+│   │ │││   0x000050e5      xor edx, edx
+│   │ │││   0x000050e7      shl eax, 0x10
+│   │ │││   0x000050ea      xor eax, ebp
+│   │ │││   ; CODE XREF from fcn.00004150 @ 0x5109(x)
+│   │ │││   0x000050ec      imul eax, eax, 0x41c64e6d
+│   │ │││   0x000050f2      add eax, 0x3039

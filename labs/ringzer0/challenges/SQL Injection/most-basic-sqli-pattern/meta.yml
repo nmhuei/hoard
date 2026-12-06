@@ -1,0 +1,6 @@
+name: Most basic SQLi pattern.
+category: SQL Injection
+status: solving
+tier: T0
+flag: "FLAG-238974289383274893"
+solved_by: ""

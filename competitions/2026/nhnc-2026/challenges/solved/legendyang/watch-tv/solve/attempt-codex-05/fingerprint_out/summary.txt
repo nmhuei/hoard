@@ -1,0 +1,207 @@
+zip_sha256=5ac4a17db7955b87988e7e0642d220e89cb1f7b547cb2c6c6a0fdfa37fb05312
+tv_app_sha256=4536482a01f6dd67391ea499689848f00dd16b82d335969bdbc4fc8e2fccab9a
+tv_app_size=659835016
+ascii_strings=3278308 utf16le_strings=298126
+version_hits=1000 py_symbols=241 windows=735
+top_version_hits:
+                                                              : Qt.rgba(control.palette.accent.r, control.palette.accent.g, control.palette.accent.b, 0.9020)
+                                                              : control.pressed ? Qt.rgba(control.palette.accent.r, control.palette.accent.g, control.palette.accent.b, 0.8)
+                                                              ? Application.styleHints.accessibility.contrastPreference === Qt.HighContrast
+                                                     InputContext.uppercase ? Qt.ShiftModifier : 0)
+                                                : Qt.rgba(control.palette.text.r, control.palette.text.g, control.palette.text.b, 0.7725)
+                                                ? Qt.rgba(control.palette.text.r, control.palette.text.g, control.palette.text.b, 0.62)
+                                         Qt.inputMethod.cursorRectangle.y + (Qt.inputMethod.cursorRectangle.height / 2) > (parent.height / 2) &&
+                                         Qt.inputMethod.cursorRectangle.y + Qt.inputMethod.cursorRectangle.height + (currentItem.height * 2) > parent.height
+                                        : Application.styleHints.accessibility.contrastPreference === Qt.HighContrast
+                                        : Application.styleHints.colorScheme === Qt.Dark ? "black" : "white"
+                                       : Qt.darker(Fusion.tabFrameColor(control.palette), 1.08)
+                                       : Qt.darker(Fusion.tabFrameColor(control.palette), 1.16)
+                                       Qt.lighter(Fusion.outline(control.palette), 1.4), 60)
+                                       qt_binormal,
+                                       qt_cameraPosition,
+                                       qt_cameraPosition[qt_viewIndex],
+                                       qt_heightAmount,
+                                       qt_material_properties4.y,
+                                       qt_material_properties4.z);
+                                       qt_tangent,
+                                       qt_varWorldPos, 
+                                       qt_world_normal,
+                                       || event.key === Qt.Key_A) {
+                                       || event.key === Qt.Key_D) {
+                                      : Application.styleHints.colorScheme === Qt.Light ? "#37000000" : "#28FFFFFF"
+                                      : Application.styleHints.colorScheme === Qt.Light ? "#9C000000" : "#9CFFFFFF"
+                                      : Qt.darker(control.palette.window, 1.5)
+                                      : Qt.lighter(Fusion.outline(control.palette), 1.1)
+                                      : Qt.point(0, 0) // maybe the delegate wasn't loaded yet
+                                      ? Qt.point((tableView.contentX - currentItem.x + tableView.jumpLocationMargin.x) / root.renderScale,
+                                    Qt.openUrlExternally(url)
+                                    if (key && key.functionKey && key.key !== Qt.Key_Context1)
+                                    keyboardInputArea.navigationCursor !== Qt.point(-1, -1))
+                                    wordCandidateView.effectiveLayoutDirection == Qt.LeftToRight ?
+                                   : control.first.pressed ? Qt.rgba(control.palette.accent.r, control.palette.accent.g, control.palette.accent.b, 0.8)
+                                   : control.pressed ? Qt.rgba(control.palette.accent.r, control.palette.accent.g, control.palette.accent.b, 0.8)
+                                   : control.second.pressed ? Qt.rgba(control.palette.accent.r, control.palette.accent.g, control.palette.accent.b, 0.8)
+                                InputContext.inputEngine.virtualKeyClick(key.key, InputContext.uppercase ? key.text.toUpperCase() : key.text, InputContext.uppercase ? Qt.ShiftModifier : 0)
+                                InputContext.inputEngine.virtualKeyPress(key.key, key.uppercased ? key.text.toUpperCase() : key.text, key.uppercased ? Qt.ShiftModifier : 0, key.repeat && !dragSymbolMode)
+                                InputContext.inputEngine.virtualKeyRelease(key.key, key.uppercased ? key.text.toUpperCase() : key.text, key.uppercased ? Qt.ShiftModifier : 0)
+                                Qt.openUrlExternally(url)
+                                const centroidOnPage = Qt.point(centroidInPoints.x * root.renderScale * ratio, centroidInPoints.y * root.renderScale * ratio)
+                                if (key && key.key === Qt.Key_Context1) {
+                                keyboardInputArea.navigationCursor = Qt.point(-1, -1)
+                                navigationCursor = Qt.point(0, height / 2)
+                                navigationCursor = Qt.point(width / 2, 0)
+                                navigationCursor = Qt.point(width / 2, height / 2)
+                                navigationCursor = Qt.point(width / 2, height)
+                                navigationCursor = Qt.point(width, height / 2)
+                               : Application.styleHints.colorScheme === Qt.Light ? "#06000000" : "#19000000"
+                               : control.hovered ? Application.styleHints.colorScheme === Qt.Light ? "#0F000000" : "#0BFFFFFF"
+                               : control.pressed ? Application.styleHints.colorScheme === Qt.Light ? "#18000000" : "#12FFFFFF"
+                               qt_attenuationColor,
+                               qt_attenuationDistance,
+                               qt_clearcoatF0,
+                               qt_clearcoatF90,
+                               qt_clearcoatNormal,
+                               qt_clearcoatRoughness,
+                               qt_customBaseColor,
+                               qt_customShared,
+                               qt_customSpecularAmount,
+                               qt_diffuseColor.rgb,
+                               qt_f0,
+                               qt_f90);
+                               qt_global_clearcoat,
+                               qt_global_transmission,
+                               qt_iOR,
+                               qt_metalnessAmount,
+                               qt_roughnessAmount,
+                               qt_specularAmount,
+                               qt_specularTint,
+                               qt_thicknessFactor,
+                               qt_transmissionFactor,
+                               qt_varWorldPos,
+                               qt_view_vector,
+                               qt_world_normal.xyz,
+                              QtVirtualKeyboard.KeyboardFunctionKeys.Language
+                            Layout.alignment: Qt.AlignLeft | Qt.AlignTop
+                            Layout.alignment: Qt.AlignRight | Qt.AlignTop
+                            color: Qt.rgba(control.color.r,
+python_wrapper_symbols:
+                                        backend.fetch_videos(it.category, "")
+                                    backend.fetch_videos("search", clean)
+                                    backend.fetch_videos(category, "")
+                                    backend.subscribe(currentChannelId, currentChannelName)
+                                    backend.unsubscribe(currentChannelId)
+                            backend.fetch_videos(item.category, "")
+                        backend.fetch_video_description(videoId)
+                        id: subscribeButton
+                backend.fetch_video_description(videoId)
+            backend.fetch_videos("news", "")
+        (typ, [data]) = <instance>.subscribe(mailbox)
+        (typ, [data]) = <instance>.unsubscribe(mailbox)
+        SUBS       => sub { $self->get_channel_subscriber_count($info) },
+        SUBS_SHORT => sub { $self->short_human_number($self->get_channel_subscriber_count($info)) },
+        backend.fetch_videos("channel", channelId)
+        backend.fetch_videos("news", "")
+        var raw = backend.get_subscriptions_json()
+        visible: !backend.playback_active
+        visible: backend.playback_active
+    $channel{subCount}         = _extract_subscriber_count($info);
+    ClassVar accepts only types and cannot be further subscribed.
+    return _human_number_to_int(eval { $info->{subscriberCountText}{runs}[0]{text} } || 0);
+  $req->content("Please subscribe me to the libwww-perl mailing list!\n");
+  $req->header(Subject => "subscribe");
+# Copy this file to config.yaml and adjust the codec list for your SBC.
+# Optionally read config.yaml for custom Invidious instance
+15QProcessPrivate
+15QProcessWrapper
+19QProcessEnvironment
+2:PySide6.QtCore.QProcess
+2:PySide6.QtCore.QProcess.ExitStatus
+2:PySide6.QtCore.QProcess.InputChannelMode
+2:PySide6.QtCore.QProcess.ProcessChannel
+2:PySide6.QtCore.QProcess.ProcessChannelMode
+2:PySide6.QtCore.QProcess.ProcessError
+2:PySide6.QtCore.QProcess.ProcessState
+2:PySide6.QtCore.QProcess.UnixProcessFlag
+2:PySide6.QtCore.QProcess.UnixProcessParameters
+2:PySide6.QtCore.QProcessEnvironment
+2:PySide6.QtCore.QProcessEnvironment.Initialization
+8QProcess
+Chrome currently only supports the Push API for subscriptions that will result in user-visible messages. You can indicate this by calling pushManager.subscribe({userVisibleOnly: true}) instead. See https://goo.gl/yqv4Q4 for more details.
+Failed to subscribe to PulseAudio events.
+Failed to unsubscribe from PulseAudio events.
+FuError: GROQ_API_KEY not found in environment or config.yaml
+IMAP4.subscribeW
+IMAP4.unsubscribe
+List 'subscribed' mailbox names in directory matching pattern.
+N8QProcess21UnixProcessParametersE
+PulseAudioService: failed to subscribe to context notifications
+PushMessaging.NumUnsubscribedEntries
+PushSubscriptionChangeEventOnResubscribe
+PySide6.QtCore.QProcess.UnixProcessFlags
+QFlags<QProcess::UnixProcessFlag>
+QProcess
+QProcess&
+QProcess*
+QProcess: Cannot create pipe
+QProcess: Destroyed while process (
+QProcess::ExitStatus
+QProcess::InputChannelMode
+QProcess::ProcessChannel
+QProcess::ProcessChannelMode
+QProcess::ProcessError
+QProcess::ProcessState
+QProcess::UnixProcessFlag
+QProcess::UnixProcessFlags
+QProcess::UnixProcessParameters
+QProcess::UnixProcessParameters&
+QProcess::UnixProcessParameters*
+QProcess::openChannels: Inconsistent stderr channel configuration
+QProcess::openChannels: Inconsistent stdin channel configuration
+QProcess::openChannels: Inconsistent stdout channel configuration
+QProcess::openChannelsForDetached: Inconsistent stderr channel configuration
+QProcess::openChannelsForDetached: Inconsistent stdin channel configuration
+QProcess::openChannelsForDetached: Inconsistent stdout channel configuration
+QProcess::readAllStandardError: Called with MergedChannels
+QProcess::setProgram: Process is already running
+QProcess::start: Process is already running
+QProcess::start: program not set
+QProcess::startCommand: empty or whitespace-only command was provided
+QProcess::startDetached: Process is already running
+QProcessEnvironment
+QProcessEnvironment&
+QProcessEnvironment*
+QProcessEnvironment::Initialization
+Registration failed - A subscription with a different applicationServerKey (or gcm_sender_id) already exists; to change the applicationServerKey, unsubscribe then resubscribe.
+The provided application server key is not a VAPID key. Only VAPID keys are supported. For more information check https://crbug.ID keys will be supported in the future. For more information check https://crbuGeneric notificaUnsubscribed duePush message recstd::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::operator[](std::vector<_Tp, _Alloc>::size_type) [with _Tp = std::basic_string_view<char>; _Alloc = std::allocator<std::basic_string_view<char> >; std::vector<_Tp, _Alloc>::reference = std::basic_string_view<char>&; std::vector<_Tp, _Alloc>::size_type = long unsigned int]
+_Z13comparesEqualRK19QProcessEnvironmentS1_
+_ZN10QSqlDriver23subscribeToNotificationERK7QString
+_ZN10QSqlDriver27unsubscribeFromNotificationERK7QString
+_ZN19QProcessEnvironment17systemEnvironmentEv
+_ZN19QProcessEnvironment5clearEv
+_ZN19QProcessEnvironment6insertERK7QStringS2_
+_ZN19QProcessEnvironment6insertERKS_
+_ZN19QProcessEnvironment6removeERK7QString
+_ZN19QProcessEnvironmentC1ENS_14InitializationE
+_ZN19QProcessEnvironmentC1ERKS_
+_ZN19QProcessEnvironmentC1Ev
+_ZN19QProcessEnvironmentC2ENS_14InitializationE
+_ZN19QProcessEnvironmentC2ERKS_
+_ZN19QProcessEnvironmentC2Ev
+_ZN19QProcessEnvironmentD1Ev
+_ZN19QProcessEnvironmentD2Ev
+_ZN19QProcessEnvironmentaSERKS_
+_ZN8QProcess10nullDeviceEv
+_ZN8QProcess10setProgramERK7QString
+_ZN8QProcess11qt_metacallEN11QMetaObject4CallEiPPv
+_ZN8QProcess11qt_metacastEPKc
+_ZN8QProcess12setArgumentsERK5QListI7QStringE
+_ZN8QProcess12splitCommandE11QStringView
+_ZN8QProcess12startCommandERK7QString6QFlagsIN13QIODeviceBase12OpenModeFlagEE
+_ZN8QProcess12stateChangedENS_12ProcessStateENS_14QPrivateSignalE
+_ZN8QProcess13errorOccurredENS_12ProcessErrorE
+_ZN8QProcess13startDetachedEPx
+_ZN8QProcess13startDetachedERK7QStringRK5QListIS0_ES2_Px
+_ZN8QProcess14setEnvironmentERK5QListI7QStringE
+_ZN8QProcess14setReadChannelENS_14ProcessChannelE
+_ZN8QProcess14waitForStartedEi
+_ZN8QProcess15setProcessStateENS_12ProcessStateE

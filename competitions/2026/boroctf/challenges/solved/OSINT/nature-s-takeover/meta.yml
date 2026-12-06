@@ -1,0 +1,6 @@
+name: "Nature's Takeover"
+category: "OSINT"
+status: solved
+tier: T1
+flag: "boroCTF{ss_ayrfield}"
+solved_by: "user"

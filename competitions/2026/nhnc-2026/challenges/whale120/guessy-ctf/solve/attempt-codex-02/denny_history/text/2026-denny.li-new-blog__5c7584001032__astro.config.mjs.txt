@@ -1,0 +1,12 @@
+<!-- repo=2026-denny.li-new-blog path=astro.config.mjs sha=5c75840010326ff3c4b0bffd360868f3423927d6 reason=head_or_interesting_path -->
+import { defineConfig } from 'astro/config';
+import compress from "astro-compress";
+
+import sitemap from "@astrojs/sitemap";
+
+// https://astro.build/config
+export default defineConfig({
+  site: 'https://denny.li',
+  prefetch: true,
+  integrations: [compress(), sitemap()],
+});

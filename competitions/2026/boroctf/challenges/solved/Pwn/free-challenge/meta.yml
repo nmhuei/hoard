@@ -1,0 +1,6 @@
+name: "Free Challenge"
+category: "Pwn"
+status: solved
+tier: T3
+flag: "boroCTF{free_yourself_into_tcache}"
+solved_by: user

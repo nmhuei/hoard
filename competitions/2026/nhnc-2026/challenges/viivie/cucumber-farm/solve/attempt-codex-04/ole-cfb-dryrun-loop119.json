@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-ole-cfb-payloads/20260706-041719/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP119_OLECFB"
+  ],
+  "first": [
+    {
+      "body_len": 6144,
+      "body_sha256": "61cfd476d76cbe6e07d392671fa3f17059ae5058043b3ff94cba7e25fd2331eb",
+      "container_kind": "raw_summary_streams",
+      "fieldset": "inner",
+      "inner_len": 3072,
+      "inner_ole_cfb_rank": 1,
+      "inner_ole_cfb_score": 667,
+      "label": "37369_ole_cfb_ole_full_inner_valid_then_rce_streams_inner_raw_summary_streams_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ole_cfb",
+      "note": "valid signed sample and RCE material are embedded in OLE CFB streams, SummaryInformation property sets, duplicate stream names, and overlays to target parser selection bugs",
+      "pattern": "ole_full_inner_valid_then_rce_streams",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ole-cfb-payloads/20260706-041719/payloads/37369_ole_cfb_ole_full_inner_valid_then_rce_streams_inner_raw_summary_streams_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 6144,
+      "body_sha256": "575a50ef728432a60448b00d97979b1d1758ed9c7204c3cdef8571b80644c604",
+      "container_kind": "raw_summary_streams",
+      "fieldset": "inner",
+      "inner_len": 3072,
+      "inner_ole_cfb_rank": 2,
+      "inner_ole_cfb_score": 667,
+      "label": "37371_ole_cfb_ole_full_inner_active_next_inner_raw_summary_streams_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ole_cfb",
+      "note": "valid signed sample and RCE material are embedded in OLE CFB streams, SummaryInformation property sets, duplicate stream names, and overlays to target parser selection bugs",
+      "pattern": "ole_full_inner_active_next",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ole-cfb-payloads/20260706-041719/payloads/37371_ole_cfb_ole_full_inner_active_next_inner_raw_summary_streams_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 6144,
+      "body_sha256": "e46ac5394bc102f02dda219db1c452492557068699062f88420f75104b328d73",
+      "container_kind": "raw_summary_streams",
+      "fieldset": "inner",
+      "inner_len": 3072,
+      "inner_ole_cfb_rank": 3,
+      "inner_ole_cfb_score": 667,
+      "label": "37372_ole_cfb_ole_full_inner_index_one_inner_raw_summary_streams_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ole_cfb",
+      "note": "valid signed sample and RCE material are embedded in OLE CFB streams, SummaryInformation property sets, duplicate stream names, and overlays to target parser selection bugs",
+      "pattern": "ole_full_inner_index_one",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ole-cfb-payloads/20260706-041719/payloads/37372_ole_cfb_ole_full_inner_index_one_inner_raw_summary_streams_lines_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 6144,
+      "body_sha256": "ef6832b6496314b77eebe9aa23cea9b891c745bf0b8bca384f82a00978d6d108",
+      "container_kind": "raw_summary_streams",
+      "fieldset": "inner",
+      "inner_len": 3072,
+      "inner_ole_cfb_rank": 4,
+      "inner_ole_cfb_score": 667,
+      "label": "37388_ole_cfb_ole_full_inner_valid_then_rce_streams_inner_raw_summary_streams_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ole_cfb",
+      "note": "valid signed sample and RCE material are embedded in OLE CFB streams, SummaryInformation property sets, duplicate stream names, and overlays to target parser selection bugs",
+      "pattern": "ole_full_inner_valid_then_rce_streams",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ole-cfb-payloads/20260706-041719/payloads/37388_ole_cfb_ole_full_inner_valid_then_rce_streams_inner_raw_summary_streams_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 6144,
+      "body_sha256": "2ca2de77b496f4c581129672e1d2a10a95d461e6ccf53b3f4f5690c11805fd19",
+      "container_kind": "raw_summary_streams",
+      "fieldset": "inner",
+      "inner_len": 3072,
+      "inner_ole_cfb_rank": 5,
+      "inner_ole_cfb_score": 667,
+      "label": "37390_ole_cfb_ole_full_inner_active_next_inner_raw_summary_streams_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_ole_cfb",
+      "note": "valid signed sample and RCE material are embedded in OLE CFB streams, SummaryInformation property sets, duplicate stream names, and overlays to target parser selection bugs",
+      "pattern": "ole_full_inner_active_next",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-ole-cfb-payloads/20260706-041719/payloads/37390_ole_cfb_ole_full_inner_active_next_inner_raw_summary_streams_nullsep_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    }
+  ]
+}

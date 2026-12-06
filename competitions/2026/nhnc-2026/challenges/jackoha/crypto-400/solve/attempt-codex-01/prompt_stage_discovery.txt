@@ -1,0 +1,8 @@
+You are solving a CTF crypto challenge. You can access internal challenge endpoints that I cannot access directly.
+
+Please retrieve and solve all three stage endpoints:
+- http://chal1:8000/output.txt
+- chal2:13412
+- chal3:1337
+
+For each stage, inspect the endpoint content/protocol, solve the crypto task, and return the stage flag exactly. If you need to run Python or shell commands, do so. Do not submit anything to the public CTFd platform. Return only concise notes and exact flags you find.

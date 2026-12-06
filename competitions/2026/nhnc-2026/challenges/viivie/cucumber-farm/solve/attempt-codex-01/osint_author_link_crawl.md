@@ -1,0 +1,948 @@
+# Prompt author link crawl
+
+Fetched 80 public pages from the stu990450/shin5575 link graph.
+
+- `osint_author_pages/circlecan.blogspot.com.html` status=200 title='趙元館' clues=['shin5575'] flags=[]
+  - shin5575: 趙元館 趙元館 - circlecan | shin5575 | circlacan33@gmai.com - 首頁、連結區 | GIF 動圖下載區 | 檔案貓咪專區 | 委託 Commissions Board-stage 〔7 - 8月出攤資訊〕 【台北】7/4 蔚藍檔案only6 攤位 F09 F10 (攤位名:檔案貓咪聯盟) 場次資訊： https://bluearchiveonly6intaiwan.wee
+  - link: https://circlecan.blogspot.com/favicon.ico
+  - link: https://circlecan.blogspot.com/
+  - link: https://circlecan.blogspot.com/feeds/posts/default
+  - link: https://circlecan.blogspot.com/feeds/posts/default?alt=rss
+  - link: https://circlecan.blogspot.com/
+  - link: https://circlecan.blogspot.com/p/gif-page-3.html
+  - link: https://circlecan.blogspot.com/p/blue-archive-cat-png.html
+  - link: https://circlecan.blogspot.com/p/commissions-page.html
+  - link: https://circlecan.blogspot.com/2025/02/blog-post.html
+  - link: https://circlecan.blogspot.com/2025/02/link-stage.html
+- `osint_author_pages/circlecan.blogspot.com_feeds_posts_default_alt_rss_max-results_100.xml` status=200 title='趙元館' clues=['stu990450', 'shin5575'] flags=[]
+  - stu990450: -family: verdana; font-size: large;">-主要社群-</span> </div> <div class="separator" style="clear: both; text-align: left;"> <a href="https://home.gamer.com.tw/profile/index.php?owner=stu990450" style="font-family: verdana; font-size: 48px;" target="_blank" >✧巴哈姆特小屋</a > </div> <div class="separator" st
+  - shin5575: tag:blogger.com,1999:blog-2995120660948655086 Sun, 28 Jun 2026 15:23:38 +0000 趙元館 - circlecan | shin5575 | circlacan33@gmai.com - https://circlecan.blogspot.com/ noreply@blogger.com (Unknown) Blogger 2 1 100 tag:blogger.com,1999:blog-2995120660948655086.post-2963215463104142296 Sat, 
+  - shin5575: tu990450" style="font-family: verdana; font-size: 48px;" target="_blank" >✧巴哈姆特小屋</a > </div> <div class="separator" style="clear: both; text-align: left;"> <a href="https://x.com/Shin5575" style="font-family: verdana; font-size: 48px;" target="_blank" >✧X-Twitter</a > </div> <div class="separator" 
+  - shin5575: : left;"> <span style="font-family: verdana; font-size: large;">-其他網頁-</span> </div> <div class="separator" style="clear: both; text-align: left;"> <a href="https://clibo.tw/users/shin5575" style="color: #ddddff; font-family: verdana; font-size: 24px;" target="_blank" >Clibo</a > </div><div class="s
+  - link: https://circlecan.blogspot.com/
+  - link: https://circlecan.blogspot.com/2025/02/blog-post.html
+  - link: https://circlecan.blogspot.com/2025/02/link-stage.html
+- `osint_author_pages/home.gamer.com.tw_profile_index_creation.php_owner_stu990450.html` status=200 title='shin的創作列表 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 全部創作 主題 小說 插畫 漫畫 Cosplay 同人作品 達人專欄 檢視：詳細 目前沒有創作 創作資料夾 原
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_forum.php_owner_stu990450.html` status=200 title='shin的哈啦區文章 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 全部哈啦板 巴哈姆特站務中心 蔚藍檔案 二重螺旋 BanG Dream！ 星塔旅人 異環 超時空輝耀姬！ 楓之
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_feed.php_owner_stu990450.html` status=200 title='shin的動態 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 屋主動態 評價 相簿 相片 勇者紅心 TOP 開啟 APP 巴哈姆特 APP 最舒適便利的瀏覽體驗 開啟巴哈姆
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_acg_showcase.php_owner_stu990450.html` status=200 title='shin的遊戲動漫櫃 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 全部 ★★★★★ ★★★★ ★★★ ★★ ★ 未評價 其他 已推 全部 遊戲 動漫畫、輕小說 沒有追蹤作品 T
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/forum.gamer.com.tw_C.php_bsn_47099_snA_1632.html` status=200 title='【繪圖】動圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦', '阿北睦雞卡', '不會有事'] flags=[]
+  - stu990450: 【繪圖】動圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文
+  - stu990450:  搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文章  98  -   還有 6 則留言 排序：由舊到新  收合留言 顯示舊留言  王小安 HOT https://truth.bahamut.com.tw/s01/202
+  - 睦: 【繪圖】動圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-
+  - 睦: 【繪圖】動圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文
+  - 睦: K 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文章  98  -   還有 6 則留言 排序：由舊到新  收合留言 顯示舊留言  王小安 HOT https://truth.bahamut.com.t
+  - 阿北睦雞卡: ARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文章  98  -   還有 6 則留言 排序：由舊到新  收合留言 顯示舊留言  王小安 HOT https://truth.bahamut.com
+  - 不會有事:  查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文章  98  -   還有 6 則留言 排序：由舊到新  收合留言 顯示舊留言  王小安 HOT https://truth.baham
+  - link: https://forum.gamer.com.tw/C.php?bsn=47099&snA=1632
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/Co.php?bsn=47099&sn=4770&subbsn=2&bPage=0
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://forum.gamer.com.tw/C.php?bsn=60404&snA=39394
+  - link: https://home.gamer.com.tw/ccccc11906w1
+  - link: https://home.gamer.com.tw/ccccc11906w1
+- `osint_author_pages/forum.gamer.com.tw_Co.php_bsn_47099_sn_4770.html` status=200 title='【繪圖】動圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦', '阿北睦雞卡', '不會有事'] flags=[]
+  - stu990450: 【繪圖】動圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文
+  - stu990450:  搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文章  98  -   還有 6 則留言 排序：由舊到新  收合留言 顯示舊留言  王小安 HOT https://truth.bahamut.com.tw/s01/202
+  - 睦: 【繪圖】動圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-
+  - 睦: 【繪圖】動圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文
+  - 睦: K 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文章  98  -   還有 6 則留言 排序：由舊到新  收合留言 顯示舊留言  王小安 HOT https://truth.bahamut.com.t
+  - 阿北睦雞卡: ARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文章  98  -   還有 6 則留言 排序：由舊到新  收合留言 顯示舊留言  王小安 HOT https://truth.bahamut.com
+  - 不會有事:  查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文章  98  -   還有 6 則留言 排序：由舊到新  收合留言 顯示舊留言  王小安 HOT https://truth.baham
+  - link: https://forum.gamer.com.tw/Co.php?bsn=47099&sn=4770
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://forum.gamer.com.tw/C.php?bsn=60404&snA=39394
+  - link: https://home.gamer.com.tw/ccccc11906w1
+  - link: https://home.gamer.com.tw/ccccc11906w1
+  - link: https://home.gamer.com.tw/qaz80429
+- `osint_author_pages/circlecan.blogspot.com_feeds_posts_default.xml` status=200 title='趙元館' clues=['stu990450', 'shin5575'] flags=[]
+  - stu990450: -family: verdana; font-size: large;">-主要社群-</span> </div> <div class="separator" style="clear: both; text-align: left;"> <a href="https://home.gamer.com.tw/profile/index.php?owner=stu990450" style="font-family: verdana; font-size: 48px;" target="_blank" >✧巴哈姆特小屋</a > </div> <div class="separator" st
+  - shin5575: tag:blogger.com,1999:blog-2995120660948655086 2026-06-28T23:23:38.475+08:00 趙元館 - circlecan | shin5575 | circlacan33@gmai.com - Unknown noreply@blogger.com Blogger 2 1 25 tag:blogger.com,1999:blog-2995120660948655086.post-2963215463104142296 2026-05-09T20:07:00.017+08:00 2026-05-30
+  - shin5575: tu990450" style="font-family: verdana; font-size: 48px;" target="_blank" >✧巴哈姆特小屋</a > </div> <div class="separator" style="clear: both; text-align: left;"> <a href="https://x.com/Shin5575" style="font-family: verdana; font-size: 48px;" target="_blank" >✧X-Twitter</a > </div> <div class="separator" 
+  - shin5575: : left;"> <span style="font-family: verdana; font-size: large;">-其他網頁-</span> </div> <div class="separator" style="clear: both; text-align: left;"> <a href="https://clibo.tw/users/shin5575" style="color: #ddddff; font-family: verdana; font-size: 24px;" target="_blank" >Clibo</a > </div><div class="s
+  - link: https://circlecan.blogspot.com/feeds/posts/default
+  - link: https://circlecan.blogspot.com/
+  - link: https://circlecan.blogspot.com/2025/02/blog-post.html
+  - link: https://circlecan.blogspot.com/2025/02/link-stage.html
+- `osint_author_pages/circlecan.blogspot.com_feeds_posts_default_alt_rss.xml` status=200 title='趙元館' clues=['stu990450', 'shin5575'] flags=[]
+  - stu990450: -family: verdana; font-size: large;">-主要社群-</span> </div> <div class="separator" style="clear: both; text-align: left;"> <a href="https://home.gamer.com.tw/profile/index.php?owner=stu990450" style="font-family: verdana; font-size: 48px;" target="_blank" >✧巴哈姆特小屋</a > </div> <div class="separator" st
+  - shin5575: tag:blogger.com,1999:blog-2995120660948655086 Sun, 28 Jun 2026 15:23:38 +0000 趙元館 - circlecan | shin5575 | circlacan33@gmai.com - https://circlecan.blogspot.com/ noreply@blogger.com (Unknown) Blogger 2 1 25 tag:blogger.com,1999:blog-2995120660948655086.post-2963215463104142296 Sat, 0
+  - shin5575: tu990450" style="font-family: verdana; font-size: 48px;" target="_blank" >✧巴哈姆特小屋</a > </div> <div class="separator" style="clear: both; text-align: left;"> <a href="https://x.com/Shin5575" style="font-family: verdana; font-size: 48px;" target="_blank" >✧X-Twitter</a > </div> <div class="separator" 
+  - shin5575: : left;"> <span style="font-family: verdana; font-size: large;">-其他網頁-</span> </div> <div class="separator" style="clear: both; text-align: left;"> <a href="https://clibo.tw/users/shin5575" style="color: #ddddff; font-family: verdana; font-size: 24px;" target="_blank" >Clibo</a > </div><div class="s
+  - link: https://circlecan.blogspot.com/
+  - link: https://circlecan.blogspot.com/2025/02/blog-post.html
+  - link: https://circlecan.blogspot.com/2025/02/link-stage.html
+- `osint_author_pages/circlecan.blogspot.com_p_blue-archive-cat-png.html.html` status=200 title='趙元館: 檔案貓咪專區 Blue Archive Cat PNG/APNG' clues=['shin5575'] flags=[]
+  - shin5575: 趙元館: 檔案貓咪專區 Blue Archive Cat PNG/APNG 趙元館 - circlecan | shin5575 | circlacan33@gmai.com - 首頁、連結區 | GIF 動圖下載區 | 檔案貓咪專區 | 委託 Commissions 檔案貓咪專區 Blue Archive Cat PNG/APNG 檔案貓咪 vol.1 檔案貓咪 vol.2 檔案貓咪 vol.3 檔案貓咪 vol.4 檔案貓咪 vol.5 檔案貓咪 vol.6 檔案貓咪 vol.7
+  - link: https://circlecan.blogspot.com/favicon.ico
+  - link: https://circlecan.blogspot.com/p/blue-archive-cat-png.html
+  - link: https://circlecan.blogspot.com/feeds/posts/default
+  - link: https://circlecan.blogspot.com/feeds/posts/default?alt=rss
+  - link: https://circlecan.blogspot.com/
+  - link: https://circlecan.blogspot.com/
+  - link: https://circlecan.blogspot.com/p/gif-page-3.html
+  - link: https://circlecan.blogspot.com/p/blue-archive-cat-png.html
+  - link: https://circlecan.blogspot.com/p/commissions-page.html
+  - link: https://home.gamer.com.tw/sticker_detail.php?sticker=871
+- `osint_author_pages/circlecan.blogspot.com_2025_02_blog-post.html.html` status=200 title='趙元館: Board-stage' clues=['shin5575'] flags=[]
+  - shin5575: 趙元館: Board-stage 趙元館 - circlecan | shin5575 | circlacan33@gmai.com - 首頁、連結區 | GIF 動圖下載區 | 檔案貓咪專區 | 委託 Commissions Board-stage 〔7 - 8月出攤資訊〕 【台北】7/4 蔚藍檔案only6 攤位 F09 F10 (攤位名:檔案貓咪聯盟) 場次資訊： https://bluearchiveonly6intaiwan.wee
+  - link: https://circlecan.blogspot.com/favicon.ico
+  - link: https://circlecan.blogspot.com/2025/02/blog-post.html
+  - link: https://circlecan.blogspot.com/feeds/posts/default
+  - link: https://circlecan.blogspot.com/feeds/posts/default?alt=rss
+  - link: https://circlecan.blogspot.com/feeds/2963215463104142296/comments/default
+  - link: https://circlecan.blogspot.com/
+  - link: https://circlecan.blogspot.com/
+  - link: https://circlecan.blogspot.com/p/gif-page-3.html
+  - link: https://circlecan.blogspot.com/p/blue-archive-cat-png.html
+  - link: https://circlecan.blogspot.com/p/commissions-page.html
+- `osint_author_pages/circlecan.blogspot.com_2025_02_link-stage.html.html` status=200 title='趙元館: Link-stage' clues=['shin5575'] flags=[]
+  - shin5575: 趙元館: Link-stage 趙元館 - circlecan | shin5575 | circlacan33@gmai.com - 首頁、連結區 | GIF 動圖下載區 | 檔案貓咪專區 | 委託 Commissions Link-stage -周邊賣場- ✧7-11賣貨便 -主要社群- ✧巴哈姆特小屋 ✧X-Twitter ✧Discord群組 -其他網頁- Clibo FaceBook Instagram Threads Teleg
+  - link: https://circlecan.blogspot.com/favicon.ico
+  - link: https://circlecan.blogspot.com/2025/02/link-stage.html
+  - link: https://circlecan.blogspot.com/feeds/posts/default
+  - link: https://circlecan.blogspot.com/feeds/posts/default?alt=rss
+  - link: https://circlecan.blogspot.com/feeds/3418196330754972972/comments/default
+  - link: https://circlecan.blogspot.com/
+  - link: https://circlecan.blogspot.com/
+  - link: https://circlecan.blogspot.com/p/gif-page-3.html
+  - link: https://circlecan.blogspot.com/p/blue-archive-cat-png.html
+  - link: https://circlecan.blogspot.com/p/commissions-page.html
+- `osint_author_pages/home.gamer.com.tw_profile_index.php_owner_stu990450.html` status=200 title='shin的小屋首頁 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 勇者資訊 帳號： stu990450 暱稱： shin 稱號： 只知kuso的小平民 LV-／-／- 巴幣：-
+  - stu990450:  勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 勇者資訊 帳號： stu990450 暱稱： shin 稱號： 只知kuso的小平民 LV-／-／- 巴幣：- GP：- 被贊助 - 勇者紅心： - HP： HP：717 / 717 MP： MP：648 / 648 EXP： EXP：1101 / 2091
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index.php_owner_stu990450.html` status=200 title='shin的小屋首頁 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 勇者資訊 帳號： stu990450 暱稱： shin 稱號： 只知kuso的小平民 LV-／-／- 巴幣：-
+  - stu990450:  勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 勇者資訊 帳號： stu990450 暱稱： shin 稱號： 只知kuso的小平民 LV-／-／- 巴幣：- GP：- 被贊助 - 勇者紅心： - HP： HP：717 / 717 MP： MP：648 / 648 EXP： EXP：1101 / 2091
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_friend_list.php_owner_stu990450.html` status=200 title='shin的好友圈 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 好友 追蹤者 TOP 開啟 APP 巴哈姆特 APP 最舒適便利的瀏覽體驗 開啟巴哈姆特 APP
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_my_guild.php_owner_stu990450.html` status=200 title='shin加入的公會 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 Hololive反抗軍 TOP 開啟 APP 巴哈姆特 APP 最舒適便利的瀏覽體驗 開啟巴哈姆特 APP
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_message_board.php_owner_stu990450.html` status=200 title='shin的訪客留言 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 TOP 開啟 APP 巴哈姆特 APP 最舒適便利的瀏覽體驗 開啟巴哈姆特 APP
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_feed_review.php_owner_stu990450.html` status=200 title='shin的評價 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 屋主動態 評價 相簿 相片 勇者紅心 TOP 開啟 APP 巴哈姆特 APP 最舒適便利的瀏覽體驗 開啟巴哈姆
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_feed_album.php_owner_stu990450.html` status=200 title='shin的相簿 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 屋主動態 評價 相簿 相片 勇者紅心 TOP 開啟 APP 巴哈姆特 APP 最舒適便利的瀏覽體驗 開啟巴哈姆
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_feed_photo.php_owner_stu990450.html` status=200 title='shin的全部相片 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 屋主動態 評價 相簿 相片 勇者紅心 TOP 開啟 APP 巴哈姆特 APP 最舒適便利的瀏覽體驗 開啟巴哈姆
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_heart_list.php_owner_stu990450.html` status=200 title='shin的勇者紅心列表 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 屋主動態 評價 相簿 相片 勇者紅心 dacc0511 ：自己輸入 06-01 19:44 alexmao40
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_acg_showcase.php_owner_stu990450_kind_all.html` status=200 title='shin的遊戲動漫櫃 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 全部 ★★★★★ ★★★★ ★★★ ★★ ★ 未評價 其他 已推 全部 遊戲 動漫畫、輕小說 沒有追蹤作品 T
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_acg_showcase.php_owner_stu990450_kind_S5.html` status=200 title='shin的遊戲動漫櫃 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 全部 ★★★★★ ★★★★ ★★★ ★★ ★ 未評價 其他 已推 全部 遊戲 漫畫 動畫 輕小說 沒有追蹤作品
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_acg_showcase.php_owner_stu990450_kind_S4.html` status=200 title='shin的遊戲動漫櫃 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 全部 ★★★★★ ★★★★ ★★★ ★★ ★ 未評價 其他 已推 全部 遊戲 漫畫 動畫 輕小說 沒有追蹤作品
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_acg_showcase.php_owner_stu990450_kind_S3.html` status=200 title='shin的遊戲動漫櫃 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 全部 ★★★★★ ★★★★ ★★★ ★★ ★ 未評價 其他 已推 全部 遊戲 漫畫 動畫 輕小說 沒有追蹤作品
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_acg_showcase.php_owner_stu990450_kind_S2.html` status=200 title='shin的遊戲動漫櫃 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 全部 ★★★★★ ★★★★ ★★★ ★★ ★ 未評價 其他 已推 全部 遊戲 漫畫 動畫 輕小說 沒有追蹤作品
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_acg_showcase.php_owner_stu990450_kind_S1.html` status=200 title='shin的遊戲動漫櫃 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 全部 ★★★★★ ★★★★ ★★★ ★★ ★ 未評價 其他 已推 全部 遊戲 漫畫 動畫 輕小說 沒有追蹤作品
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_acg_showcase.php_owner_stu990450_kind_S0.html` status=200 title='shin的遊戲動漫櫃 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 全部 ★★★★★ ★★★★ ★★★ ★★ ★ 未評價 其他 已推 全部 遊戲 動漫畫、輕小說 沒有追蹤作品 T
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_acg_showcase.php_owner_stu990450_kind_other.html` status=200 title='shin的遊戲動漫櫃 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 全部 ★★★★★ ★★★★ ★★★ ★★ ★ 未評價 其他 已推 沒有追蹤作品 TOP 開啟 APP 巴哈姆特
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_index_acg_showcase.php_owner_stu990450_kind_like.html` status=200 title='shin的遊戲動漫櫃 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 全部 ★★★★★ ★★★★ ★★★ ★★ ★ 未評價 其他 已推 全部 遊戲 動漫畫、輕小說 沒有追蹤作品 T
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦'] flags=[]
+  - stu990450: ppin'Party與MyGO!!!!!個性互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 w
+  - stu990450: 互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 www561212 05-27 00:09 w
+  - 睦: 大時小 0 / 805 Larm 05-21 16:20 Larm 二次創作 22 【閒聊】兩主唱看的星空 1 / 815 Larm 05-19 16:07 Larm 二次創作 60 【閒聊】神前輩同事-真次凜凜子 5 / 1939 Larm 05-17 11:54 Larm 本板推薦 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】《元祖！邦多利醬》第39話 配信紀念壁紙-sumimi Dominika1974 【情報】 官方粉絲插畫公開！令人心動的兩人組登場，期待《BanG Dream! Yume∞Mita》後續
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=19&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7
+- `osint_author_pages/forum.gamer.com.tw_Co.php_bsn_47099_sn_4770_subbsn_2_bPage_0.html` status=200 title='【繪圖】動圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦', '阿北睦雞卡', '不會有事'] flags=[]
+  - stu990450: 【繪圖】動圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文
+  - stu990450:  搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文章  98  -   還有 6 則留言 排序：由舊到新  收合留言 顯示舊留言  王小安 HOT https://truth.bahamut.com.tw/s01/202
+  - 睦: 【繪圖】動圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-
+  - 睦: 【繪圖】動圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文
+  - 睦: K 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文章  98  -   還有 6 則留言 排序：由舊到新  收合留言 顯示舊留言  王小安 HOT https://truth.bahamut.com.t
+  - 阿北睦雞卡: ARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文章  98  -   還有 6 則留言 排序：由舊到新  收合留言 顯示舊留言  王小安 HOT https://truth.bahamut.com
+  - 不會有事:  查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文章  98  -   還有 6 則留言 排序：由舊到新  收合留言 顯示舊留言  王小安 HOT https://truth.baham
+  - link: https://forum.gamer.com.tw/Co.php?bsn=47099&sn=4770
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://forum.gamer.com.tw/C.php?bsn=60404&snA=39394
+  - link: https://home.gamer.com.tw/ccccc11906w1
+  - link: https://home.gamer.com.tw/ccccc11906w1
+  - link: https://home.gamer.com.tw/qaz80429
+- `osint_author_pages/forum.gamer.com.tw_C.php_bsn_47099_snA_1490.html` status=200 title='【情報】木棉花的Ave Mujica第2集縮圖預告-睦 @BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: 【情報】木棉花的Ave Mujica第2集縮圖預告-睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 50 GP 爆 【情報】木棉花的Ave Mujica第2集縮圖預告-睦 Ave Mujica 樓主 Sylph 組一輩子的樂團 s2751138 GP 26 BP 
+  - 睦: 【情報】木棉花的Ave Mujica第2集縮圖預告-睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 50 GP 爆 【情報】木棉花的Ave Mujica第2集縮圖預告-睦 Ave Mujica 樓主 Sylph 組一輩子的樂團 s2751138 GP 26 BP - 2025-01-09 19:12:12 編輯 看起來很操勞的樣子 這孩子怎麼越來越多素材圖呀  26  -   還有 5 則留言 排序：由舊到新  收合留言 顯示舊留言 
+  - 睦: BEAT AX 夏季音樂祭 ◄ ► 1 板務人員： IP 位置 發文時間 引言回覆 收藏文章 看他的文 複製連結 卡留言 刪除文章 編輯文章 檢舉文章 嵌入文章 刪除 閱覽分級 水桶 M文 收精華區 管理本頁 編輯留言 刪除留言 檢舉留言 作品介紹 水桶名單 分享 關閉圖片影片 設定 回覆文章 卡回文  【情報】木棉花的Ave Mujica第2集縮圖預告-睦 一樓 最新 本站所刊載之圖文內容等版權皆屬原廠商或原作者所有，非經同意請勿轉載 巴 哈 姆 特 電 玩 資 訊 站 https://www.gamer.com.tw
+  - link: https://forum.gamer.com.tw/C.php?bsn=47099&snA=1490
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=20
+  - link: https://forum.gamer.com.tw/Co.php?bsn=47099&sn=4247&subbsn=20&bPage=0
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://home.gamer.com.tw/harrison0321
+  - link: https://home.gamer.com.tw/harrison0321
+  - link: https://home.gamer.com.tw/y467y467
+  - link: https://home.gamer.com.tw/y467y467
+- `osint_author_pages/forum.gamer.com.tw_C.php_bsn_47099_snA_1960.html` status=200 title='【情報】睦1小時的關心影片上架不到1天就超過50000觀看數了 @BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: 【情報】睦1小時的關心影片上架不到1天就超過50000觀看數了 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 50 GP 爆 【情報】睦1小時的關心影片上架不到1天就超過50000觀看數了 Ave Mujica 樓主 Sy
+  - 睦: 【情報】睦1小時的關心影片上架不到1天就超過50000觀看數了 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 50 GP 爆 【情報】睦1小時的關心影片上架不到1天就超過50000觀看數了 Ave Mujica 樓主 Sylph 組一輩子的樂團 s2751138 GP 52 BP - 2025-02-05 14:51:23 這就是讓喵夢自嘆不如的實力嗎?  52  -   得裳所願 HOT https://truth.bahamut.com
+  - 睦: 長崎爽世 HOT 結果今天晚上七點是爽世滑倒啊 B2 2025-02-05 19:04:11  5  回覆  ズカイ 爽世的也4.5萬了 B3 2025-02-06 14:36:49   回覆 LV. 44 GP 8k 2 樓 長崎爽世 Faithcate GP 44 BP - 2025-02-05 19:12:15 編輯  愛音豐川集團9萬，小睦5萬，今天晚上看是爽世滑倒還是mortis，小編過年完開始放大絕，每天都被困住一小時離不開，木棉花真的超強 果然是爽世滑倒啊  44  -  LV. 45 GP 103 3 樓 眇之魚─泠鳶yousa控 EyedFish GP 6 
+  - link: https://forum.gamer.com.tw/C.php?bsn=47099&snA=1960
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=20
+  - link: https://forum.gamer.com.tw/Co.php?bsn=47099&sn=5984&subbsn=20&bPage=0
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://home.gamer.com.tw/ulaovce
+  - link: https://home.gamer.com.tw/ulaovce
+  - link: https://home.gamer.com.tw/faithcate
+  - link: https://home.gamer.com.tw/faithcate
+- `osint_author_pages/forum.gamer.com.tw_C.php_bsn_47099_snA_3130.html` status=200 title='【情報】睦CV渡瀨結月:感謝大家把「BanG Dream! Ave Mujica」看到最後 @BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: 【情報】睦CV渡瀨結月:感謝大家把「BanG Dream! Ave Mujica」看到最後 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 50 GP 爆 【情報】睦CV渡瀨結月:感謝大家把「BanG Dream! Ave 
+  - 睦: 【情報】睦CV渡瀨結月:感謝大家把「BanG Dream! Ave Mujica」看到最後 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 50 GP 爆 【情報】睦CV渡瀨結月:感謝大家把「BanG Dream! Ave Mujica」看到最後 Ave Mujica 樓主 Dominika 為什麼要演奏春日影！ s2751138 GP 36 BP - 2025-03-27 23:13:48 渡瀨結月: 電視動畫《BanG Dream！ Ave Mu
+  - 睦:  爆 【情報】睦CV渡瀨結月:感謝大家把「BanG Dream! Ave Mujica」看到最後 Ave Mujica 樓主 Dominika 為什麼要演奏春日影！ s2751138 GP 36 BP - 2025-03-27 23:13:48 渡瀨結月: 電視動畫《BanG Dream！ Ave Mujica》 感謝你看到最後 我喜歡 AveMujica、睦和 Mortis。我只能說這麼多。 https://twitter.com/Watase_Yuzuki/status/1905269895740494255  36  -   灰里 她也沒有忘記Mortis😭 B1 2025-03
+  - link: https://forum.gamer.com.tw/C.php?bsn=47099&snA=3130
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=20
+  - link: https://forum.gamer.com.tw/Co.php?bsn=47099&sn=10919&subbsn=20&bPage=0
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://home.gamer.com.tw/daziv1247
+  - link: https://home.gamer.com.tw/daziv1247
+  - link: https://home.gamer.com.tw/hdet5566
+  - link: https://home.gamer.com.tw/hdet5566
+- `osint_author_pages/forum.gamer.com.tw_C.php_bsn_47099_snA_5497.html` status=200 title='【情報】 「マジカルフィジカル☆くるる」オープニング主題歌「マジるる！ナイスバルク」 @BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: 閱讀 心得 李子：元祖邦邦Sumimi 情報 AveMujica Best Albumn特典情報 (生放送結尾AveMujica新曲The Whole Blue World) 情報 ＼クレーンゲームに登場‼／ BanG Dream!プレミアムフィギュア #AveMujica オブリビオニス 心得 BanG Dream! Ave Mujica Q版公仔 (若葉睦／ 情報 Our Notes MyGO AveMujica 動畫後新劇情 情報 BanG Dream! プレミアムフィギュア MyGO!!!!! 要 楽奈 情報 官方粉絲插畫公開！令人心動的兩 情報 夢限大1-3話官方壁紙 ◄ ► 1 板
+  - link: https://forum.gamer.com.tw/C.php?bsn=47099&snA=5497
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=21
+  - link: https://forum.gamer.com.tw/Co.php?bsn=47099&sn=16737&subbsn=21&bPage=0
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://forum.gamer.com.tw/search.php?bsn=47099&type=tag&q=マジカルフィジカルくるる
+  - link: https://forum.gamer.com.tw/search.php?bsn=47099&type=tag&q=釘宮理恵
+  - link: https://forum.gamer.com.tw/search.php?bsn=47099&type=tag&q=音樂
+  - link: https://forum.gamer.com.tw/search.php?bsn=47099&type=tag&q=主題歌
+- `osint_author_pages/forum.gamer.com.tw_C.php_bsn_47099_snA_5499.html` status=200 title='【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 @BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 48 GP 37k 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 Av
+  - 睦: Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 48 GP 37k 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 Ave Mujica 樓主 娜露艾輔 a32355667 GP 10 BP - 昨天 21:52 上次 去地下街再去轉 BanG Dream! Ave Mujica Q版公仔扭蛋機 扭到 (若葉睦／Mor
+  - 睦:  找全文 搜尋本板文章、作者 LV. 48 GP 37k 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 Ave Mujica 樓主 娜露艾輔 a32355667 GP 10 BP - 昨天 21:52 上次 去地下街再去轉 BanG Dream! Ave Mujica Q版公仔扭蛋機 扭到 (若葉睦／Mortis) 不過 (若葉睦／Mortis) 是第2次才扭到的 第1次扭到的是初華(初音) 還有買一盒 盲盒版的 開盒 祐天寺若麥(喵夢)第2個 探索主題 AveMujica BanGDream 盲盒 公仔 扭蛋  10  - 
+  - link: https://forum.gamer.com.tw/C.php?bsn=47099&snA=5499
+  - link: https://home.gamer.com.tw/a32355667
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=20
+  - link: https://forum.gamer.com.tw/Co.php?bsn=47099&sn=16742&subbsn=20&bPage=0
+  - link: https://home.gamer.com.tw/a32355667
+  - link: https://home.gamer.com.tw/a32355667
+  - link: https://forum.gamer.com.tw/search.php?bsn=47099&type=tag&q=AveMujica
+  - link: https://forum.gamer.com.tw/search.php?bsn=47099&type=tag&q=BanGDream
+  - link: https://forum.gamer.com.tw/search.php?bsn=47099&type=tag&q=盲盒
+  - link: https://forum.gamer.com.tw/search.php?bsn=47099&type=tag&q=公仔
+- `osint_author_pages/forum.gamer.com.tw_C.php_bsn_47099_snA_3015.html` status=200 title='【情報】被Mortis吃掉的初音/睦/祥子 @BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: 【情報】被Mortis吃掉的初音/睦/祥子 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 41 GP 9k 【情報】被Mortis吃掉的初音/睦/祥子 綜合討論 樓主 8拉888 為什麼要演奏春日影！ zohanhsieh1 GP 6 BP - 2
+  - 睦: 【情報】被Mortis吃掉的初音/睦/祥子 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 41 GP 9k 【情報】被Mortis吃掉的初音/睦/祥子 綜合討論 樓主 8拉888 為什麼要演奏春日影！ zohanhsieh1 GP 6 BP - 2025-03-23 17:06:51 https://twitter.com/Watase_Yuzuki/status/1903732701506707891  6  -  連結 文字顏色 更多顏色
+  - 睦: atus/1903732701506707891  6  -  連結 文字顏色 更多顏色 背景顏色 更多顏色 中 特大 很大 大 中 小 字級 粗體 斜體 底線 刪除線 防雷 清除格式 未登入的勇者，要加入 2 樓的討論嗎？ 延伸閱讀 情報 ＼Blu-ray資訊公開／ MyGO!!!!!×Ave Mujica 情報 Ave Mujica 雜誌1月新圖-睦 情報 《元祖！邦多利醬》第39話 配信紀念 情報 【新商品】 BanG Dream!より 『CRYCHIC 高松 燈/豊川 祥子/若葉 睦』がGOOD SMILE STORE 情報 睦CV渡瀨結月:感謝大家把「BanG Dream! A
+  - link: https://forum.gamer.com.tw/C.php?bsn=47099&snA=3015
+  - link: https://home.gamer.com.tw/zohanhsieh1
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=1
+  - link: https://forum.gamer.com.tw/Co.php?bsn=47099&sn=10481&subbsn=1&bPage=0
+  - link: https://home.gamer.com.tw/zohanhsieh1
+  - link: https://home.gamer.com.tw/zohanhsieh1
+  - link: https://forum.gamer.com.tw/C.php?bsn=47099&snA=5493
+  - link: https://forum.gamer.com.tw/C.php?bsn=47099&snA=1477
+  - link: https://forum.gamer.com.tw/C.php?bsn=47099&snA=5498
+  - link: https://forum.gamer.com.tw/C.php?bsn=47099&snA=5040
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_gosn_1632.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: 萬的視頻 https://b23.tv/dePobPm 這是這位仁兄在QQ群的對話，在B站已經瘋狂傳 難道說三角初華的吸引力這麼強嗎？之前還看過台灣新聞有人拿初華娃娃給公車夾頭... 至於作品 4 / 758 bat05096 23 小時前 bat05096 Ave Mujica 10 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 上次 去地下街再去轉 BanG Dream! Ave Mujica Q版公仔扭蛋機 扭到 (若葉睦／Mortis) 不過 (若葉睦／Mortis) 是第2次才扭到的 第1次扭到的是初華(初音) 還有買一盒
+  - 睦: ？之前還看過台灣新聞有人拿初華娃娃給公車夾頭... 至於作品 4 / 758 bat05096 23 小時前 bat05096 Ave Mujica 10 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 上次 去地下街再去轉 BanG Dream! Ave Mujica Q版公仔扭蛋機 扭到 (若葉睦／Mortis) 不過 (若葉睦／Mortis) 是第2次才扭到的 第1次扭到的是初華(初音) 還有買一盒 盲盒版的 開盒 祐天寺若麥(喵 3 / 229 a32355667 昨天 21:52 a32355667 動漫情報 6 【情報】《
+  - 睦: 娃給公車夾頭... 至於作品 4 / 758 bat05096 23 小時前 bat05096 Ave Mujica 10 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 上次 去地下街再去轉 BanG Dream! Ave Mujica Q版公仔扭蛋機 扭到 (若葉睦／Mortis) 不過 (若葉睦／Mortis) 是第2次才扭到的 第1次扭到的是初華(初音) 還有買一盒 盲盒版的 開盒 祐天寺若麥(喵 3 / 229 a32355667 昨天 21:52 a32355667 動漫情報 6 【情報】《元祖！邦多利醬》第39話 配信紀
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?page=171&bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=8
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=6
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=7
+- `osint_author_pages/forum.gamer.com.tw_C.php_bsn_47099_snA_1533.html` status=200 title='【仿畫】 壞掉的人偶 睦 @BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: 【仿畫】 壞掉的人偶 睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 45 GP 7k 【仿畫】 壞掉的人偶 睦 二次創作 樓主 Hikojiro Niki j19411208 GP 35 BP - 2025-01-11 16:35:
+  - 睦: 【仿畫】 壞掉的人偶 睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 45 GP 7k 【仿畫】 壞掉的人偶 睦 二次創作 樓主 Hikojiro Niki j19411208 GP 35 BP - 2025-01-11 16:35:11 編輯  #若葉睦 #模写 #仿畫 #avemujica 壊れた人形 希望睦能恢復正常🥲 開開心心玩樂團❤️  35  -   還有 2 則留言 排序：由舊到新  收合留言 顯示舊留言  一碗小鮮肉
+  - 睦: m！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 45 GP 7k 【仿畫】 壞掉的人偶 睦 二次創作 樓主 Hikojiro Niki j19411208 GP 35 BP - 2025-01-11 16:35:11 編輯  #若葉睦 #模写 #仿畫 #avemujica 壊れた人形 希望睦能恢復正常🥲 開開心心玩樂團❤️  35  -   還有 2 則留言 排序：由舊到新  收合留言 顯示舊留言  一碗小鮮肉 https://im.bahamut.com
+  - link: https://forum.gamer.com.tw/C.php?bsn=47099&snA=1533
+  - link: https://home.gamer.com.tw/j19411208
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/Co.php?bsn=47099&sn=4425&subbsn=2&bPage=0
+  - link: https://home.gamer.com.tw/j19411208
+  - link: https://home.gamer.com.tw/j19411208
+  - link: https://home.gamer.com.tw/qwer1164
+  - link: https://home.gamer.com.tw/qwer1164
+  - link: https://home.gamer.com.tw/djan665
+  - link: https://home.gamer.com.tw/djan665
+- `osint_author_pages/forum.gamer.com.tw_C.php_bsn_47099_snA_1477.html` status=200 title='【情報】Ave Mujica 雜誌1月新圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: 【情報】Ave Mujica 雜誌1月新圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 50 GP 爆 【情報】Ave Mujica 雜誌1月新圖-睦 Ave Mujica 樓主 Sylph 發問前已爬文的乖寶寶 s2751138 GP 23 BP -
+  - 睦: 【情報】Ave Mujica 雜誌1月新圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 50 GP 爆 【情報】Ave Mujica 雜誌1月新圖-睦 Ave Mujica 樓主 Sylph 發問前已爬文的乖寶寶 s2751138 GP 23 BP - 2025-01-08 18:00:16 編輯 官方又在賣睦頭人 出處:アニメディア2月号  23  -   POKA0000 畢竟❤️🪵🍔 B1 2025-01-08 12:57:02
+  - 睦: ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 50 GP 爆 【情報】Ave Mujica 雜誌1月新圖-睦 Ave Mujica 樓主 Sylph 發問前已爬文的乖寶寶 s2751138 GP 23 BP - 2025-01-08 18:00:16 編輯 官方又在賣睦頭人 出處:アニメディア2月号  23  -   POKA0000 畢竟❤️🪵🍔 B1 2025-01-08 12:57:02   回覆  最愛粉毛吉他手 睦喜歡青瓜當玩具嗎 B2 2025-01-08 19:49:03 
+  - link: https://forum.gamer.com.tw/C.php?bsn=47099&snA=1477
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=20
+  - link: https://forum.gamer.com.tw/Co.php?bsn=47099&sn=4217&subbsn=20&bPage=0
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://home.gamer.com.tw/poka0000
+  - link: https://home.gamer.com.tw/poka0000
+  - link: https://home.gamer.com.tw/lowbson
+  - link: https://home.gamer.com.tw/lowbson
+- `osint_author_pages/forum.gamer.com.tw_C.php_bsn_47099_snA_5492.html` status=200 title='【情報】 官方粉絲插畫公開！令人心動的兩人組登場，期待《BanG Dream! Yume∞Mita》後續劇情！ @BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: 情報 夢限大1-3話官方壁紙 情報 【木棉花代理公告】2026年七月新番 《BanG Dream! YUME∞MITA》(3F 動畫瘋 今晚7/2 22:00 首播，更新 3 集) 情報 《元祖！邦多利醬》第39話 配信紀念 情報 《BanG Dream! Yume∞Mita》動畫應援插圖 心得 BanG Dream! Ave Mujica Q版公仔 (若葉睦／ 情報 「マジカルフィジカル☆くるる」 討論 動畫《BanG Dream! YUME∞MITA》 置頂討論串 #第1~3話 ◄ ► 1 板務人員： IP 位置 發文時間 引言回覆 收藏文章 看他的文 複製連結 卡留言 刪除文章 編輯文章
+  - link: https://forum.gamer.com.tw/C.php?bsn=47099&snA=5492
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=21
+  - link: https://forum.gamer.com.tw/Co.php?bsn=47099&sn=16724&subbsn=21&bPage=0
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://home.gamer.com.tw/s2751138
+  - link: https://forum.gamer.com.tw/search.php?bsn=47099&type=tag&q=BanGDreamYumeMita
+  - link: https://forum.gamer.com.tw/search.php?bsn=47099&type=tag&q=P丸様
+  - link: https://forum.gamer.com.tw/search.php?bsn=47099&type=tag&q=動畫
+  - link: https://forum.gamer.com.tw/search.php?bsn=47099&type=tag&q=官方插畫
+- `osint_author_pages/forum.gamer.com.tw_C.php_bsn_47099_snA_3942.html` status=200 title='【心得】祥子/睦/爽世 黃金兔女郎 @BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: 【心得】祥子/睦/爽世 黃金兔女郎 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 3 GP 0 【心得】祥子/睦/爽世 黃金兔女郎 圖文分享 樓主 Akane 有趣的女人 oshinoW GP 16 BP - 2025-07-1
+  - 睦: 【心得】祥子/睦/爽世 黃金兔女郎 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 3 GP 0 【心得】祥子/睦/爽世 黃金兔女郎 圖文分享 樓主 Akane 有趣的女人 oshinoW GP 16 BP - 2025-07-12 20:05:24 AI 大家好，第一次在板上發文，我長期在Pixiv上製作邦邦的角色，希望大家喜歡。 軟糯小祥 小睦 爽世 瑟瑟內容都放在這邊，Patreon每部作品都會有免費例圖，基本上都是以更新這些角色為主，讓她們穿
+  - 睦: 作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 3 GP 0 【心得】祥子/睦/爽世 黃金兔女郎 圖文分享 樓主 Akane 有趣的女人 oshinoW GP 16 BP - 2025-07-12 20:05:24 AI 大家好，第一次在板上發文，我長期在Pixiv上製作邦邦的角色，希望大家喜歡。 軟糯小祥 小睦 爽世 瑟瑟內容都放在這邊，Patreon每部作品都會有免費例圖，基本上都是以更新這些角色為主，讓她們穿不同的衣服。有興趣歡迎逛逛～ 🔞 Patreon 🔞 Pixiv 🔞 X  16  -   Mumuforever 初華在路上
+  - link: https://forum.gamer.com.tw/C.php?bsn=47099&snA=3942
+  - link: https://home.gamer.com.tw/oshinoW
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=5
+  - link: https://forum.gamer.com.tw/Co.php?bsn=47099&sn=13148&subbsn=5&bPage=0
+  - link: https://home.gamer.com.tw/oshinoW
+  - link: https://home.gamer.com.tw/oshinoW
+  - link: https://home.gamer.com.tw/samuel0721
+  - link: https://home.gamer.com.tw/samuel0721
+  - link: https://home.gamer.com.tw/longkiss0618
+  - link: https://home.gamer.com.tw/longkiss0618
+- `osint_author_pages/forum.gamer.com.tw_C.php_bsn_47099_snA_1632_page_1_gothis_4770.html` status=200 title='【繪圖】動圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦', '阿北睦雞卡', '不會有事'] flags=[]
+  - stu990450: 【繪圖】動圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文
+  - stu990450:  搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文章  98  -   還有 6 則留言 排序：由舊到新  收合留言 顯示舊留言  王小安 HOT https://truth.bahamut.com.tw/s01/202
+  - 睦: 【繪圖】動圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-
+  - 睦: 【繪圖】動圖-睦 @BanG Dream！ 哈啦板 - 巴哈姆特 --> ✕   找標題 查詢標題相符的文章 找作者 查詢作者相符的文章 找M文 查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文
+  - 睦: K 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文章  98  -   還有 6 則留言 排序：由舊到新  收合留言 顯示舊留言  王小安 HOT https://truth.bahamut.com.t
+  - 阿北睦雞卡: ARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文章  98  -   還有 6 則留言 排序：由舊到新  收合留言 顯示舊留言  王小安 HOT https://truth.bahamut.com
+  - 不會有事:  查詢被 MARK 的文章 找全文 搜尋本板文章、作者 LV. 46 GP 2k 【繪圖】動圖-睦 二次創作 樓主 shin 祝你幸福 stu990450 GP 98 BP - 2025-01-17 22:42:45 作者標示-非商業性 本授權條款允許使用者重製、散布、傳輸以及修改著作，但不得為商業目的之使用。使用時必須按照著作人指定的方式表彰其姓名。 已經不會有事了 阿北睦雞卡 shin stu990450 ‧ 專業達人 追蹤 近期沒有發表任何文章  98  -   還有 6 則留言 排序：由舊到新  收合留言 顯示舊留言  王小安 HOT https://truth.baham
+  - link: https://forum.gamer.com.tw/C.php?bsn=47099&snA=1632
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/Co.php?bsn=47099&sn=4770&subbsn=2&bPage=0
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://forum.gamer.com.tw/C.php?bsn=60404&snA=39394
+  - link: https://home.gamer.com.tw/ccccc11906w1
+  - link: https://home.gamer.com.tw/ccccc11906w1
+- `osint_author_pages/home.gamer.com.tw_profile_friend_list.php_owner_stu990450_t_1.html` status=200 title='shin的好友圈 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 好友 追蹤者 TOP 開啟 APP 巴哈姆特 APP 最舒適便利的瀏覽體驗 開啟巴哈姆特 APP
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/home.gamer.com.tw_profile_friend_list.php_owner_stu990450_t_4.html` status=200 title='shin的好友圈 - 巴哈姆特' clues=['stu990450'] flags=[]
+  - stu990450: 容 巴哈姆特30週年 自訂捷徑 add_circle GNN新聞 哈啦區 動畫瘋 巴哈商城 NOW！ 電玩瘋 創作大廳 公會大廳 實況大廳 勇者造型 勇者福利社 巴哈電硬館 貼圖商店 動態牆 ACG資料庫 ACG創作大賽 會員中心 顯示更多 最近閱覽 我的哈啦板 導航捷徑設定 關閉 追蹤 加好友 更多 開關側欄 查看裝備 LV 1 shin 專業達人 ID：stu990450 稱號：只知kuso的小平民 首頁 創作 哈啦板 動態 好友 公會 訪客留言 遊戲動漫櫃 已追蹤 加好友 更多 好友 追蹤者 TOP 開啟 APP 巴哈姆特 APP 最舒適便利的瀏覽體驗 開啟巴哈姆特 APP
+  - link: https://home.gamer.com.tw/stu990450
+  - link: https://home.gamer.com.tw/setting/forum_edit_board.php
+  - link: https://home.gamer.com.tw/profile/collection.php
+  - link: https://home.gamer.com.tw/profile/my_guild.php
+  - link: https://home.gamer.com.tw/creation/dashboard.php
+  - link: https://home.gamer.com.tw/setting/
+  - link: https://home.gamer.com.tw/notifylist.php?t=A
+  - link: https://home.gamer.com.tw/notifylist.php?t=B
+  - link: https://home.gamer.com.tw/profile/friend_list.php
+  - link: https://home.gamer.com.tw/setting/navigation.php
+- `osint_author_pages/forum.gamer.com.tw_B.php_page_2_bsn_47099_subbsn_2.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦'] flags=[]
+  - stu990450: Y Pixiv: https://reurl.cc/ynm8m6 IG: https://reurl.cc/NXGMR5 LINE貼圖: htt 2 / 2163 ro8230k 03-31 15:43 ro8230k 二次創作 75  精華 【繪圖】動圖-海鈴 元祖！BanG Dream Chan 第10話 的哭哭海鈴 WEBP縮圖 10 / 2097 stu990450 03-10 19:10 stu990450 二次創作 32  精華 【繪圖】汐見螢 起死開戰 起死開戰 起死開戰 5 / 1139 stu990450 03-08 15:53 stu990450 二次創作 7 【演奏】
+  - stu990450: .cc/ynm8m6 IG: https://reurl.cc/NXGMR5 LINE貼圖: htt 2 / 2163 ro8230k 03-31 15:43 ro8230k 二次創作 75  精華 【繪圖】動圖-海鈴 元祖！BanG Dream Chan 第10話 的哭哭海鈴 WEBP縮圖 10 / 2097 stu990450 03-10 19:10 stu990450 二次創作 32  精華 【繪圖】汐見螢 起死開戰 起死開戰 起死開戰 5 / 1139 stu990450 03-08 15:53 stu990450 二次創作 7 【演奏】卡林巴琴 MyGO!!!!!『迷星叫』 大家
+  - stu990450: 2163 ro8230k 03-31 15:43 ro8230k 二次創作 75  精華 【繪圖】動圖-海鈴 元祖！BanG Dream Chan 第10話 的哭哭海鈴 WEBP縮圖 10 / 2097 stu990450 03-10 19:10 stu990450 二次創作 32  精華 【繪圖】汐見螢 起死開戰 起死開戰 起死開戰 5 / 1139 stu990450 03-08 15:53 stu990450 二次創作 7 【演奏】卡林巴琴 MyGO!!!!!『迷星叫』 大家好我是 phi，這是我的搭檔小拍(〃°ω°〃) 不知道大家有沒有邦邦台北演唱會的票 我剛好那週要出去玩就沒有抽
+  - 睦: 合討論 動漫情報 動漫心得 PoPiPa Afterglow Pas*Pale Roselia HHW RAS Argonavis 縮圖 清單 篩選 : GP 數 GP > 5 GP > 20 GP > 50 GP > 100 GP > 200 精華 達人 追蹤 回收 依最新回覆 依開串時間 互動 / 人氣 最新回覆 二次創作 67  精華 【心得】爽心悅睦 這就是魔法少婦的魅力嗎? 喜歡可以追蹤偶喔 FB粉絲團: https://reurl.cc/2b898a 巴哈: https://reurl.cc/v5mzma 推特: https://twitter.com/7675ANDY Pixi
+  - 睦: m 04-29 17:10 Larm 二次創作 14 【閒聊】ANON TOKYO 0.5話完 1 / 719 Larm 04-27 19:11 Larm 二次創作 27  精華 【心得】【繪圖】祥子x初華 :> 2 / 621 jacky6520 04-26 19:00 jacky6520 二次創作 11 【心得】[MyGO二創動畫] 4/26 更新！祥睦篇！邦邦台北場 至此三部曲完成！ 4/26更新 因為沒人看所以只好來求曝光了 不能讓大家忘記4/11那一天的恐懼 想說的都在Threads說了 總之大家願意賞個臉就幫大忙了 https://www.threads.com/@ouo_lxl
+  - 睦: 527 02-15 16:28 Pschim9527 二次創作 30  精華 【繪圖】祥子! 今天是祥子生日 也是新年的開始 ~! 祝大家新年快樂!~ 祥子也生日快樂阿~!! 我的X PIXIV 5 / 670 www561212 02-14 01:38 www561212 本板推薦 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】 官方粉絲插畫公開！令人心動的兩人組登場，期待《BanG Dream! Yume∞Mita》後續劇情！ Dominika1974 【情報】夢限大1-3話官方壁紙 Dominika1974
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&page=2&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=1&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=1&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=19&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6
+- `osint_author_pages/forum.gamer.com.tw_B.php_page_3_bsn_47099_subbsn_2.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: v5mzma 推特: https://twitter.com/7675ANDY Pixiv: https://reurl.cc/ynm8m6 IG: https://reurl.cc/NXGMR5 LINE貼圖: https://reurl.cc/O 6 / 3813 ro8230k 02-01 15:17 ro8230k 二次創作 70 達人 【繪圖】若葉睦 這次畫了若葉睦的半身頭像，希望各位喜歡。 也歡迎去我的P網看看~ [P網]傳送 1 / 1396 ikedahanaga 01-29 18:43 ikedahanaga 廣告 二次創作 64  精華 【心得】立希好忙 誰才是真正的媽媽
+  - 睦: 特: https://twitter.com/7675ANDY Pixiv: https://reurl.cc/ynm8m6 IG: https://reurl.cc/NXGMR5 LINE貼圖: https://reurl.cc/O 6 / 3813 ro8230k 02-01 15:17 ro8230k 二次創作 70 達人 【繪圖】若葉睦 這次畫了若葉睦的半身頭像，希望各位喜歡。 也歡迎去我的P網看看~ [P網]傳送 1 / 1396 ikedahanaga 01-29 18:43 ikedahanaga 廣告 二次創作 64  精華 【心得】立希好忙 誰才是真正的媽媽? 喜歡可以追蹤
+  - 睦:  Q版第三彈 各位板友大大們好小弟又來啦~ 再次精進Q版技法來繪製GO團希望各位會喜歡 這次帶來Q版的壱雫空主題曲風格之後也打算再輪流出不同主題 各位板友大大們好小弟又來啦~ 之前有空時 0 / 488 wheaties8805 01-17 23:23 wheaties8805 二次創作 11 【繪圖】Mortis 生日快樂 Mortis 生日快樂 雖然若葉睦的生日不知道算不算是你的生日就是（笑） 我昨晚凌晨才知道今天是Mortis 生日，幸好來得及畫賀圖。 不過我這邊的Mortis 是一隻怪獸，所以她隨手就把蛋糕 3 / 483 pink14275386 01-14 20:57 pink14
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&page=3&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=1&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=5&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=19&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8
+- `osint_author_pages/forum.gamer.com.tw_B.php_page_4_bsn_47099_subbsn_2.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦', '黃瓜'] flags=[]
+  - 睦: 01 二次創作 5 【二創文章】MyGO二創，小品文章二。 (有小刀) MyGO二創，小品文章二。 (有小刀) 前言碎念: 不得不說，KK並不是很喜歡很揪心的情節，但這兩天在X上的這篇貼文整個太有氛圍了，讓人很想寫些什麼…… 利用上班時間想了一下，也 2 / 559 j029opgr 2025-09-30 j029opgr 廣告 二次創作 16 【腦洞】若葉睦九宮格 臨時想到的睦九宮格，趁著空閒時間把它做出來了 裡頭可能帶有小小惡意，先對喜歡著睦的大家說聲抱歉 我自己也很喜歡睦，而且我愛睦虛榮 1 / 1005 andyoyo2727 2025-09-29 andyoyo2727 二次創作 7
+  - 睦: 【二創文章】MyGO二創，小品文章二。 (有小刀) MyGO二創，小品文章二。 (有小刀) 前言碎念: 不得不說，KK並不是很喜歡很揪心的情節，但這兩天在X上的這篇貼文整個太有氛圍了，讓人很想寫些什麼…… 利用上班時間想了一下，也 2 / 559 j029opgr 2025-09-30 j029opgr 廣告 二次創作 16 【腦洞】若葉睦九宮格 臨時想到的睦九宮格，趁著空閒時間把它做出來了 裡頭可能帶有小小惡意，先對喜歡著睦的大家說聲抱歉 我自己也很喜歡睦，而且我愛睦虛榮 1 / 1005 andyoyo2727 2025-09-29 andyoyo2727 二次創作 74 【心得】驚悚一睦
+  - 睦: 品文章二。 (有小刀) 前言碎念: 不得不說，KK並不是很喜歡很揪心的情節，但這兩天在X上的這篇貼文整個太有氛圍了，讓人很想寫些什麼…… 利用上班時間想了一下，也 2 / 559 j029opgr 2025-09-30 j029opgr 廣告 二次創作 16 【腦洞】若葉睦九宮格 臨時想到的睦九宮格，趁著空閒時間把它做出來了 裡頭可能帶有小小惡意，先對喜歡著睦的大家說聲抱歉 我自己也很喜歡睦，而且我愛睦虛榮 1 / 1005 andyoyo2727 2025-09-29 andyoyo2727 二次創作 74 【心得】驚悚一睦 想紅? 助你一臂之力! 喜歡可以追蹤偶喔 FB粉絲團: https
+  - 黃瓜: 創作 6 【FF45】插圖本和周邊 我們是同人社團 春花秋月 , Sago我這個月會來到台灣參加FF45 這次只有一日、一個攤Q_Q 主題區是蔚藍的， 所以能展示的品項都有限,忍痛把BanGDream主題的變成網絡通販了… 如果有喜歡 4 / 621 sagoakatsuki 2025-08-15 sagoakatsuki 二次創作 22  精華 【心得】黃瓜VS苦瓜 睦為何要種苦瓜的原因… 喜歡可以追蹤偶喔 FB粉絲團: https://reurl.cc/2b898a 巴哈: https://reurl.cc/v5mzma 推特: https://twitter.com/7675ANDY 
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&page=4&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=5&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=1&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=5&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=6&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=19&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_23
+- `osint_author_pages/forum.gamer.com.tw_B.php_page_19_bsn_47099_subbsn_2.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦:  14  精華 【閒聊】小屋佈景 ※8/17更新今井麗莎 【Afterglow】 AG組的更新會直接放在這 ※不定期更新 8/3更新蘭、摩卡 手癢做了蘭跟摩卡的小屋佈景，點連結可預覽！ 蘭 摩卡 2 / 1435 saika2296 2017-08-16 saika2296 本板推薦 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】＼Blu-ray資訊公開／ MyGO!!!!!×Ave Mujica 雙人直播 「"moment / memory"Blu-ray 9月30日(週三)發售確定 收錄內容・特典也公開了 娜
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&page=19&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=18&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=1&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=16&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=17&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?page=18&bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_23.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦'] flags=[]
+  - stu990450: ppin'Party與MyGO!!!!!個性互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 本板推薦 【心得】李子：元祖邦邦Sumimi 邁向和平的橋樑 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾
+  - stu990450: 互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 本板推薦 【心得】李子：元祖邦邦Sumimi 邁向和平的橋樑 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】夢限大1-3話官方壁紙 Domi
+  - 睦: 想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 本板推薦 【心得】李子：元祖邦邦Sumimi 邁向和平的橋樑 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】夢限大1-3話官方壁紙 Dominika1974 【情報】《元祖！邦多利醬》第39話 配信紀念壁紙-sumimi Dominika1974 【情報】＼Blu-ray資訊公開／ MyGO!
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_23
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_23
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_23
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_23
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_23
+  - link: https://forum.gamer.com.tw/B.php?page=21&bsn=47099&subbsn=2_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7_23
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_8.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦'] flags=[]
+  - stu990450: ppin'Party與MyGO!!!!!個性互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 w
+  - stu990450: 互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 www561212 05-27 00:09 w
+  - 睦: 不使用現成音源，樂器的每一部份都找人從0開始錄 17 / 1158 gse2014 06-05 14:52 gse2014 二次創作 15 【閒聊】亂教中文的上伊那張景嵐(AI圖+PPT) 2026/6/5 新增修改台詞版 10 / 1461 Larm 06-04 17:45 Larm 輕鬆閒聊 13 【閒聊】5/30早上去了新竹漫人祭 可惜買的攤位的喵夢和睦沒貨 1 / 1356 Larm 06-04 14:54 justin0189 二次創作 10  精華 【心得】夢ノ結唱-栞(中文改詞)BanG Dream! Special LIVE大佳河濱公園結束後 最近砸錢買了真的挺貴的夢ノ結唱(
+  - 睦: 玩法類似多年前的《合成大西瓜》，屏幕頂端落下Mygo角色方塊，同方塊可合成更高一級的角色，最終目標是合出 1 / 1011 Wuthering 05-22 10:22 Wuthering 本板推薦 【情報】《元祖！邦多利醬》第39話 配信紀念壁紙-sumimi Dominika1974 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】＼Blu-ray資訊公開／ MyGO!!!!!×Ave Mujica 雙人直播 「"moment / memory"Blu-ray 9月30日(週三)發售確定 收錄內容・特典也公開了 娜
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_8
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_8
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_8
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_8
+  - link: https://forum.gamer.com.tw/B.php?page=21&bsn=47099&subbsn=2_8
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_8
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7_8
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_6.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦'] flags=[]
+  - stu990450: ppin'Party與MyGO!!!!!個性互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 w
+  - stu990450: 互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 www561212 05-27 00:09 w
+  - 睦:  Mujica OP「KiLLKiSS」用舊遊戲機播放 聲音是連接耳機孔錄製，各遊戲機音量不同所以聲音可能會時大時小 0 / 805 Larm 05-21 16:20 Larm 二次創作 22 【閒聊】兩主唱看的星空 1 / 815 Larm 05-19 16:07 Larm 本板推薦 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】 官方粉絲插畫公開！令人心動的兩人組登場，期待《BanG Dream! Yume∞Mita》後續劇情！ Dominika1974 【心得】李子：元祖邦邦Sumimi 邁向和平的橋樑 【情
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_6
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_6
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_6
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_6
+  - link: https://forum.gamer.com.tw/B.php?page=22&bsn=47099&subbsn=2_6
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_8
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_7
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_7.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦'] flags=[]
+  - stu990450: ppin'Party與MyGO!!!!!個性互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 w
+  - stu990450: 互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 www561212 05-27 00:09 w
+  - 睦: 11 Wuthering 05-22 10:22 Wuthering 二次創作 11 【閒聊】Ave Mujica OP「KiLLKiSS」用舊遊戲機播放 聲音是連接耳機孔錄製，各遊戲機音量不同所以聲音可能會時大時小 0 / 805 Larm 05-21 16:20 Larm 本板推薦 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】 官方粉絲插畫公開！令人心動的兩人組登場，期待《BanG Dream! Yume∞Mita》後續劇情！ Dominika1974 【心得】李子：元祖邦邦Sumimi 邁向和平的橋樑 【情
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_7
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_7
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_7
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_7
+  - link: https://forum.gamer.com.tw/B.php?page=19&bsn=47099&subbsn=2_7
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7_8
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_7
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_18.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦'] flags=[]
+  - stu990450: ppin'Party與MyGO!!!!!個性互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 w
+  - stu990450: 互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 www561212 05-27 00:09 w
+  - 睦: UME∞MITA》x《超超超超超喜歡你的100個女朋友》聯動視覺圖公開 拿吸管打老師 【情報】＼Blu-ray資訊公開／ MyGO!!!!!×Ave Mujica 雙人直播 「"moment / memory"Blu-ray 9月30日(週三)發售確定 收錄內容・特典也公開了 娜露艾輔 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】 「マジカルフィジカル☆くるる」オープニング主題歌「マジるる！ナイスバルク」 Dominika1974 ◄ ► 1 2 3 4 ... 19 板務人員： 本板近期活躍創作者 chevro
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_18
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_18
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_18
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_18
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_18
+  - link: https://forum.gamer.com.tw/B.php?page=19&bsn=47099&subbsn=2_18
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_18_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8_18
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_18
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7_18
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_19.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: UME∞MITA》x《超超超超超喜歡你的100個女朋友》聯動視覺圖公開 拿吸管打老師 【情報】＼Blu-ray資訊公開／ MyGO!!!!!×Ave Mujica 雙人直播 「"moment / memory"Blu-ray 9月30日(週三)發售確定 收錄內容・特典也公開了 娜露艾輔 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】 「マジカルフィジカル☆くるる」オープニング主題歌「マジるる！ナイスバルク」 Dominika1974 ◄ ► 1 2 3 4 ... 38 板務人員： 本板近期活躍創作者 chevro
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_19
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_19
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_19
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_19
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_19
+  - link: https://forum.gamer.com.tw/B.php?page=38&bsn=47099&subbsn=2_19
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_19_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8_19
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_19
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7_19
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_20.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: 新回覆 Ave Mujica 16072 【情報】「BanG Dream! Ave Mujica」梗圖串 121 122 123 光OP就滿滿的素材了 正篇撥出還得了 玩樂團真的好開心 2489 / 584k s2751138 2 小時前 a32355667 Ave Mujica 10 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 上次 去地下街再去轉 BanG Dream! Ave Mujica Q版公仔扭蛋機 扭到 (若葉睦／Mortis) 不過 (若葉睦／Mortis) 是第2次才扭到的 第1次扭到的是初華(初音) 還有買一盒
+  - 睦: OP就滿滿的素材了 正篇撥出還得了 玩樂團真的好開心 2489 / 584k s2751138 2 小時前 a32355667 Ave Mujica 10 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 上次 去地下街再去轉 BanG Dream! Ave Mujica Q版公仔扭蛋機 扭到 (若葉睦／Mortis) 不過 (若葉睦／Mortis) 是第2次才扭到的 第1次扭到的是初華(初音) 還有買一盒 盲盒版的 開盒 祐天寺若麥(喵 3 / 229 a32355667 昨天 21:52 a32355667 Ave Mujica 9
+  - 睦: 了 玩樂團真的好開心 2489 / 584k s2751138 2 小時前 a32355667 Ave Mujica 10 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 上次 去地下街再去轉 BanG Dream! Ave Mujica Q版公仔扭蛋機 扭到 (若葉睦／Mortis) 不過 (若葉睦／Mortis) 是第2次才扭到的 第1次扭到的是初華(初音) 還有買一盒 盲盒版的 開盒 祐天寺若麥(喵 3 / 229 a32355667 昨天 21:52 a32355667 Ave Mujica 9 【心得】李子：元祖邦邦Sumi
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_20
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_20
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_20
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_20
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_20
+  - link: https://forum.gamer.com.tw/B.php?page=62&bsn=47099&subbsn=2_20
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_20_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8_20
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_20
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7_20
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_21.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: ika1974 【情報】動畫《BanG Dream！YUME∞MITA》x《超超超超超喜歡你的100個女朋友》聯動視覺圖公開 拿吸管打老師 【情報】夢限大1-3話官方壁紙 Dominika1974 【情報】《元祖！邦多利醬》第39話 配信紀念壁紙-sumimi Dominika1974 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】＼Blu-ray資訊公開／ MyGO!!!!!×Ave Mujica 雙人直播 「"moment / memory"Blu-ray 9月30日(週三)發售確定 收錄內容・特典也公開了 娜
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_21
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_21
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_21
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_21
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_21
+  - link: https://forum.gamer.com.tw/B.php?page=21&bsn=47099&subbsn=2_21
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_21_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8_21
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_21
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7_21
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_24.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦'] flags=[]
+  - stu990450: ppin'Party與MyGO!!!!!個性互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 廣告 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 216
+  - stu990450: 互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 廣告 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 www561212 05-27 00:0
+  - 睦: m 05-26 16:38 Larm 二次創作 11 【閒聊】訓練家對戰 0 / 728 Larm 05-24 11:20 Larm 二次創作 1 【閒聊】被發現了 0 / 740 Larm 05-22 15:11 Larm 本板推薦 【心得】李子：元祖邦邦Sumimi 邁向和平的橋樑 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】 官方粉絲插畫公開！令人心動的兩人組登場，期待《BanG Dream! Yume∞Mita》後續劇情！ Dominika1974 【情報】動畫《BanG Dream！YUME∞MITA》
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_24
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_24
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_24
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_24
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_24
+  - link: https://forum.gamer.com.tw/B.php?page=19&bsn=47099&subbsn=2_24
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_23_24
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8_24
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_24
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7_24
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_25.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦'] flags=[]
+  - stu990450: ppin'Party與MyGO!!!!!個性互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 廣告 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 216
+  - stu990450: 互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 廣告 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 www561212 05-27 00:0
+  - 睦: m 05-26 16:38 Larm 二次創作 11 【閒聊】訓練家對戰 0 / 728 Larm 05-24 11:20 Larm 二次創作 1 【閒聊】被發現了 0 / 740 Larm 05-22 15:11 Larm 本板推薦 【心得】李子：元祖邦邦Sumimi 邁向和平的橋樑 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】 官方粉絲插畫公開！令人心動的兩人組登場，期待《BanG Dream! Yume∞Mita》後續劇情！ Dominika1974 【情報】動畫《BanG Dream！YUME∞MITA》
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_25
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_25
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_25
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_25
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_25
+  - link: https://forum.gamer.com.tw/B.php?page=19&bsn=47099&subbsn=2_25
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_23_25
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8_25
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_25
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7_25
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_5.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦'] flags=[]
+  - stu990450: ppin'Party與MyGO!!!!!個性互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 w
+  - stu990450: 互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 www561212 05-27 00:09 w
+  - 睦: 定 收錄內容・特典也公開了 娜露艾輔 【情報】 「マジカルフィジカル☆くるる」オープニング主題歌「マジるる！ナイスバルク」 Dominika1974 【情報】 官方粉絲插畫公開！令人心動的兩人組登場，期待《BanG Dream! Yume∞Mita》後續劇情！ Dominika1974 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 ◄ ► 1 2 3 4 ... 21 板務人員： 本板近期活躍創作者 chevron_right 邁向和平的橋樑 jacky86514・ 創作玩家 最近發表了 6 篇文章 動漫電玩通 動畫《Ba
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_5
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_5
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_5
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_5
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_5
+  - link: https://forum.gamer.com.tw/B.php?page=21&bsn=47099&subbsn=2_5
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_5_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_5_8
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_5_6
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_5_7
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: 萬的視頻 https://b23.tv/dePobPm 這是這位仁兄在QQ群的對話，在B站已經瘋狂傳 難道說三角初華的吸引力這麼強嗎？之前還看過台灣新聞有人拿初華娃娃給公車夾頭... 至於作品 4 / 758 bat05096 23 小時前 bat05096 Ave Mujica 10 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 上次 去地下街再去轉 BanG Dream! Ave Mujica Q版公仔扭蛋機 扭到 (若葉睦／Mortis) 不過 (若葉睦／Mortis) 是第2次才扭到的 第1次扭到的是初華(初音) 還有買一盒
+  - 睦: ？之前還看過台灣新聞有人拿初華娃娃給公車夾頭... 至於作品 4 / 758 bat05096 23 小時前 bat05096 Ave Mujica 10 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 上次 去地下街再去轉 BanG Dream! Ave Mujica Q版公仔扭蛋機 扭到 (若葉睦／Mortis) 不過 (若葉睦／Mortis) 是第2次才扭到的 第1次扭到的是初華(初音) 還有買一盒 盲盒版的 開盒 祐天寺若麥(喵 3 / 229 a32355667 昨天 21:52 a32355667 動漫情報 6 【情報】《
+  - 睦: 娃給公車夾頭... 至於作品 4 / 758 bat05096 23 小時前 bat05096 Ave Mujica 10 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 上次 去地下街再去轉 BanG Dream! Ave Mujica Q版公仔扭蛋機 扭到 (若葉睦／Mortis) 不過 (若葉睦／Mortis) 是第2次才扭到的 第1次扭到的是初華(初音) 還有買一盒 盲盒版的 開盒 祐天寺若麥(喵 3 / 229 a32355667 昨天 21:52 a32355667 動漫情報 6 【情報】《元祖！邦多利醬》第39話 配信紀
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?page=171&bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=8
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=6
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=7
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_9.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦'] flags=[]
+  - stu990450: ppin'Party與MyGO!!!!!個性互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 w
+  - stu990450: 互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 www561212 05-27 00:09 w
+  - 睦: 典也公開了 娜露艾輔 【情報】《元祖！邦多利醬》第39話 配信紀念壁紙-sumimi Dominika1974 【情報】動畫《BanG Dream！YUME∞MITA》x《超超超超超喜歡你的100個女朋友》聯動視覺圖公開 拿吸管打老師 【心得】李子：元祖邦邦Sumimi 邁向和平的橋樑 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】夢限大1-3話官方壁紙 Dominika1974 ◄ ► 1 2 3 4 ... 26 板務人員： 本板近期活躍創作者 chevron_right 邁向和平的橋樑 jacky86514・
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_9
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_9
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_9
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_9
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_9
+  - link: https://forum.gamer.com.tw/B.php?page=26&bsn=47099&subbsn=2_9
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_9_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8_9
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_9
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7_9
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_16.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦'] flags=[]
+  - stu990450: ppin'Party與MyGO!!!!!個性互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 w
+  - stu990450: 互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 www561212 05-27 00:09 w
+  - 睦: 典也公開了 娜露艾輔 【情報】《元祖！邦多利醬》第39話 配信紀念壁紙-sumimi Dominika1974 【情報】動畫《BanG Dream！YUME∞MITA》x《超超超超超喜歡你的100個女朋友》聯動視覺圖公開 拿吸管打老師 【心得】李子：元祖邦邦Sumimi 邁向和平的橋樑 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】夢限大1-3話官方壁紙 Dominika1974 ◄ ► 1 2 3 4 ... 24 板務人員： 本板近期活躍創作者 chevron_right 邁向和平的橋樑 jacky86514・
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_16
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_16
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_16
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_16
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_16
+  - link: https://forum.gamer.com.tw/B.php?page=24&bsn=47099&subbsn=2_16
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_16_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8_16
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_16
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7_16
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_22.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦'] flags=[]
+  - stu990450: ppin'Party與MyGO!!!!!個性互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 廣告 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 216
+  - stu990450: 互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 廣告 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 www561212 05-27 00:0
+  - 睦: 待《BanG Dream! Yume∞Mita》後續劇情！ Dominika1974 【情報】＼Blu-ray資訊公開／ MyGO!!!!!×Ave Mujica 雙人直播 「"moment / memory"Blu-ray 9月30日(週三)發售確定 收錄內容・特典也公開了 娜露艾輔 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【心得】李子：元祖邦邦Sumimi 邁向和平的橋樑 【情報】 「マジカルフィジカル☆くるる」オープニング主題歌「マジるる！ナイスバルク」 Dominika1974 【情報】《元祖！邦多利醬》第3
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_22
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_22
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_22
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_22
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_22
+  - link: https://forum.gamer.com.tw/B.php?page=20&bsn=47099&subbsn=2_22
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_22_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8_22
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_22
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7_22
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_0.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: 萬的視頻 https://b23.tv/dePobPm 這是這位仁兄在QQ群的對話，在B站已經瘋狂傳 難道說三角初華的吸引力這麼強嗎？之前還看過台灣新聞有人拿初華娃娃給公車夾頭... 至於作品 4 / 758 bat05096 23 小時前 bat05096 Ave Mujica 10 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 上次 去地下街再去轉 BanG Dream! Ave Mujica Q版公仔扭蛋機 扭到 (若葉睦／Mortis) 不過 (若葉睦／Mortis) 是第2次才扭到的 第1次扭到的是初華(初音) 還有買一盒
+  - 睦: ？之前還看過台灣新聞有人拿初華娃娃給公車夾頭... 至於作品 4 / 758 bat05096 23 小時前 bat05096 Ave Mujica 10 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 上次 去地下街再去轉 BanG Dream! Ave Mujica Q版公仔扭蛋機 扭到 (若葉睦／Mortis) 不過 (若葉睦／Mortis) 是第2次才扭到的 第1次扭到的是初華(初音) 還有買一盒 盲盒版的 開盒 祐天寺若麥(喵 3 / 229 a32355667 昨天 21:52 a32355667 動漫情報 6 【情報】《
+  - 睦: 娃給公車夾頭... 至於作品 4 / 758 bat05096 23 小時前 bat05096 Ave Mujica 10 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 上次 去地下街再去轉 BanG Dream! Ave Mujica Q版公仔扭蛋機 扭到 (若葉睦／Mortis) 不過 (若葉睦／Mortis) 是第2次才扭到的 第1次扭到的是初華(初音) 還有買一盒 盲盒版的 開盒 祐天寺若麥(喵 3 / 229 a32355667 昨天 21:52 a32355667 動漫情報 6 【情報】《元祖！邦多利醬》第39話 配信紀
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?page=171&bsn=47099
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=8
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=6
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=7
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_1_2.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: ルク」 Dominika1974 【心得】李子：元祖邦邦Sumimi 邁向和平的橋樑 【情報】＼Blu-ray資訊公開／ MyGO!!!!!×Ave Mujica 雙人直播 「"moment / memory"Blu-ray 9月30日(週三)發售確定 收錄內容・特典也公開了 娜露艾輔 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】動畫《BanG Dream！YUME∞MITA》x《超超超超超喜歡你的100個女朋友》聯動視覺圖公開 拿吸管打老師 【情報】《元祖！邦多利醬》第39話 配信紀念壁紙-sumimi Dom
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=1_2
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=1_2
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=1_2
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=1_2
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=1_2
+  - link: https://forum.gamer.com.tw/B.php?page=57&bsn=47099&subbsn=1_2
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=1_2_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=1_2_8
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=1_2_6
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=1_2_7
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_3.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['睦'] flags=[]
+  - 睦: umimi 邁向和平的橋樑 【情報】夢限大1-3話官方壁紙 Dominika1974 【情報】＼Blu-ray資訊公開／ MyGO!!!!!×Ave Mujica 雙人直播 「"moment / memory"Blu-ray 9月30日(週三)發售確定 收錄內容・特典也公開了 娜露艾輔 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】動畫《BanG Dream！YUME∞MITA》x《超超超超超喜歡你的100個女朋友》聯動視覺圖公開 拿吸管打老師 【情報】《元祖！邦多利醬》第39話 配信紀念壁紙-sumimi Dom
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_3
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_3
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_3
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_3
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_3
+  - link: https://forum.gamer.com.tw/B.php?page=26&bsn=47099&subbsn=2_3
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_3_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_3_8
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_3_6
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_3_7
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_4.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦'] flags=[]
+  - stu990450: ppin'Party與MyGO!!!!!個性互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 w
+  - stu990450: 互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 www561212 05-27 00:09 w
+  - 睦:  【情報】夢限大1-3話官方壁紙 Dominika1974 【情報】《元祖！邦多利醬》第39話 配信紀念壁紙-sumimi Dominika1974 【情報】 官方粉絲插畫公開！令人心動的兩人組登場，期待《BanG Dream! Yume∞Mita》後續劇情！ Dominika1974 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 ◄ ► 1 2 3 4 ... 25 板務人員： 本板近期活躍創作者 chevron_right 邁向和平的橋樑 jacky86514・ 創作玩家 最近發表了 6 篇文章 動漫電玩通 以下哪一首
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_4
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_4
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_4
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_4
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_4
+  - link: https://forum.gamer.com.tw/B.php?page=25&bsn=47099&subbsn=2_4
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_4_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_4_8
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_4_6
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_4_7
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_10.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦'] flags=[]
+  - stu990450: ppin'Party與MyGO!!!!!個性互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 w
+  - stu990450: 互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 www561212 05-27 00:09 w
+  - 睦:  【情報】夢限大1-3話官方壁紙 Dominika1974 【情報】《元祖！邦多利醬》第39話 配信紀念壁紙-sumimi Dominika1974 【情報】 官方粉絲插畫公開！令人心動的兩人組登場，期待《BanG Dream! Yume∞Mita》後續劇情！ Dominika1974 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 ◄ ► 1 2 3 4 ... 21 板務人員： 本板近期活躍創作者 chevron_right 邁向和平的橋樑 jacky86514・ 創作玩家 最近發表了 6 篇文章 動漫電玩通 在偶像樂隊
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_10
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_10
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_10
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_10
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_10
+  - link: https://forum.gamer.com.tw/B.php?page=21&bsn=47099&subbsn=2_10
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_10_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8_10
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_10
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7_10
+- `osint_author_pages/forum.gamer.com.tw_B.php_bsn_47099_subbsn_2_11.html` status=200 title='BanG Dream！ 哈啦板 - 巴哈姆特' clues=['stu990450', '睦'] flags=[]
+  - stu990450: ppin'Party與MyGO!!!!!個性互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 w
+  - stu990450: 互換 當時為了大佳公園把邦邦動畫又從第1季一路看到母雞卡，看著看著就想到如果兩團個性互換不知道會發生什麼事，便花些時間用AI做出來，其中《無路矢》那張是最想做的，覺得這首 2 / 677 Larm 05-29 16:28 Larm 二次創作 102  精華 【繪圖】友希那 一不小心又睡到中午了 6 / 2344 stu990450 05-27 19:30 stu990450 二次創作 90  精華 【繪圖】長崎爽世~ 今天是soyorin的生日喔~ 生日這天爽世在誰的眼中 又是那麼的美麗呢! 好難猜喔!~ PIXIV 我的X 5 / 2163 www561212 05-27 00:09 w
+  - 睦: mimi 邁向和平的橋樑 【情報】 官方粉絲插畫公開！令人心動的兩人組登場，期待《BanG Dream! Yume∞Mita》後續劇情！ Dominika1974 【情報】動畫《BanG Dream！YUME∞MITA》x《超超超超超喜歡你的100個女朋友》聯動視覺圖公開 拿吸管打老師 【心得】 BanG Dream! Ave Mujica Q版公仔 (若葉睦／Mortis) 扭蛋機 扭到的 娜露艾輔 【情報】《元祖！邦多利醬》第39話 配信紀念壁紙-sumimi Dominika1974 【情報】＼Blu-ray資訊公開／ MyGO!!!!!×Ave Mujica 雙人直播 「"moment
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_11
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_11
+  - link: https://forum.gamer.com.tw/B.php?page=2&bsn=47099&subbsn=2_11
+  - link: https://forum.gamer.com.tw/B.php?page=3&bsn=47099&subbsn=2_11
+  - link: https://forum.gamer.com.tw/B.php?page=4&bsn=47099&subbsn=2_11
+  - link: https://forum.gamer.com.tw/B.php?page=19&bsn=47099&subbsn=2_11
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_11_23
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_8_11
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_6_11
+  - link: https://forum.gamer.com.tw/B.php?bsn=47099&subbsn=2_7_11

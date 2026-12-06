@@ -1,0 +1,6 @@
+{
+  "token_source": "/work/.token",
+  "token": "<redacted:69 chars>",
+  "candidate_urls": [],
+  "error": "ValueError('too many values to unpack (expected 2)')"
+}

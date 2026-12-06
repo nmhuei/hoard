@@ -1,0 +1,50 @@
+    11f4:	ff 25 26 8d 00 00    	jmp    QWORD PTR [rip+0x8d26]        # 9f20 <write@GLIBC_2.2.5>
+    1274:	ff 25 e6 8c 00 00    	jmp    QWORD PTR [rip+0x8ce6]        # 9f60 <fexecve@GLIBC_2.2.5>
+    1284:	ff 25 de 8c 00 00    	jmp    QWORD PTR [rip+0x8cde]        # 9f68 <syscall@GLIBC_2.2.5>
+    1314:	ff 25 96 8c 00 00    	jmp    QWORD PTR [rip+0x8c96]        # 9fb0 <fopen@GLIBC_2.2.5>
+    1384:	e8 07 ff ff ff       	call   1290 <__environ@GLIBC_2.2.5-0x8d88>
+    1389:	e8 22 07 00 00       	call   1ab0 <__environ@GLIBC_2.2.5-0x8568>
+    13a2:	e8 79 ff ff ff       	call   1320 <__environ@GLIBC_2.2.5-0x8cf8>
+    13c9:	e8 62 fe ff ff       	call   1230 <__environ@GLIBC_2.2.5-0x8de8>
+    13e8:	e8 03 ff ff ff       	call   12f0 <__environ@GLIBC_2.2.5-0x8d28>
+    13ed:	e8 0e fe ff ff       	call   1200 <__environ@GLIBC_2.2.5-0x8e18>
+    13fc:	e8 9f fe ff ff       	call   12a0 <__environ@GLIBC_2.2.5-0x8d78>
+    1452:	e8 29 06 00 00       	call   1a80 <__environ@GLIBC_2.2.5-0x8598>
+    147e:	e8 fd 05 00 00       	call   1a80 <__environ@GLIBC_2.2.5-0x8598>
+    1502:	e8 f9 fd ff ff       	call   1300 <__environ@GLIBC_2.2.5-0x8d18>
+    150d:	e8 be fd ff ff       	call   12d0 <__environ@GLIBC_2.2.5-0x8d48>
+    152a:	e8 01 fd ff ff       	call   1230 <__environ@GLIBC_2.2.5-0x8de8>
+    154a:	e8 e1 fc ff ff       	call   1230 <__environ@GLIBC_2.2.5-0x8de8>
+    157d:	e8 6e fd ff ff       	call   12f0 <__environ@GLIBC_2.2.5-0x8d28>
+    158f:	e8 5c fd ff ff       	call   12f0 <__environ@GLIBC_2.2.5-0x8d28>
+    188b:	e8 f0 01 00 00       	call   1a80 <__environ@GLIBC_2.2.5-0x8598>
+    18b4:	e8 c7 f9 ff ff       	call   1280 <__environ@GLIBC_2.2.5-0x8d98>
+    18da:	e8 e1 f9 ff ff       	call   12c0 <__environ@GLIBC_2.2.5-0x8d58>
+    1907:	e8 c4 f9 ff ff       	call   12d0 <__environ@GLIBC_2.2.5-0x8d48>
+    1914:	e8 b7 f9 ff ff       	call   12d0 <__environ@GLIBC_2.2.5-0x8d48>
+    1926:	e8 b5 f8 ff ff       	call   11e0 <__environ@GLIBC_2.2.5-0x8e38>
+    1931:	e8 aa 02 00 00       	call   1be0 <__environ@GLIBC_2.2.5-0x8438>
+    193d:	e8 0e f9 ff ff       	call   1250 <__environ@GLIBC_2.2.5-0x8dc8>
+    1949:	e8 92 02 00 00       	call   1be0 <__environ@GLIBC_2.2.5-0x8438>
+    1955:	e8 f6 f8 ff ff       	call   1250 <__environ@GLIBC_2.2.5-0x8dc8>
+    195f:	e8 bc f8 ff ff       	call   1220 <__environ@GLIBC_2.2.5-0x8df8>
+    196a:	e8 e1 02 00 00       	call   1c50 <__environ@GLIBC_2.2.5-0x83c8>
+    1977:	e8 d4 02 00 00       	call   1c50 <__environ@GLIBC_2.2.5-0x83c8>
+    199f:	ff 15 23 86 00 00    	call   QWORD PTR [rip+0x8623]        # 9fc8 <__libc_start_main@GLIBC_2.34>
+    1a42:	e8 69 f7 ff ff       	call   11b0 <__environ@GLIBC_2.2.5-0x8e68>
+    1a47:	e8 64 ff ff ff       	call   19b0 <__environ@GLIBC_2.2.5-0x8668>
+    1ada:	e8 31 f8 ff ff       	call   1310 <__environ@GLIBC_2.2.5-0x8d08>
+    1b0b:	e8 50 f7 ff ff       	call   1260 <__environ@GLIBC_2.2.5-0x8db8>
+    1b2f:	e8 fc f7 ff ff       	call   1330 <__environ@GLIBC_2.2.5-0x8ce8>
+    1b5a:	e8 51 f7 ff ff       	call   12b0 <__environ@GLIBC_2.2.5-0x8d68>
+    1b66:	e8 a5 f6 ff ff       	call   1210 <__environ@GLIBC_2.2.5-0x8e08>
+    1b80:	e8 3b f6 ff ff       	call   11c0 <__environ@GLIBC_2.2.5-0x8e58>
+    1bbf:	e8 4c f6 ff ff       	call   1210 <__environ@GLIBC_2.2.5-0x8e08>
+    1bd2:	e8 49 f6 ff ff       	call   1220 <__environ@GLIBC_2.2.5-0x8df8>
+    1c0b:	e8 e0 f5 ff ff       	call   11f0 <__environ@GLIBC_2.2.5-0x8e28>
+    1c30:	e8 9b f5 ff ff       	call   11d0 <__environ@GLIBC_2.2.5-0x8e48>
+    1c5f:	e8 dc f5 ff ff       	call   1240 <__environ@GLIBC_2.2.5-0x8dd8>
+    1c70:	e8 6b f6 ff ff       	call   12e0 <__environ@GLIBC_2.2.5-0x8d38>
+
+[stderr]
+/usr/bin/objdump: Warning: Corrupt unit length (got 0x7fffffffffffffff expected at most 0x1008) in section .debug_info

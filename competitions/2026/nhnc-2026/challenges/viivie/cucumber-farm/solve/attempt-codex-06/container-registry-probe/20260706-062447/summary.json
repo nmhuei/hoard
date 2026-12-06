@@ -1,0 +1,1446 @@
+{
+  "records": [
+    {
+      "provider": "dockerhub_search",
+      "query": "cucumber-farm",
+      "status": 200,
+      "raw_file": "dockerhub_search_cucumber_farm.json",
+      "count": 7218,
+      "interesting": [],
+      "flags": []
+    },
+    {
+      "provider": "dockerhub_search",
+      "query": "cucumber_farm",
+      "status": 200,
+      "raw_file": "dockerhub_search_cucumber_farm.json",
+      "count": 0,
+      "interesting": [],
+      "flags": []
+    },
+    {
+      "provider": "dockerhub_search",
+      "query": "cucumberfarm",
+      "status": 200,
+      "raw_file": "dockerhub_search_cucumberfarm.json",
+      "count": 1,
+      "interesting": [
+        {
+          "repo_name": "kuu11a/cucumberfarmbot",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 187,
+          "last_updated": null
+        }
+      ],
+      "flags": []
+    },
+    {
+      "provider": "dockerhub_search",
+      "query": "nhnc cucumber",
+      "status": 200,
+      "raw_file": "dockerhub_search_nhnc_cucumber.json",
+      "count": 778,
+      "interesting": [
+        {
+          "repo_name": "cucumber/cucumber-build",
+          "short_description": "Docker image with software required to build the cucumber/cucumber monorepo",
+          "star_count": 10,
+          "pull_count": 291229,
+          "last_updated": null
+        },
+        {
+          "repo_name": "cucumber/fake-cucumber",
+          "short_description": "Fake Cucumber produces fake results for Gherkin documents",
+          "star_count": 0,
+          "pull_count": 988,
+          "last_updated": null
+        },
+        {
+          "repo_name": "metasfresh/metas-cucumber",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 748266,
+          "last_updated": null
+        },
+        {
+          "repo_name": "sphereio/cucumber",
+          "short_description": "Preconfigured cucumber",
+          "star_count": 6,
+          "pull_count": 20035,
+          "last_updated": null
+        },
+        {
+          "repo_name": "senforsce/cucumber",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 112417,
+          "last_updated": null
+        },
+        {
+          "repo_name": "softonic/parallel-cucumber",
+          "short_description": "Execute cucumber tests in parallel mode",
+          "star_count": 0,
+          "pull_count": 29340,
+          "last_updated": null
+        },
+        {
+          "repo_name": "nhncloud/ml_env",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 7353,
+          "last_updated": null
+        },
+        {
+          "repo_name": "cucumber/hugo",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 390,
+          "last_updated": null
+        },
+        {
+          "repo_name": "cucumber/changelog",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 359,
+          "last_updated": null
+        },
+        {
+          "repo_name": "cucumberian/access-convert",
+          "short_description": "Web interface for convert access to csv and sql.  Postgres DB export.",
+          "star_count": 0,
+          "pull_count": 462,
+          "last_updated": null
+        },
+        {
+          "repo_name": "graze/cucumber-rest-bdd",
+          "short_description": "Behavioural testing for REST API endpoints",
+          "star_count": 2,
+          "pull_count": 87674,
+          "last_updated": null
+        },
+        {
+          "repo_name": "creditas/circle-cucumber",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 79532,
+          "last_updated": null
+        },
+        {
+          "repo_name": "cucumberpro/apache-svn",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 407,
+          "last_updated": null
+        },
+        {
+          "repo_name": "moxventura/cucumber-runner",
+          "short_description": "A cucumber runner for selenium tests",
+          "star_count": 0,
+          "pull_count": 8455,
+          "last_updated": null
+        },
+        {
+          "repo_name": "opicaud/cucumber-concourse",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 77139,
+          "last_updated": null
+        },
+        {
+          "repo_name": "cucumberlemon/inventory-service",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 323,
+          "last_updated": null
+        },
+        {
+          "repo_name": "eirollacang/selenium-maven-cucumber",
+          "short_description": "",
+          "star_count": 1,
+          "pull_count": 70929,
+          "last_updated": null
+        },
+        {
+          "repo_name": "dintero/docker-cucumber",
+          "short_description": "Testing applications using cucumber",
+          "star_count": 0,
+          "pull_count": 4001,
+          "last_updated": null
+        },
+        {
+          "repo_name": "cucumber1420/whisper.io",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 250,
+          "last_updated": null
+        },
+        {
+          "repo_name": "snehalroy/cucumber-search-tests",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 33803,
+          "last_updated": null
+        }
+      ],
+      "flags": []
+    },
+    {
+      "provider": "dockerhub_search",
+      "query": "nhnc2026",
+      "status": 200,
+      "raw_file": "dockerhub_search_nhnc2026.json",
+      "count": 0,
+      "interesting": [],
+      "flags": []
+    },
+    {
+      "provider": "dockerhub_search",
+      "query": "no-hack-no-ctf",
+      "status": 200,
+      "raw_file": "dockerhub_search_no_hack_no_ctf.json",
+      "count": 16866,
+      "interesting": [],
+      "flags": []
+    },
+    {
+      "provider": "dockerhub_search",
+      "query": "ic3dt3a",
+      "status": 200,
+      "raw_file": "dockerhub_search_ic3dt3a.json",
+      "count": 0,
+      "interesting": [],
+      "flags": []
+    },
+    {
+      "provider": "dockerhub_search",
+      "query": "teagod",
+      "status": 200,
+      "raw_file": "dockerhub_search_teagod.json",
+      "count": 1,
+      "interesting": [
+        {
+          "repo_name": "greenteagodie/final",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 68,
+          "last_updated": null
+        }
+      ],
+      "flags": []
+    },
+    {
+      "provider": "dockerhub_search",
+      "query": "viivie",
+      "status": 200,
+      "raw_file": "dockerhub_search_viivie.json",
+      "count": 4,
+      "interesting": [
+        {
+          "repo_name": "viivie/lab_packed",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 210,
+          "last_updated": null
+        },
+        {
+          "repo_name": "viivie/lab_image",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 66,
+          "last_updated": null
+        },
+        {
+          "repo_name": "viivie/docker_picked",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 59,
+          "last_updated": null
+        },
+        {
+          "repo_name": "viivie/docker_packed",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 48,
+          "last_updated": null
+        }
+      ],
+      "flags": []
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "ic3dt3a/cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "ic3dt3a/cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "ic3dt3a/nhnc-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "ic3dt3a/nhnc-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "ic3dt3a/nhnc2026-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "ic3dt3a/nhnc2026-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "kr-x/cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "kr-x/cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "krx/cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "krx/cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "nhnc/cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "nhnc/cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "nhnc2026/cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "nhnc2026/cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "no-hack-no-ctf/cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "no-hack-no-ctf/cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "nohacknoctf/cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "nohacknoctf/cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "teagod/cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "teagod/cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "viivie/cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "viivie/cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "viivie/cucumber_farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "viivie/cucumber_farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "viivie/cucumberfarm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "viivie/cucumberfarm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "vinsoc/cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "vinsoc/cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "w4llz/cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "docker_registry_manifest",
+      "repo": "w4llz/cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "viivie",
+      "name": "cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "viivie",
+      "name": "cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "viivie",
+      "name": "cucumber_farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "viivie",
+      "name": "cucumber_farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "viivie",
+      "name": "cucumberfarm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "viivie",
+      "name": "cucumberfarm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "viivie",
+      "name": "nhnc-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "viivie",
+      "name": "nhnc-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "viivie",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "viivie",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "ic3dt3a",
+      "name": "cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "ic3dt3a",
+      "name": "cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "ic3dt3a",
+      "name": "cucumber_farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "ic3dt3a",
+      "name": "cucumber_farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "ic3dt3a",
+      "name": "cucumberfarm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "ic3dt3a",
+      "name": "cucumberfarm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "ic3dt3a",
+      "name": "nhnc-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "ic3dt3a",
+      "name": "nhnc-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "ic3dt3a",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "ic3dt3a",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "teagod",
+      "name": "cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "teagod",
+      "name": "cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "teagod",
+      "name": "cucumber_farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "teagod",
+      "name": "cucumber_farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "teagod",
+      "name": "cucumberfarm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "teagod",
+      "name": "cucumberfarm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "teagod",
+      "name": "nhnc-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "teagod",
+      "name": "nhnc-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "teagod",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "teagod",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc",
+      "name": "cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc",
+      "name": "cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc",
+      "name": "cucumber_farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc",
+      "name": "cucumber_farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc",
+      "name": "cucumberfarm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc",
+      "name": "cucumberfarm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc",
+      "name": "nhnc-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc",
+      "name": "nhnc-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc2026",
+      "name": "cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc2026",
+      "name": "cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc2026",
+      "name": "cucumber_farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc2026",
+      "name": "cucumber_farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc2026",
+      "name": "cucumberfarm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc2026",
+      "name": "cucumberfarm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc2026",
+      "name": "nhnc-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc2026",
+      "name": "nhnc-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc2026",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nhnc2026",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nohacknoctf",
+      "name": "cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nohacknoctf",
+      "name": "cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nohacknoctf",
+      "name": "cucumber_farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nohacknoctf",
+      "name": "cucumber_farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nohacknoctf",
+      "name": "cucumberfarm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nohacknoctf",
+      "name": "cucumberfarm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nohacknoctf",
+      "name": "nhnc-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nohacknoctf",
+      "name": "nhnc-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nohacknoctf",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "nohacknoctf",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "no-hack-no-ctf",
+      "name": "cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "no-hack-no-ctf",
+      "name": "cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "no-hack-no-ctf",
+      "name": "cucumber_farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "no-hack-no-ctf",
+      "name": "cucumber_farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "no-hack-no-ctf",
+      "name": "cucumberfarm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "no-hack-no-ctf",
+      "name": "cucumberfarm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "no-hack-no-ctf",
+      "name": "nhnc-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "no-hack-no-ctf",
+      "name": "nhnc-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "no-hack-no-ctf",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "no-hack-no-ctf",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "w4llz",
+      "name": "cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "w4llz",
+      "name": "cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "w4llz",
+      "name": "cucumber_farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "w4llz",
+      "name": "cucumber_farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "w4llz",
+      "name": "cucumberfarm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "w4llz",
+      "name": "cucumberfarm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "w4llz",
+      "name": "nhnc-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "w4llz",
+      "name": "nhnc-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "w4llz",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "w4llz",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "vinsoc",
+      "name": "cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "vinsoc",
+      "name": "cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "vinsoc",
+      "name": "cucumber_farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "vinsoc",
+      "name": "cucumber_farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "vinsoc",
+      "name": "cucumberfarm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "vinsoc",
+      "name": "cucumberfarm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "vinsoc",
+      "name": "nhnc-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "vinsoc",
+      "name": "nhnc-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "vinsoc",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "vinsoc",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "kr-x",
+      "name": "cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "kr-x",
+      "name": "cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "kr-x",
+      "name": "cucumber_farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "kr-x",
+      "name": "cucumber_farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "kr-x",
+      "name": "cucumberfarm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "kr-x",
+      "name": "cucumberfarm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "kr-x",
+      "name": "nhnc-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "kr-x",
+      "name": "nhnc-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "kr-x",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "kr-x",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "krx",
+      "name": "cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "krx",
+      "name": "cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "krx",
+      "name": "cucumber_farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "krx",
+      "name": "cucumber_farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "krx",
+      "name": "cucumberfarm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "krx",
+      "name": "cucumberfarm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "krx",
+      "name": "nhnc-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "krx",
+      "name": "nhnc-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "krx",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "latest",
+      "error": "HTTPError:401"
+    },
+    {
+      "provider": "ghcr_manifest",
+      "owner": "krx",
+      "name": "nhnc2026-cucumber-farm",
+      "tag": "2026",
+      "error": "HTTPError:401"
+    }
+  ],
+  "flags": [],
+  "interesting_records": [
+    {
+      "provider": "dockerhub_search",
+      "query": "cucumberfarm",
+      "status": 200,
+      "raw_file": "dockerhub_search_cucumberfarm.json",
+      "count": 1,
+      "interesting": [
+        {
+          "repo_name": "kuu11a/cucumberfarmbot",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 187,
+          "last_updated": null
+        }
+      ],
+      "flags": []
+    },
+    {
+      "provider": "dockerhub_search",
+      "query": "nhnc cucumber",
+      "status": 200,
+      "raw_file": "dockerhub_search_nhnc_cucumber.json",
+      "count": 778,
+      "interesting": [
+        {
+          "repo_name": "cucumber/cucumber-build",
+          "short_description": "Docker image with software required to build the cucumber/cucumber monorepo",
+          "star_count": 10,
+          "pull_count": 291229,
+          "last_updated": null
+        },
+        {
+          "repo_name": "cucumber/fake-cucumber",
+          "short_description": "Fake Cucumber produces fake results for Gherkin documents",
+          "star_count": 0,
+          "pull_count": 988,
+          "last_updated": null
+        },
+        {
+          "repo_name": "metasfresh/metas-cucumber",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 748266,
+          "last_updated": null
+        },
+        {
+          "repo_name": "sphereio/cucumber",
+          "short_description": "Preconfigured cucumber",
+          "star_count": 6,
+          "pull_count": 20035,
+          "last_updated": null
+        },
+        {
+          "repo_name": "senforsce/cucumber",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 112417,
+          "last_updated": null
+        },
+        {
+          "repo_name": "softonic/parallel-cucumber",
+          "short_description": "Execute cucumber tests in parallel mode",
+          "star_count": 0,
+          "pull_count": 29340,
+          "last_updated": null
+        },
+        {
+          "repo_name": "nhncloud/ml_env",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 7353,
+          "last_updated": null
+        },
+        {
+          "repo_name": "cucumber/hugo",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 390,
+          "last_updated": null
+        },
+        {
+          "repo_name": "cucumber/changelog",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 359,
+          "last_updated": null
+        },
+        {
+          "repo_name": "cucumberian/access-convert",
+          "short_description": "Web interface for convert access to csv and sql.  Postgres DB export.",
+          "star_count": 0,
+          "pull_count": 462,
+          "last_updated": null
+        },
+        {
+          "repo_name": "graze/cucumber-rest-bdd",
+          "short_description": "Behavioural testing for REST API endpoints",
+          "star_count": 2,
+          "pull_count": 87674,
+          "last_updated": null
+        },
+        {
+          "repo_name": "creditas/circle-cucumber",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 79532,
+          "last_updated": null
+        },
+        {
+          "repo_name": "cucumberpro/apache-svn",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 407,
+          "last_updated": null
+        },
+        {
+          "repo_name": "moxventura/cucumber-runner",
+          "short_description": "A cucumber runner for selenium tests",
+          "star_count": 0,
+          "pull_count": 8455,
+          "last_updated": null
+        },
+        {
+          "repo_name": "opicaud/cucumber-concourse",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 77139,
+          "last_updated": null
+        },
+        {
+          "repo_name": "cucumberlemon/inventory-service",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 323,
+          "last_updated": null
+        },
+        {
+          "repo_name": "eirollacang/selenium-maven-cucumber",
+          "short_description": "",
+          "star_count": 1,
+          "pull_count": 70929,
+          "last_updated": null
+        },
+        {
+          "repo_name": "dintero/docker-cucumber",
+          "short_description": "Testing applications using cucumber",
+          "star_count": 0,
+          "pull_count": 4001,
+          "last_updated": null
+        },
+        {
+          "repo_name": "cucumber1420/whisper.io",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 250,
+          "last_updated": null
+        },
+        {
+          "repo_name": "snehalroy/cucumber-search-tests",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 33803,
+          "last_updated": null
+        }
+      ],
+      "flags": []
+    },
+    {
+      "provider": "dockerhub_search",
+      "query": "teagod",
+      "status": 200,
+      "raw_file": "dockerhub_search_teagod.json",
+      "count": 1,
+      "interesting": [
+        {
+          "repo_name": "greenteagodie/final",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 68,
+          "last_updated": null
+        }
+      ],
+      "flags": []
+    },
+    {
+      "provider": "dockerhub_search",
+      "query": "viivie",
+      "status": 200,
+      "raw_file": "dockerhub_search_viivie.json",
+      "count": 4,
+      "interesting": [
+        {
+          "repo_name": "viivie/lab_packed",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 210,
+          "last_updated": null
+        },
+        {
+          "repo_name": "viivie/lab_image",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 66,
+          "last_updated": null
+        },
+        {
+          "repo_name": "viivie/docker_picked",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 59,
+          "last_updated": null
+        },
+        {
+          "repo_name": "viivie/docker_packed",
+          "short_description": "",
+          "star_count": 0,
+          "pull_count": 48,
+          "last_updated": null
+        }
+      ],
+      "flags": []
+    }
+  ]
+}

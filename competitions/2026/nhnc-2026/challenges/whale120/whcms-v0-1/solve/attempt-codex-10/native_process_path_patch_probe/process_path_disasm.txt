@@ -1,0 +1,386 @@
+
+solve/attempt-codex-03/whws_inner/whws_inner.elf:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000004f00 <.text+0x26c0>:
+    4f00:	25 e0 03 00 00       	and    eax,0x3e0
+    4f05:	48 3d 20 02 00 00    	cmp    rax,0x220
+    4f0b:	0f 84 45 0d 00 00    	je     5c56 <stdout@GLIBC_2.2.5-0xd3ea>
+    4f11:	48 83 7c 24 18 50    	cmp    QWORD PTR [rsp+0x18],0x50
+    4f17:	0f 85 13 f9 ff ff    	jne    4830 <stdout@GLIBC_2.2.5-0xe810>
+    4f1d:	4c 8b 54 24 28       	mov    r10,QWORD PTR [rsp+0x28]
+    4f22:	45 31 c9             	xor    r9d,r9d
+    4f25:	eb 0e                	jmp    4f35 <stdout@GLIBC_2.2.5-0xe10b>
+    4f27:	49 83 c1 01          	add    r9,0x1
+    4f2b:	49 83 f9 28          	cmp    r9,0x28
+    4f2f:	0f 84 01 09 00 00    	je     5836 <stdout@GLIBC_2.2.5-0xd80a>
+    4f35:	43 0f be 3c 4a       	movsx  edi,BYTE PTR [r10+r9*2]
+    4f3a:	e8 b1 e0 ff ff       	call   2ff0 <stdout@GLIBC_2.2.5-0x10050>
+    4f3f:	43 0f be 7c 4a 01    	movsx  edi,BYTE PTR [r10+r9*2+0x1]
+    4f45:	41 89 c0             	mov    r8d,eax
+    4f48:	e8 a3 e0 ff ff       	call   2ff0 <stdout@GLIBC_2.2.5-0x10050>
+    4f4d:	89 c2                	mov    edx,eax
+    4f4f:	41 83 f8 ff          	cmp    r8d,0xffffffff
+    4f53:	0f 84 d7 f8 ff ff    	je     4830 <stdout@GLIBC_2.2.5-0xe810>
+    4f59:	83 f8 ff             	cmp    eax,0xffffffff
+    4f5c:	0f 84 ce f8 ff ff    	je     4830 <stdout@GLIBC_2.2.5-0xe810>
+    4f62:	44 89 c0             	mov    eax,r8d
+    4f65:	c1 e0 04             	shl    eax,0x4
+    4f68:	09 d0                	or     eax,edx
+    4f6a:	42 88 84 0c f0 01 01 	mov    BYTE PTR [rsp+r9*1+0x101f0],al
+    4f71:	00 
+    4f72:	3c fa                	cmp    al,0xfa
+    4f74:	76 b1                	jbe    4f27 <stdout@GLIBC_2.2.5-0xe119>
+    4f76:	e9 b5 f8 ff ff       	jmp    4830 <stdout@GLIBC_2.2.5-0xe810>
+    4f7b:	48 89 ef             	mov    rdi,rbp
+    4f7e:	4c 8b 64 24 28       	mov    r12,QWORD PTR [rsp+0x28]
+    4f83:	e8 18 d8 ff ff       	call   27a0 <stdout@GLIBC_2.2.5-0x108a0>
+    4f88:	48 8b 54 24 10       	mov    rdx,QWORD PTR [rsp+0x10]
+    4f8d:	b9 00 04 00 00       	mov    ecx,0x400
+    4f92:	4c 89 f7             	mov    rdi,r14
+    4f95:	48 8d 35 dd 83 00 00 	lea    rsi,[rip+0x83dd]        # d379 <stdout@GLIBC_2.2.5-0x5cc7>
+    4f9c:	e8 6f e7 ff ff       	call   3710 <stdout@GLIBC_2.2.5-0xf930>
+    4fa1:	85 c0                	test   eax,eax
+    4fa3:	0f 85 bc 02 00 00    	jne    5265 <stdout@GLIBC_2.2.5-0xdddb>
+    4fa9:	48 8b 05 70 d0 00 00 	mov    rax,QWORD PTR [rip+0xd070]        # 12020 <stdout@GLIBC_2.2.5-0x1020>
+    4fb0:	25 e0 03 00 00       	and    eax,0x3e0
+    4fb5:	48 3d 20 02 00 00    	cmp    rax,0x220
+    4fbb:	0f 84 c7 07 00 00    	je     5788 <stdout@GLIBC_2.2.5-0xd8b8>
+    4fc1:	48 8b 7c 24 10       	mov    rdi,QWORD PTR [rsp+0x10]
+    4fc6:	e8 15 d5 ff ff       	call   24e0 <stdout@GLIBC_2.2.5-0x10b60>
+    4fcb:	48 89 c5             	mov    rbp,rax
+    4fce:	48 8b 05 4b d0 00 00 	mov    rax,QWORD PTR [rip+0xd04b]        # 12020 <stdout@GLIBC_2.2.5-0x1020>
+    4fd5:	25 e0 03 00 00       	and    eax,0x3e0
+    4fda:	48 3d 20 02 00 00    	cmp    rax,0x220
+    4fe0:	0f 84 26 07 00 00    	je     570c <stdout@GLIBC_2.2.5-0xd934>
+    4fe6:	45 31 d2             	xor    r10d,r10d
+    4fe9:	48 8d 3d f6 83 00 00 	lea    rdi,[rip+0x83f6]        # d3e6 <stdout@GLIBC_2.2.5-0x5c5a>
+    4ff0:	be 00 00 08 00       	mov    esi,0x80000
+    4ff5:	31 c0                	xor    eax,eax
+    4ff7:	44 89 54 24 5c       	mov    DWORD PTR [rsp+0x5c],r10d
+    4ffc:	e8 8f d5 ff ff       	call   2590 <stdout@GLIBC_2.2.5-0x10ab0>
+    5001:	89 c7                	mov    edi,eax
+    5003:	85 c0                	test   eax,eax
+    5005:	78 29                	js     5030 <stdout@GLIBC_2.2.5-0xe010>
+    5007:	48 8d 74 24 5c       	lea    rsi,[rsp+0x5c]
+    500c:	ba 04 00 00 00       	mov    edx,0x4
+    5011:	89 44 24 18          	mov    DWORD PTR [rsp+0x18],eax
+    5015:	e8 e6 d6 ff ff       	call   2700 <stdout@GLIBC_2.2.5-0x10940>
+    501a:	8b 7c 24 18          	mov    edi,DWORD PTR [rsp+0x18]
+    501e:	48 89 c3             	mov    rbx,rax
+    5021:	e8 0a d8 ff ff       	call   2830 <stdout@GLIBC_2.2.5-0x10810>
+    5026:	48 83 fb 04          	cmp    rbx,0x4
+    502a:	0f 84 d4 07 00 00    	je     5804 <stdout@GLIBC_2.2.5-0xd83c>
+    5030:	31 ff                	xor    edi,edi
+    5032:	e8 c9 d5 ff ff       	call   2600 <stdout@GLIBC_2.2.5-0x10a40>
+    5037:	48 89 c3             	mov    rbx,rax
+    503a:	e8 d1 d6 ff ff       	call   2710 <stdout@GLIBC_2.2.5-0x10930>
+    503f:	b9 00 e9 a4 35       	mov    ecx,0x35a4e900
+    5044:	31 d2                	xor    edx,edx
+    5046:	c1 e0 10             	shl    eax,0x10
+    5049:	31 d8                	xor    eax,ebx
+    504b:	f7 f1                	div    ecx
+    504d:	8d 9a 00 e1 f5 05    	lea    ebx,[rdx+0x5f5e100]
+    5053:	4c 89 e7             	mov    rdi,r12
+    5056:	e8 a5 e5 ff ff       	call   3600 <stdout@GLIBC_2.2.5-0xfa40>
+    505b:	85 c0                	test   eax,eax
+    505d:	0f 84 02 02 00 00    	je     5265 <stdout@GLIBC_2.2.5-0xdddb>
+    5063:	48 83 ed 01          	sub    rbp,0x1
+    5067:	48 81 fd ff 02 00 00 	cmp    rbp,0x2ff
+    506e:	0f 87 f1 01 00 00    	ja     5265 <stdout@GLIBC_2.2.5-0xdddb>
+    5074:	80 bc 24 a0 02 01 00 	cmp    BYTE PTR [rsp+0x102a0],0x2f
+    507b:	2f 
+    507c:	0f 84 e3 01 00 00    	je     5265 <stdout@GLIBC_2.2.5-0xdddb>
+    5082:	48 8b 05 97 cf 00 00 	mov    rax,QWORD PTR [rip+0xcf97]        # 12020 <stdout@GLIBC_2.2.5-0x1020>
+    5089:	25 e0 03 00 00       	and    eax,0x3e0
+    508e:	48 3d 20 02 00 00    	cmp    rax,0x220
+    5094:	0f 84 f6 05 00 00    	je     5690 <stdout@GLIBC_2.2.5-0xd9b0>
+    509a:	48 8d 3d 45 83 00 00 	lea    rdi,[rip+0x8345]        # d3e6 <stdout@GLIBC_2.2.5-0x5c5a>
+    50a1:	be 00 00 08 00       	mov    esi,0x80000
+    50a6:	31 c0                	xor    eax,eax
+    50a8:	e8 e3 d4 ff ff       	call   2590 <stdout@GLIBC_2.2.5-0x10ab0>
+    50ad:	89 c7                	mov    edi,eax
+    50af:	85 c0                	test   eax,eax
+    50b1:	78 23                	js     50d6 <stdout@GLIBC_2.2.5-0xdf6a>
+    50b3:	ba 10 00 00 00       	mov    edx,0x10
+    50b8:	4c 89 ee             	mov    rsi,r13
+    50bb:	89 44 24 18          	mov    DWORD PTR [rsp+0x18],eax
+    50bf:	e8 3c d6 ff ff       	call   2700 <stdout@GLIBC_2.2.5-0x10940>
+    50c4:	8b 7c 24 18          	mov    edi,DWORD PTR [rsp+0x18]
+    50c8:	48 89 c5             	mov    rbp,rax
+    50cb:	e8 60 d7 ff ff       	call   2830 <stdout@GLIBC_2.2.5-0x10810>
+    50d0:	48 83 fd 10          	cmp    rbp,0x10
+    50d4:	74 35                	je     510b <stdout@GLIBC_2.2.5-0xdf35>
+    50d6:	31 ff                	xor    edi,edi
+    50d8:	e8 23 d5 ff ff       	call   2600 <stdout@GLIBC_2.2.5-0x10a40>
+    50dd:	48 89 c5             	mov    rbp,rax
+    50e0:	e8 2b d6 ff ff       	call   2710 <stdout@GLIBC_2.2.5-0x10930>
+    50e5:	31 d2                	xor    edx,edx
+    50e7:	c1 e0 10             	shl    eax,0x10
+    50ea:	31 e8                	xor    eax,ebp
+    50ec:	69 c0 6d 4e c6 41    	imul   eax,eax,0x41c64e6d
+    50f2:	05 39 30 00 00       	add    eax,0x3039
+    50f7:	89 c1                	mov    ecx,eax
+    50f9:	c1 e9 10             	shr    ecx,0x10
+    50fc:	41 88 4c 15 00       	mov    BYTE PTR [r13+rdx*1+0x0],cl
+    5101:	48 83 c2 01          	add    rdx,0x1
+    5105:	48 83 fa 10          	cmp    rdx,0x10
+    5109:	75 e1                	jne    50ec <stdout@GLIBC_2.2.5-0xdf54>
+    510b:	48 8b 3c 24          	mov    rdi,QWORD PTR [rsp]
+    510f:	31 c0                	xor    eax,eax
+    5111:	48 8d 35 c8 84 00 00 	lea    rsi,[rip+0x84c8]        # d5e0 <stdout@GLIBC_2.2.5-0x5a60>
+    5118:	41 0f b6 54 05 00    	movzx  edx,BYTE PTR [r13+rax*1+0x0]
+    511e:	89 d1                	mov    ecx,edx
+    5120:	83 e2 0f             	and    edx,0xf
+    5123:	c0 e9 04             	shr    cl,0x4
+    5126:	0f b6 14 16          	movzx  edx,BYTE PTR [rsi+rdx*1]
+    512a:	83 e1 0f             	and    ecx,0xf
+    512d:	0f b6 0c 0e          	movzx  ecx,BYTE PTR [rsi+rcx*1]
+    5131:	88 54 47 01          	mov    BYTE PTR [rdi+rax*2+0x1],dl
+    5135:	88 0c 47             	mov    BYTE PTR [rdi+rax*2],cl
+    5138:	48 83 c0 01          	add    rax,0x1
+    513c:	48 83 f8 10          	cmp    rax,0x10
+    5140:	75 d6                	jne    5118 <stdout@GLIBC_2.2.5-0xdf28>
+    5142:	c6 84 24 c0 06 01 00 	mov    BYTE PTR [rsp+0x106c0],0x0
+    5149:	00 
+    514a:	4c 8d 0d ef ce 00 00 	lea    r9,[rip+0xceef]        # 12040 <stdout@GLIBC_2.2.5-0x1000>
+    5151:	b9 00 02 00 00       	mov    ecx,0x200
+    5156:	31 c0                	xor    eax,eax
+    5158:	53                   	push   rbx
+    5159:	ba 01 00 00 00       	mov    edx,0x1
+    515e:	be 00 02 00 00       	mov    esi,0x200
+    5163:	4c 8d 05 89 82 00 00 	lea    r8,[rip+0x8289]        # d3f3 <stdout@GLIBC_2.2.5-0x5c4d>
+    516a:	ff 74 24 08          	push   QWORD PTR [rsp+0x8]
+    516e:	ff 74 24 20          	push   QWORD PTR [rsp+0x20]
+    5172:	41 54                	push   r12
+    5174:	48 8b 7c 24 28       	mov    rdi,QWORD PTR [rsp+0x28]
+    5179:	e8 d2 d3 ff ff       	call   2550 <stdout@GLIBC_2.2.5-0x10af0>
+    517e:	48 83 c4 20          	add    rsp,0x20
+    5182:	89 c5                	mov    ebp,eax
+    5184:	85 c0                	test   eax,eax
+    5186:	0f 8e d9 00 00 00    	jle    5265 <stdout@GLIBC_2.2.5-0xdddb>
+    518c:	48 8b 7c 24 10       	mov    rdi,QWORD PTR [rsp+0x10]
+    5191:	be 2f 00 00 00       	mov    esi,0x2f
+    5196:	e8 35 d3 ff ff       	call   24d0 <stdout@GLIBC_2.2.5-0x10b70>
+    519b:	48 85 c0             	test   rax,rax
+    519e:	74 0c                	je     51ac <stdout@GLIBC_2.2.5-0xde94>
+    51a0:	81 fd ff 01 00 00    	cmp    ebp,0x1ff
+    51a6:	0f 86 b9 00 00 00    	jbe    5265 <stdout@GLIBC_2.2.5-0xdddb>
+    51ac:	48 8b 05 6d ce 00 00 	mov    rax,QWORD PTR [rip+0xce6d]        # 12020 <stdout@GLIBC_2.2.5-0x1020>
+    51b3:	25 e0 03 00 00       	and    eax,0x3e0
+    51b8:	48 3d 20 02 00 00    	cmp    rax,0x220
+    51be:	0f 84 3e 04 00 00    	je     5602 <stdout@GLIBC_2.2.5-0xda3e>
+    51c4:	48 8b 6c 24 08       	mov    rbp,QWORD PTR [rsp+0x8]
+    51c9:	48 89 ef             	mov    rdi,rbp
+    51cc:	e8 0f d3 ff ff       	call   24e0 <stdout@GLIBC_2.2.5-0x10b60>
+    51d1:	48 8d 50 ff          	lea    rdx,[rax-0x1]
+    51d5:	48 81 fa fe 0f 00 00 	cmp    rdx,0xffe
+    51dc:	0f 87 83 00 00 00    	ja     5265 <stdout@GLIBC_2.2.5-0xdddb>
+    51e2:	48 83 c0 01          	add    rax,0x1
+    51e6:	4c 89 ef             	mov    rdi,r13
+    51e9:	48 89 ee             	mov    rsi,rbp
+    51ec:	83 f8 08             	cmp    eax,0x8
+    51ef:	72 08                	jb     51f9 <stdout@GLIBC_2.2.5-0xde47>
+    51f1:	89 c1                	mov    ecx,eax
+    51f3:	c1 e9 03             	shr    ecx,0x3
+    51f6:	f3 48 a5             	rep movs QWORD PTR es:[rdi],QWORD PTR ds:[rsi]
+    51f9:	31 d2                	xor    edx,edx
+    51fb:	a8 04                	test   al,0x4
+    51fd:	74 09                	je     5208 <stdout@GLIBC_2.2.5-0xde38>
+    51ff:	8b 16                	mov    edx,DWORD PTR [rsi]
+    5201:	89 17                	mov    DWORD PTR [rdi],edx
+    5203:	ba 04 00 00 00       	mov    edx,0x4
+    5208:	a8 02                	test   al,0x2
+    520a:	74 0c                	je     5218 <stdout@GLIBC_2.2.5-0xde28>
+    520c:	0f b7 0c 16          	movzx  ecx,WORD PTR [rsi+rdx*1]
+    5210:	66 89 0c 17          	mov    WORD PTR [rdi+rdx*1],cx
+    5214:	48 83 c2 02          	add    rdx,0x2
+    5218:	a8 01                	test   al,0x1
+    521a:	74 07                	je     5223 <stdout@GLIBC_2.2.5-0xde1d>
+    521c:	0f b6 04 16          	movzx  eax,BYTE PTR [rsi+rdx*1]
+    5220:	88 04 17             	mov    BYTE PTR [rdi+rdx*1],al
+    5223:	48 8d ac 24 b1 56 01 	lea    rbp,[rsp+0x156b1]
+    522a:	00 
+    522b:	eb 07                	jmp    5234 <stdout@GLIBC_2.2.5-0xde0c>
+    522d:	0f 1f 00             	nop    DWORD PTR [rax]
+    5230:	48 83 c5 01          	add    rbp,0x1
+    5234:	0f b6 45 00          	movzx  eax,BYTE PTR [rbp+0x0]
+    5238:	84 c0                	test   al,al
+    523a:	74 3d                	je     5279 <stdout@GLIBC_2.2.5-0xddc7>
+    523c:	3c 2f                	cmp    al,0x2f
+    523e:	75 f0                	jne    5230 <stdout@GLIBC_2.2.5-0xde10>
+    5240:	c6 45 00 00          	mov    BYTE PTR [rbp+0x0],0x0
+    5244:	be f8 01 00 00       	mov    esi,0x1f8
+    5249:	4c 89 ef             	mov    rdi,r13
+    524c:	e8 9f d2 ff ff       	call   24f0 <stdout@GLIBC_2.2.5-0x10b50>
+    5251:	85 c0                	test   eax,eax
+    5253:	74 0a                	je     525f <stdout@GLIBC_2.2.5-0xdde1>
+    5255:	e8 f6 d1 ff ff       	call   2450 <stdout@GLIBC_2.2.5-0x10bf0>
+    525a:	83 38 11             	cmp    DWORD PTR [rax],0x11
+    525d:	75 06                	jne    5265 <stdout@GLIBC_2.2.5-0xdddb>
+    525f:	c6 45 00 2f          	mov    BYTE PTR [rbp+0x0],0x2f
+    5263:	eb cb                	jmp    5230 <stdout@GLIBC_2.2.5-0xde10>
+    5265:	48 8d 35 96 81 00 00 	lea    rsi,[rip+0x8196]        # d402 <stdout@GLIBC_2.2.5-0x5c3e>
+    526c:	44 89 ff             	mov    edi,r15d
+    526f:	e8 7c ed ff ff       	call   3ff0 <stdout@GLIBC_2.2.5-0xf050>
+    5274:	e9 a7 f2 ff ff       	jmp    4520 <stdout@GLIBC_2.2.5-0xeb20>
+    5279:	be f8 01 00 00       	mov    esi,0x1f8
+    527e:	4c 89 ef             	mov    rdi,r13
+    5281:	e8 6a d2 ff ff       	call   24f0 <stdout@GLIBC_2.2.5-0x10b50>
+    5286:	85 c0                	test   eax,eax
+    5288:	74 0a                	je     5294 <stdout@GLIBC_2.2.5-0xddac>
+    528a:	e8 c1 d1 ff ff       	call   2450 <stdout@GLIBC_2.2.5-0x10bf0>
+    528f:	83 38 11             	cmp    DWORD PTR [rax],0x11
+    5292:	75 d1                	jne    5265 <stdout@GLIBC_2.2.5-0xdddb>
+    5294:	48 8b 05 85 cd 00 00 	mov    rax,QWORD PTR [rip+0xcd85]        # 12020 <stdout@GLIBC_2.2.5-0x1020>
+    529b:	25 e0 03 00 00       	and    eax,0x3e0
+    52a0:	48 3d 20 02 00 00    	cmp    rax,0x220
+    52a6:	0f 84 2e 0a 00 00    	je     5cda <stdout@GLIBC_2.2.5-0xd366>
+    52ac:	48 8b 34 24          	mov    rsi,QWORD PTR [rsp]
+    52b0:	48 8d 3d 69 81 00 00 	lea    rdi,[rip+0x8169]        # d420 <stdout@GLIBC_2.2.5-0x5c20>
+    52b7:	e8 24 ec ff ff       	call   3ee0 <stdout@GLIBC_2.2.5-0xf160>
+    52bc:	85 c0                	test   eax,eax
+    52be:	0f 85 0e 0a 00 00    	jne    5cd2 <stdout@GLIBC_2.2.5-0xd36e>
+    52c4:	48 8b 7c 24 08       	mov    rdi,QWORD PTR [rsp+0x8]
+    52c9:	be 00 10 00 00       	mov    esi,0x1000
+    52ce:	e8 4d d2 ff ff       	call   2520 <stdout@GLIBC_2.2.5-0x10b20>
+    52d3:	48 85 c0             	test   rax,rax
+    52d6:	0f 84 f6 09 00 00    	je     5cd2 <stdout@GLIBC_2.2.5-0xd36e>
+    52dc:	48 8b 3c 24          	mov    rdi,QWORD PTR [rsp]
+    52e0:	e8 3b d4 ff ff       	call   2720 <stdout@GLIBC_2.2.5-0x10920>
+    52e5:	89 c5                	mov    ebp,eax
+    52e7:	85 c0                	test   eax,eax
+    52e9:	0f 85 e3 09 00 00    	jne    5cd2 <stdout@GLIBC_2.2.5-0xd36e>
+    52ef:	ba 01 00 00 00       	mov    edx,0x1
+    52f4:	48 8d 35 bd 6f 00 00 	lea    rsi,[rip+0x6fbd]        # c2b8 <stdout@GLIBC_2.2.5-0x6d88>
+    52fb:	48 8d 3d a6 81 00 00 	lea    rdi,[rip+0x81a6]        # d4a8 <stdout@GLIBC_2.2.5-0x5b98>
+    5302:	e8 49 d4 ff ff       	call   2750 <stdout@GLIBC_2.2.5-0x108f0>
+    5307:	45 31 c9             	xor    r9d,r9d
+    530a:	4c 89 74 24 28       	mov    QWORD PTR [rsp+0x28],r14
+    530f:	4c 8d a4 24 38 01 00 	lea    r12,[rsp+0x138]
+    5316:	00 
+    5317:	4c 89 4c 24 18       	mov    QWORD PTR [rsp+0x18],r9
+    531c:	41 89 de             	mov    r14d,ebx
+    531f:	eb 43                	jmp    5364 <stdout@GLIBC_2.2.5-0xdcdc>
+    5321:	48 8d b4 24 a0 00 00 	lea    rsi,[rsp+0xa0]
+    5328:	00 
+    5329:	4c 89 e7             	mov    rdi,r12
+    532c:	e8 df d4 ff ff       	call   2810 <stdout@GLIBC_2.2.5-0x10830>
+    5331:	85 c0                	test   eax,eax
+    5333:	75 22                	jne    5357 <stdout@GLIBC_2.2.5-0xdce9>
+    5335:	8b 84 24 b8 00 00 00 	mov    eax,DWORD PTR [rsp+0xb8]
+    533c:	25 00 f0 00 00       	and    eax,0xf000
+    5341:	3d 00 80 00 00       	cmp    eax,0x8000
+    5346:	0f 84 1c 01 00 00    	je     5468 <stdout@GLIBC_2.2.5-0xdbd8>
+    534c:	3d 00 40 00 00       	cmp    eax,0x4000
+    5351:	0f 84 b0 00 00 00    	je     5407 <stdout@GLIBC_2.2.5-0xdc39>
+    5357:	48 83 44 24 18 01    	add    QWORD PTR [rsp+0x18],0x1
+    535d:	49 81 c4 00 01 00 00 	add    r12,0x100
+    5364:	48 8b 44 24 18       	mov    rax,QWORD PTR [rsp+0x18]
+    5369:	48 3b 84 24 30 01 00 	cmp    rax,QWORD PTR [rsp+0x130]
+    5370:	00 
+    5371:	0f 83 22 02 00 00    	jae    5599 <stdout@GLIBC_2.2.5-0xdaa7>
+    5377:	48 8b 05 a2 cc 00 00 	mov    rax,QWORD PTR [rip+0xcca2]        # 12020 <stdout@GLIBC_2.2.5-0x1020>
+    537e:	25 e0 03 00 00       	and    eax,0x3e0
+    5383:	48 3d 20 02 00 00    	cmp    rax,0x220
+    5389:	75 96                	jne    5321 <stdout@GLIBC_2.2.5-0xdd1f>
+    538b:	be d2 03 00 00       	mov    esi,0x3d2
+    5390:	48 8d 3d 61 6f 00 00 	lea    rdi,[rip+0x6f61]        # c2f8 <stdout@GLIBC_2.2.5-0x6d48>
+    5397:	e8 a4 d9 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    539c:	be d3 03 00 00       	mov    esi,0x3d3
+    53a1:	48 8d 3d b0 6f 00 00 	lea    rdi,[rip+0x6fb0]        # c358 <stdout@GLIBC_2.2.5-0x6ce8>
+    53a8:	e8 93 d9 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    53ad:	be d4 03 00 00       	mov    esi,0x3d4
+    53b2:	48 8d 3d ff 6f 00 00 	lea    rdi,[rip+0x6fff]        # c3b8 <stdout@GLIBC_2.2.5-0x6c88>
+    53b9:	e8 82 d9 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    53be:	be d5 03 00 00       	mov    esi,0x3d5
+    53c3:	48 8d 3d 46 70 00 00 	lea    rdi,[rip+0x7046]        # c410 <stdout@GLIBC_2.2.5-0x6c30>
+    53ca:	e8 71 d9 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    53cf:	be d6 03 00 00       	mov    esi,0x3d6
+    53d4:	48 8d 3d 95 70 00 00 	lea    rdi,[rip+0x7095]        # c470 <stdout@GLIBC_2.2.5-0x6bd0>
+    53db:	e8 60 d9 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    53e0:	be d7 03 00 00       	mov    esi,0x3d7
+    53e5:	48 8d 3d ec 70 00 00 	lea    rdi,[rip+0x70ec]        # c4d8 <stdout@GLIBC_2.2.5-0x6b68>
+    53ec:	e8 4f d9 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    53f1:	be d8 03 00 00       	mov    esi,0x3d8
+    53f6:	48 8d 3d 43 71 00 00 	lea    rdi,[rip+0x7143]        # c540 <stdout@GLIBC_2.2.5-0x6b00>
+    53fd:	e8 3e d9 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    5402:	e9 1a ff ff ff       	jmp    5321 <stdout@GLIBC_2.2.5-0xdd1f>
+    5407:	4c 89 e7             	mov    rdi,r12
+    540a:	e8 31 d3 ff ff       	call   2740 <stdout@GLIBC_2.2.5-0x10900>
+    540f:	48 89 c3             	mov    rbx,rax
+    5412:	48 85 c0             	test   rax,rax
+    5415:	0f 84 3c ff ff ff    	je     5357 <stdout@GLIBC_2.2.5-0xdce9>
+    541b:	48 89 df             	mov    rdi,rbx
+    541e:	e8 3d d3 ff ff       	call   2760 <stdout@GLIBC_2.2.5-0x108e0>
+    5423:	48 85 c0             	test   rax,rax
+    5426:	0f 84 9c 07 00 00    	je     5bc8 <stdout@GLIBC_2.2.5-0xd478>
+    542c:	80 78 13 2e          	cmp    BYTE PTR [rax+0x13],0x2e
+    5430:	74 e9                	je     541b <stdout@GLIBC_2.2.5-0xdc25>
+    5432:	48 8d 78 13          	lea    rdi,[rax+0x13]
+    5436:	48 8d 35 9f 7f 00 00 	lea    rsi,[rip+0x7f9f]        # d3dc <stdout@GLIBC_2.2.5-0x5c64>
+    543d:	48 89 7c 24 20       	mov    QWORD PTR [rsp+0x20],rdi
+    5442:	e8 b9 e9 ff ff       	call   3e00 <stdout@GLIBC_2.2.5-0xf240>
+    5447:	48 8b 7c 24 20       	mov    rdi,QWORD PTR [rsp+0x20]
+    544c:	85 c0                	test   eax,eax
+    544e:	75 10                	jne    5460 <stdout@GLIBC_2.2.5-0xdbe0>
+    5450:	48 8d 35 8a 7f 00 00 	lea    rsi,[rip+0x7f8a]        # d3e1 <stdout@GLIBC_2.2.5-0x5c5f>
+    5457:	e8 a4 e9 ff ff       	call   3e00 <stdout@GLIBC_2.2.5-0xf240>
+    545c:	85 c0                	test   eax,eax
+    545e:	74 bb                	je     541b <stdout@GLIBC_2.2.5-0xdc25>
+    5460:	48 89 df             	mov    rdi,rbx
+    5463:	e8 38 d3 ff ff       	call   27a0 <stdout@GLIBC_2.2.5-0x108a0>
+    5468:	56                   	push   rsi
+    5469:	4c 8d 05 38 71 00 00 	lea    r8,[rip+0x7138]        # c5a8 <stdout@GLIBC_2.2.5-0x6a98>
+    5470:	4d 89 e1             	mov    r9,r12
+    5473:	b9 00 20 00 00       	mov    ecx,0x2000
+    5478:	41 54                	push   r12
+    547a:	ba 01 00 00 00       	mov    edx,0x1
+    547f:	be 00 20 00 00       	mov    esi,0x2000
+    5484:	4c 89 ef             	mov    rdi,r13
+    5487:	31 c0                	xor    eax,eax
+    5489:	83 c5 01             	add    ebp,0x1
+    548c:	e8 bf d0 ff ff       	call   2550 <stdout@GLIBC_2.2.5-0x10af0>
+    5491:	4c 89 ef             	mov    rdi,r13
+    5494:	e8 47 d1 ff ff       	call   25e0 <stdout@GLIBC_2.2.5-0x10a60>
+    5499:	5f                   	pop    rdi
+    549a:	41 58                	pop    r8
+    549c:	e9 b6 fe ff ff       	jmp    5357 <stdout@GLIBC_2.2.5-0xdce9>
+    54a1:	be 7a 02 00 00       	mov    esi,0x27a
+    54a6:	48 8d 3d 3b 51 00 00 	lea    rdi,[rip+0x513b]        # a5e8 <stdout@GLIBC_2.2.5-0x8a58>
+    54ad:	e8 8e d8 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    54b2:	be 7b 02 00 00       	mov    esi,0x27b
+    54b7:	48 8d 3d 8a 51 00 00 	lea    rdi,[rip+0x518a]        # a648 <stdout@GLIBC_2.2.5-0x89f8>
+    54be:	e8 7d d8 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    54c3:	be 7c 02 00 00       	mov    esi,0x27c
+    54c8:	48 8d 3d d1 51 00 00 	lea    rdi,[rip+0x51d1]        # a6a0 <stdout@GLIBC_2.2.5-0x89a0>
+    54cf:	e8 6c d8 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    54d4:	be 7d 02 00 00       	mov    esi,0x27d
+    54d9:	48 8d 3d 18 52 00 00 	lea    rdi,[rip+0x5218]        # a6f8 <stdout@GLIBC_2.2.5-0x8948>
+    54e0:	e8 5b d8 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    54e5:	be 7e 02 00 00       	mov    esi,0x27e
+    54ea:	48 8d 3d 5f 52 00 00 	lea    rdi,[rip+0x525f]        # a750 <stdout@GLIBC_2.2.5-0x88f0>
+    54f1:	e8 4a d8 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    54f6:	be 7f 02 00 00       	mov    esi,0x27f
+    54fb:	48 8d 3d ae 52 00 00 	lea    rdi,[rip+0x52ae]        # a7b0 <stdout@GLIBC_2.2.5-0x8890>
+    5502:	e8 39 d8 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    5507:	be 80 02 00 00       	mov    esi,0x280
+    550c:	48 8d 3d 05 53 00 00 	lea    rdi,[rip+0x5305]        # a818 <stdout@GLIBC_2.2.5-0x8828>
+    5513:	e8 28 d8 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    5518:	e9 49 f2 ff ff       	jmp    4766 <stdout@GLIBC_2.2.5-0xe8da>
+    551d:	be fe 03 00 00       	mov    esi,0x3fe
+    5522:	48 8d 3d 17 5e 00 00 	lea    rdi,[rip+0x5e17]        # b340 <stdout@GLIBC_2.2.5-0x7d00>
+    5529:	e8 12 d8 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    552e:	be ff 03 00 00       	mov    esi,0x3ff
+    5533:	48 8d 3d 66 5e 00 00 	lea    rdi,[rip+0x5e66]        # b3a0 <stdout@GLIBC_2.2.5-0x7ca0>
+    553a:	e8 01 d8 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    553f:	be 00 04 00 00       	mov    esi,0x400
+    5544:	48 8d 3d ad 5e 00 00 	lea    rdi,[rip+0x5ead]        # b3f8 <stdout@GLIBC_2.2.5-0x7c48>
+    554b:	e8 f0 d7 ff ff       	call   2d40 <stdout@GLIBC_2.2.5-0x10300>
+    5550:	be 01 04 00 00       	mov    esi,0x401
+    5555:	48 8d 3d f4 5e 00 00 	lea    rdi,[rip+0x5ef4]        # b450 <stdout@GLIBC_2.2.5-0x7bf0>
+    555c:	e8                   	.byte 0xe8
+    555d:	df d7                	(bad)  
+    555f:	ff                   	.byte 0xff

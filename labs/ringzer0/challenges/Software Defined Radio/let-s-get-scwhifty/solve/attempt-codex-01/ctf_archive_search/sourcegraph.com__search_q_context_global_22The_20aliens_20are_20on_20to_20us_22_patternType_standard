@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en" class="base">
+
+<head>
+	
+	<meta charset="utf-8">
+	<meta http-equiv="x-ua-compatible" content="ie=edge">
+	<meta name="google" content="notranslate">
+	<meta http-equiv="Content-Language" content="en">
+	<meta name="viewport" content="width=device-width, viewport-fit=cover" />
+	<meta name="referrer" content="strict-origin-when-cross-origin"/>
+	<meta name="color-scheme" content="light dark"/>
+    
+	<meta name='description' content="Search across 2 million&#43; open source repositories for free. Powered by Sourcegraph Code Search." />
+    
+    <title>context:global &#34;The alie… - Sourcegraph</title>
+
+    <style ignore-csp>
+         
+        @layer uikit, webapp, wildcard;
+    </style>
+
+    
+<link href="/.assets/_sk/_app/immutable/entry/start.CqReWfnW.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/chunks/DObnTNgv.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/chunks/B_pCY3Kt.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/chunks/CSxqYRBd.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/chunks/DIeogL5L.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/chunks/BAnsQlLW.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/chunks/Cou734t8.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/chunks/NODRkRqP.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/chunks/8UtF8RsF.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/entry/app.uH8YIdiL.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/chunks/PPVm8Dsz.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/chunks/B8tnEmzF.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/chunks/BrrvLzu9.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/chunks/DsnmJJEf.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/chunks/U7ewPBOe.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/chunks/Cgg6OwGk.js" rel="modulepreload">
+		<link href="/.assets/_sk/_app/immutable/chunks/C3wefGBw.js" rel="modulepreload">
+		
+
+    <script ignore-csp>
+        const userPreference = localStorage.getItem('sourcegraph-theme') || 'System'
+        const theme =
+            (userPreference === 'System' && window.matchMedia('(prefers-color-scheme: dark)').matches) ||
+            userPreference === 'Dark'
+                ? 'theme-dark'
+                : 'theme-light'
+        document.documentElement.classList.add(theme)
+    </script>
+
+	<link id='sourcegraph-chrome-webstore-item' rel="chrome-webstore-item" href="https://chrome.google.com/webstore/detail/dgjhfomjieaadpoljlnidmbgkdffpack">
+	<link rel="search" href="/opensearch.xml" type="application/opensearchdescription+xml" title="Sourcegraph Search">
+	
+	
+	
+	<script ignore-csp>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.defer=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-TB4NLS7');</script>
+	
+	
+	<script src='https://js.sentry-cdn.com/ae2f74442b154faf90b5ff0f7cd1c618.min.js' crossorigin="anonymous"></script>
+	
+	
+	<script ignore-csp>
+		window.context = {"externalURL":"https://sourcegraph.com","xhrHeaders":{"X-Requested-With":"Sourcegraph","x-sourcegraph-client":"https://sourcegraph.com"},"userAgentIsBot":false,"assetsRoot":"/.assets","version":"378777_2026-06-29_7.4-aa93b6b5ece0","isAuthenticatedUser":false,"currentUser":null,"temporarySettings":{"__typename":"TemporarySettings","contents":"{}"},"sentryDSN":"https://1603afe0cbf07123cfdef2286d1b98d3@o19358.ingest.sentry.io/1391511","openTelemetry":{"endpoint":"/-/debug/otlp"},"siteID":"d5867919-9dcf-4e49-9931-cc86b826fd85","siteGQLID":"U2l0ZToic2l0ZSI=","debug":false,"needsSiteInit":false,"emailEnabled":true,"site":{"update.channel":"release"},"deployType":"helm","sourcegraphDotComMode":true,"isCloud":true,"accessTokensAllow":"all-users-create","accessTokensAllowNoExpiration":true,"accessTokensExpirationDaysDefault":90,"accessTokensExpirationDaysOptions":[7,14,30,60,90],"allowSignup":false,"resetPasswordEnabled":false,"authMinPasswordLength":12,"authPasswordPolicy":{"enabled":false,"numberOfSpecialCharacters":0,"requireAtLeastOneNumber":false,"requireUpperAndLowerCase":false},"authProviders":[{"isBuiltin":false,"noSignIn":false,"displayName":"Sourcegraph Accounts","displayPrefix":null,"serviceType":"openidconnect","authenticationURL":"/.auth/openidconnect/login?pc=sams","serviceID":"https://accounts.sourcegraph.com","clientID":"sams_cid_018d5780-6b5e-7df4-a3a0-f8afe81bcd9b","requiredForAuthz":false},{"isBuiltin":false,"noSignIn":false,"displayName":"Sourcegraph Operators","displayPrefix":null,"serviceType":"sourcegraph-operator","authenticationURL":"/.auth/sourcegraph-operator/login?pc=sourcegraph-operator","serviceID":"https://sourcegraph-cloud.okta.com","clientID":"0oaq7vm1irI6p2vRH697","requiredForAuthz":false}],"primaryLoginProvidersCount":1,"authAccessRequest":null,"authEnforceExternalAccountConnection":false,"branding":{"brandName":"Sourcegraph"},"batchChangesEnabled":false,"agenticBatchChangesEnabled":false,"batchChangesDisableWebhooksWarning":false,"batchChangesWebhookLogsEnabled":true,"batchChangesTemplateLibraryDisplayLimit":0,"codyEnabledOnInstance":false,"codyEnabledForCurrentUser":false,"smartHoversEnabled":false,"codeSearchEnabledOnInstance":true,"executorsEnabled":true,"codeIntelAutoIndexingEnabled":true,"codeIntelAutoIndexingAllowGlobalPolicies":true,"codeIntelAutoIndexingPolicyManagementEnabled":false,"codeInsightsEnabled":false,"codeIntelligenceEnabled":true,"searchContextsEnabled":true,"codeMonitoringEnabled":false,"searchAggregationEnabled":true,"ownEnabled":true,"searchJobsEnabled":false,"deepSearchEnabled":false,"deepSearchModel":"anthropic::2024-10-22::claude-sonnet-4-6-thinking-latest","deepSearchSharingEnabled":false,"deepSearchShowCodyWeb":false,"queryAssistEnabled":false,"RedirectUnsupportedBrowser":false,"experimentalFeatures":{"pagure":"enabled"},"licenseInfo":{"batchChanges":null},"outboundRequestLogLimit":0,"disableFeedbackSurvey":false,"disableChangelog":false,"needsRepositoryConfiguration":false,"extsvcConfigFileExists":false,"extsvcConfigAllowEdits":false,"runningOnMacOS":false,"workspaces":{"showWorkspaceSwitcher":true,"showWorkspaceManagement":false,"workspacesWebURL":"https://workspaces.sourcegraph.com","analyticsURL":"https://analytics.sourcegraph.com/overview?dateRange=LAST_30_DAYS"},"homepage":"/search","batchChangesNavMode":"none"}
+		window.pageError =  null 
+	</script>
+	
+</head>
+
+<body data-sveltekit-preload-data data-sveltekit-preload-code="hover">
+	
+
+    
+
+    <div ignore-csp style="display: contents">
+
+			<script>
+				{
+					__sveltekit_1mfjvki = {
+						base: ""
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("/.assets/_sk/_app/immutable/entry/start.CqReWfnW.js"),
+						import("/.assets/_sk/_app/immutable/entry/app.uH8YIdiL.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element);
+					});
+				}
+			</script>
+		
+</div>
+
+	<noscript>
+        
+        
+        <iframe ignore-csp src="https://www.googletagmanager.com/ns.html?id=GTM-TB4NLS7" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+        
+        
+
+		<p>Sourcegraph is a web-based code search and navigation tool for dev teams. Search, navigate, and review code. Find answers.</p>
+		<br><br><br>
+        You need to enable JavaScript to run this app.
+	</noscript>
+
+	
+</body>
+
+</html>

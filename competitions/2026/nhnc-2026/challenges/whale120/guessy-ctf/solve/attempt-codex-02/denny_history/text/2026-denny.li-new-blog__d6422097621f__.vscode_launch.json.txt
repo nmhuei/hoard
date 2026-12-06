@@ -1,0 +1,12 @@
+<!-- repo=2026-denny.li-new-blog path=.vscode/launch.json sha=d6422097621fd7c1b1ccc6daa670c46aed7ef5b7 reason=head_or_interesting_path -->
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "command": "./node_modules/.bin/astro dev",
+      "name": "Development server",
+      "request": "launch",
+      "type": "node-terminal"
+    }
+  ]
+}

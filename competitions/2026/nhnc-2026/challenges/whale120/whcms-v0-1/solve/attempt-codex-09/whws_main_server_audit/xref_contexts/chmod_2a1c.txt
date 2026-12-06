@@ -1,0 +1,36 @@
+│      ╎╎   0x000029d4      xchg dword [rsi], edi
+│      ╎╎   0x000029d6      add al, byte [rax]
+│      ╎╎   0x000029d8  ~   add byte [rbp + rcx*4 + 0x2d], cl
+│      ╎╎   0x000029d9      lea r13, [0x0000d34d]                      ; "%s"
+│      ╎╎   0x000029e0      mov rcx, rbx                               ;  ...
+│      ╎╎   0x000029e3      mov rdi, r12                               ; char *s
+│      ╎╎   0x000029e6      xor eax, eax
+│      ╎╎   0x000029e8      mov rdx, r13                               ; const char *format
+│      ╎╎   0x000029eb      mov esi, 0x6c                              ; 'l' ; size_t size
+│      ╎╎   0x000029f0      call sym.imp.snprintf                      ; int snprintf(char *s, size_t size, const char *format, ...)
+│      ╎╎   0x000029f5      mov rdi, rbx                               ; const char *path
+│      ╎╎   0x000029f8      call sym.imp.unlink                        ; int unlink(const char *path)
+│      ╎╎   0x000029fd      mov edx, 0x6e                              ; 'n' ; socklen_t address_len
+│      ╎╎   0x00002a02      mov rsi, rsp                               ; struct sockaddr*address
+│      ╎╎   0x00002a05      mov edi, ebp                               ; int socket
+│      ╎╎   0x00002a07      call sym.imp.bind                          ; int bind(int socket, struct sockaddr*address, socklen_t address_len)
+│      ╎╎   0x00002a0c      test eax, eax
+│      ╎└─< 0x00002a0e      jne section..text
+│      ╎    0x00002a14      mov esi, 0x180                             ; "P[" ; int mode
+│      ╎    0x00002a19      mov rdi, rbx                               ; const char *path
+│      ╎    0x00002a1c      call sym.imp.chmod                         ; int chmod(const char *path, int mode)
+│      ╎    0x00002a21      mov esi, 0x20                              ; "@"
+│      ╎    0x00002a26      mov edi, ebp
+│      ╎    0x00002a28      call sym.imp.listen
+│      ╎    0x00002a2d      mov r12d, eax
+│      ╎    0x00002a30      test eax, eax
+│      └──< 0x00002a32      jne 0x2858
+│           0x00002a38      mov rdx, r13                               ; const char *format
+│           0x00002a3b      lea r13, [0x00013080]
+│           0x00002a42      mov rcx, rbx                               ;  ...
+│           0x00002a45      xor eax, eax
+│           0x00002a47      mov esi, 0x1000                            ; size_t size
+│           0x00002a4c      mov rdi, r13                               ; char *s
+│           0x00002a4f      call sym.imp.snprintf                      ; int snprintf(char *s, size_t size, const char *format, ...)
+│           0x00002a54      mov edi, 1
+│           0x00002a59      mov rdx, rbx

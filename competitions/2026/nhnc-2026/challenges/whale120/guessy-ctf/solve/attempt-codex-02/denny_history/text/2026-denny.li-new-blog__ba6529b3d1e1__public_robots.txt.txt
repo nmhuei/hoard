@@ -1,0 +1,7 @@
+<!-- repo=2026-denny.li-new-blog path=public/robots.txt sha=ba6529b3d1e11f208fdf8fbbb6965944b72af84b reason=head_or_interesting_path -->
+User-agent: *
+Allow: /
+Disallow: /_astro/
+Disallow: /dist/
+
+Sitemap: https://yourdomain.com/sitemap-index.xml

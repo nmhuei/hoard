@@ -1,0 +1,127 @@
+{
+  "approach": "public CTFd rendered-page and same-origin static-asset scrape",
+  "base": "https://nhnc.ic3dt3a.org",
+  "pages": [
+    {
+      "url": "https://nhnc.ic3dt3a.org/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "truncated": false,
+      "error": "",
+      "path": "/",
+      "mentions": [],
+      "chal3_urls": [],
+      "body_preview": "<!DOCTYPE html>\\n<html>\\n<head>\\n  <title>No Hack No CTF 2026</title>\\n  <meta charset=\"utf-8\">\\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n  <link rel=\"shortcut icon\" href=\"/files/e774b3284c6df2ad052f1564972bf93c/b89637b4ccf9130675dfd875fcd92170.png\" type=\"image/x-icon\">\\n\\n  \\n\\n  \\n    <link rel=\"stylesheet\" href=\"/themes/core/static/assets/main.e9ec7884.css\">\\n  \\n\\n  \\n\\n  <script  src=\"/themes/core/static/assets/color_mode_switcher.52334129.js\"></script>\\n\\n  <script type=\"text/javascript\">\\n      window.init = {\\n          'urlRoot': \"\",\\n          'csrfNonce': \"83a8c9e37757cb5826c2aefdad312b84ab4c768fbb404850ae2cb6bd0d261b65\",\\n          'userMode': \"teams\",\\n          'userId': 0,\\n          'userName': null,\\n          'userEmail': null,\\n          'userVerified': null,\\n          'teamId': null,\\n          'teamName': null,\\n          'start': 1783123200,\\n          'end': 1783296000,\\n          'themeSettings': {\"challenge_category_order\": \"\", \"challenge_order\": \"\", \"challenge_window_size\": \"norm\", \"use_builtin_code_highlighter\": true},\\n          'eventSounds': [\\n            \"/themes/core/static/sounds/notification.webm\",\\n            \"/themes/core/static/sounds/notifica"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/challenges",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "truncated": false,
+      "error": "",
+      "path": "/challenges",
+      "mentions": [],
+      "chal3_urls": [],
+      "body_preview": "<!DOCTYPE html>\\n<html>\\n<head>\\n  <title>No Hack No CTF 2026</title>\\n  <meta charset=\"utf-8\">\\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n  <link rel=\"shortcut icon\" href=\"/files/e774b3284c6df2ad052f1564972bf93c/b89637b4ccf9130675dfd875fcd92170.png\" type=\"image/x-icon\">\\n\\n  \\n\\n  \\n    <link rel=\"stylesheet\" href=\"/themes/core/static/assets/main.e9ec7884.css\">\\n  \\n\\n  \\n\\n  <script  src=\"/themes/core/static/assets/color_mode_switcher.52334129.js\"></script>\\n\\n  <script type=\"text/javascript\">\\n      window.init = {\\n          'urlRoot': \"\",\\n          'csrfNonce': \"505e134a457f2bdac3a2a2674f8320f518f5c9bee3ce1eb91a325ded824af8fa\",\\n          'userMode': \"teams\",\\n          'userId': 0,\\n          'userName': null,\\n          'userEmail': null,\\n          'userVerified': null,\\n          'teamId': null,\\n          'teamName': null,\\n          'start': 1783123200,\\n          'end': 1783296000,\\n          'themeSettings': {\"challenge_category_order\": \"\", \"challenge_order\": \"\", \"challenge_window_size\": \"norm\", \"use_builtin_code_highlighter\": true},\\n          'eventSounds': [\\n            \"/themes/core/static/sounds/notification.webm\",\\n            \"/themes/core/static/sounds/notifica"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/scoreboard",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "truncated": false,
+      "error": "",
+      "path": "/scoreboard",
+      "mentions": [],
+      "chal3_urls": [],
+      "body_preview": "<!DOCTYPE html>\\n<html>\\n<head>\\n  <title>No Hack No CTF 2026</title>\\n  <meta charset=\"utf-8\">\\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n  <link rel=\"shortcut icon\" href=\"/files/e774b3284c6df2ad052f1564972bf93c/b89637b4ccf9130675dfd875fcd92170.png\" type=\"image/x-icon\">\\n\\n  \\n\\n  \\n    <link rel=\"stylesheet\" href=\"/themes/core/static/assets/main.e9ec7884.css\">\\n  \\n\\n  \\n\\n  <script  src=\"/themes/core/static/assets/color_mode_switcher.52334129.js\"></script>\\n\\n  <script type=\"text/javascript\">\\n      window.init = {\\n          'urlRoot': \"\",\\n          'csrfNonce': \"e6cb7934167082c38241b5fbb34106f2d0d6ef30f79f85d5d663f925a66d4bfa\",\\n          'userMode': \"teams\",\\n          'userId': 0,\\n          'userName': null,\\n          'userEmail': null,\\n          'userVerified': null,\\n          'teamId': null,\\n          'teamName': null,\\n          'start': 1783123200,\\n          'end': 1783296000,\\n          'themeSettings': {\"challenge_category_order\": \"\", \"challenge_order\": \"\", \"challenge_window_size\": \"norm\", \"use_builtin_code_highlighter\": true},\\n          'eventSounds': [\\n            \"/themes/core/static/sounds/notification.webm\",\\n            \"/themes/core/static/sounds/notifica"
+    }
+  ],
+  "assets_checked": [
+    {
+      "url": "https://nhnc.ic3dt3a.org/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "status": 200,
+      "content_type": "application/javascript",
+      "truncated": false,
+      "error": "",
+      "mentions": [],
+      "chal3_urls": [],
+      "body_preview": "!function(){\"use strict\";function e(e){try{if(\"undefined\"==typeof console)return;\"error\"in console?console.error(e):console.log(e)}catch(e){}}function t(e){return d.innerHTML='<a href=\"'+e.replace(/\"/g,\"&quot;\")+'\"></a>',d.childNodes[0].getAttribute(\"href\")||\"\"}function r(e,t){var r=e.substr(t,2);return parseInt(r,16)}function n(n,c){for(var o=\"\",a=r(n,c),i=c+2;i<n.length;i+=2){var l=r(n,i)^a;o+=String.fromCharCode(l)}try{o=decodeURIComponent(escape(o))}catch(u){e(u)}return t(o)}function c(t){for(var r=t.querySelectorAll(\"a\"),c=0;c<r.length;c++)try{var o=r[c],a=o.href.indexOf(l);a>-1&&(o.href="
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/themes/core/static/assets/color_mode_switcher.52334129.js",
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "truncated": false,
+      "error": "",
+      "mentions": [],
+      "chal3_urls": [],
+      "body_preview": "function a(){const t=localStorage.getItem(\"theme\");return t||(window.matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\")}function c(t){const r=document.querySelector(\".theme-switch i.fas\");r.classList.toggle(\"fa-moon\",t===\"dark\"),r.classList.toggle(\"fa-sun\",t!==\"dark\")}let e=a();document.documentElement.setAttribute(\"data-bs-theme\",e);window.matchMedia(\"(prefers-color-scheme: dark)\").addEventListener(\"change\",()=>{e=a(),document.documentElement.setAttribute(\"data-bs-theme\",e),c(e)});window.addEventListener(\"load\",()=>{c(e),document.querySelectorAll(\".theme-switch\").forEach(t=>{t"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/themes/core/static/assets/echarts.128204f2.js",
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "truncated": false,
+      "error": "",
+      "mentions": [],
+      "chal3_urls": [],
+      "body_preview": "/*! *****************************************************************************\\nCopyright (c) Microsoft Corporation.\\n\\nPermission to use, copy, modify, and/or distribute this software for any\\npurpose with or without fee is hereby granted.\\n\\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH\\nREGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY\\nAND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,\\nINDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM\\nLOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION O"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/themes/core/static/assets/index.1cf73b05.js",
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "truncated": false,
+      "error": "",
+      "mentions": [],
+      "chal3_urls": [],
+      "body_preview": "import{u as l,i as e,a as c,b as o,c as f,d as u,e as r,f as $,g as b,h as m,j as d,k as j,l as O,m as g}from\"./echarts.128204f2.js\";function h(n,t){for(const s of Object.keys(t))t[s]instanceof Object&&Object.assign(t[s],h(n[s],t[s]));return Object.assign(n||{},t),n}function p(n){let t=n.concat();for(let s=0;s<n.length;s++)t[s]=n.slice(0,s+1).reduce(function(a,i){return a+i});return t}l([e,c,o,f,u,r,$,b,m,d,j,O]);function v(n,t){let s=g(n);s.setOption(t,!0),window.addEventListener(\"resize\",()=>{s&&s.resize()})}export{p as c,v as e,h as m};\\n"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/themes/core/static/assets/index.94b01c79.js",
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "truncated": false,
+      "error": "",
+      "mentions": [
+        {
+          "line": 3,
+          "text": "`))}`}const pu=/file|reset|submit|button|image/i,Io=/radio|checkbox/i;C.serialize=function(){let e=\"\";return this.each((t,n)=>{ie(n.elements||[n],(r,i)=>{if(i.disabled||!i.name||i.tagName===\"FIELDSET\"||pu.test(i.type)||Io.test(i.type)&&!i.checked)return;const o=Oo(i);if(!he(o)){const a=Fn(o)?o:[o];ie(a,(u,f)=>{e+=hu(i.name,f)})}})}),e.slice(1)};nn.extend(mo);function _u(){let e=document.querySelectorAll(\"[data-time]\");for(const t of e){let n=t.dataset.time,r=t.dataset.timeFormat;t.innerText=nn(n"
+        }
+      ],
+      "chal3_urls": [],
+      "body_preview": "var oe=typeof globalThis<\"u\"&&globalThis||typeof self<\"u\"&&self||typeof oe<\"u\"&&oe,ue={searchParams:\"URLSearchParams\"in oe,iterable:\"Symbol\"in oe&&\"iterator\"in Symbol,blob:\"FileReader\"in oe&&\"Blob\"in oe&&function(){try{return new Blob,!0}catch{return!1}}(),formData:\"FormData\"in oe,arrayBuffer:\"ArrayBuffer\"in oe};function _l(e){return e&&DataView.prototype.isPrototypeOf(e)}if(ue.arrayBuffer)var ml=[\"[object Int8Array]\",\"[object Uint8Array]\",\"[object Uint8ClampedArray]\",\"[object Int16Array]\",\"[object Uint16Array]\",\"[object Int32Array]\",\"[object Uint32Array]\",\"[object Float32Array]\",\"[object Floa"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/themes/core/static/assets/main.e9ec7884.css",
+      "status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "truncated": false,
+      "error": "",
+      "mentions": [],
+      "chal3_urls": [],
+      "body_preview": "@charset \"UTF-8\";/*!\\n * Bootstrap  v5.3.3 (https://getbootstrap.com/)\\n * Copyright 2011-2024 The Bootstrap Authors\\n * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)\\n */:root,[data-bs-theme=light]{--bs-blue: #0d6efd;--bs-indigo: #6610f2;--bs-purple: #6f42c1;--bs-pink: #d63384;--bs-red: #dc3545;--bs-orange: #fd7e14;--bs-yellow: #ffc107;--bs-green: #198754;--bs-teal: #20c997;--bs-cyan: #0dcaf0;--bs-black: #000;--bs-white: #fff;--bs-gray: #6c757d;--bs-gray-dark: #343a40;--bs-gray-100: #f8f9fa;--bs-gray-200: #e9ecef;--bs-gray-300: #dee2e6;--bs-gray-400: #ced4da;--bs-gray-5"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/themes/core/static/assets/page.9d188b19.js",
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "truncated": false,
+      "error": "",
+      "mentions": [],
+      "chal3_urls": [],
+      "body_preview": "import{C as o,m as d}from\"./index.94b01c79.js\";window.CTFd=o;window.Alpine=d;d.start();\\n"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/themes/core/static/assets/scoreboard.bdd94812.js",
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "truncated": false,
+      "error": "",
+      "mentions": [],
+      "chal3_urls": [],
+      "body_preview": "import{d as b,c as f,m as n,C as s}from\"./index.94b01c79.js\";import{c as y,m as v,e as w}from\"./index.1cf73b05.js\";import\"./echarts.128204f2.js\";function x(i,t,c){let r={title:{left:\"center\",text:\"Top 10 \"+(i===\"teams\"?\"Teams\":\"Users\")},tooltip:{trigger:\"axis\",axisPointer:{type:\"cross\"}},legend:{type:\"scroll\",orient:\"horizontal\",align:\"left\",bottom:35,data:[]},toolbox:{feature:{dataZoom:{yAxisIndex:\"none\"},saveAsImage:{}}},grid:{containLabel:!0},xAxis:[{type:\"time\",boundaryGap:!1,data:[]}],yAxis:[{type:\"value\"}],dataZoom:[{id:\"dataZoomX\",type:\"slider\",xAxisIndex:[0],filterMode:\"filter\",height:"
+    }
+  ],
+  "chal3_urls": []
+}

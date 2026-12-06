@@ -1,0 +1,4 @@
+<!-- repo=cyber-blog path=blog/tests.py sha=de8bdc00eb2fed53494a534d48e400faa830dbd9 reason=head_or_interesting_path -->
+from django.test import TestCase
+
+# Create your tests here.

@@ -1,0 +1,32 @@
+You are the SOLVER for the NHNC-2026 challenge **cucumber-farm** (category: viivie). A prior solve loop stalled: every lane so far treated the challenge as a CRYPTO problem (attack the signed-pickle save's MAC) or an ECONOMY problem (game-logic affordability bypass). Those are ALL exhausted. Your job is a single, genuinely-different lane.
+
+## NEW LANE — treat it as a WEB-APPLICATION challenge, not a crypto/save-signature one
+Attack the **web framework and injection surface** of the running app, NOT the save-file MAC. Every prior lane assumed the save signature is the only door and the flag is bought with in-game currency. This lane assumes the Flask/web app has a conventional server-side vuln that hands you the flag directly (server-side RCE / file read / privileged-state access), completely bypassing the "earn or forge currency → buy flag item" model.
+
+Why it is categorically different from everything tried: no prior attempt touched the template layer, the framework session/cookie layer, or path/IDOR handling on the endpoints. It uses a **`web`-specialist** mindset (SSTI, IDOR, path traversal, session forgery via a leaked/default secret) — deterministic bugs, not the pickle-MAC math that is dead.
+
+## KEY FACTS (restated)
+- **Remote:** `http://chal3.teagod.tech:8001/` — "I love Mutsumi, and she likes eating cucumbers, so I built a cucumber farm for her." A web idle/farming game.
+- The app has documented endpoints incl. `/create`, `/api/load`, save/load, purchases, events (`cat-keyboard`, `boom`, `rain`), badges/unlocks, and a "buy the flag" item.
+- Saves are signed pickles (base64) verified server-side; the MAC is effectively unbreakable/unguessable — **do NOT re-attack it.**
+- Prior attempt: `/create` with the local NHNC token authenticated then returned **HTTP 500** (instancer may be flaky). The app itself may be reachable/interactive WITHOUT `/create`.
+- Flags are reproducible — never guess/brute codes or keys.
+
+## STEPS (do a real experiment each loop; record in findings.md)
+1. **Get a live, interactive endpoint.** Inside the sandbox, GET `http://chal3.teagod.tech:8001/` and every documented path directly (the base app may be a shared static instance needing no `/create`). If `/create` still 500s, capture the FULL 500 body + headers (stack trace? framework banner? `Server:`/`Set-Cookie` naming the framework?) and retry with short backoff. Fingerprint the stack (Flask/Werkzeug? Jinja2? cookie name/format).
+2. **SSTI / reflected-input RCE.** Find every user-controlled field that gets rendered back (farm name, player/username, event messages, badge/unlock labels, error pages). Inject `{{7*7}}`, `${7*7}`, `#{7*7}`, `<%= 7*7 %>` etc.; if `49` renders → Jinja2 SSTI → escalate to `{{ cycler.__init__.__globals__.os.popen('cat /flag*; env').read() }}` (or self.__init__.__globals__). This reads the flag off the server FS with zero currency.
+3. **Session/cookie forgery via a LEAKED or DEFAULT secret (not brute).** If Flask session cookies are used, decode them; look for a hardcoded/default/leaked `SECRET_KEY` (in the 500 trace, source disclosure, git, `/static`, comments). If found, forge a session granting admin / owns_flag / a preset dev save — deterministic, rule-compliant. Do NOT brute the secret.
+4. **IDOR / preset-save / traversal.** Enumerate save-slot or user identifiers on load endpoints — is there a "dev"/"admin"/seed save that already owns the flag? Test `/api/load` (and any file/slot param) for path traversal (`../`, absolute paths, null bytes) to read arbitrary server files (flag, source, config with the secret). Try loading id 0 / low ids / negative / non-owned slots.
+5. **Chain to source disclosure ONLY as a means to an injection.** If you can read the app source via traversal/SSTI/error, use it to locate the flag file path and the exact vuln — then trigger it. (Source disclosure itself was noted dead as a standalone; here it's a stepping stone to an active bug.)
+6. **Capture + nonce-gate verify.** When the flag renders, re-run in a fresh sandbox invocation with a caller nonce echoed alongside the flag so both round-trip in the SAME output. Set `meta.yml flag`, keep status `solving`, and ping the operator — do NOT self-declare accepted.
+
+## DO NOT REDO (all exhausted — do not spend a single loop on these)
+- Signed-save MAC key recovery / offline brute (1M+ candidates, HMAC-SHA256/512, sha256(key‖p)/(p‖key)/(key‖p‖key), KDF/PRNG/UUID/field-derived — ALL dead).
+- Redeem-code guessing / lore-themed candidate lists (ruled out by rule; ~38 tried).
+- `/api/load` digest differential oracle (split/length/type-confusion/char-vs-byte/base64) and pre-verification pickle timing oracle.
+- Non-finite float / affordability-guard economy bypass and documented-endpoint state-machine/economy modelling.
+- GIF/prompt binary stego, OSINT/username-enum, CTFd metadata reads, offline captured-asset re-analysis, length-extension on the pickle MAC (pickle stops at first STOP — foreclosed).
+
+Focus on the LIVE web app's framework/injection/IDOR surface. If the live host is genuinely unreachable after real retries, record that as the blocker in findings.md rather than reverting to a dead offline lane.
+
+Do NOT touch handout/. Begin.

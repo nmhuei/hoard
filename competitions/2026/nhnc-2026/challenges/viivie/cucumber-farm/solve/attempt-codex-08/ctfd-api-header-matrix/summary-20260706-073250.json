@@ -1,0 +1,273 @@
+{
+  "started_at": "2026-07-06T07:32:50+0800",
+  "entries": [
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/users/me",
+      "status": 200,
+      "elapsed_ms": 436.94,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 14162,
+      "sha256": "a65dbed2e28195d0bf6ebce6c0790fe8bc464f3bacaf8fca211ba4728621cd6a",
+      "json_type": null,
+      "json_focus": null,
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "label": "json-token",
+      "request_headers": {
+        "Accept": "application/json",
+        "Authorization": "<redacted-token>"
+      },
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/users/me/",
+      "status": 404,
+      "elapsed_ms": 361.75,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 12806,
+      "sha256": "6c2e1a88107466118b53c79ef6ded8cdec4142b87de44953f26a6d2f793c6b8e",
+      "json_type": null,
+      "json_focus": null,
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "label": "json-token",
+      "request_headers": {
+        "Accept": "application/json",
+        "Authorization": "<redacted-token>"
+      },
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/challenges/17",
+      "status": 200,
+      "elapsed_ms": 382.17,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 14162,
+      "sha256": "a65dbed2e28195d0bf6ebce6c0790fe8bc464f3bacaf8fca211ba4728621cd6a",
+      "json_type": null,
+      "json_focus": null,
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "label": "json-token",
+      "request_headers": {
+        "Accept": "application/json",
+        "Authorization": "<redacted-token>"
+      },
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/challenges/17/",
+      "status": 404,
+      "elapsed_ms": 189.41,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 12806,
+      "sha256": "6c2e1a88107466118b53c79ef6ded8cdec4142b87de44953f26a6d2f793c6b8e",
+      "json_type": null,
+      "json_focus": null,
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "label": "json-token",
+      "request_headers": {
+        "Accept": "application/json",
+        "Authorization": "<redacted-token>"
+      },
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/users/me",
+      "status": 200,
+      "elapsed_ms": 292.13,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 14162,
+      "sha256": "a65dbed2e28195d0bf6ebce6c0790fe8bc464f3bacaf8fca211ba4728621cd6a",
+      "json_type": null,
+      "json_focus": null,
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "label": "json-token-xhr",
+      "request_headers": {
+        "Accept": "application/json",
+        "X-Requested-With": "XMLHttpRequest",
+        "Authorization": "<redacted-token>"
+      },
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/users/me/",
+      "status": 404,
+      "elapsed_ms": 197.87,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 12806,
+      "sha256": "6c2e1a88107466118b53c79ef6ded8cdec4142b87de44953f26a6d2f793c6b8e",
+      "json_type": null,
+      "json_focus": null,
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "label": "json-token-xhr",
+      "request_headers": {
+        "Accept": "application/json",
+        "X-Requested-With": "XMLHttpRequest",
+        "Authorization": "<redacted-token>"
+      },
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/challenges/17",
+      "status": 200,
+      "elapsed_ms": 309.04,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 14162,
+      "sha256": "a65dbed2e28195d0bf6ebce6c0790fe8bc464f3bacaf8fca211ba4728621cd6a",
+      "json_type": null,
+      "json_focus": null,
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "label": "json-token-xhr",
+      "request_headers": {
+        "Accept": "application/json",
+        "X-Requested-With": "XMLHttpRequest",
+        "Authorization": "<redacted-token>"
+      },
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/challenges/17/",
+      "status": 404,
+      "elapsed_ms": 200.86,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 12806,
+      "sha256": "6c2e1a88107466118b53c79ef6ded8cdec4142b87de44953f26a6d2f793c6b8e",
+      "json_type": null,
+      "json_focus": null,
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "label": "json-token-xhr",
+      "request_headers": {
+        "Accept": "application/json",
+        "X-Requested-With": "XMLHttpRequest",
+        "Authorization": "<redacted-token>"
+      },
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/users/me",
+      "status": 200,
+      "elapsed_ms": 278.08,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 14162,
+      "sha256": "a65dbed2e28195d0bf6ebce6c0790fe8bc464f3bacaf8fca211ba4728621cd6a",
+      "json_type": null,
+      "json_focus": null,
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "label": "json-bearer",
+      "request_headers": {
+        "Accept": "application/json",
+        "Authorization": "<redacted-token>"
+      },
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/users/me/",
+      "status": 404,
+      "elapsed_ms": 249.4,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 12806,
+      "sha256": "6c2e1a88107466118b53c79ef6ded8cdec4142b87de44953f26a6d2f793c6b8e",
+      "json_type": null,
+      "json_focus": null,
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "label": "json-bearer",
+      "request_headers": {
+        "Accept": "application/json",
+        "Authorization": "<redacted-token>"
+      },
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/challenges/17",
+      "status": 200,
+      "elapsed_ms": 299.43,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 14162,
+      "sha256": "a65dbed2e28195d0bf6ebce6c0790fe8bc464f3bacaf8fca211ba4728621cd6a",
+      "json_type": null,
+      "json_focus": null,
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "label": "json-bearer",
+      "request_headers": {
+        "Accept": "application/json",
+        "Authorization": "<redacted-token>"
+      },
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/challenges/17/",
+      "status": 404,
+      "elapsed_ms": 215.61,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 12806,
+      "sha256": "6c2e1a88107466118b53c79ef6ded8cdec4142b87de44953f26a6d2f793c6b8e",
+      "json_type": null,
+      "json_focus": null,
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "label": "json-bearer",
+      "request_headers": {
+        "Accept": "application/json",
+        "Authorization": "<redacted-token>"
+      },
+      "token_source": "/work/.token <redacted:69>"
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/users/me",
+      "status": 200,
+      "elapsed_ms": 306.82,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 14286,
+      "sha256": "6b8fd00e73444b105fa7c55f56b38c1c13918a90b48c9b652ed5dbfb939dbb8e",
+      "json_type": null,
+      "json_focus": null,
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "label": "json-noauth",
+      "request_headers": {
+        "Accept": "application/json"
+      }
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/users/me/",
+      "status": 404,
+      "elapsed_ms": 223.89,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 12870,
+      "sha256": "67c36ad12ee22906d05f1ebc4f1fb2ad02b41d240755378dfabb10c38c4b4c86",
+      "json_type": null,
+      "json_focus": null,
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "label": "json-noauth",
+      "request_headers": {
+        "Accept": "application/json"
+      }
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/challenges/17",
+      "status": 200,
+      "elapsed_ms": 301.17,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 14286,
+      "sha256": "8a782f4ce50480733d472b5ec56b622ea74e664a11c44f0bd4576c7f8cd9701b",
+      "json_type": null,
+      "json_focus": null,
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "label": "json-noauth",
+      "request_headers": {
+        "Accept": "application/json"
+      }
+    },
+    {
+      "url": "https://nhnc.ic3dt3a.org/api/v1/challenges/17/",
+      "status": 404,
+      "elapsed_ms": 234.28,
+      "content_type": "text/html; charset=utf-8",
+      "body_len": 12870,
+      "sha256": "837266d3cc413be9120385d377408fe01cbdcd8c89b869762d8198beb995c26e",
+      "json_type": null,
+      "json_focus": null,
+      "preview": "<!DOCTYPE html>\n<html>\n<head>\n  <title>No Hack No CTF 2026</title>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32>/<redacted:32>.png\" type=\"image/x-icon\">\n\n ",
+      "label": "json-noauth",
+      "request_headers": {
+        "Accept": "application/json"
+      }
+    }
+  ]
+}

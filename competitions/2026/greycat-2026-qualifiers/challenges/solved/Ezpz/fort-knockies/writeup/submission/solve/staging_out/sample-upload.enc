@@ -1,0 +1,10 @@
+{
+  "version": "FKENC1",
+  "filename": "sample.txt",
+  "kdf": "PBKDF2-HMAC-SHA256",
+  "iterations": 250000,
+  "cipher": "AES-256-GCM",
+  "salt_b64": "LdsFTWXioMRgzG9nRPQRxg==",
+  "nonce_b64": "7fW1oPES8mqMiI0G",
+  "ciphertext_b64": "/SjjSFNGeRG/+d9hoP5uB3WnLljPMM+oZP/Z+p3r9W232Zo/C+oskbUKcknO7pdh6+cWYxsC/Ek="
+}

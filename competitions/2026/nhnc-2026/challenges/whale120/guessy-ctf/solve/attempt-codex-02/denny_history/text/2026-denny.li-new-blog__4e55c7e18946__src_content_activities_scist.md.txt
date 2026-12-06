@@ -1,0 +1,7 @@
+<!-- repo=2026-denny.li-new-blog path=src/content/activities/scist.md sha=4e55c7e18946d3fb49872972fe01181a61064ec9 reason=head_or_interesting_path -->
+---
+title: "SCIST X SCAICT 2026 寒訓"
+pubDate: "2026-02"
+location: "NCKU"
+---
+學員

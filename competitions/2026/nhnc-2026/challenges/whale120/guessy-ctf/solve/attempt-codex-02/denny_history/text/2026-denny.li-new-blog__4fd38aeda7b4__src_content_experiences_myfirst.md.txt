@@ -1,0 +1,8 @@
+<!-- repo=2026-denny.li-new-blog path=src/content/experiences/myfirst.md sha=4fd38aeda7b4b0b1053ec530bfc42541c5e440a0 reason=head_or_interesting_path -->
+---
+title: "AIS3 MY FIRST CTF 2026"
+organization: "AIS3"
+pubDate: 2026-05-16
+result: "16/80"
+---
+

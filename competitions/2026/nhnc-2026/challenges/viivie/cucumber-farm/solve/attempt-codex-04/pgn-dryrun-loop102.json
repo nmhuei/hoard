@@ -1,0 +1,97 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-pgn-payloads/20260706-025734/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP102_PGN"
+  ],
+  "first": [
+    {
+      "body_len": 2576,
+      "body_sha256": "8be22e95cfff2762b438f884e68fb43bf27837fb7d03e218f5672836b931e585",
+      "fieldset": "data_hash",
+      "inner_len": 1288,
+      "inner_pgn_rank": 1,
+      "inner_pgn_score": 654,
+      "label": "02410_pgn_pgn_duplicate_tags_valid_then_rce_data_hash_tags_duplicate_tags_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pgn",
+      "note": "valid signed sample and RCE material are embedded in PGN tag-pairs/comments/variations to target parser selection bugs",
+      "pattern": "pgn_duplicate_tags_valid_then_rce",
+      "pgn_shape": "duplicate_tags",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pgn-payloads/20260706-025734/payloads/02410_pgn_pgn_duplicate_tags_valid_then_rce_data_hash_tags_duplicate_tags_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "tags"
+    },
+    {
+      "body_len": 2584,
+      "body_sha256": "e9adf2f6072f07b52b6bdb01dc56f8b797464a9314de190ea39b92a63de1a594",
+      "fieldset": "save_digest",
+      "inner_len": 1292,
+      "inner_pgn_rank": 2,
+      "inner_pgn_score": 654,
+      "label": "02398_pgn_pgn_duplicate_tags_valid_then_rce_save_digest_tags_duplicate_tags_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pgn",
+      "note": "valid signed sample and RCE material are embedded in PGN tag-pairs/comments/variations to target parser selection bugs",
+      "pattern": "pgn_duplicate_tags_valid_then_rce",
+      "pgn_shape": "duplicate_tags",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pgn-payloads/20260706-025734/payloads/02398_pgn_pgn_duplicate_tags_valid_then_rce_save_digest_tags_duplicate_tags_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "tags"
+    },
+    {
+      "body_len": 2584,
+      "body_sha256": "d95e2841eec0a971a2181ae814b69d4a61213516e70a72da28f53cbe9e207d5e",
+      "fieldset": "payload_sig",
+      "inner_len": 1292,
+      "inner_pgn_rank": 3,
+      "inner_pgn_score": 654,
+      "label": "02404_pgn_pgn_duplicate_tags_valid_then_rce_payload_sig_tags_duplicate_tags_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pgn",
+      "note": "valid signed sample and RCE material are embedded in PGN tag-pairs/comments/variations to target parser selection bugs",
+      "pattern": "pgn_duplicate_tags_valid_then_rce",
+      "pgn_shape": "duplicate_tags",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pgn-payloads/20260706-025734/payloads/02404_pgn_pgn_duplicate_tags_valid_then_rce_payload_sig_tags_duplicate_tags_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "tags"
+    },
+    {
+      "body_len": 2556,
+      "body_sha256": "e2babdc4eabe010e6fa0c852fd1cd42dc0b38e0371ca4d1a1d1b70f1b95a3fbf",
+      "fieldset": "inner",
+      "inner_len": 1278,
+      "inner_pgn_rank": 4,
+      "inner_pgn_score": 642,
+      "label": "02419_pgn_pgn_full_inner_variation_inner_variation_variation_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pgn",
+      "note": "valid signed sample and RCE material are embedded in PGN tag-pairs/comments/variations to target parser selection bugs",
+      "pattern": "pgn_full_inner_variation",
+      "pgn_shape": "variation",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pgn-payloads/20260706-025734/payloads/02419_pgn_pgn_full_inner_variation_inner_variation_variation_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "variation"
+    },
+    {
+      "body_len": 2552,
+      "body_sha256": "6ae6c43766ae1bcfe2a3d90236d6679e256ef37a40336c45cf0a5db489512fa1",
+      "fieldset": "data_hash",
+      "inner_len": 1276,
+      "inner_pgn_rank": 5,
+      "inner_pgn_score": 629,
+      "label": "02414_pgn_pgn_comments_valid_then_rce_data_hash_comments_comments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pgn",
+      "note": "valid signed sample and RCE material are embedded in PGN tag-pairs/comments/variations to target parser selection bugs",
+      "pattern": "pgn_comments_valid_then_rce",
+      "pgn_shape": "comments",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pgn-payloads/20260706-025734/payloads/02414_pgn_pgn_comments_valid_then_rce_data_hash_comments_comments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "comments"
+    }
+  ]
+}

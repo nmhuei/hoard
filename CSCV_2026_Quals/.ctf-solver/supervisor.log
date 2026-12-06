@@ -1,3 +1,0 @@
-[2026-09-25T01:55:33.284294+00:00] Daemon received signal 15. Stopping active workers.
-[2026-09-25T01:55:33.303035+00:00] Daemon error/signal: Daemon stop requested via signal.
-[2026-09-25T01:57:00.205692+00:00] Daemon completed work for ids 'MARIONETTE'. Total results: 1

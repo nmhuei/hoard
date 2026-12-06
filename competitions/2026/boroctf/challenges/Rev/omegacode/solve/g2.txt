@@ -1,0 +1,58 @@
+===YOUR CODE===:
+
+1 | zm z
+2 | aaaa
+3 | zm o
+4 | aaab
+5 | zm p
+6 | rzzz
+7 | zm c
+8 | aaar
+9 | zm v
+10 | aaaa
+11 | zm t
+12 | zcaa
+13 | zm b
+14 | oaaa
+15 | zz fi
+16 | zz do
+17 | v
+18 | zz di
+19 | v
+20 | zz di
+21 | z
+22 | zz mm
+23 | zz di
+24 | t
+25 | zz ma
+26 | zz do
+27 | X
+28 | zz di
+29 | c
+30 | zz fr
+31 | zz di
+32 | z
+33 | zz fr
+34 | zz di
+35 | p
+36 | zz fr
+37 | zz di
+38 | z
+39 | zz fr
+40 | zz di
+41 | v
+42 | zz fo
+43 | zz di
+44 | c
+45 | zz di
+46 | o
+47 | zz ma
+48 | zz do
+49 | c
+50 | zz di
+51 | b
+52 | zz do
+53 | X
+54 | ex
+
+[[CLOSED 116s]]

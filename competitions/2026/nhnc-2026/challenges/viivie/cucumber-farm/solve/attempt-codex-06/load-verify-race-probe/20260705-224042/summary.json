@@ -1,0 +1,47 @@
+{
+  "outdir": "/work/challenges/viivie/cucumber-farm/solve/attempt-codex-06/load-verify-race-probe/20260705-224042",
+  "angle": "valid-signed-load vs forged-load TOCTOU verifier-state race",
+  "nonce": "CDX06_RACE_WATCH_20260705-224042_03",
+  "bases": [
+    "http://0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/",
+    "http://b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/",
+    "http://chal3.teagod.tech:8001/",
+    "https://chal3.teagod.tech/"
+  ],
+  "validations": [
+    {
+      "base": "http://0581bf3c71cb4601a2010860c8e3ba490.chal3.teagod.tech:8001/",
+      "live": false
+    },
+    {
+      "base": "http://b722f3b52ca342aabdb6a6ba9c2ebe490.chal3.teagod.tech:8001/",
+      "live": false
+    },
+    {
+      "base": "http://chal3.teagod.tech:8001/",
+      "live": false
+    },
+    {
+      "base": "https://chal3.teagod.tech/",
+      "live": false
+    }
+  ],
+  "instancer": {
+    "token_source": "/work/.token",
+    "token": "<redacted:69 chars>",
+    "candidate_urls": [],
+    "status": 500,
+    "headers": {
+      "Content-Type": "application/json; charset=utf-8",
+      "Date": "Sun, 05 Jul 2026 22:40:42 GMT",
+      "Content-Length": "52",
+      "Connection": "close"
+    },
+    "preview": "{\"code\":500,\"data\":\"\",\"msg\":\"Internal server error\"}"
+  },
+  "live_bases": [],
+  "flags": [],
+  "race_result": {
+    "error": "no-live-game-host"
+  }
+}

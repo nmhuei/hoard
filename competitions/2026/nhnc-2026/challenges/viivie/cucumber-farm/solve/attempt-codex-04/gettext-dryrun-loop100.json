@@ -1,0 +1,102 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-gettext-payloads/20260706-025001/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP100_GETTEXT"
+  ],
+  "first": [
+    {
+      "body_len": 2430,
+      "body_sha256": "153475b92f5a090a3b059feea0e00ad58e0f8c229ee345cb23f87c51d0919d14",
+      "catalog_kind": "mo",
+      "catalog_shape": "duplicate",
+      "fieldset": "inner",
+      "inner_gettext_rank": 1,
+      "inner_gettext_score": 662,
+      "inner_len": 1215,
+      "label": "06158_gettext_mo_full_inner_duplicate_valid_then_rce_inner_multiline_mo_duplicate_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_gettext",
+      "note": "valid signed sample and RCE material are embedded in gettext PO/MO catalogs to target catalog parser selection bugs",
+      "pattern": "mo_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-gettext-payloads/20260706-025001/payloads/06158_gettext_mo_full_inner_duplicate_valid_then_rce_inner_multiline_mo_duplicate_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "multiline"
+    },
+    {
+      "body_len": 2446,
+      "body_sha256": "4cdcff90f4f535050520d9ca12f1798b9dc8550d733b1ead6271606e9f70f0eb",
+      "catalog_kind": "mo",
+      "catalog_shape": "duplicate",
+      "fieldset": "data_hash",
+      "inner_gettext_rank": 2,
+      "inner_gettext_score": 662,
+      "inner_len": 1223,
+      "label": "06152_gettext_mo_duplicate_original_valid_then_rce_data_hash_multiline_mo_duplicate_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_gettext",
+      "note": "valid signed sample and RCE material are embedded in gettext PO/MO catalogs to target catalog parser selection bugs",
+      "pattern": "mo_duplicate_original_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-gettext-payloads/20260706-025001/payloads/06152_gettext_mo_duplicate_original_valid_then_rce_data_hash_multiline_mo_duplicate_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "multiline"
+    },
+    {
+      "body_len": 2450,
+      "body_sha256": "68546bc4b41d336bcfa306a57434006f3ffebceba9268e16f469a3f667588eec",
+      "catalog_kind": "mo",
+      "catalog_shape": "duplicate",
+      "fieldset": "save_digest",
+      "inner_gettext_rank": 3,
+      "inner_gettext_score": 662,
+      "inner_len": 1225,
+      "label": "06136_gettext_mo_duplicate_original_valid_then_rce_save_digest_multiline_mo_duplicate_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_gettext",
+      "note": "valid signed sample and RCE material are embedded in gettext PO/MO catalogs to target catalog parser selection bugs",
+      "pattern": "mo_duplicate_original_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-gettext-payloads/20260706-025001/payloads/06136_gettext_mo_duplicate_original_valid_then_rce_save_digest_multiline_mo_duplicate_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "multiline"
+    },
+    {
+      "body_len": 2456,
+      "body_sha256": "6e38ca9be87ddc5f51d2f201278a143393061e0af37605344007734b2f927024",
+      "catalog_kind": "mo",
+      "catalog_shape": "duplicate",
+      "fieldset": "payload_sig",
+      "inner_gettext_rank": 4,
+      "inner_gettext_score": 662,
+      "inner_len": 1228,
+      "label": "06144_gettext_mo_duplicate_original_valid_then_rce_payload_sig_multiline_mo_duplicate_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_gettext",
+      "note": "valid signed sample and RCE material are embedded in gettext PO/MO catalogs to target catalog parser selection bugs",
+      "pattern": "mo_duplicate_original_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-gettext-payloads/20260706-025001/payloads/06144_gettext_mo_duplicate_original_valid_then_rce_payload_sig_multiline_mo_duplicate_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "multiline"
+    },
+    {
+      "body_len": 2456,
+      "body_sha256": "ac3c8cc4a67dcec31f3163e697bd17be89451ddb9e2265379edea7d003429499",
+      "catalog_kind": "mo",
+      "catalog_shape": "context",
+      "fieldset": "inner",
+      "inner_gettext_rank": 5,
+      "inner_gettext_score": 662,
+      "inner_len": 1228,
+      "label": "06159_gettext_mo_full_inner_context_next_inner_multiline_mo_context_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_gettext",
+      "note": "valid signed sample and RCE material are embedded in gettext PO/MO catalogs to target catalog parser selection bugs",
+      "pattern": "mo_full_inner_context_next",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-gettext-payloads/20260706-025001/payloads/06159_gettext_mo_full_inner_context_next_inner_multiline_mo_context_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "multiline"
+    }
+  ]
+}

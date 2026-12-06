@@ -1,0 +1,99 @@
+loading extracted/FunnyGame_Data/globalgamemanagers
+loading extracted/FunnyGame_Data/globalgamemanagers.assets
+loading extracted/FunnyGame_Data/resources.assets
+loading extracted/FunnyGame_Data/sharedassets0.assets
+loading extracted/FunnyGame_Data/level0
+wrote /work/solve/attempt-codex-01/logs/unity_dump/interesting_objects.jsonl rows=2887
+extracted/FunnyGame_Data/globalgamemanagers NavMeshProjectSettings 14 
+  NavMeshProjectSettings(areas=[NavMeshAreaData(cost=1.0, name='Walkable'), NavMeshAreaData(cost=1.0, name='Not Walkable'), NavMeshAreaData(cost=2.0, name='Jump'), NavMeshAreaData(cost=1.0, name=''), NavMeshAreaData(cost=1.0, name=''), NavMes
+extracted/FunnyGame_Data/globalgamemanagers Physics2DSettings 15 
+  Physics2DSettings(m_DefaultMaterial=PPtr(m_FileID=0, m_PathID=0, assetsfile=<SerializedFile>), m_Gravity=Vector2f(0.0, -9.8100004196167), m_LayerCollisionMatrix=[4294967295, 4294967295, 4294967295, 4294967295, 4294967295, 4294967295, 429496
+extracted/FunnyGame_Data/globalgamemanagers.assets Material 2 
+  Material(m_Name='Sprites-Default', m_SavedProperties=UnityPropertySheet(m_Colors=[('_Color', ColorRGBA(r=1.0, g=1.0, b=1.0, a=1.0)), ('_Flip', ColorRGBA(r=1.0, g=1.0, b=1.0, a=1.0)), ('_RendererColor', ColorRGBA(r=1.0, g=1.0, b=1.0, a=1.0))
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 51 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 52 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 53 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 54 
+  Shader(m_Name='', compressedBlob=[162, 4, 0, 0, 0, 52, 0, 0, 0, 80, 0, 1, 0, 98, 132, 0, 0, 0, 108, 2, 12, 0, 83, 240, 2, 0, 0, 28, 24, 0, 98, 12, 3, 0, 0, 36, 1, 12, 0, 48, 186, 117, 10, 15, 0, 13, 1, 0, 230, 8, 0, 0, 0, 36, 71, 108, 111, 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 55 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 56 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 57 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 58 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 59 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 60 
+  Shader(m_Name='', compressedBlob=[64, 0, 0, 0, 0], compressedLengths=[[5]], decompressedLengths=[[4]], decompressedSize=None, m_AssetGUID=GUID(data_0_=521868100, data_1_=1337930879, data_2_=1772098494, data_3_=2931558791), m_AssetLocalIdent
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 61 
+  Shader(m_Name='', compressedBlob=[162, 4, 0, 0, 0, 52, 0, 0, 0, 80, 0, 1, 0, 98, 132, 0, 0, 0, 116, 3, 12, 0, 83, 248, 3, 0, 0, 28, 24, 0, 98, 20, 4, 0, 0, 192, 1, 12, 0, 110, 186, 117, 10, 12, 3, 0, 1, 0, 230, 8, 0, 0, 0, 36, 71, 108, 111,
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 62 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 63 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 64 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 65 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 66 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 67 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 68 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 69 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 70 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 71 
+  Shader(m_Name='', compressedBlob=[162, 7, 0, 0, 0, 88, 0, 0, 0, 80, 0, 1, 0, 98, 168, 0, 0, 0, 252, 2, 12, 0, 83, 164, 3, 0, 0, 28, 24, 0, 98, 192, 3, 0, 0, 72, 1, 12, 0, 38, 8, 5, 48, 0, 83, 88, 5, 0, 0, 108, 48, 0, 83, 196, 7, 0, 0, 36, 3
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 72 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 73 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 74 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 75 
+  Shader(m_Name='', compressedBlob=[64, 0, 0, 0, 0], compressedLengths=[[5]], decompressedLengths=[[4]], decompressedSize=None, m_AssetGUID=GUID(data_0_=2465118602, data_1_=1096396796, data_2_=3538014081, data_3_=2509362330), m_AssetLocalIden
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 76 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 77 
+  Shader(m_Name='', compressedBlob=[162, 3, 0, 0, 0, 40, 0, 0, 0, 52, 0, 1, 0, 98, 92, 0, 0, 0, 196, 9, 12, 0, 98, 32, 10, 0, 0, 88, 2, 12, 0, 110, 186, 117, 10, 12, 2, 0, 1, 0, 234, 8, 0, 0, 0, 36, 71, 108, 111, 98, 97, 108, 115, 208, 8, 28,
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 78 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 79 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 80 
+  Shader(m_Name='', compressedBlob=[64, 0, 0, 0, 0], compressedLengths=[[5]], decompressedLengths=[[4]], decompressedSize=None, m_AssetGUID=GUID(data_0_=208681565, data_1_=1093817665, data_2_=151412635, data_3_=662177750), m_AssetLocalIdentif
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 81 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 82 
+  Shader(m_Name='', compressedBlob=[162, 5, 0, 0, 0, 64, 0, 0, 0, 80, 0, 1, 0, 98, 144, 0, 0, 0, 116, 3, 12, 0, 83, 4, 4, 0, 0, 52, 24, 0, 98, 56, 4, 0, 0, 48, 2, 12, 0, 83, 104, 6, 0, 0, 28, 12, 0, 110, 186, 117, 10, 12, 3, 0, 1, 0, 230, 8, 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 83 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 84 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 85 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 86 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 87 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 88 
+extracted/FunnyGame_Data/globalgamemanagers.assets Shader 89 
+  Shader(m_Name='', compressedBlob=[64, 0, 0, 0, 0], compressedLengths=[[5]], decompressedLengths=[[4]], decompressedSize=None, m_AssetGUID=GUID(data_0_=3788155279, data_1_=1214531828, data_2_=1845751681, data_3_=1497365777), m_AssetLocalIden
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 92 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 93 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 94 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 95 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 96 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 97 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 98 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 99 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 100 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 101 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 102 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 103 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 104 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 105 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 106 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 107 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 108 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 109 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 110 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 111 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 112 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 113 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 114 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 115 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 116 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 117 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 118 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 119 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 120 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 121 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 122 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 123 
+  MonoScript(m_AssemblyName='Assembly-CSharp', m_ClassName='ChartFalseVault', m_ExecutionOrder=0, m_Name='ChartFalseVault', m_Namespace='', m_PropertiesHash=Hash128(bytes_0_=0, bytes_10_=0, bytes_11_=0, bytes_12_=0, bytes_13_=0, bytes_14_=0, 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 124 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 125 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 126 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 127 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 128 
+extracted/FunnyGame_Data/globalgamemanagers.assets MonoScript 129 

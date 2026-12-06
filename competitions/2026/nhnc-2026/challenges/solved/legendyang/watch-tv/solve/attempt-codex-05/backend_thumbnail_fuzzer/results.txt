@@ -1,0 +1,189 @@
+===CASE 001 cmd=search payload=chal:8080/hitme===
+---stderr---
+Search URL: https://inv.nadeko.net/api/v1/search?q=chal%3A8080%2Fhitme
+---thumbs---
+bytes 2303
+0 kk-h-pTHYNk watchtvpwn7391 ['https://i.ytimg.com/vi/kk-h-pTHYNk/default.jpg?sqp=-oaymwEkCHgQWvKriqkDGvABAfgB_gSAAugCigIMCAAQARhWIFcoZTAP&rs=AOn4CLAhH9L7AtjNNHOda1UMsTa3V2JS4w', 'https://i.ytimg.com/vi/kk-h-pTHYNk/mqdefault.jpg?sqp=-oaymwEmCMACELQB8quKqQMa8AEB-AH-BIAC6AKKAgwIABABGFYgVyhlMA8=&rs=AOn4CLAvI3HTx-b7aPh3XBZJhle-dWhuXA', 'https://i.ytimg.com/vi/kk-h-pTHYNk/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-BIAC6AKKAgwIABABGFYgVyhlMA8=&rs=AOn4CLCA5FYvMlCH15OkjOy_5NfvgHJrAA']
+1 RXtFLYTKgx4 ഓർമയിലെ വിരഹ ഗാനങ്ങൾ | Malayalam Film Songs | KJ Yesudas |KS Chithra |Audio Song Jukebox|K S Chithra ['https://i.ytimg.com/vi/RXtFLYTKgx4/default.jpg?sqp=-oaymwEkCHgQWvKriqkDGvABAfgB_gmAAtAFigIMCAAQARh_IEMoKjAP&rs=AOn4CLCkzZ7Tu7-wMMu_AoKLQedf2HPwSw', 'https://i.ytimg.com/vi/RXtFLYTKgx4/mqdefault.jpg?sqp=-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gQygqMA8=&rs=AOn4CLCIox_D_DnQQ8PwyRkwuwhQ5RsqbQ', 'https://i.ytimg.com/vi/RXtFLYTKgx4/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gQygqMA8=&rs=AOn4CLDh-k3TmM5Te8O8Ulzl9ZmX-FKxog']
+===CASE 002 cmd=search payload=http://chal:8080/hitme===
+---stderr---
+Search URL: https://inv.nadeko.net/api/v1/search?q=http%3A%2F%2Fchal%3A8080%2Fhitme
+[500 Can't connect to inv.nadeko.ygg:443 (Name or service not known)] Error occurred on URL: https://inv.nadeko.ygg/api/v1/search?date=anytime&gl=TW&hl=zh-TW&q=http%3A%2F%2Fchal%3A8080%2Fhitme&region=TW&sort=relevance&type=video
+---thumbs---
+bytes 2
+===CASE 003 cmd=search payload=https://chal:8080/hitme===
+---stderr---
+Search URL: https://inv.nadeko.net/api/v1/search?q=https%3A%2F%2Fchal%3A8080%2Fhitme
+[403 Forbidden] Error occurred on URL: https://inv.nadeko.net/api/v1/search?date=anytime&gl=TW&hl=zh-TW&q=https%3A%2F%2Fchal%3A8080%2Fhitme&region=TW&sort=relevance&type=video
+---thumbs---
+bytes 2
+===CASE 004 cmd=search payload=//chal:8080/hitme===
+---stderr---
+Search URL: https://inv.nadeko.net/api/v1/search?q=%2F%2Fchal%3A8080%2Fhitme
+---thumbs---
+bytes 2303
+0 kk-h-pTHYNk watchtvpwn7391 ['https://i.ytimg.com/vi/kk-h-pTHYNk/default.jpg?sqp=-oaymwEkCHgQWvKriqkDGvABAfgB_gSAAugCigIMCAAQARhWIFcoZTAP&rs=AOn4CLAhH9L7AtjNNHOda1UMsTa3V2JS4w', 'https://i.ytimg.com/vi/kk-h-pTHYNk/mqdefault.jpg?sqp=-oaymwEmCMACELQB8quKqQMa8AEB-AH-BIAC6AKKAgwIABABGFYgVyhlMA8=&rs=AOn4CLAvI3HTx-b7aPh3XBZJhle-dWhuXA', 'https://i.ytimg.com/vi/kk-h-pTHYNk/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-BIAC6AKKAgwIABABGFYgVyhlMA8=&rs=AOn4CLCA5FYvMlCH15OkjOy_5NfvgHJrAA']
+1 RXtFLYTKgx4 ഓർമയിലെ വിരഹ ഗാനങ്ങൾ | Malayalam Film Songs | KJ Yesudas |KS Chithra |Audio Song Jukebox|K S Chithra ['https://i.ytimg.com/vi/RXtFLYTKgx4/default.jpg?sqp=-oaymwEkCHgQWvKriqkDGvABAfgB_gmAAtAFigIMCAAQARh_IEMoKjAP&rs=AOn4CLCkzZ7Tu7-wMMu_AoKLQedf2HPwSw', 'https://i.ytimg.com/vi/RXtFLYTKgx4/mqdefault.jpg?sqp=-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gQygqMA8=&rs=AOn4CLCIox_D_DnQQ8PwyRkwuwhQ5RsqbQ', 'https://i.ytimg.com/vi/RXtFLYTKgx4/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gQygqMA8=&rs=AOn4CLDh-k3TmM5Te8O8Ulzl9ZmX-FKxog']
+===CASE 005 cmd=search payload=/api/v1/search?q=x===
+---stderr---
+Search URL: https://inv.nadeko.net/api/v1/search?q=%2Fapi%2Fv1%2Fsearch%3Fq%3Dx
+---thumbs---
+bytes 16232
+0 bxuYDT-BWaI APIs Explained (in 4 Minutes) ['https://i.ytimg.com/vi/bxuYDT-BWaI/default.jpg', 'https://i.ytimg.com/vi/bxuYDT-BWaI/mqdefault.jpg', 'https://i.ytimg.com/vi/bxuYDT-BWaI/hqdefault.jpg']
+1 WytG36nsSEc Flask REST API Boilerplate — Full CRUD Demo in 30s ⚡ | Production-Ready Starter Kit ['https://i.ytimg.com/vi/WytG36nsSEc/default.jpg', 'https://i.ytimg.com/vi/WytG36nsSEc/mqdefault.jpg', 'https://i.ytimg.com/vi/WytG36nsSEc/hqdefault.jpg']
+2 IGQCiAlYiuY Elasticsearch 5.x Solutions: Getting Started : Using Explicit Mapping Creation | packtpub.com ['https://i.ytimg.com/vi/IGQCiAlYiuY/default.jpg?sqp=-oaymwEkCHgQWvKriqkDGvABAfgB_gmAAtAFigIMCAAQARhlIFooXDAP&rs=AOn4CLArMaOnoTm8s4BKZsRP6f8xY0K22g', 'https://i.ytimg.com/vi/IGQCiAlYiuY/mqdefault.jpg?sqp=-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgWihcMA8=&rs=AOn4CLDPGxnY02q_jMmo8WdC5240g5FJAw', 'https://i.ytimg.com/vi/IGQCiAlYiuY/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgWihcMA8=&rs=AOn4CLCrQzKXbuh7Zqx3ydtRfeqi4BoBeA']
+3 73h5Lb_N9r8 Kiro explained in 5 minutes ['https://i.ytimg.com/vi/73h5Lb_N9r8/default.jpg', 'https://i.ytimg.com/vi/73h5Lb_N9r8/mqdefault.jpg', 'https://i.ytimg.com/vi/73h5Lb_N9r8/hqdefault.jpg']
+4 AH-sw6pYTjY Iran Revolution Radio (Python, Twitter Search API, SAPI Voice) ['https://i.ytimg.com/vi/AH-sw6pYTjY/default.jpg', 'https://i.ytimg.com/vi/AH-sw6pYTjY/mqdefault.jpg', 'https://i.ytimg.com/vi/AH-sw6pYTjY/hqdefault.jpg']
+===CASE 006 cmd=search payload=../api/v1/search?q=x===
+---stderr---
+Search URL: https://inv.nadeko.net/api/v1/search?q=..%2Fapi%2Fv1%2Fsearch%3Fq%3Dx
+---thumbs---
+bytes 15827
+0 bxuYDT-BWaI APIs Explained (in 4 Minutes) ['https://i.ytimg.com/vi/bxuYDT-BWaI/default.jpg', 'https://i.ytimg.com/vi/bxuYDT-BWaI/mqdefault.jpg', 'https://i.ytimg.com/vi/bxuYDT-BWaI/hqdefault.jpg']
+1 WytG36nsSEc Flask REST API Boilerplate — Full CRUD Demo in 30s ⚡ | Production-Ready Starter Kit ['https://i.ytimg.com/vi/WytG36nsSEc/default.jpg', 'https://i.ytimg.com/vi/WytG36nsSEc/mqdefault.jpg', 'https://i.ytimg.com/vi/WytG36nsSEc/hqdefault.jpg']
+2 73h5Lb_N9r8 Kiro explained in 5 minutes ['https://i.ytimg.com/vi/73h5Lb_N9r8/default.jpg', 'https://i.ytimg.com/vi/73h5Lb_N9r8/mqdefault.jpg', 'https://i.ytimg.com/vi/73h5Lb_N9r8/hqdefault.jpg']
+3 IGQCiAlYiuY Elasticsearch 5.x Solutions: Getting Started : Using Explicit Mapping Creation | packtpub.com ['https://i.ytimg.com/vi/IGQCiAlYiuY/default.jpg?sqp=-oaymwEkCHgQWvKriqkDGvABAfgB_gmAAtAFigIMCAAQARhlIFooXDAP&rs=AOn4CLArMaOnoTm8s4BKZsRP6f8xY0K22g', 'https://i.ytimg.com/vi/IGQCiAlYiuY/mqdefault.jpg?sqp=-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgWihcMA8=&rs=AOn4CLDPGxnY02q_jMmo8WdC5240g5FJAw', 'https://i.ytimg.com/vi/IGQCiAlYiuY/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgWihcMA8=&rs=AOn4CLCrQzKXbuh7Zqx3ydtRfeqi4BoBeA']
+4 AH-sw6pYTjY Iran Revolution Radio (Python, Twitter Search API, SAPI Voice) ['https://i.ytimg.com/vi/AH-sw6pYTjY/default.jpg', 'https://i.ytimg.com/vi/AH-sw6pYTjY/mqdefault.jpg', 'https://i.ytimg.com/vi/AH-sw6pYTjY/hqdefault.jpg']
+===CASE 007 cmd=search payload=%2Fapi%2Fv1%2Fsearch%3Fq%3Dx===
+---stderr---
+Search URL: https://inv.nadeko.net/api/v1/search?q=%252Fapi%252Fv1%252Fsearch%253Fq%253Dx
+[JSON]: Wide character in subroutine entry at perl_lib/lib/perl5/WWW/PipeViewer/ParseJSON.pm line 54.
+
+---thumbs---
+bytes 2
+===CASE 008 cmd=search payload="},{ "videoThumbnails":[{"url":"http://chal:8080/hitme"}] },{"===
+---stderr---
+Search URL: https://inv.nadeko.net/api/v1/search?q=%22%7D%2C%7B%20%22videoThumbnails%22%3A%5B%7B%22url%22%3A%22http%3A%2F%2Fchal%3A8080%2Fhitme%22%7D%5D%20%7D%2C%7B%22
+[403 Forbidden] Error occurred on URL: https://inv.nadeko.net/api/v1/search?date=anytime&gl=TW&hl=zh-TW&q=%22%7D%2C%7B%20%22videoThumbnails%22%3A%5B%7B%22url%22%3A%22http%3A%2F%2Fchal%3A8080%2Fhitme%22%7D%5D%20%7D%2C%7B%22&region=TW&sort=relevance&type=video
+---thumbs---
+bytes 2
+===CASE 009 cmd=search payload=ytsearch:chal:8080/hitme===
+---stderr---
+Search URL: https://inv.nadeko.net/api/v1/search?q=ytsearch%3Achal%3A8080%2Fhitme
+---thumbs---
+bytes 1380
+0 RXtFLYTKgx4 ഓർമയിലെ വിരഹ ഗാനങ്ങൾ | Malayalam Film Songs | KJ Yesudas |KS Chithra |Audio Song Jukebox|K S Chithra ['https://i.ytimg.com/vi/RXtFLYTKgx4/default.jpg?sqp=-oaymwEkCHgQWvKriqkDGvABAfgB_gmAAtAFigIMCAAQARh_IEMoKjAP&rs=AOn4CLCkzZ7Tu7-wMMu_AoKLQedf2HPwSw', 'https://i.ytimg.com/vi/RXtFLYTKgx4/mqdefault.jpg?sqp=-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gQygqMA8=&rs=AOn4CLCIox_D_DnQQ8PwyRkwuwhQ5RsqbQ', 'https://i.ytimg.com/vi/RXtFLYTKgx4/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGH8gQygqMA8=&rs=AOn4CLDh-k3TmM5Te8O8Ulzl9ZmX-FKxog']
+===CASE 010 cmd=search payload=site:chal:8080/hitme===
+---stderr---
+Search URL: https://inv.nadeko.net/api/v1/search?q=site%3Achal%3A8080%2Fhitme
+---thumbs---
+bytes 15268
+0 xOqzoo1a-VE How to Discipline Your Child with Autism ['https://i.ytimg.com/vi/xOqzoo1a-VE/default.jpg', 'https://i.ytimg.com/vi/xOqzoo1a-VE/mqdefault.jpg', 'https://i.ytimg.com/vi/xOqzoo1a-VE/hqdefault.jpg']
+1 tGyCw9pHXKo Tips on how to choose the best durians from a Mao Shan Wang expert | CNA Lifestyle ['https://i.ytimg.com/vi/tGyCw9pHXKo/default.jpg', 'https://i.ytimg.com/vi/tGyCw9pHXKo/mqdefault.jpg', 'https://i.ytimg.com/vi/tGyCw9pHXKo/hqdefault.jpg']
+2 axhkRwgkU5I Fe and Rodfil: The Unlikeliest Of Singing Duos | Asia’s Got Talent 2015 Ep 2 ['https://i.ytimg.com/vi/axhkRwgkU5I/default.jpg', 'https://i.ytimg.com/vi/axhkRwgkU5I/mqdefault.jpg', 'https://i.ytimg.com/vi/axhkRwgkU5I/hqdefault.jpg']
+3 IJs7EaD38dQ What Students See vs What Teachers See! ['https://i.ytimg.com/vi/IJs7EaD38dQ/default.jpg', 'https://i.ytimg.com/vi/IJs7EaD38dQ/mqdefault.jpg', 'https://i.ytimg.com/vi/IJs7EaD38dQ/hqdefault.jpg']
+4 D8PktT4hsWE Students in Online Exams vs Normal Exams ['https://i.ytimg.com/vi/D8PktT4hsWE/default.jpg', 'https://i.ytimg.com/vi/D8PktT4hsWE/mqdefault.jpg', 'https://i.ytimg.com/vi/D8PktT4hsWE/hqdefault.jpg']
+===CASE 011 cmd=channel payload=chal:8080/hitme===
+---stderr---
+Channel URL: https://inv.nadeko.net/api/v1/channels/chal%3A8080%2Fhitme/videos
+[404 Not Found] Error occurred on URL: https://m.youtube.com/c/chal:8080/hitme/videos?hl=en
+[404 Not Found] Error occurred on URL: https://m.youtube.com/user/chal:8080/hitme/videos?hl=en
+[403 Forbidden] Error occurred on URL: https://invidious.tiekoetter.com/api/v1/channels/chal:8080/hitme/videos?gl=TW&hl=zh-TW&region=TW
+---thumbs---
+bytes 2
+===CASE 012 cmd=channel payload=http://chal:8080/hitme===
+---stderr---
+Channel URL: https://inv.nadeko.net/api/v1/channels/http%3A%2F%2Fchal%3A8080%2Fhitme/videos
+[404 Not Found] Error occurred on URL: https://m.youtube.com/c/http://chal:8080/hitme/videos?hl=en
+[404 Not Found] Error occurred on URL: https://m.youtube.com/user/http://chal:8080/hitme/videos?hl=en
+[500 Can't connect to inv.nadeko.ygg:443 (Name or service not known)] Error occurred on URL: https://inv.nadeko.ygg/api/v1/channels/http://chal:8080/hitme/videos?gl=TW&hl=zh-TW&region=TW
+---thumbs---
+bytes 2
+===CASE 013 cmd=channel payload=https://chal:8080/hitme===
+---stderr---
+Channel URL: https://inv.nadeko.net/api/v1/channels/https%3A%2F%2Fchal%3A8080%2Fhitme/videos
+[403 Forbidden] Error occurred on URL: https://invidious.tiekoetter.com/api/v1/channels/https://chal:8080/hitme/videos?gl=TW&hl=zh-TW&region=TW
+---thumbs---
+bytes 2
+===CASE 014 cmd=channel payload=//chal:8080/hitme===
+---stderr---
+Channel URL: https://inv.nadeko.net/api/v1/channels/%2F%2Fchal%3A8080%2Fhitme/videos
+[404 Not Found] Error occurred on URL: https://m.youtube.com/c///chal:8080/hitme/videos?hl=en
+[404 Not Found] Error occurred on URL: https://m.youtube.com/user///chal:8080/hitme/videos?hl=en
+[403 Forbidden] Error occurred on URL: https://invidious.tiekoetter.com/api/v1/channels///chal:8080/hitme/videos?gl=TW&hl=zh-TW&region=TW
+---thumbs---
+bytes 2
+===CASE 015 cmd=channel payload=@chal:8080/hitme===
+---stderr---
+Channel URL: https://inv.nadeko.net/api/v1/channels/%40chal%3A8080%2Fhitme/videos
+[404 Not Found] Error occurred on URL: https://m.youtube.com/@chal:8080/hitme/videos?hl=en
+[500 Can't connect to inv-ygg.nadeko.net:443 (No address associated with hostname)] Error occurred on URL: https://inv-ygg.nadeko.net/api/v1/channels/@chal:8080/hitme/videos?gl=TW&hl=zh-TW&region=TW
+---thumbs---
+bytes 2
+===CASE 016 cmd=channel payload=@http://chal:8080/hitme===
+---stderr---
+Channel URL: https://inv.nadeko.net/api/v1/channels/%40http%3A%2F%2Fchal%3A8080%2Fhitme/videos
+[404 Not Found] Error occurred on URL: https://m.youtube.com/@http://chal:8080/hitme/videos?hl=en
+[JSON]: Wide character in subroutine entry at perl_lib/lib/perl5/WWW/PipeViewer/ParseJSON.pm line 54.
+
+---thumbs---
+bytes 2
+===CASE 017 cmd=channel payload=/channel/chal:8080/hitme===
+---stderr---
+Channel URL: https://inv.nadeko.net/api/v1/channels/%2Fchannel%2Fchal%3A8080%2Fhitme/videos
+[404 Not Found] Error occurred on URL: https://m.youtube.com/c//channel/chal:8080/hitme/videos?hl=en
+[404 Not Found] Error occurred on URL: https://m.youtube.com/user//channel/chal:8080/hitme/videos?hl=en
+[403 Forbidden] Error occurred on URL: https://invidious.tiekoetter.com/api/v1/channels//channel/chal:8080/hitme/videos?gl=TW&hl=zh-TW&region=TW
+---thumbs---
+bytes 2
+===CASE 018 cmd=channel payload=/c/chal:8080/hitme===
+---stderr---
+Channel URL: https://inv.nadeko.net/api/v1/channels/%2Fc%2Fchal%3A8080%2Fhitme/videos
+[404 Not Found] Error occurred on URL: https://m.youtube.com/c//c/chal:8080/hitme/videos?hl=en
+---thumbs---
+bytes 3363
+0 r6v9egowg-g 2023 Progress - GEORJIOS ['https://i.ytimg.com/vi/r6v9egowg-g/default.jpg?sqp=-oaymwEkCHgQWvKriqkDGvABAfgBzgWAAoAKigIMCAAQARhlIFYoUzAP&rs=AOn4CLBilnWmLlhHOZyQT_tVFPJ6N3y9CA', 'https://i.ytimg.com/vi/r6v9egowg-g/mqdefault.jpg?sqp=-oaymwEmCMACELQB8quKqQMa8AEB-AHOBYACgAqKAgwIABABGGUgVihTMA8=&rs=AOn4CLAEr33gTItGjONBvER5tx6anP_scw', 'https://i.ytimg.com/vi/r6v9egowg-g/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AHOBYACgAqKAgwIABABGGUgVihTMA8=&rs=AOn4CLCM_IK55NoY2ZRwzwho8IErYDzKMQ']
+1 8QkNDt_A0bM Cold ['https://i.ytimg.com/vi/8QkNDt_A0bM/default.jpg', 'https://i.ytimg.com/vi/8QkNDt_A0bM/mqdefault.jpg', 'https://i.ytimg.com/vi/8QkNDt_A0bM/hqdefault.jpg']
+2 mrcZqcjJnBk z ['https://i.ytimg.com/vi/mrcZqcjJnBk/default.jpg?sqp=-oaymwEkCHgQWvKriqkDGvABAfgBvgKAAvABigIMCAAQARhlIFwoWzAP&rs=AOn4CLBHo-ni3XiYFpPt4wIeuu-ZHxOeIA', 'https://i.ytimg.com/vi/mrcZqcjJnBk/mqdefault.jpg?sqp=-oaymwEmCMACELQB8quKqQMa8AEB-AG-AoAC8AGKAgwIABABGGUgXChbMA8=&rs=AOn4CLA48Y7A73s-2jleuyJxym8vSYAEMw', 'https://i.ytimg.com/vi/mrcZqcjJnBk/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AG-AoAC8AGKAgwIABABGGUgXChbMA8=&rs=AOn4CLCOgPCDZkmgK1cQdb_uUgBq2P3c9w']
+3 UDFwpZZk6fk C ['https://i.ytimg.com/vi/UDFwpZZk6fk/default.jpg?sqp=-oaymwEkCHgQWvKriqkDGvABAfgB_gSAAuADigIMCAAQARhUIGUoTzAP&rs=AOn4CLAKr8E3B2F2D4Hba-pjP_EvAgNLQA', 'https://i.ytimg.com/vi/UDFwpZZk6fk/mqdefault.jpg?sqp=-oaymwEmCMACELQB8quKqQMa8AEB-AH-BIAC4AOKAgwIABABGFQgZShPMA8=&rs=AOn4CLCy-k-FzBaOq-7l28wmk8QdbihPWg', 'https://i.ytimg.com/vi/UDFwpZZk6fk/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-BIAC4AOKAgwIABABGFQgZShPMA8=&rs=AOn4CLDBs0HgFqZdo4SBFZZHHY8Sh_LOhA']
+4 BM76kAW8UyE Desktop ['https://i.ytimg.com/vi/BM76kAW8UyE/default.jpg', 'https://i.ytimg.com/vi/BM76kAW8UyE/mqdefault.jpg', 'https://i.ytimg.com/vi/BM76kAW8UyE/hqdefault.jpg']
+===CASE 019 cmd=channel payload=../api/v1/search?q=x===
+---stderr---
+Channel URL: https://inv.nadeko.net/api/v1/channels/..%2Fapi%2Fv1%2Fsearch%3Fq%3Dx/videos
+[403 Forbidden] Error occurred on URL: https://invidious.tiekoetter.com/api/v1/channels/../api/v1/search?q=x/videos?gl=TW&hl=zh-TW&region=TW
+---thumbs---
+bytes 2
+===CASE 020 cmd=channel payload=%2e%2e%2fapi%2fv1%2fsearch%3fq%3dx===
+---stderr---
+Channel URL: https://inv.nadeko.net/api/v1/channels/%252e%252e%252fapi%252fv1%252fsearch%253fq%253dx/videos
+[404 Not Found] Error occurred on URL: https://m.youtube.com/c/%2e%2e%2fapi%2fv1%2fsearch%3fq%3dx/videos?hl=en
+[404 Not Found] Error occurred on URL: https://m.youtube.com/user/%2e%2e%2fapi%2fv1%2fsearch%3fq%3dx/videos?hl=en
+[403 Forbidden] Error occurred on URL: https://invidious.tiekoetter.com/api/v1/channels/%2e%2e%2fapi%2fv1%2fsearch%3fq%3dx/videos?gl=TW&hl=zh-TW&region=TW
+---thumbs---
+bytes 2
+===CASE 021 cmd=channel payload=UCXuqSBlHAE6Xw-yeJA0Tunw===
+---stderr---
+Channel URL: https://inv.nadeko.net/api/v1/channels/UCXuqSBlHAE6Xw-yeJA0Tunw/videos
+---thumbs---
+bytes 22663
+0 AQZl-78pnEQ Tech House Cabling Ended Up Being a HARD Choice ['https://i.ytimg.com/vi/AQZl-78pnEQ/default.jpg', 'https://i.ytimg.com/vi/AQZl-78pnEQ/mqdefault.jpg', 'https://i.ytimg.com/vi/AQZl-78pnEQ/hqdefault.jpg']
+1 NLI-Z9Xt4Hg $1000 vs $5000 Laptop - Snapdragon Edition ['https://i.ytimg.com/vi/NLI-Z9Xt4Hg/default.jpg', 'https://i.ytimg.com/vi/NLI-Z9Xt4Hg/mqdefault.jpg', 'https://i.ytimg.com/vi/NLI-Z9Xt4Hg/hqdefault.jpg']
+2 9Pt1uZPL4Ew My Wife Needs a New Laptop ['https://i.ytimg.com/vi/9Pt1uZPL4Ew/default.jpg', 'https://i.ytimg.com/vi/9Pt1uZPL4Ew/mqdefault.jpg', 'https://i.ytimg.com/vi/9Pt1uZPL4Ew/hqdefault.jpg']
+3 Ro6RIKgs2mw 4 Tech Experts Debate PC Questions! ['https://i.ytimg.com/vi/Ro6RIKgs2mw/default.jpg', 'https://i.ytimg.com/vi/Ro6RIKgs2mw/mqdefault.jpg', 'https://i.ytimg.com/vi/Ro6RIKgs2mw/hqdefault.jpg']
+4 2jMOVVNf2i8 Stretching $5000 dollars to the limit - AMD $5000 Ultimate Tech Upgrade ['https://i.ytimg.com/vi/2jMOVVNf2i8/default.jpg', 'https://i.ytimg.com/vi/2jMOVVNf2i8/mqdefault.jpg', 'https://i.ytimg.com/vi/2jMOVVNf2i8/hqdefault.jpg']
+===CASE 022 cmd=channel payload=-foo===
+---stderr---
+Channel URL: https://inv.nadeko.net/api/v1/channels/-foo/videos
+[404 Not Found] Error occurred on URL: https://m.youtube.com/c/-foo/videos?hl=en
+[404 Not Found] Error occurred on URL: https://m.youtube.com/user/-foo/videos?hl=en
+[401 Unauthorized] Error occurred on URL: https://invidious.nerdvpn.de/api/v1/channels/-foo/videos?gl=TW&hl=zh-TW&region=TW
+---thumbs---
+bytes 2
+===CASE 023 cmd=channel payload=:foo===
+---stderr---
+Channel URL: https://inv.nadeko.net/api/v1/channels/%3Afoo/videos
+[404 Not Found] Error occurred on URL: https://m.youtube.com/c/:foo/videos?hl=en
+[404 Not Found] Error occurred on URL: https://m.youtube.com/user/:foo/videos?hl=en
+[401 Unauthorized] Error occurred on URL: https://invidious.nerdvpn.de/api/v1/channels/:foo/videos?gl=TW&hl=zh-TW&region=TW
+---thumbs---
+bytes 2
+===CASE 024 cmd=channel payload=#foo===
+---stderr---
+Channel URL: https://inv.nadeko.net/api/v1/channels/%23foo/videos
+---thumbs---
+bytes 3363
+0 r6v9egowg-g 2023 Progress - GEORJIOS ['https://i.ytimg.com/vi/r6v9egowg-g/default.jpg?sqp=-oaymwEkCHgQWvKriqkDGvABAfgBzgWAAoAKigIMCAAQARhlIFYoUzAP&rs=AOn4CLBilnWmLlhHOZyQT_tVFPJ6N3y9CA', 'https://i.ytimg.com/vi/r6v9egowg-g/mqdefault.jpg?sqp=-oaymwEmCMACELQB8quKqQMa8AEB-AHOBYACgAqKAgwIABABGGUgVihTMA8=&rs=AOn4CLAEr33gTItGjONBvER5tx6anP_scw', 'https://i.ytimg.com/vi/r6v9egowg-g/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AHOBYACgAqKAgwIABABGGUgVihTMA8=&rs=AOn4CLCM_IK55NoY2ZRwzwho8IErYDzKMQ']
+1 8QkNDt_A0bM Cold ['https://i.ytimg.com/vi/8QkNDt_A0bM/default.jpg', 'https://i.ytimg.com/vi/8QkNDt_A0bM/mqdefault.jpg', 'https://i.ytimg.com/vi/8QkNDt_A0bM/hqdefault.jpg']
+2 mrcZqcjJnBk z ['https://i.ytimg.com/vi/mrcZqcjJnBk/default.jpg?sqp=-oaymwEkCHgQWvKriqkDGvABAfgBvgKAAvABigIMCAAQARhlIFwoWzAP&rs=AOn4CLBHo-ni3XiYFpPt4wIeuu-ZHxOeIA', 'https://i.ytimg.com/vi/mrcZqcjJnBk/mqdefault.jpg?sqp=-oaymwEmCMACELQB8quKqQMa8AEB-AG-AoAC8AGKAgwIABABGGUgXChbMA8=&rs=AOn4CLA48Y7A73s-2jleuyJxym8vSYAEMw', 'https://i.ytimg.com/vi/mrcZqcjJnBk/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AG-AoAC8AGKAgwIABABGGUgXChbMA8=&rs=AOn4CLCOgPCDZkmgK1cQdb_uUgBq2P3c9w']
+3 UDFwpZZk6fk C ['https://i.ytimg.com/vi/UDFwpZZk6fk/default.jpg?sqp=-oaymwEkCHgQWvKriqkDGvABAfgB_gSAAuADigIMCAAQARhUIGUoTzAP&rs=AOn4CLAKr8E3B2F2D4Hba-pjP_EvAgNLQA', 'https://i.ytimg.com/vi/UDFwpZZk6fk/mqdefault.jpg?sqp=-oaymwEmCMACELQB8quKqQMa8AEB-AH-BIAC4AOKAgwIABABGFQgZShPMA8=&rs=AOn4CLCy-k-FzBaOq-7l28wmk8QdbihPWg', 'https://i.ytimg.com/vi/UDFwpZZk6fk/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-BIAC4AOKAgwIABABGFQgZShPMA8=&rs=AOn4CLDBs0HgFqZdo4SBFZZHHY8Sh_LOhA']
+4 BM76kAW8UyE Desktop ['https://i.ytimg.com/vi/BM76kAW8UyE/default.jpg', 'https://i.ytimg.com/vi/BM76kAW8UyE/mqdefault.jpg', 'https://i.ytimg.com/vi/BM76kAW8UyE/hqdefault.jpg']

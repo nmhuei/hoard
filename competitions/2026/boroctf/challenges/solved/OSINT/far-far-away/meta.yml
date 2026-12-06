@@ -1,0 +1,6 @@
+name: "Far Far Away"
+category: "OSINT"
+status: solved
+tier: T1
+flag: "boroCTF{Phoenix}"
+solved_by: "user"

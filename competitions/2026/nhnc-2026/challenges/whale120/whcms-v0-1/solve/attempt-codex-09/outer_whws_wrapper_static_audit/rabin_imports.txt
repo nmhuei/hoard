@@ -1,0 +1,31 @@
+nth vaddr      bind   type   lib name
+―――――――――――――――――――――――――――――――――――――
+1   0x000011c0 GLOBAL FUNC       getenv
+2   ---------- GLOBAL FUNC       __libc_start_main
+3   0x000011d0 GLOBAL FUNC       __errno_location
+4   0x000011e0 GLOBAL FUNC       unlink
+5   ---------- WEAK   NOTYPE     _ITM_deregisterTMCloneTable
+6   0x000011f0 GLOBAL FUNC       write
+7   0x00001200 GLOBAL FUNC       getpid
+8   0x00001210 GLOBAL FUNC       fclose
+9   0x00001220 GLOBAL FUNC       __stack_chk_fail
+10  0x00001230 GLOBAL FUNC       mmap
+11  0x00001240 GLOBAL FUNC       lseek
+12  0x00001250 GLOBAL FUNC       close
+13  0x00001260 GLOBAL FUNC       fgets
+14  0x00001270 GLOBAL FUNC       fexecve
+15  0x00001280 GLOBAL FUNC       syscall
+16  ---------- WEAK   NOTYPE     __gmon_start__
+17  0x00001290 GLOBAL FUNC       prctl
+18  0x000012a0 GLOBAL FUNC       time
+19  0x000012b0 GLOBAL FUNC       __isoc23_strtol
+20  0x000012c0 GLOBAL FUNC       mkstemp
+21  0x000012d0 GLOBAL FUNC       munmap
+22  0x000012e0 GLOBAL FUNC       fchmod
+23  0x000012f0 GLOBAL FUNC       madvise
+24  0x00001300 GLOBAL FUNC       mprotect
+25  0x00001310 GLOBAL FUNC       fopen
+26  0x00001320 GLOBAL FUNC       sysconf
+27  ---------- WEAK   NOTYPE     _ITM_registerTMCloneTable
+28  0x00001330 GLOBAL FUNC       __ctype_b_loc
+30  ---------- WEAK   FUNC       __cxa_finalize

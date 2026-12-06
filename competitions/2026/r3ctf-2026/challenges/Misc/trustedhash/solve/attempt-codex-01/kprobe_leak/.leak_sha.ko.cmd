@@ -1,0 +1,1 @@
+savedcmd_leak_sha.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T /nix/store/n734lcvhfg5h8r8460z196jkll0fag6m-linux-7.0.14-dev/lib/modules/7.0.14/build/scripts/module.lds -o leak_sha.ko leak_sha.o leak_sha.mod.o .module-common.o

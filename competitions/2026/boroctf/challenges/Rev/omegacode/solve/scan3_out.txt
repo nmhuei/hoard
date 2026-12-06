@@ -1,0 +1,6 @@
+VALID dx 'YOUR CODE===:\n\n1 | zm v\n2 | aaeu\n3 | zz di\n4 | v\n5 | zz dx\n'
+VALID fi 'YOUR CODE===:\n\n1 | zm v\n2 | aaeu\n3 | zz di\n4 | v\n5 | zz fi\n'
+VALID fr 'YOUR CODE===:\n\n1 | zm v\n2 | aaeu\n3 | zz di\n4 | v\n5 | zz fr\n8'
+VALID sl 'YOUR CODE===:\n\n1 | zm v\n2 | aaeu\n3 | zz di\n4 | v\n5 | zz sl\n'
+VALID xx 'YOUR CODE===:\n\n1 | zm v\n2 | aaeu\n3 | zz di\n4 | v\n5 | zz xx\n'
+DONE

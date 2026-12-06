@@ -1,0 +1,5 @@
+*2
+$10
+dbfilename
+$8
+dump.rdb

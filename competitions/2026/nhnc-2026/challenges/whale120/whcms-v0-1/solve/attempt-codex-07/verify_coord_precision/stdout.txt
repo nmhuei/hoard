@@ -1,0 +1,530 @@
+{
+  "adminPayload": "v1|username=whale|role=admin|exp=1783323227",
+  "signatureLength": 80,
+  "coordinateCount": 40,
+  "trialCount": 437,
+  "acceptedMutations": [],
+  "acceptedNoOps": [
+    {
+      "coord": 0,
+      "oldByte": 121,
+      "val": 121,
+      "byte": 121,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 1,
+      "oldByte": 25,
+      "val": 25,
+      "byte": 25,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 2,
+      "oldByte": 80,
+      "val": 80,
+      "byte": 80,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 3,
+      "oldByte": 225,
+      "val": 225,
+      "byte": 225,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 4,
+      "oldByte": 26,
+      "val": 26,
+      "byte": 26,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 5,
+      "oldByte": 181,
+      "val": 181,
+      "byte": 181,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 6,
+      "oldByte": 214,
+      "val": 214,
+      "byte": 214,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 7,
+      "oldByte": 244,
+      "val": 244,
+      "byte": 244,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 8,
+      "oldByte": 59,
+      "val": 59,
+      "byte": 59,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 9,
+      "oldByte": 85,
+      "val": 85,
+      "byte": 85,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 10,
+      "oldByte": 127,
+      "val": 127,
+      "byte": 127,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 11,
+      "oldByte": 179,
+      "val": 179,
+      "byte": 179,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 12,
+      "oldByte": 151,
+      "val": 151,
+      "byte": 151,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 13,
+      "oldByte": 99,
+      "val": 99,
+      "byte": 99,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 14,
+      "oldByte": 21,
+      "val": 21,
+      "byte": 21,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 15,
+      "oldByte": 232,
+      "val": 232,
+      "byte": 232,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 16,
+      "oldByte": 63,
+      "val": 63,
+      "byte": 63,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 17,
+      "oldByte": 233,
+      "val": 233,
+      "byte": 233,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 18,
+      "oldByte": 67,
+      "val": 67,
+      "byte": 67,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 19,
+      "oldByte": 10,
+      "val": 10,
+      "byte": 10,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 20,
+      "oldByte": 86,
+      "val": 86,
+      "byte": 86,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 21,
+      "oldByte": 65,
+      "val": 65,
+      "byte": 65,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 22,
+      "oldByte": 163,
+      "val": 163,
+      "byte": 163,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 23,
+      "oldByte": 31,
+      "val": 31,
+      "byte": 31,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 24,
+      "oldByte": 111,
+      "val": 111,
+      "byte": 111,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 25,
+      "oldByte": 208,
+      "val": 208,
+      "byte": 208,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 26,
+      "oldByte": 10,
+      "val": 10,
+      "byte": 10,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 27,
+      "oldByte": 48,
+      "val": 48,
+      "byte": 48,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 28,
+      "oldByte": 9,
+      "val": 9,
+      "byte": 9,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 29,
+      "oldByte": 134,
+      "val": 134,
+      "byte": 134,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 30,
+      "oldByte": 194,
+      "val": 194,
+      "byte": 194,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 31,
+      "oldByte": 164,
+      "val": 164,
+      "byte": 164,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 32,
+      "oldByte": 96,
+      "val": 96,
+      "byte": 96,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 33,
+      "oldByte": 230,
+      "val": 230,
+      "byte": 230,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 34,
+      "oldByte": 46,
+      "val": 46,
+      "byte": 46,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 35,
+      "oldByte": 224,
+      "val": 224,
+      "byte": 224,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 36,
+      "oldByte": 72,
+      "val": 72,
+      "byte": 72,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 37,
+      "oldByte": 250,
+      "val": 250,
+      "byte": 250,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 38,
+      "oldByte": 5,
+      "val": 5,
+      "byte": 5,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    },
+    {
+      "coord": 39,
+      "oldByte": 189,
+      "val": 189,
+      "byte": 189,
+      "noOp": true,
+      "accepted": true,
+      "ret": {
+        "username": "whale",
+        "role": "admin",
+        "exp": "1783323227"
+      }
+    }
+  ],
+  "shapeAccepted": []
+}

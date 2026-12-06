@@ -1,0 +1,1118 @@
+
+<!DOCTYPE html>
+<html>
+  <head>
+    
+		<title>CTFd : The Easiest Capture The Flag Platform</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<meta name="description" content="The best Capture The Flag framework out there for hiring hackers, training developers, and teaching students." />
+		<meta name="author" content="Kevin Chung // CTFd LLC" />
+
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:site" content="@ctfdio">
+		<meta name="twitter:creator" content="@kchungco">
+		<meta name="twitter:title" content="CTFd : The Easiest Capture The Flag Framework">
+		<meta name="twitter:description" content="The best Capture The Flag framework out there for hiring hackers, training developers, and teaching students.">
+		<meta name="twitter:image" content="https://ctfd.io/static/img/full/scoreboard.png">
+
+		<meta property="og:title" content="CTFd : The Easiest Capture The Flag Framework" />
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://ctfd.io/" />
+		<meta property="og:image" content="https://ctfd.io/static/img/full/scoreboard.png" />
+		<meta property="og:description" content="The best Capture The Flag framework out there for hiring hackers, training developers, and teaching students." />
+		<meta property="og:site_name" content="CTFd LLC" />
+	
+
+    <link
+      rel="shortcut icon"
+      href="/static/img/favicon.ico"
+      type="image/x-icon"
+    />
+    <link rel="icon" href="/static/img/favicon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/css/main.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+      integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    
+
+    <!-- <script src="//cdnjs.cloudflare.com/ajax/libs/moment.js/2.5.1/moment.min.js"></script> -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/static/js/main.js"></script>
+    <script>
+      (function (i, s, o, g, r, a, m) {
+        i["GoogleAnalyticsObject"] = r;
+        (i[r] =
+          i[r] ||
+          function () {
+            (i[r].q = i[r].q || []).push(arguments);
+          }),
+          (i[r].l = 1 * new Date());
+        (a = s.createElement(o)), (m = s.getElementsByTagName(o)[0]);
+        a.async = 1;
+        a.src = g;
+        m.parentNode.insertBefore(a, m);
+      })(
+        window,
+        document,
+        "script",
+        "https://www.google-analytics.com/analytics.js",
+        "ga"
+      );
+
+      ga("create", "UA-92637242-1", "auto");
+      ga("send", "pageview");
+    </script>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <div
+      id="navbar"
+      class="p-4 px-6 md:p-6 md:px-[15%] flex justify-between items-center border-b border-slate-200"
+    >
+      <div class="flex gap-8 items-center">
+        <!-- Nav Logo -->
+        <div class="logo">
+          <!-- Website Logo -->
+          <a href="/"
+            ><img src="/static/images/Logo.png" alt="logo" class="w-[80px]"
+          /></a>
+        </div>
+        <!-- Nav Menu -->
+        <div class="hidden lg:flex items-center gap-6 font-semibold text-sm">
+          <!-- Features Link -->
+          <span><a href="/features">Features</a></span>
+          <!-- Pricing Link -->
+          <span><a href="/pricing">Pricing</a></span>
+          <!-- Enterprise Link -->
+          <span><a href="/enterprise">Enterprise</a></span>
+          <!-- Case Studies Link -->
+          <span><a href="/case-studies">Case Studies</a></span>
+          <!-- Workshops Link -->
+          <span><a href="/workshops">Workshops</a></span>
+          <!-- Store Link -->
+          <span><a href="/store">Store</a></span>
+          <!-- Contact Link -->
+          <span><a href="/contact">Contact</a></span>
+        </div>
+      </div>
+      <!-- Nav Buttons -->
+      <div class="hidden lg:flex items-center gap-4 text-sm font-semibold">
+        <!-- Login Button -->
+        <a href="https://cloud.ctfd.io/login">Login</a>
+        <!-- Get Started Button -->
+        <a href="https://cloud.ctfd.io/signup"
+          ><button class="bg-slate-900 text-white rounded-md p-2 px-4">
+            Get Started
+          </button></a
+        >
+      </div>
+      <!-- Hamburger Icon -->
+      <button class="lg:hidden" onclick="toggleSidebar()">
+        <!-- Sidebar Toggle Icon -->
+        <i class="fa-solid fa-bars text-xl"></i>
+      </button>
+    </div>
+    <!-- Sidebar -->
+    <div
+      id="sidebar"
+      class="fixed top-0 left-0 w-[75%] max-w-sm h-full bg-white shadow-lg transform -translate-x-full transition-transform duration-300 z-50 flex flex-col"
+    >
+      <div
+        class="flex justify-between items-center p-4 border-b border-gray-200"
+      >
+        <!-- Sidebar Logo -->
+        <div class="logo">
+          <a href="/"
+            ><img src="/static/images/Logo.png" alt="logo" class="w-[80px]"
+          /></a>
+        </div>
+        <!-- Sidebar Close Button -->
+        <button onclick="toggleSidebar()">
+          <i class="fa-solid fa-xmark text-2xl"></i>
+        </button>
+      </div>
+      <div class="flex flex-col gap-4 p-6 font-semibold text-sm">
+        <!-- Features Link in Sidebar -->
+        <a href="/features">Features</a>
+        <!-- Pricing Link in Sidebar -->
+        <a href="/pricing">Pricing</a>
+        <!-- Enterprise Link in Sidebar -->
+        <a href="/enterprise">Enterprise</a>
+        <!-- Case Studies Link in Sidebar -->
+        <a href="/case-studies">Case Studies</a>
+        <!-- Workshops Link in Sidebar -->
+        <a href="/workshops">Workshops</a>
+        <!-- Store Link in Sidebar -->
+        <a href="/store">Store</a>
+        <!-- Contact Link in Sidebar -->
+        <a href="/contact">Contact</a>
+      </div>
+      <div class="mt-auto p-6 flex flex-col gap-4">
+        <!-- Login Button in Sidebar -->
+        <a
+          href="https://cloud.ctfd.io/login"
+          class="text-center border border-gray-300 rounded-md py-2"
+          >Login</a
+        >
+        <!-- Get Started Button in Sidebar -->
+        <a href="https://cloud.ctfd.io/signup">
+          <button class="bg-slate-900 text-white rounded-md py-2 w-full">
+            Get Started
+          </button>
+        </a>
+      </div>
+    </div>
+
+    <!-- Backdrop -->
+    <div
+      id="backdrop"
+      class="hidden fixed inset-0 bg-black bg-opacity-50 z-40 transition-opacity"
+      onclick="toggleSidebar()"
+    ></div>
+    <!-- Navbar  -->
+ 
+	
+<div class="w-full md:w-[73%] mx-auto p-6">
+  <div
+    id="section-1"
+    class="min-h-[600px] flex flex-col gap-10 items-center justify-center text-center pt-[10%] mb-5"
+  >
+    <h1 class="text-5xl font-bold">
+      Host your 
+      <span id="rotating-word" class="inline-block">Challenges</span>
+      with CTFd
+    </h1>
+    <p class="text-secondary w-full lg:w-[48%] mx-auto">
+      Host, customize, and manage your cyber security competitions with ease.
+      Choose our hosted solution or self-host the open-source version.
+    </p>
+    <div class="flex flex-col gap-4 w-full">
+      <a href="/pricing"
+        ><button
+          class="bg-primary p-2 px-4 text-sm font-semibold rounded-md text-white tracking-wide"
+        >
+          Explore hosting plans&nbsp;<i
+            class="fa-solid fa-arrow-right"
+          ></i></button
+      ></a>
+      <a href="https://demo.ctfd.io" class="text-primary" target="_blank"
+        >Or view a demo instance</a
+      >
+    </div>
+    <div class="bg-white rounded-md shadow-1 w-full lg:w-[85%] xl:w-[75%] mx-auto overflow-hidden">
+      <img src="/static/images/hero1.png" alt="hero-image" class="w-full" />
+    </div>
+  </div>
+  <div id="section-2" class="my-16">
+    <p
+      class="uppercase tracking-wider text-primary text-xs text-center font-bold"
+    >
+      trusted by top organizations
+    </p>
+    <div class="w-full overflow-hidden">
+      <div id="slider" class="flex transition-transform duration-300">
+        <div
+          class="min-w-full md:min-w-[33.33%] lg:min-w-[20%] flex justify-center p-4 lg:p-8"
+        >
+          <img
+            src="/static/images/client1.png"
+            alt="Client client 1"
+            class="h-6"
+          />
+        </div>
+        <div
+          class="min-w-full md:min-w-[33.33%] lg:min-w-[20%] flex justify-center p-4 lg:p-8"
+        >
+          <img
+            src="/static/images/client2.png"
+            alt="Client client 2"
+            class="h-6"
+          />
+        </div>
+        <div
+          class="min-w-full md:min-w-[33.33%] lg:min-w-[20%] flex justify-center p-4 lg:p-8"
+        >
+          <img
+            src="/static/images/client3.png"
+            alt="Client client 3"
+            class="h-6"
+          />
+        </div>
+        <div
+          class="min-w-full md:min-w-[33.33%] lg:min-w-[20%] flex justify-center p-4 lg:p-8"
+        >
+          <img
+            src="/static/images/client4.png"
+            alt="Client client 4"
+            class="h-6"
+          />
+        </div>
+        <div
+          class="min-w-full md:min-w-[33.33%] lg:min-w-[20%] flex justify-center p-4 lg:p-8"
+        >
+          <img
+            src="/static/images/client5.png"
+            alt="Client client 5"
+            class="h-6"
+          />
+        </div>
+      </div>
+      <div class="flex justify-center gap-4 mt-4 sm:flex md:hidden">
+        <button
+          class="rounded-full h-8 w-8 shadow-1 border border-slate-700 bg-white"
+          onclick="slideLeft()"
+        >
+          &#8249;
+        </button>
+        <button
+          class="rounded-full h-8 w-8 shadow-1 border border-slate-700 bg-white"
+          onclick="slideRight()"
+        >
+          &#8250;
+        </button>
+      </div>
+    </div>
+  </div>
+  <div id="section-3">
+    <div class="flex flex-col justify-center items-center gap-7 text-center">
+      <div class="section-header-pill">The #1 Capture the Flag Platform</div>
+      <h1 class="text-xl md:text-2xl lg:text-3xl font-semibold">
+        Cybersecurity Training Made Simple
+      </h1>
+      <p class="text-muted w-full lg:w-[40%] mx-auto">
+        Easily create, manage, and deploy cyber security workshops and
+        competitions with our customizable & open source Capture the Flag
+        Platform.
+      </p>
+      <a href="/whats-a-ctf" class="btn-primary">
+        What is a CTF?&nbsp;<i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+    <div class="flex flex-col lg:flex-row gap-5 mt-16">
+      <div class="relative w-full lg:w-[65%] shadow-1 rounded-md p-6 lg:p-6 overflow-hidden">
+        <h1 class="text-lg lg:text-2xl font-semibold mb-3 xl:w-[70%]">
+          Build your own cyber security workshop
+        </h1>
+        <p class="text-muted xl:w-[80%]">
+          Design your own questions. Understand where your students excel and
+          where they might need to improve. Creating light competition drives
+          users to out-do one another on the public scoreboard and share
+          techniques.
+        </p>
+        <div class="relative flex mt-12">
+          <div class="shadow-md rounded-md rounded-b-2xl h-fit">
+            <img src="/static/images/section31.png" alt="features" class="rounded-md rounded-b-2xl" />
+          </div>
+          <div class="mt-[-30px] ml-[-25px] shadow-md rounded-md rounded-b-2xl h-fit">
+            <img src="/static/images/section32.png" alt="features" class="rounded-md rounded-b-2xl" />
+          </div>
+          <div
+            class="absolute -bottom-8 left-0 w-full h-[110px] bg-gradient-to-t from-white via-white/95 to-transparent pointer-events-none"
+          ></div>
+        </div>
+      </div>
+      <div class="relative w-full lg:w-[40%] shadow-1 rounded-md p-6 lg:p-6">
+        <h1 class="text-lg lg:text-2xl font-semibold mb-4 w-full lg:w-[70%]">
+          Deploy your challenges on our hosted platform
+        </h1>
+        <p class="text-muted w-full lg:w-[95%]">
+          Our custom designed challenge workflow makes it easy to deploy your
+          Docker based challenges. It's as easy as docker push.
+        </p>
+        <div class="mt-7">
+          <img
+            src="/static/images/ctfcli-example.png"
+            alt="features"
+            class="rounded-md"
+          />
+        </div>
+      </div>
+    </div>
+    <div class="flex flex-col lg:flex-row gap-5 mt-5">
+      <div class="relative w-full lg:w-[40%] shadow-1 rounded-md p-6 lg:p-6">
+        <h1 class="text-lg lg:text-2xl font-semibold mb-4 w-full lg:w-[70%]">
+          Track user progress
+        </h1>
+        <p class="text-muted w-full lg:w-[75%]">
+          Visualize your users with skill graphs. With easy to use
+          visualizations, you can quickly infer the state of a team without
+          getting into the nitty gritty.
+        </p>
+        <div class="mt-7">
+          <div class="flex justify-center">
+            <img
+              src="/static/images/section34.png"
+              alt="features"
+              class="w-[90%] rounded-md"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="relative w-full lg:w-[65%] shadow-1 rounded-md p-6 lg:p-6 overflow-hidden">
+        <h1 class="text-lg lg:text-2xl font-semibold mb-3 w-full">
+          Add content & manage users
+        </h1>
+        <p class="text-muted w-full lg:w-[64%]">
+          Send messages, edit team information, create new pages, add new
+          challenges, and lots of other features are available to admins.
+        </p>
+        <div class="relative flex mt-7">
+          <div class="shadow-1 rounded-md p-1">
+            <img src="/static/images/section36.png" alt="features" />
+          </div>
+          <div class="mt-[60px] ml-[-30px] shadow-1 rounded-md p-1 h-fit">
+            <img src="/static/images/section37.png" alt="features" />
+          </div>
+          <div
+            class="absolute -bottom-8 left-0 w-full h-[110px] bg-gradient-to-t from-white via-white/95 to-transparent pointer-events-none"
+          ></div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="flex flex-col justify-between items-center text-center p-4 lg:p-8 gap-5 bg-white shadow-1 rounded-md mt-5"
+    >
+      <h1 class="text-lg lg:text-2xl font-semibold w-full lg:w-[70%]">
+        Managed hosting starting from $60 per month
+      </h1>
+      <a href="/pricing"
+        ><button
+          class="bg-primary p-2 px-4 text-sm font-semibold rounded-md text-white tracking-wide"
+        >
+          Explore hosting plans&nbsp;<i
+            class="fa-solid fa-arrow-right"
+          ></i></button
+      ></a>
+      <a href="https://demo.ctfd.io" class="text-primary" target="_blank"
+        >Or view a demo instance</a
+      >
+    </div>
+  </div>
+  <div id="section-4" class="mt-28">
+    <div class="flex flex-col justify-center items-center gap-7 text-center">
+      <div class="section-header-pill">The #1 Capture the Flag Platform</div>
+      <h1 class="text-xl md:text-2xl lg:text-3xl font-semibold">
+        Easy Challenge Deployment
+      </h1>
+      <p class="text-muted w-full lg:w-[40%] mx-auto">
+        Easily deploy and manage CTF challenges using our hosted platform, with
+        tools you already know.
+      </p>
+      <div class="flex w-full lg:w-[40%] bg-white rounded-md shadow-1 p-1">
+        <button
+          id="hostedBtn"
+          class="w-1/2 bg-primary p-2 lg:px-4 text-sm font-semibold rounded-md text-white tracking-wide"
+          onclick="toggleContent('hosted')"
+        >
+          Hosted CTFd
+        </button>
+        <button
+          id="selfHostedBtn"
+          class="w-1/2 bg-white p-2 lg:px-4 text-sm font-semibold rounded-md text-primary tracking-wide"
+          onclick="toggleContent('selfHosted')"
+        >
+          Self-Hosted Version
+        </button>
+      </div>
+    </div>
+    <div
+      id="content-hosted"
+      class="flex flex-col lg:flex-row justify-center gap-5 mt-16"
+    >
+      <div class="w-full lg:w-[40%] shadow-1 p-6 rounded-md">
+        <!-- Question 1 -->
+        <div>
+          <div
+            class="flex items-center justify-between mb-4 cursor-pointer"
+            onclick="toggleAnswer(1, this)"
+          >
+            <div class="flex items-center">
+              <div
+                class="w-8 h-8 flex items-center justify-center bg-muted text-primary font-bold rounded-md"
+              >
+                1
+              </div>
+              <span class="ml-4 font-semibold">Create Your Challenge</span>
+            </div>
+            <i class="fa-solid fa-angle-down"></i>
+          </div>
+          <div
+            id="answer-1"
+            class="hidden pb-6 text-gray-600 flex flex-col text-sm"
+          >
+            <p>
+              First we create a simple challenge that just emits our flag on
+              connect.
+            </p>
+            <p class="mt-3">It must include a Dockerfile which attempts to EXPOSE a port.</p>
+            <p class="mt-3">
+              Finally, you should be able to build your docker image with
+              <span class="block text-[#E83E8C]">docker build -t project</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div>
+          <div
+            class="flex items-center justify-between mb-4 cursor-pointer"
+            onclick="toggleAnswer(2, this)"
+          >
+            <div class="flex items-center">
+              <div
+                class="w-8 h-8 flex items-center justify-center bg-muted text-primary font-bold rounded-md"
+              >
+                2
+              </div>
+              <span class="ml-4 font-semibold"
+                >Set Up Your Service in CTFd</span
+              >
+            </div>
+            <i class="fa-solid fa-angle-down"></i>
+          </div>
+          <div id="answer-2" class="hidden pb-6 text-gray-600 flex flex-col text-sm">
+            <p>
+              Create your challenge, and the service in CTFd UI.
+            </p>
+          </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div>
+<div
+            class="flex items-center justify-between mb-4 cursor-pointer"
+            onclick="toggleAnswer(3, this)"
+          >
+            <div class="flex items-center">
+              <div
+                class="w-8 h-8 flex items-center justify-center bg-muted text-primary font-bold rounded-md"
+              >
+                3
+              </div>
+              <span class="ml-4 font-semibold">Deploy Your Challenge</span>
+            </div>
+            <i class="fa-solid fa-angle-down"></i>
+          </div>
+          <div id="answer-3" class="hidden pb-6 text-gray-600 flex flex-col text-sm">
+            <p>
+              Push your docker image to our registry, and your service will be deployed - just like magic.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="w-full lg:w-[60%] shadow-1 p-10 lg:py-16 rounded-md bg-[#E3E7EA]"
+      >
+        <img
+          src="/static/images/ctfcli-example.png"
+          alt="deployment"
+          class="w-[80%] mx-auto rounded-md"
+        />
+      </div>
+    </div>
+    <div
+      id="content-selfHosted"
+      class="flex flex-col lg:flex-row justify-center gap-5 mt-16 hidden"
+    >
+      <div class="w-full lg:w-[40%] shadow-1 p-6 rounded-md">
+        <!-- Question 1 -->
+        <div>
+          <div
+            class="flex items-center justify-between mb-4 cursor-pointer"
+            onclick="toggleAnswer(4, this)"
+          >
+            <div class="flex items-center">
+              <div
+                class="w-8 h-8 flex items-center justify-center bg-muted text-primary font-bold rounded-md"
+              >
+                1
+              </div>
+              <span class="ml-4 font-semibold">Set Up Your Server</span>
+            </div>
+            <i class="fa-solid fa-angle-down"></i>
+          </div>
+          <div
+            id="answer-4"
+            class="hidden pb-6 text-gray-600 flex flex-col text-sm"
+          >
+            <p>
+              Begin by preparing your server environment. Ensure you have the
+              necessary resources and that Docker and Docker Compose are
+              installed.
+            </p>
+            <p class="mt-3">
+              Update your system packages and confirm network configurations are
+              appropriately set up.
+            </p>
+            <p class="mt-3">
+              For detailed instructions, refer to the official CTFd self-hosting
+              <a href="https://docs.ctfd.io" class="text-primary underline" target="_blank" rel="noopener">documentation</a>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div>
+          <div
+            class="flex items-center justify-between mb-4 cursor-pointer"
+            onclick="toggleAnswer(5, this)"
+          >
+            <div class="flex items-center">
+              <div
+                class="w-8 h-8 flex items-center justify-center bg-muted text-primary font-bold rounded-md"
+              >
+                2
+              </div>
+              <span class="ml-4 font-semibold">Install CTFd</span>
+            </div>
+            <i class="fa-solid fa-angle-down"></i>
+          </div>
+          <div id="answer-5" class="hidden pb-6 text-gray-600 flex flex-col text-sm">
+            <p>
+              Clone the CTFd repository from GitHub and navigate to the project
+              directory. Configure the settings as needed.
+            </p>
+            <p class="mt-3">
+              Use Docker Compose to build and start the application. Ensure that
+              the necessary services, such as the database and web server, are
+              running.
+            </p>
+          </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div>
+          <div
+            class="flex items-center justify-between mb-4 cursor-pointer"
+            onclick="toggleAnswer(6, this)"
+          >
+            <div class="flex items-center">
+              <div
+                class="w-8 h-8 flex items-center justify-center bg-muted text-primary font-bold rounded-md"
+              >
+                3
+              </div>
+              <span class="ml-4 font-semibold">Customize and Deploy</span>
+            </div>
+            <i class="fa-solid fa-angle-down"></i>
+          </div>
+          <div id="answer-6" class="hidden pb-6 text-gray-600 flex flex-col text-sm">
+            <p>
+              Customize the platform according to your needs by modifying
+              themes, plugins, and settings. Use the admin panel to create
+              challenges and configure scoring.
+            </p>
+            <p class="mt-3">
+              Once everything is set up, test your deployment thoroughly to
+              ensure there are no issues before making the platform available to
+              users.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="w-full lg:w-[60%] shadow-1 p-10 lg:py-16 rounded-md bg-[#E3E7EA]"
+      >
+        <img
+          src="/static/images/section34.png"
+          alt="deployment"
+          class="w-[80%] mx-auto rounded-md"
+        />
+      </div>
+    </div>
+  </div>
+  <div id="section-5" class="mt-28">
+    <div>
+  <div class="flex flex-col justify-center items-center gap-7 text-center">
+    <div class="section-header-pill">Platform Features</div>
+    <h1 class="text-xl md:text-2xl lg:text-3xl font-semibold">
+      Powerful and Flexible
+    </h1>
+    <p class="text-muted w-full lg:w-[40%] mx-auto">
+      CTFd offers organizers unmatched flexibility and ongoing improvements,
+      thanks to active development, open source contributions, and customizable
+      plugins and themes.
+    </p>
+  </div>
+  <div
+    id="card-container"
+    class="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3 gap-5 mt-14"
+  >
+    <div class="rounded-md shadow-1 p-3 lg:p-6">
+      <div
+        class="rounded-md p-3 lg:p-4 flex justify-center items-center mb-5 bg-[#F2F5F6] h-[240px] overflow-hidden"
+      >
+        <img
+          src="/static/images/section41.png"
+          alt="Visualize Your Teams"
+          class="rounded-md w-[100%] max-h-full object-contain mx-auto"
+        />
+      </div>
+      <h1 class="text-lg lg:text-xl font-semibold mb-3 text-primary">
+        Visualize Your Teams
+      </h1>
+      <p class="text-muted">
+        With all the visualization in CTFd you'll know what's going on with
+        just a glance.
+      </p>
+    </div>
+
+    <div class="rounded-md shadow-1 p-3 lg:p-6">
+      <div
+        class="rounded-md p-3 lg:p-4 flex justify-center items-center mb-5 bg-[#F2F5F6] h-[240px] overflow-hidden"
+      >
+        <img
+          src="/static/images/section42.png"
+          alt="Edit Everything"
+          class="rounded-md w-[95%] max-h-full object-contain mx-auto"
+        />
+      </div>
+      <h1 class="text-lg lg:text-xl font-semibold mb-3 text-primary">
+        Edit Everything
+      </h1>
+      <p class="text-muted">
+        With its HTML editor, you can create entire pages inside of CTFd. Need
+        to share lots of links? Make an FAQ? A contact page? No problem.
+      </p>
+    </div>
+
+    <div class="rounded-md shadow-1 p-3 lg:p-6">
+      <div
+        class="rounded-md p-3 lg:p-4 flex justify-center items-center mb-5 bg-[#F2F5F6] h-[240px] overflow-hidden"
+      >
+        <img
+          src="/static/images/section43.png"
+          alt="Control Everything"
+          class="rounded-md w-[85%] max-h-full object-contain mx-auto"
+        />
+      </div>
+      <h1 class="text-lg lg:text-xl font-semibold mb-3 text-primary">
+        Control Everything
+      </h1>
+      <p class="text-muted">
+        All you need to use to run your very own Capture The Flag is a web
+        browser. Just use the built in administration panel and say goodbye to
+        database queries.
+      </p>
+    </div>
+
+    <div class="rounded-md shadow-1 p-3 lg:p-6">
+      <div
+        class="rounded-md p-3 lg:p-4 flex justify-center items-center mb-5 bg-[#F2F5F6] h-[240px] overflow-hidden"
+      >
+        <img
+          src="/static/images/section44.png"
+          alt="Add Hints"
+          class="rounded-md w-[95%] max-h-full object-contain mx-auto"
+        />
+      </div>
+      <h1 class="text-lg lg:text-xl font-semibold mb-3 text-primary">
+        Add Hints
+      </h1>
+      <p class="text-muted">
+        Hacking is hard work. If your users are stuck you can setup hints for
+        them to get unstuck.
+      </p>
+    </div>
+
+    <div class="rounded-md shadow-1 p-3 lg:p-6">
+      <div
+        class="rounded-md p-3 lg:p-4 flex justify-center items-center mb-5 bg-[#F2F5F6] h-[240px] overflow-hidden"
+      >
+        <img
+          src="/static/images/section45.png"
+          alt="Save Your CTF"
+          class="rounded-md w-[95%] max-h-full object-contain mx-auto"
+        />
+      </div>
+      <h1 class="text-lg lg:text-xl font-semibold mb-3 text-primary">
+        Save Your CTF
+      </h1>
+      <p class="text-muted">
+        With the Import/Export feature, you can save your CTF and reuse all
+        your hard work.
+      </p>
+    </div>
+
+    <div class="rounded-md shadow-1 p-3 lg:p-6">
+      <div
+        class="rounded-md p-3 lg:p-4 flex justify-center items-center mb-5 bg-[#F2F5F6] h-[240px] overflow-hidden"
+      >
+        <img
+          src="/static/images/section46.png"
+          alt="Clean & Customizable"
+          class="rounded-md w-[95%] max-h-full object-contain mx-auto"
+        />
+      </div>
+      <h1 class="text-lg lg:text-xl font-semibold mb-3 text-primary">
+        Clean & Customizable
+      </h1>
+      <p class="text-muted">
+        No clutter makes the default theme of CTFd a beauty without being
+        opinionated.
+      </p>
+    </div>
+  </div>
+</div>
+
+  </div>
+  <div id="section-6" class="my-20">
+    <div>
+  <div
+    class="flex flex-col lg:justify-center items-start lg:items-center gap-5 lg:gap-7 lg:text-center mb-5 lg:mb-10"
+  >
+    <div class="section-header-pill">Testimonials</div>
+    <h1 class="text-3xl font-semibold">Trusted by Leading Organizations</h1>
+    <p class="text-muted w-full lg:w-[40%] mx-auto">
+      See what other organizations have said about CTFd.
+    </p>
+  </div>
+
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 lg:mt-14">
+    <div class="shadow-1 rounded-md p-6 flex flex-col gap-5 h-full">
+      <img
+        src="/static/images/quotes.png"
+        alt="double quote"
+        class="w-[30px]"
+      />
+      <p class="text-muted lg:text-[18px]">
+        “We struggled with our own infrastructure for a few years before
+        switching to CTFd. We anticipated that the slick interface, easy
+        configuration, and stability would be a big win for us, but what
+        surprised us was what we weren’t expecting: our data got better. CTFd
+        has made it easier for us to scout blue-chip prospects and elite
+        veteran tech talent for our company.”
+      </p>
+      <div class="flex gap-2 mt-auto">
+        <img
+          src="/static/images/testimony1.png"
+          alt="testimony"
+          class="rounded-full h-10 w-10"
+        />
+        <h1 class="font-semibold">
+          Nick Harbour
+          <span class="block text-muted font-normal text-xs"
+            >Senior Staff Reverse Engineer, FireEye</span
+          >
+        </h1>
+      </div>
+    </div>
+
+    <div class="shadow-1 rounded-md p-6 flex flex-col gap-5 h-full">
+      <img
+        src="/static/images/quotes.png"
+        alt="double quote"
+        class="w-[30px]"
+      />
+      <p class="text-muted lg:text-[18px]">
+        “No longer are you bogged down with the task of creating the scoring,
+        registration, administration, challenge modals, and all auxiliary
+        applications, you can focus on what matters; challenges and learning
+        objectives!”
+      </p>
+      <div class="flex gap-2 mt-auto">
+        <img
+          src="/static/images/testimony2.png"
+          alt="testimony"
+          class="rounded-full h-10 w-10"
+        />
+        <h1 class="font-semibold">
+          Jason Haddix
+          <span class="block text-muted font-normal text-xs"
+            >Head of Trust and Security, Bugcrowd</span
+          >
+        </h1>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <div class="-mx-2 px-2 mt-5 overflow-x-hidden">
+  <div
+    id="testimony-slider"
+    class="py-2 md:p-1 md:pt-5 flex md:grid md:grid-cols-2 lg:grid-cols-3 gap-5 transition-transform duration-300"
+  >
+    <a
+      href="/case-studies/fireeye/"
+      class="w-full shrink-0 md:w-auto md:shrink"
+    >
+      <div
+        class="shadow-1 rounded-md flex flex-col h-[420px] w-full overflow-hidden"
+      >
+        <div class="flex-1 flex flex-col items-start p-6 gap-3">
+          <img
+            src="/static/images/client3.png"
+            alt="FireEye"
+            class="w-[150px]"
+          />
+          <h1 class="text-lg lg:text-xl font-semibold">
+            Revamping FireEye's Reverse Engineering CTF
+          </h1>
+          <p class="text-muted text-sm">FireEye Inc.</p>
+        </div>
+        <div class="h-[200px] shrink-0 overflow-hidden">
+          <img
+            src="/static/images/fireeye.jpeg"
+            alt="FireEye"
+            class="block h-full w-full object-cover"
+          />
+        </div>
+      </div>
+    </a>
+
+    <a
+      href="/case-studies/nyu/"
+      class="w-full shrink-0 md:w-auto md:shrink"
+    >
+      <div
+        class="shadow-1 rounded-md flex flex-col h-[420px] w-full overflow-hidden"
+      >
+        <div class="flex-1 flex flex-col items-start p-6 gap-3">
+          <img
+            src="/static/images/client5.png"
+            alt="nyu"
+            class="w-[150px]"
+          />
+          <h1 class="text-lg lg:text-xl font-semibold">
+            Running a college course with CTFd
+          </h1>
+          <p class="text-muted text-sm">NYU Tandon School of Engineering</p>
+        </div>
+        <div class="h-[200px] shrink-0 overflow-hidden">
+          <img
+            src="/static/images/nyu.png"
+            alt="nyu"
+            class="block h-full w-full object-cover"
+          />
+        </div>
+      </div>
+    </a>
+
+    <a
+      href="/case-studies/toyota/"
+      class="w-full shrink-0 md:w-auto md:shrink"
+    >
+      <div
+        class="shadow-1 rounded-md flex flex-col h-[420px] w-full overflow-hidden"
+      >
+        <div class="flex-1 flex flex-col items-start p-6 gap-3">
+          <img
+            src="/static/images/toyota_logo.png"
+            alt="toyota"
+            class="w-[100px]"
+          />
+          <h1 class="text-lg lg:text-xl font-semibold">
+            Bringing Challenge Variety and Flexibility to Toyota's Hack Festa
+          </h1>
+          <p class="text-muted text-sm">Toyota Motor Corporation</p>
+        </div>
+        <div class="h-[200px] shrink-0 overflow-hidden">
+          <img
+            src="/static/images/toyota.jpeg"
+            alt="toyota"
+            class="block h-full w-full object-cover"
+          />
+        </div>
+      </div>
+    </a>
+  </div>
+</div>
+
+<div class="flex justify-start gap-4 mt-4 md:hidden">
+  <button
+    class="rounded-full h-8 w-8 shadow-1 bg-white"
+    onclick="slideLeftTestimonyCards()"
+  >
+    <i class="ri-arrow-left-s-line"></i>
+  </button>
+  <button
+    class="rounded-full h-8 w-8 shadow-1 bg-white"
+    onclick="slideRightTestimonyCards()"
+  >
+    <i class="ri-arrow-right-s-line"></i>
+  </button>
+</div>
+
+  </div>
+  <div
+  class="my-16 p-6 lg:p-8 flex flex-col justify-center items-center gap-4 lg:gap-6 bg-[#22262A] rounded-md text-white text-center"
+>
+  <a href="https://github.com/CTFd/CTFd" target="_blank" rel="noopener">
+    <div
+      class="bg-slate-700 text-white p-2 px-3 rounded-full text-xs md:text-sm w-fit md:font-semibold font-medium"
+    >
+      <i class="fa-solid fa-star text-[#EBCB4E]"></i>&nbsp;Starred by 6.5k+
+      users on GitHub
+    </div>
+  </a>
+  <h1 class="text-xl lg:text-3xl font-medium">Deploy your challenge today</h1>
+  <a
+    href="/pricing"
+    class="bg-white text-primary p-2 px-4 text-sm font-semibold rounded-md tracking-wide"
+  >
+    Explore hosting plans&nbsp;<i class="fa-solid fa-arrow-right"></i>
+  </a>
+  <a href="https://demo.ctfd.io" class="text-white"
+    >Or view a demo instance</a
+  >
+</div>
+
+</div>
+ 
+
+    <div id="footer" class="w-full md:w-[73%] mx-auto my-4">
+      <!-- Footer Main Container -->
+      <div
+        class="flex flex-col lg:flex-row w-full border-y border-slate-200 my-4 p-6 justify-between"
+      >
+        <!-- Footer Logo Section -->
+        <div class="">
+          <!-- Logo Image also a link to index for consistency -->
+          <a href="/">
+            <img src="/static/images/Logo.png" alt="logo" class="w-[80px]" />
+          </a>
+          <!-- Footer Description -->
+          <p class="mt-3 text-muted">Made with ❤️ in New York City</p>
+        </div>
+
+        <!-- Footer Menu Section -->
+        <div
+          class="mt-10 lg:mt-0 flex flex-col lg:flex-row justify-end gap-5 lg:gap-20"
+        >
+          <!-- Company Links -->
+          <div>
+            <div class="font-semibold mb-4">Company</div>
+            <ul class="flex flex-col gap-3">
+              <li><a href="/about">About</a></li>
+              <li><a href="https://blog.ctfd.io">Blog</a></li>
+              <li><a href="https://docs.ctfd.io">Documentation</a></li>
+              <li><a href="/store">Store</a></li>
+              <li><a href="/careers">Careers</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Links -->
+          <div>
+            <div class="font-semibold mb-4">Contact</div>
+            <ul class="flex flex-col gap-3">
+              <li><a href="/contact">Contact Us</a></li>
+              <li><a href="/cdn-cgi/l/email-protection#ef9c9a9f9f809d9baf8c9b898bc18680">Email</a></li>
+              <li><a href="https://newsletters.ctfd.io/lists/ot889gr1sa0e1/subscribe">Mailing List</a></li>
+            </ul>
+          </div>
+
+          <!-- Social Media Links -->
+          <div>
+            <div class="font-semibold mb-4">Social Media</div>
+            <ul class="flex flex-col gap-3">
+              <li><a href="https://x.com/ctfdio">X (Twitter)</a></li>
+              <li><a href="https://facebook.com/ctfdio">Facebook</a></li>
+              <li><a href="https://github.com/CTFd">Github</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright Section -->
+      <div
+        id="copyright"
+        class="text-slate-400 text-sm px-6 lg:p-0 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2"
+      >
+        <!-- Copyright Text -->
+        <span>© CTFd LLC 2017 - 2026</span>
+        <!-- Legal Links -->
+        <div class="flex gap-4">
+          <a href="/terms-of-use">Terms of Use</a>
+          <a href="/privacy-policy">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+
+    
+		<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/static/js/main.js"></script>
+		<script src="/static/js/index.js"></script>
+	
+
+    <style>
+  #version-switcher {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 6px 24px 0px;
+    border-radius: 9999px;
+    padding: 5px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1;
+  }
+  #version-switcher a {
+    padding: 6px 12px;
+    border-radius: 9999px;
+    text-decoration: none;
+    color: #22262a;
+  }
+  #version-switcher a.vs-active {
+    background: #22262a;
+    color: #ffffff;
+  }
+</style>
+
+<div id="version-switcher">
+  <a id="vs-v1" href="/v1/">v1</a>
+  <a id="vs-v2" href="/">v2</a>
+</div>
+
+<script>
+  (() => {
+    let path = window.location.pathname;
+    if (path.charAt(path.length - 1) !== "/") path += "/";
+
+    // Default (root) is v2; the legacy site lives under /v1/.
+    const isV1 = path === "/v1/" || path.indexOf("/v1/") === 0;
+
+    const toV2 = (p) => {
+      const stripped = p.replace(/^\/v1(?=\/|$)/, "");
+      return stripped === "" ? "/" : stripped;
+    };
+
+    const toV1 = (p) => "/v1" + p;
+
+    const v1Target = isV1 ? path : toV1(path);
+    const v2Target = isV1 ? toV2(path) : path;
+
+    const v1El = document.getElementById("vs-v1");
+    const v2El = document.getElementById("vs-v2");
+    v1El.setAttribute("href", v1Target);
+    v2El.setAttribute("href", v2Target);
+
+    (isV1 ? v1El : v2El).classList.add("vs-active");
+  })();
+</script>
+
+  </body>
+</html>

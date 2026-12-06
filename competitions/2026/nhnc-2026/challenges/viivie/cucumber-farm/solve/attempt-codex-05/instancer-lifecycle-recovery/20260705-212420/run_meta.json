@@ -1,0 +1,6 @@
+{
+  "base": "http://chal3.teagod.tech:8001/",
+  "token_present": true,
+  "token": "<redacted:69 chars>",
+  "token_source": "competition-token-file"
+}

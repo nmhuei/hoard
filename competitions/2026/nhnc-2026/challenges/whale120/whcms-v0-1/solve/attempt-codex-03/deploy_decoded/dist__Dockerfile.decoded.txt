@@ -1,0 +1,47 @@
+FROM debian:trixie-slim
+
+RUN apt-get update \
+  && apt-get install -y --no-install-recommends \
+    bash \
+    ca-certificates \
+    ffmpeg \
+    gcc \
+    gosu \
+    libc6-dev \
+    libssl3t64 \
+    libstdc++6 \
+  && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+COPY views ./views
+COPY public ./public
+COPY bin ./bin
+COPY readflag.c entrypoint.sh ./
+RUN mkdir -p /app/bin /app/data /app/config /app/logs /app/uploads /run/whcms \
+  && gcc -O2 -Wall -Wextra -o /readflag /app/readflag.c \
+  && chown root:root /readflag \
+  && chmod 4755 /readflag \
+  && useradd -r -u 10001 -m -d /home/whcms whcms \
+  && chown -R root:root /app \
+  && chown -R whcms:whcms /app/data /app/config /app/logs /app/uploads /run/whcms \
+  && rm -f /app/readflag.c \
+  && chmod -R go-w /app \
+  && chmod +x /app/entrypoint.sh /app/bin/whws /app/bin/whcms-init /app/bin/whcms-signer /app/bin/whcms-web
+
+ENV APP_ROOT=/app \
+    DATA_DIR=/app/data \
+    CONFIG_DIR=/app/config \
+    LOG_DIR=/app/logs \
+    UPLOAD_DIR=/app/uploads \
+    DB_PATH=/app/data/whcms.sqlite \
+    PUBLIC_KEY_PATH=/app/config/uov_public.bin \
+    PRIVATE_KEY_PATH=/run/whcms/uov_private.json \
+    SIGNER_SECRET_PATH=/run/whcms/signer_secret \
+    SIGNER_URL=http://127.0.0.1:9100 \
+    HTTP_PORT=3000 \
+    SIGNER_PORT=9100 \
+    WS_SOCKET_PATH=/run/whcms/whws.sock
+
+EXPOSE 3000
+ENTRYPOINT ["/app/entrypoint.sh"]

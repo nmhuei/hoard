@@ -1,0 +1,102 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-jpeg-metadata-payloads/20260706-030805/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP104_JPEGMETA"
+  ],
+  "first": [
+    {
+      "body_len": 2452,
+      "body_sha256": "2af350b2f6008c9db5e1c36a4ff02aae2262108115a4df330a4cf04b485c1e60",
+      "fieldset": "inner",
+      "inner_jpeg_metadata_rank": 1,
+      "inner_jpeg_metadata_score": 676,
+      "inner_len": 1226,
+      "label": "93724_jpeg_meta_jpeg_full_inner_duplicate_valid_then_rce_inner_iptc_lines_after_soi_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_jpeg_metadata",
+      "note": "valid signed sample and RCE material are embedded in JPEG COM/EXIF/XMP/IPTC/APP12 metadata to target segment parser selection bugs",
+      "pattern": "jpeg_full_inner_duplicate_valid_then_rce",
+      "placement": "after_soi",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "segment_kind": "iptc",
+      "selected_file": "inner-jpeg-metadata-payloads/20260706-030805/payloads/93724_jpeg_meta_jpeg_full_inner_duplicate_valid_then_rce_inner_iptc_lines_after_soi_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2452,
+      "body_sha256": "92809f482e832d9ee0dfe8ed1dbde99f08b92d75502f2a7c43d6381a04dfcdca",
+      "fieldset": "inner",
+      "inner_jpeg_metadata_rank": 2,
+      "inner_jpeg_metadata_score": 676,
+      "inner_len": 1226,
+      "label": "93838_jpeg_meta_jpeg_full_inner_duplicate_valid_then_rce_inner_iptc_nullsep_after_soi_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_jpeg_metadata",
+      "note": "valid signed sample and RCE material are embedded in JPEG COM/EXIF/XMP/IPTC/APP12 metadata to target segment parser selection bugs",
+      "pattern": "jpeg_full_inner_duplicate_valid_then_rce",
+      "placement": "after_soi",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "segment_kind": "iptc",
+      "selected_file": "inner-jpeg-metadata-payloads/20260706-030805/payloads/93838_jpeg_meta_jpeg_full_inner_duplicate_valid_then_rce_inner_iptc_nullsep_after_soi_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2472,
+      "body_sha256": "0e52767e26709801a8993e82276a760bcf8fea329bbda83929ae245fbb5da34d",
+      "fieldset": "data_hash",
+      "inner_jpeg_metadata_rank": 3,
+      "inner_jpeg_metadata_score": 676,
+      "inner_len": 1236,
+      "label": "93720_jpeg_meta_jpeg_duplicate_fields_valid_then_rce_data_hash_iptc_lines_after_soi_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_jpeg_metadata",
+      "note": "valid signed sample and RCE material are embedded in JPEG COM/EXIF/XMP/IPTC/APP12 metadata to target segment parser selection bugs",
+      "pattern": "jpeg_duplicate_fields_valid_then_rce",
+      "placement": "after_soi",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "segment_kind": "iptc",
+      "selected_file": "inner-jpeg-metadata-payloads/20260706-030805/payloads/93720_jpeg_meta_jpeg_duplicate_fields_valid_then_rce_data_hash_iptc_lines_after_soi_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2472,
+      "body_sha256": "0944cdd7dcbfb4a28d55b11f45de7f47d9db6338d9ef2d900db50a59d6e2ef29",
+      "fieldset": "inner",
+      "inner_jpeg_metadata_rank": 4,
+      "inner_jpeg_metadata_score": 676,
+      "inner_len": 1236,
+      "label": "93726_jpeg_meta_jpeg_full_inner_index_one_inner_iptc_lines_after_soi_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_jpeg_metadata",
+      "note": "valid signed sample and RCE material are embedded in JPEG COM/EXIF/XMP/IPTC/APP12 metadata to target segment parser selection bugs",
+      "pattern": "jpeg_full_inner_index_one",
+      "placement": "after_soi",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "segment_kind": "iptc",
+      "selected_file": "inner-jpeg-metadata-payloads/20260706-030805/payloads/93726_jpeg_meta_jpeg_full_inner_index_one_inner_iptc_lines_after_soi_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2472,
+      "body_sha256": "ad87fde45d97abc84699f086d6c49ffd4b62466eb6f70c6faed50ac9e1fbbb6c",
+      "fieldset": "data_hash",
+      "inner_jpeg_metadata_rank": 5,
+      "inner_jpeg_metadata_score": 676,
+      "inner_len": 1236,
+      "label": "93834_jpeg_meta_jpeg_duplicate_fields_valid_then_rce_data_hash_iptc_nullsep_after_soi_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_jpeg_metadata",
+      "note": "valid signed sample and RCE material are embedded in JPEG COM/EXIF/XMP/IPTC/APP12 metadata to target segment parser selection bugs",
+      "pattern": "jpeg_duplicate_fields_valid_then_rce",
+      "placement": "after_soi",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "segment_kind": "iptc",
+      "selected_file": "inner-jpeg-metadata-payloads/20260706-030805/payloads/93834_jpeg_meta_jpeg_duplicate_fields_valid_then_rce_data_hash_iptc_nullsep_after_soi_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    }
+  ]
+}

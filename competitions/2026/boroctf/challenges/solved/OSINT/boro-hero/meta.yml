@@ -1,0 +1,6 @@
+name: "Boro Hero"
+category: "OSINT"
+status: solved
+tier: T0
+flag: "boroCTF{bruce_springsteen}"
+solved_by: user

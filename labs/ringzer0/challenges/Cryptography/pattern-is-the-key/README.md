@@ -1,0 +1,11 @@
+# Pattern is the key  ·  6 points  ·  Cryptography
+
+## Challenge
+RingZer0 practice challenge — **Cryptography**, worth **6** points · author **Mr.Un1k0d3r**. [Challenge page](https://ringzer0ctf.com/challenges/73) (login required).
+
+> \x1c\x1e\x1e\x71\x14\x2a\x66\x40\x1c\x1e\x1e\x71\x14\x2a\x66\x40 \x7d\x04\x03\x58\x6a\x53\x52\x59\x7e\x01\x07\x0f\x32\x5c\x19\x06 \x05\x77\x71\x67\x35\x02\x12\x59\x78\x50\x50\x06\x75\x46\x0c\x40 \x77\x7f\x72\x70\x75\x46\x0c\x40
+
+## Handout
+```
+handout/    (none — self-contained / remote challenge)
+```

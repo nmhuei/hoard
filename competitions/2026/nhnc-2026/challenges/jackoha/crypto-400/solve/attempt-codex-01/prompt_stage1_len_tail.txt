@@ -1,0 +1,11 @@
+Do not solve cryptography.
+
+Fetch `http://chal1:8000/output.txt` into a Python string `s`.
+
+Print exactly these lines:
+LEN=<the integer length of s>
+SLICE_START
+<the exact substring s[3500:7000]>
+SLICE_END
+
+Do not print anything else. Do not submit anything to CTFd.

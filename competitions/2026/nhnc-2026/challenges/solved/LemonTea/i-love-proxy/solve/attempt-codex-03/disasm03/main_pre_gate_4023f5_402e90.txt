@@ -1,0 +1,645 @@
+
+solve/attempt-codex-03/courier_payload.elf:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+00000000004023f5 <main>:
+  4023f5:	48 8d a4 24 78 e9 ff 	lea    rsp,[rsp-0x1688]
+  4023fc:	ff 
+  4023fd:	48 89 9c 24 58 16 00 	mov    QWORD PTR [rsp+0x1658],rbx
+  402404:	00 
+  402405:	48 89 ac 24 60 16 00 	mov    QWORD PTR [rsp+0x1660],rbp
+  40240c:	00 
+  40240d:	41 b8 00 00 00 00    	mov    r8d,0x0
+  402413:	b9 00 00 00 00       	mov    ecx,0x0
+  402418:	ba 00 00 00 00       	mov    edx,0x0
+  40241d:	be 00 00 00 00       	mov    esi,0x0
+  402422:	bf 04 00 00 00       	mov    edi,0x4
+  402427:	b8 00 00 00 00       	mov    eax,0x0
+  40242c:	e8 7f ed ff ff       	call   4011b0 <prctl@plt>
+  402431:	48 8d 35 1e 1c 00 00 	lea    rsi,[rip+0x1c1e]        # 404056 <_IO_stdin_used+0x56>
+  402438:	48 8d 3d 19 1c 00 00 	lea    rdi,[rip+0x1c19]        # 404058 <_IO_stdin_used+0x58>
+  40243f:	e8 9c ed ff ff       	call   4011e0 <fopen@plt>
+  402444:	48 85 c0             	test   rax,rax
+  402447:	0f 84 9e 00 00 00    	je     4024eb <main+0xf6>
+  40244d:	48 89 c5             	mov    rbp,rax
+  402450:	c7 84 24 50 02 00 00 	mov    DWORD PTR [rsp+0x250],0x0
+  402457:	00 00 00 00 
+  40245b:	48 8d 1d 08 1c 00 00 	lea    rbx,[rip+0x1c08]        # 40406a <_IO_stdin_used+0x6a>
+  402462:	48 8d bc 24 50 04 00 	lea    rdi,[rsp+0x450]
+  402469:	00 
+  40246a:	48 89 ea             	mov    rdx,rbp
+  40246d:	be 80 00 00 00       	mov    esi,0x80
+  402472:	e8 e9 ec ff ff       	call   401160 <fgets@plt>
+  402477:	48 85 c0             	test   rax,rax
+  40247a:	74 22                	je     40249e <main+0xa9>
+  40247c:	48 8d 94 24 50 02 00 	lea    rdx,[rsp+0x250]
+  402483:	00 
+  402484:	48 8d bc 24 50 04 00 	lea    rdi,[rsp+0x450]
+  40248b:	00 
+  40248c:	48 89 de             	mov    rsi,rbx
+  40248f:	b8 00 00 00 00       	mov    eax,0x0
+  402494:	e8 d7 eb ff ff       	call   401070 <__isoc23_sscanf@plt>
+  402499:	83 f8 01             	cmp    eax,0x1
+  40249c:	75 c4                	jne    402462 <main+0x6d>
+  40249e:	48 89 ef             	mov    rdi,rbp
+  4024a1:	e8 fa eb ff ff       	call   4010a0 <fclose@plt>
+  4024a6:	83 bc 24 50 02 00 00 	cmp    DWORD PTR [rsp+0x250],0x0
+  4024ad:	00 
+  4024ae:	74 2a                	je     4024da <main+0xe5>
+  4024b0:	48 8d 3d cc 1b 00 00 	lea    rdi,[rip+0x1bcc]        # 404083 <_IO_stdin_used+0x83>
+  4024b7:	e8 c4 eb ff ff       	call   401080 <puts@plt>
+  4024bc:	b8 00 00 00 00       	mov    eax,0x0
+  4024c1:	48 8b 9c 24 58 16 00 	mov    rbx,QWORD PTR [rsp+0x1658]
+  4024c8:	00 
+  4024c9:	48 8b ac 24 60 16 00 	mov    rbp,QWORD PTR [rsp+0x1660]
+  4024d0:	00 
+  4024d1:	48 8d a4 24 88 16 00 	lea    rsp,[rsp+0x1688]
+  4024d8:	00 
+  4024d9:	c3                   	ret    
+  4024da:	48 8d 3d 97 1b 00 00 	lea    rdi,[rip+0x1b97]        # 404078 <_IO_stdin_used+0x78>
+  4024e1:	e8 4a eb ff ff       	call   401030 <getenv@plt>
+  4024e6:	48 85 c0             	test   rax,rax
+  4024e9:	75 c5                	jne    4024b0 <main+0xbb>
+  4024eb:	4c 89 a4 24 68 16 00 	mov    QWORD PTR [rsp+0x1668],r12
+  4024f2:	00 
+  4024f3:	48 8d 3d 1c 1b 00 00 	lea    rdi,[rip+0x1b1c]        # 404016 <_IO_stdin_used+0x16>
+  4024fa:	e8 31 eb ff ff       	call   401030 <getenv@plt>
+  4024ff:	48 85 c0             	test   rax,rax
+  402502:	0f 84 e9 0f 00 00    	je     4034f1 <main+0x10fc>
+  402508:	48 8d 3d 07 1b 00 00 	lea    rdi,[rip+0x1b07]        # 404016 <_IO_stdin_used+0x16>
+  40250f:	e8 1c eb ff ff       	call   401030 <getenv@plt>
+  402514:	48 89 c3             	mov    rbx,rax
+  402517:	48 8d 3d 02 1b 00 00 	lea    rdi,[rip+0x1b02]        # 404020 <_IO_stdin_used+0x20>
+  40251e:	e8 0d eb ff ff       	call   401030 <getenv@plt>
+  402523:	48 85 c0             	test   rax,rax
+  402526:	0f 84 8c 01 00 00    	je     4026b8 <main+0x2c3>
+  40252c:	48 8d 3d ed 1a 00 00 	lea    rdi,[rip+0x1aed]        # 404020 <_IO_stdin_used+0x20>
+  402533:	e8 f8 ea ff ff       	call   401030 <getenv@plt>
+  402538:	49 89 c4             	mov    r12,rax
+  40253b:	48 8d 35 44 1b 00 00 	lea    rsi,[rip+0x1b44]        # 404086 <_IO_stdin_used+0x86>
+  402542:	48 89 df             	mov    rdi,rbx
+  402545:	e8 e6 eb ff ff       	call   401130 <strcspn@plt>
+  40254a:	ba ff 01 00 00       	mov    edx,0x1ff
+  40254f:	48 39 d0             	cmp    rax,rdx
+  402552:	48 0f 46 d0          	cmovbe rdx,rax
+  402556:	48 89 d5             	mov    rbp,rdx
+  402559:	48 8d bc 24 50 14 00 	lea    rdi,[rsp+0x1450]
+  402560:	00 
+  402561:	48 89 de             	mov    rsi,rbx
+  402564:	e8 37 ec ff ff       	call   4011a0 <memcpy@plt>
+  402569:	c6 84 2c 50 14 00 00 	mov    BYTE PTR [rsp+rbp*1+0x1450],0x0
+  402570:	00 
+  402571:	48 8d 35 11 1b 00 00 	lea    rsi,[rip+0x1b11]        # 404089 <_IO_stdin_used+0x89>
+  402578:	48 89 df             	mov    rdi,rbx
+  40257b:	e8 00 ec ff ff       	call   401180 <strcmp@plt>
+  402580:	85 c0                	test   eax,eax
+  402582:	0f 84 3c 01 00 00    	je     4026c4 <main+0x2cf>
+  402588:	48 8d 35 d3 1a 00 00 	lea    rsi,[rip+0x1ad3]        # 404062 <_IO_stdin_used+0x62>
+  40258f:	48 89 df             	mov    rdi,rbx
+  402592:	e8 e9 eb ff ff       	call   401180 <strcmp@plt>
+  402597:	85 c0                	test   eax,eax
+  402599:	0f 84 3e 01 00 00    	je     4026dd <main+0x2e8>
+  40259f:	48 8d bc 24 50 14 00 	lea    rdi,[rsp+0x1450]
+  4025a6:	00 
+  4025a7:	ba 6b 94 f4 d3       	mov    edx,0xd3f4946b
+  4025ac:	be 0d 00 00 00       	mov    esi,0xd
+  4025b1:	e8 e1 f3 ff ff       	call   401997 <suffix_hash_is>
+  4025b6:	85 c0                	test   eax,eax
+  4025b8:	0f 85 38 01 00 00    	jne    4026f6 <main+0x301>
+  4025be:	48 8d bc 24 50 14 00 	lea    rdi,[rsp+0x1450]
+  4025c5:	00 
+  4025c6:	48 8d 35 2f 1b 00 00 	lea    rsi,[rip+0x1b2f]        # 4040fc <_IO_stdin_used+0xfc>
+  4025cd:	e8 ae eb ff ff       	call   401180 <strcmp@plt>
+  4025d2:	85 c0                	test   eax,eax
+  4025d4:	0f 84 67 04 00 00    	je     402a41 <main+0x64c>
+  4025da:	48 8d bc 24 50 14 00 	lea    rdi,[rsp+0x1450]
+  4025e1:	00 
+  4025e2:	48 8d 35 22 1b 00 00 	lea    rsi,[rip+0x1b22]        # 40410b <_IO_stdin_used+0x10b>
+  4025e9:	e8 92 eb ff ff       	call   401180 <strcmp@plt>
+  4025ee:	85 c0                	test   eax,eax
+  4025f0:	0f 84 4b 04 00 00    	je     402a41 <main+0x64c>
+  4025f6:	48 8d bc 24 50 14 00 	lea    rdi,[rsp+0x1450]
+  4025fd:	00 
+  4025fe:	ba a3 d6 f6 c6       	mov    edx,0xc6f6d6a3
+  402603:	be 0e 00 00 00       	mov    esi,0xe
+  402608:	e8 8a f3 ff ff       	call   401997 <suffix_hash_is>
+  40260d:	85 c0                	test   eax,eax
+  40260f:	0f 85 45 04 00 00    	jne    402a5a <main+0x665>
+  402615:	48 8d bc 24 50 14 00 	lea    rdi,[rsp+0x1450]
+  40261c:	00 
+  40261d:	ba 27 5b 04 26       	mov    edx,0x26045b27
+  402622:	be 0a 00 00 00       	mov    esi,0xa
+  402627:	e8 6b f3 ff ff       	call   401997 <suffix_hash_is>
+  40262c:	85 c0                	test   eax,eax
+  40262e:	0f 85 e3 05 00 00    	jne    402c17 <main+0x822>
+  402634:	48 8d bc 24 50 14 00 	lea    rdi,[rsp+0x1450]
+  40263b:	00 
+  40263c:	ba 1e e7 60 00       	mov    edx,0x60e71e
+  402641:	be 0e 00 00 00       	mov    esi,0xe
+  402646:	e8 4c f3 ff ff       	call   401997 <suffix_hash_is>
+  40264b:	85 c0                	test   eax,eax
+  40264d:	0f 85 c4 05 00 00    	jne    402c17 <main+0x822>
+  402653:	48 8d bc 24 50 14 00 	lea    rdi,[rsp+0x1450]
+  40265a:	00 
+  40265b:	48 8d 35 f0 1a 00 00 	lea    rsi,[rip+0x1af0]        # 404152 <_IO_stdin_used+0x152>
+  402662:	e8 19 eb ff ff       	call   401180 <strcmp@plt>
+  402667:	85 c0                	test   eax,eax
+  402669:	74 34                	je     40269f <main+0x2aa>
+  40266b:	48 8d bc 24 50 14 00 	lea    rdi,[rsp+0x1450]
+  402672:	00 
+  402673:	48 8d 35 c8 1a 00 00 	lea    rsi,[rip+0x1ac8]        # 404142 <_IO_stdin_used+0x142>
+  40267a:	e8 01 eb ff ff       	call   401180 <strcmp@plt>
+  40267f:	85 c0                	test   eax,eax
+  402681:	74 1c                	je     40269f <main+0x2aa>
+  402683:	48 8d bc 24 50 14 00 	lea    rdi,[rsp+0x1450]
+  40268a:	00 
+  40268b:	48 8d 35 ba 1a 00 00 	lea    rsi,[rip+0x1aba]        # 40414c <_IO_stdin_used+0x14c>
+  402692:	e8 e9 ea ff ff       	call   401180 <strcmp@plt>
+  402697:	85 c0                	test   eax,eax
+  402699:	0f 85 0c 0e 00 00    	jne    4034ab <main+0x10b6>
+  40269f:	48 8d 3d 02 1c 00 00 	lea    rdi,[rip+0x1c02]        # 4042a8 <_IO_stdin_used+0x2a8>
+  4026a6:	e8 d5 e9 ff ff       	call   401080 <puts@plt>
+  4026ab:	4c 8b a4 24 68 16 00 	mov    r12,QWORD PTR [rsp+0x1668]
+  4026b2:	00 
+  4026b3:	e9 04 fe ff ff       	jmp    4024bc <main+0xc7>
+  4026b8:	4c 8d 25 82 19 00 00 	lea    r12,[rip+0x1982]        # 404041 <_IO_stdin_used+0x41>
+  4026bf:	e9 77 fe ff ff       	jmp    40253b <main+0x146>
+  4026c4:	48 8d 3d b8 19 00 00 	lea    rdi,[rip+0x19b8]        # 404083 <_IO_stdin_used+0x83>
+  4026cb:	e8 b0 e9 ff ff       	call   401080 <puts@plt>
+  4026d0:	4c 8b a4 24 68 16 00 	mov    r12,QWORD PTR [rsp+0x1668]
+  4026d7:	00 
+  4026d8:	e9 df fd ff ff       	jmp    4024bc <main+0xc7>
+  4026dd:	48 8d 3d ec 1a 00 00 	lea    rdi,[rip+0x1aec]        # 4041d0 <_IO_stdin_used+0x1d0>
+  4026e4:	e8 97 e9 ff ff       	call   401080 <puts@plt>
+  4026e9:	4c 8b a4 24 68 16 00 	mov    r12,QWORD PTR [rsp+0x1668]
+  4026f0:	00 
+  4026f1:	e9 c6 fd ff ff       	jmp    4024bc <main+0xc7>
+  4026f6:	48 8d 3d 95 19 00 00 	lea    rdi,[rip+0x1995]        # 404092 <_IO_stdin_used+0x92>
+  4026fd:	e8 2e e9 ff ff       	call   401030 <getenv@plt>
+  402702:	48 85 c0             	test   rax,rax
+  402705:	0f 84 ce 00 00 00    	je     4027d9 <main+0x3e4>
+  40270b:	48 8d 3d 80 19 00 00 	lea    rdi,[rip+0x1980]        # 404092 <_IO_stdin_used+0x92>
+  402712:	e8 19 e9 ff ff       	call   401030 <getenv@plt>
+  402717:	48 89 c3             	mov    rbx,rax
+  40271a:	48 8d 54 24 50       	lea    rdx,[rsp+0x50]
+  40271f:	b9 00 02 00 00       	mov    ecx,0x200
+  402724:	48 8d 35 74 19 00 00 	lea    rsi,[rip+0x1974]        # 40409f <_IO_stdin_used+0x9f>
+  40272b:	48 89 df             	mov    rdi,rbx
+  40272e:	e8 4b ee ff ff       	call   40157e <query_value>
+  402733:	85 c0                	test   eax,eax
+  402735:	75 21                	jne    402758 <main+0x363>
+  402737:	48 8d 54 24 50       	lea    rdx,[rsp+0x50]
+  40273c:	b9 00 02 00 00       	mov    ecx,0x200
+  402741:	48 8d 35 5c 19 00 00 	lea    rsi,[rip+0x195c]        # 4040a4 <_IO_stdin_used+0xa4>
+  402748:	48 89 df             	mov    rdi,rbx
+  40274b:	e8 2e ee ff ff       	call   40157e <query_value>
+  402750:	85 c0                	test   eax,eax
+  402752:	0f 84 8d 00 00 00    	je     4027e5 <main+0x3f0>
+  402758:	4c 89 bc 24 80 16 00 	mov    QWORD PTR [rsp+0x1680],r15
+  40275f:	00 
+  402760:	48 8d 6c 24 50       	lea    rbp,[rsp+0x50]
+  402765:	80 7c 24 50 00       	cmp    BYTE PTR [rsp+0x50],0x0
+  40276a:	75 07                	jne    402773 <main+0x37e>
+  40276c:	48 8d 2d 80 19 00 00 	lea    rbp,[rip+0x1980]        # 4040f3 <_IO_stdin_used+0xf3>
+  402773:	48 89 ac 24 50 02 00 	mov    QWORD PTR [rsp+0x250],rbp
+  40277a:	00 
+  40277b:	48 8d b4 24 50 04 00 	lea    rsi,[rsp+0x450]
+  402782:	00 
+  402783:	48 89 ef             	mov    rdi,rbp
+  402786:	e8 05 ea ff ff       	call   401190 <realpath@plt>
+  40278b:	48 8d 94 24 50 04 00 	lea    rdx,[rsp+0x450]
+  402792:	00 
+  402793:	48 85 c0             	test   rax,rax
+  402796:	48 0f 45 c2          	cmovne rax,rdx
+  40279a:	48 89 84 24 58 02 00 	mov    QWORD PTR [rsp+0x258],rax
+  4027a1:	00 
+  4027a2:	41 bc 00 00 00 00    	mov    r12d,0x0
+  4027a8:	49 89 ef             	mov    r15,rbp
+  4027ab:	4c 89 e5             	mov    rbp,r12
+  4027ae:	4c 8b a4 ec 50 02 00 	mov    r12,QWORD PTR [rsp+rbp*8+0x250]
+  4027b5:	00 
+  4027b6:	4d 85 e4             	test   r12,r12
+  4027b9:	0f 84 21 01 00 00    	je     4028e0 <main+0x4eb>
+  4027bf:	41 0f b6 1c 24       	movzx  ebx,BYTE PTR [r12]
+  4027c4:	84 db                	test   bl,bl
+  4027c6:	0f 84 a7 00 00 00    	je     402873 <main+0x47e>
+  4027cc:	e8 6f ea ff ff       	call   401240 <__ctype_tolower_loc@plt>
+  4027d1:	48 8b 10             	mov    rdx,QWORD PTR [rax]
+  4027d4:	4c 89 e0             	mov    rax,r12
+  4027d7:	eb 52                	jmp    40282b <main+0x436>
+  4027d9:	48 8d 1d 73 18 00 00 	lea    rbx,[rip+0x1873]        # 404053 <_IO_stdin_used+0x53>
+  4027e0:	e9 35 ff ff ff       	jmp    40271a <main+0x325>
+  4027e5:	48 8d 54 24 50       	lea    rdx,[rsp+0x50]
+  4027ea:	b9 00 02 00 00       	mov    ecx,0x200
+  4027ef:	48 8d 35 b3 18 00 00 	lea    rsi,[rip+0x18b3]        # 4040a9 <_IO_stdin_used+0xa9>
+  4027f6:	48 89 df             	mov    rdi,rbx
+  4027f9:	e8 80 ed ff ff       	call   40157e <query_value>
+  4027fe:	85 c0                	test   eax,eax
+  402800:	0f 85 52 ff ff ff    	jne    402758 <main+0x363>
+  402806:	48 8d 3d 9e 18 00 00 	lea    rdi,[rip+0x189e]        # 4040ab <_IO_stdin_used+0xab>
+  40280d:	e8 6e e8 ff ff       	call   401080 <puts@plt>
+  402812:	4c 8b a4 24 68 16 00 	mov    r12,QWORD PTR [rsp+0x1668]
+  402819:	00 
+  40281a:	e9 9d fc ff ff       	jmp    4024bc <main+0xc7>
+  40281f:	90                   	nop
+  402820:	48 83 c0 01          	add    rax,0x1
+  402824:	0f b6 18             	movzx  ebx,BYTE PTR [rax]
+  402827:	84 db                	test   bl,bl
+  402829:	74 48                	je     402873 <main+0x47e>
+  40282b:	0f b6 db             	movzx  ebx,bl
+  40282e:	83 3c 9a 66          	cmp    DWORD PTR [rdx+rbx*4],0x66
+  402832:	75 ec                	jne    402820 <main+0x42b>
+  402834:	0f b6 48 01          	movzx  ecx,BYTE PTR [rax+0x1]
+  402838:	83 3c 8a 6c          	cmp    DWORD PTR [rdx+rcx*4],0x6c
+  40283c:	75 e2                	jne    402820 <main+0x42b>
+  40283e:	0f b6 48 02          	movzx  ecx,BYTE PTR [rax+0x2]
+  402842:	83 3c 8a 61          	cmp    DWORD PTR [rdx+rcx*4],0x61
+  402846:	75 d8                	jne    402820 <main+0x42b>
+  402848:	0f b6 48 03          	movzx  ecx,BYTE PTR [rax+0x3]
+  40284c:	83 3c 8a 67          	cmp    DWORD PTR [rdx+rcx*4],0x67
+  402850:	75 ce                	jne    402820 <main+0x42b>
+  402852:	48 8d 3d 83 18 00 00 	lea    rdi,[rip+0x1883]        # 4040dc <_IO_stdin_used+0xdc>
+  402859:	e8 22 e8 ff ff       	call   401080 <puts@plt>
+  40285e:	4c 8b a4 24 68 16 00 	mov    r12,QWORD PTR [rsp+0x1668]
+  402865:	00 
+  402866:	4c 8b bc 24 80 16 00 	mov    r15,QWORD PTR [rsp+0x1680]
+  40286d:	00 
+  40286e:	e9 49 fc ff ff       	jmp    4024bc <main+0xc7>
+  402873:	48 8d 35 3b 18 00 00 	lea    rsi,[rip+0x183b]        # 4040b5 <_IO_stdin_used+0xb5>
+  40287a:	4c 89 e7             	mov    rdi,r12
+  40287d:	e8 fe e8 ff ff       	call   401180 <strcmp@plt>
+  402882:	85 c0                	test   eax,eax
+  402884:	74 cc                	je     402852 <main+0x45d>
+  402886:	ba 0d 00 00 00       	mov    edx,0xd
+  40288b:	48 8d 35 34 18 00 00 	lea    rsi,[rip+0x1834]        # 4040c6 <_IO_stdin_used+0xc6>
+  402892:	4c 89 e7             	mov    rdi,r12
+  402895:	e8 b6 e7 ff ff       	call   401050 <strncmp@plt>
+  40289a:	85 c0                	test   eax,eax
+  40289c:	75 0e                	jne    4028ac <main+0x4b7>
+  40289e:	41 0f b6 44 24 0d    	movzx  eax,BYTE PTR [r12+0xd]
+  4028a4:	84 c0                	test   al,al
+  4028a6:	74 aa                	je     402852 <main+0x45d>
+  4028a8:	3c 2f                	cmp    al,0x2f
+  4028aa:	74 a6                	je     402852 <main+0x45d>
+  4028ac:	ba 07 00 00 00       	mov    edx,0x7
+  4028b1:	48 8d 35 1c 18 00 00 	lea    rsi,[rip+0x181c]        # 4040d4 <_IO_stdin_used+0xd4>
+  4028b8:	4c 89 e7             	mov    rdi,r12
+  4028bb:	e8 90 e7 ff ff       	call   401050 <strncmp@plt>
+  4028c0:	85 c0                	test   eax,eax
+  4028c2:	75 0e                	jne    4028d2 <main+0x4dd>
+  4028c4:	41 0f b6 44 24 07    	movzx  eax,BYTE PTR [r12+0x7]
+  4028ca:	84 c0                	test   al,al
+  4028cc:	74 84                	je     402852 <main+0x45d>
+  4028ce:	3c 2f                	cmp    al,0x2f
+  4028d0:	74 80                	je     402852 <main+0x45d>
+  4028d2:	48 83 c5 01          	add    rbp,0x1
+  4028d6:	48 83 fd 02          	cmp    rbp,0x2
+  4028da:	0f 85 ce fe ff ff    	jne    4027ae <main+0x3b9>
+  4028e0:	48 8d bc 24 50 02 00 	lea    rdi,[rsp+0x250]
+  4028e7:	00 
+  4028e8:	4c 89 f9             	mov    rcx,r15
+  4028eb:	48 8d 15 69 18 00 00 	lea    rdx,[rip+0x1869]        # 40415b <_IO_stdin_used+0x15b>
+  4028f2:	be 00 02 00 00       	mov    esi,0x200
+  4028f7:	b8 00 00 00 00       	mov    eax,0x0
+  4028fc:	e8 ef e7 ff ff       	call   4010f0 <snprintf@plt>
+  402901:	85 c0                	test   eax,eax
+  402903:	0f 8e 49 ff ff ff    	jle    402852 <main+0x45d>
+  402909:	48 8d bc 24 50 02 00 	lea    rdi,[rsp+0x250]
+  402910:	00 
+  402911:	e8 9a e7 ff ff       	call   4010b0 <opendir@plt>
+  402916:	48 89 c5             	mov    rbp,rax
+  402919:	48 85 c0             	test   rax,rax
+  40291c:	0f 84 a2 0b 00 00    	je     4034c4 <main+0x10cf>
+  402922:	48 8d 74 24 50       	lea    rsi,[rsp+0x50]
+  402927:	48 8d 3d b5 17 00 00 	lea    rdi,[rip+0x17b5]        # 4040e3 <_IO_stdin_used+0xe3>
+  40292e:	b8 00 00 00 00       	mov    eax,0x0
+  402933:	e8 a8 e7 ff ff       	call   4010e0 <printf@plt>
+  402938:	eb 1d                	jmp    402957 <main+0x562>
+  40293a:	be 64 00 00 00       	mov    esi,0x64
+  40293f:	40 0f be f6          	movsx  esi,sil
+  402943:	4c 89 e2             	mov    rdx,r12
+  402946:	48 8d 3d a8 17 00 00 	lea    rdi,[rip+0x17a8]        # 4040f5 <_IO_stdin_used+0xf5>
+  40294d:	b8 00 00 00 00       	mov    eax,0x0
+  402952:	e8 89 e7 ff ff       	call   4010e0 <printf@plt>
+  402957:	48 89 ef             	mov    rdi,rbp
+  40295a:	e8 61 e8 ff ff       	call   4011c0 <readdir@plt>
+  40295f:	48 89 c3             	mov    rbx,rax
+  402962:	48 85 c0             	test   rax,rax
+  402965:	74 4e                	je     4029b5 <main+0x5c0>
+  402967:	4c 8d 63 13          	lea    r12,[rbx+0x13]
+  40296b:	48 8d 35 81 17 00 00 	lea    rsi,[rip+0x1781]        # 4040f3 <_IO_stdin_used+0xf3>
+  402972:	4c 89 e7             	mov    rdi,r12
+  402975:	e8 06 e8 ff ff       	call   401180 <strcmp@plt>
+  40297a:	85 c0                	test   eax,eax
+  40297c:	74 d9                	je     402957 <main+0x562>
+  40297e:	48 8d 35 6d 17 00 00 	lea    rsi,[rip+0x176d]        # 4040f2 <_IO_stdin_used+0xf2>
+  402985:	4c 89 e7             	mov    rdi,r12
+  402988:	e8 f3 e7 ff ff       	call   401180 <strcmp@plt>
+  40298d:	85 c0                	test   eax,eax
+  40298f:	74 c6                	je     402957 <main+0x562>
+  402991:	0f b6 43 12          	movzx  eax,BYTE PTR [rbx+0x12]
+  402995:	3c 04                	cmp    al,0x4
+  402997:	74 a1                	je     40293a <main+0x545>
+  402999:	3c 08                	cmp    al,0x8
+  40299b:	74 11                	je     4029ae <main+0x5b9>
+  40299d:	3c 0a                	cmp    al,0xa
+  40299f:	be 6c 00 00 00       	mov    esi,0x6c
+  4029a4:	b8 3f 00 00 00       	mov    eax,0x3f
+  4029a9:	0f 45 f0             	cmovne esi,eax
+  4029ac:	eb 91                	jmp    40293f <main+0x54a>
+  4029ae:	be 2d 00 00 00       	mov    esi,0x2d
+  4029b3:	eb 8a                	jmp    40293f <main+0x54a>
+  4029b5:	48 89 ef             	mov    rdi,rbp
+  4029b8:	e8 63 e7 ff ff       	call   401120 <closedir@plt>
+  4029bd:	4c 8b a4 24 68 16 00 	mov    r12,QWORD PTR [rsp+0x1668]
+  4029c4:	00 
+  4029c5:	4c 8b bc 24 80 16 00 	mov    r15,QWORD PTR [rsp+0x1680]
+  4029cc:	00 
+  4029cd:	e9 ea fa ff ff       	jmp    4024bc <main+0xc7>
+  4029d2:	48 8d 3d d2 16 00 00 	lea    rdi,[rip+0x16d2]        # 4040ab <_IO_stdin_used+0xab>
+  4029d9:	e8 a2 e6 ff ff       	call   401080 <puts@plt>
+  4029de:	4c 8b a4 24 68 16 00 	mov    r12,QWORD PTR [rsp+0x1668]
+  4029e5:	00 
+  4029e6:	4c 8b bc 24 80 16 00 	mov    r15,QWORD PTR [rsp+0x1680]
+  4029ed:	00 
+  4029ee:	e9 c9 fa ff ff       	jmp    4024bc <main+0xc7>
+  4029f3:	48 8b 0d 16 36 00 00 	mov    rcx,QWORD PTR [rip+0x3616]        # 406010 <stdout@GLIBC_2.2.5>
+  4029fa:	be 01 00 00 00       	mov    esi,0x1
+  4029ff:	48 89 df             	mov    rdi,rbx
+  402a02:	e8 09 e8 ff ff       	call   401210 <fwrite@plt>
+  402a07:	48 89 e9             	mov    rcx,rbp
+  402a0a:	ba 00 04 00 00       	mov    edx,0x400
+  402a0f:	be 01 00 00 00       	mov    esi,0x1
+  402a14:	48 89 df             	mov    rdi,rbx
+  402a17:	e8 74 e6 ff ff       	call   401090 <fread@plt>
+  402a1c:	48 89 c2             	mov    rdx,rax
+  402a1f:	48 85 c0             	test   rax,rax
+  402a22:	75 cf                	jne    4029f3 <main+0x5fe>
+  402a24:	48 89 ef             	mov    rdi,rbp
+  402a27:	e8 74 e6 ff ff       	call   4010a0 <fclose@plt>
+  402a2c:	4c 8b a4 24 68 16 00 	mov    r12,QWORD PTR [rsp+0x1668]
+  402a33:	00 
+  402a34:	4c 8b bc 24 80 16 00 	mov    r15,QWORD PTR [rsp+0x1680]
+  402a3b:	00 
+  402a3c:	e9 7b fa ff ff       	jmp    4024bc <main+0xc7>
+  402a41:	48 8d 3d d3 16 00 00 	lea    rdi,[rip+0x16d3]        # 40411b <_IO_stdin_used+0x11b>
+  402a48:	e8 33 e6 ff ff       	call   401080 <puts@plt>
+  402a4d:	4c 8b a4 24 68 16 00 	mov    r12,QWORD PTR [rsp+0x1668]
+  402a54:	00 
+  402a55:	e9 62 fa ff ff       	jmp    4024bc <main+0xc7>
+  402a5a:	c7 84 24 5c 02 00 00 	mov    DWORD PTR [rsp+0x25c],0x0
+  402a61:	00 00 00 00 
+  402a65:	c7 84 24 60 02 00 00 	mov    DWORD PTR [rsp+0x260],0x0
+  402a6c:	00 00 00 00 
+  402a70:	48 8d b4 24 50 02 00 	lea    rsi,[rsp+0x250]
+  402a77:	00 
+  402a78:	4c 89 e7             	mov    rdi,r12
+  402a7b:	e8 dd ef ff ff       	call   401a5d <analyze_headers>
+  402a80:	83 bc 24 58 02 00 00 	cmp    DWORD PTR [rsp+0x258],0x0
+  402a87:	00 
+  402a88:	0f 84 66 01 00 00    	je     402bf4 <main+0x7ff>
+  402a8e:	4c 89 b4 24 78 16 00 	mov    QWORD PTR [rsp+0x1678],r14
+  402a95:	00 
+  402a96:	8b 9c 24 5c 02 00 00 	mov    ebx,DWORD PTR [rsp+0x25c]
+  402a9d:	8b ac 24 60 02 00 00 	mov    ebp,DWORD PTR [rsp+0x260]
+  402aa4:	48 8d b4 24 50 02 00 	lea    rsi,[rsp+0x250]
+  402aab:	00 
+  402aac:	48 8d bc 24 50 04 00 	lea    rdi,[rsp+0x450]
+  402ab3:	00 
+  402ab4:	ba 00 00 00 00       	mov    edx,0x0
+  402ab9:	e8 3e ec ff ff       	call   4016fc <heap_scene_open>
+  402abe:	48 83 bc 24 00 05 00 	cmp    QWORD PTR [rsp+0x500],0x0
+  402ac5:	00 00 
+  402ac7:	0f 84 40 01 00 00    	je     402c0d <main+0x818>
+  402acd:	48 89 df             	mov    rdi,rbx
+  402ad0:	48 c1 e7 2c          	shl    rdi,0x2c
+  402ad4:	89 e8                	mov    eax,ebp
+  402ad6:	48 c1 e0 13          	shl    rax,0x13
+  402ada:	48 31 c7             	xor    rdi,rax
+  402add:	48 b8 2c 2f 20 3e 24 	movabs rax,0x484570243e202f2c
+  402ae4:	70 45 48 
+  402ae7:	48 31 c7             	xor    rdi,rax
+  402aea:	e8 1b e9 ff ff       	call   40140a <mix64>
+  402aef:	48 89 c2             	mov    rdx,rax
+  402af2:	44 8b a4 24 64 02 00 	mov    r12d,DWORD PTR [rsp+0x264]
+  402af9:	00 
+  402afa:	41 89 de             	mov    r14d,ebx
+  402afd:	4c 89 f3             	mov    rbx,r14
+  402b00:	48 c1 e3 28          	shl    rbx,0x28
+  402b04:	89 e8                	mov    eax,ebp
+  402b06:	48 c1 e0 18          	shl    rax,0x18
+  402b0a:	48 31 c3             	xor    rbx,rax
+  402b0d:	44 89 e0             	mov    eax,r12d
+  402b10:	48 31 c3             	xor    rbx,rax
+  402b13:	48 b8 7e 98 ad 88 8e 	movabs rax,0xd7b36b8e88ad987e
+  402b1a:	6b b3 d7 
+  402b1d:	48 31 c3             	xor    rbx,rax
+  402b20:	48 31 da             	xor    rdx,rbx
+  402b23:	48 b8 15 7c 4a 7f b9 	movabs rax,0x9e3779b97f4a7c15
+  402b2a:	79 37 9e 
+  402b2d:	48 31 c2             	xor    rdx,rax
+  402b30:	44 89 e0             	mov    eax,r12d
+  402b33:	35 dc bc 1b 4f       	xor    eax,0x4f1bbcdc
+  402b38:	48 c1 e0 11          	shl    rax,0x11
+  402b3c:	48 01 c2             	add    rdx,rax
+  402b3f:	48 c1 c2 0b          	rol    rdx,0xb
+  402b43:	8d 45 09             	lea    eax,[rbp+0x9]
+  402b46:	48 c1 e0 21          	shl    rax,0x21
+  402b4a:	48 b9 4f eb d4 27 3d 	movabs rcx,0xc2b2ae3d27d4eb4f
+  402b51:	ae b2 c2 
+  402b54:	48 01 c8             	add    rax,rcx
+  402b57:	48 31 d0             	xor    rax,rdx
+  402b5a:	48 c1 c0 17          	rol    rax,0x17
+  402b5e:	48 ba f9 79 37 9e b1 	movabs rdx,0x165667b19e3779f9
+  402b65:	67 56 16 
+  402b68:	48 01 d0             	add    rax,rdx
+  402b6b:	48 c1 cb 07          	ror    rbx,0x7
+  402b6f:	48 31 c3             	xor    rbx,rax
+  402b72:	48 8d bc 24 50 02 00 	lea    rdi,[rsp+0x250]
+  402b79:	00 
+  402b7a:	e8 40 e8 ff ff       	call   4013bf <marker_cookie>
+  402b7f:	49 89 c1             	mov    r9,rax
+  402b82:	44 69 c5 3b 9f 5d 04 	imul   r8d,ebp,0x45d9f3b
+  402b89:	45 31 e0             	xor    r8d,r12d
+  402b8c:	41 81 f0 67 e6 09 6a 	xor    r8d,0x6a09e667
+  402b93:	44 89 c0             	mov    eax,r8d
+  402b96:	c1 e8 10             	shr    eax,0x10
+  402b99:	41 31 c0             	xor    r8d,eax
+  402b9c:	45 69 c0 2d 35 eb 7f 	imul   r8d,r8d,0x7feb352d
+  402ba3:	44 89 c0             	mov    eax,r8d
+  402ba6:	c1 e8 0f             	shr    eax,0xf
+  402ba9:	41 31 c0             	xor    r8d,eax
+  402bac:	48 83 ec 08          	sub    rsp,0x8
+  402bb0:	53                   	push   rbx
+  402bb1:	41 83 e0 07          	and    r8d,0x7
+  402bb5:	44 89 e1             	mov    ecx,r12d
+  402bb8:	89 ea                	mov    edx,ebp
+  402bba:	44 89 f6             	mov    esi,r14d
+  402bbd:	48 8d 3d 74 16 00 00 	lea    rdi,[rip+0x1674]        # 404238 <_IO_stdin_used+0x238>
+  402bc4:	b8 00 00 00 00       	mov    eax,0x0
+  402bc9:	e8 12 e5 ff ff       	call   4010e0 <printf@plt>
+  402bce:	48 8d bc 24 60 04 00 	lea    rdi,[rsp+0x460]
+  402bd5:	00 
+  402bd6:	e8 da ea ff ff       	call   4016b5 <heap_scene_close>
+  402bdb:	48 83 c4 10          	add    rsp,0x10
+  402bdf:	4c 8b a4 24 68 16 00 	mov    r12,QWORD PTR [rsp+0x1668]
+  402be6:	00 
+  402be7:	4c 8b b4 24 78 16 00 	mov    r14,QWORD PTR [rsp+0x1678]
+  402bee:	00 
+  402bef:	e9 c8 f8 ff ff       	jmp    4024bc <main+0xc7>
+  402bf4:	48 8d 3d 0d 16 00 00 	lea    rdi,[rip+0x160d]        # 404208 <_IO_stdin_used+0x208>
+  402bfb:	e8 80 e4 ff ff       	call   401080 <puts@plt>
+  402c00:	4c 8b a4 24 68 16 00 	mov    r12,QWORD PTR [rsp+0x1668]
+  402c07:	00 
+  402c08:	e9 af f8 ff ff       	jmp    4024bc <main+0xc7>
+  402c0d:	ba 00 00 00 00       	mov    edx,0x0
+  402c12:	e9 db fe ff ff       	jmp    402af2 <main+0x6fd>
+  402c17:	4c 89 ac 24 70 16 00 	mov    QWORD PTR [rsp+0x1670],r13
+  402c1e:	00 
+  402c1f:	48 8d 3d 09 15 00 00 	lea    rdi,[rip+0x1509]        # 40412f <_IO_stdin_used+0x12f>
+  402c26:	e8 05 e4 ff ff       	call   401030 <getenv@plt>
+  402c2b:	48 85 c0             	test   rax,rax
+  402c2e:	0f 84 bb 00 00 00    	je     402cef <main+0x8fa>
+  402c34:	48 8d 3d f4 14 00 00 	lea    rdi,[rip+0x14f4]        # 40412f <_IO_stdin_used+0x12f>
+  402c3b:	e8 f0 e3 ff ff       	call   401030 <getenv@plt>
+  402c40:	48 89 c7             	mov    rdi,rax
+  402c43:	ba 0a 00 00 00       	mov    edx,0xa
+  402c48:	be 00 00 00 00       	mov    esi,0x0
+  402c4d:	e8 0e e4 ff ff       	call   401060 <__isoc23_strtoull@plt>
+  402c52:	48 89 c5             	mov    rbp,rax
+  402c55:	49 89 c5             	mov    r13,rax
+  402c58:	48 8d 5c 24 50       	lea    rbx,[rsp+0x50]
+  402c5d:	48 89 de             	mov    rsi,rbx
+  402c60:	4c 89 e7             	mov    rdi,r12
+  402c63:	e8 f5 ed ff ff       	call   401a5d <analyze_headers>
+  402c68:	48 8d bc 24 50 02 00 	lea    rdi,[rsp+0x250]
+  402c6f:	00 
+  402c70:	48 89 ea             	mov    rdx,rbp
+  402c73:	48 89 de             	mov    rsi,rbx
+  402c76:	e8 81 ea ff ff       	call   4016fc <heap_scene_open>
+  402c7b:	48 8d 3d ad 14 00 00 	lea    rdi,[rip+0x14ad]        # 40412f <_IO_stdin_used+0x12f>
+  402c82:	e8 a9 e3 ff ff       	call   401030 <getenv@plt>
+  402c87:	48 85 c0             	test   rax,rax
+  402c8a:	74 6f                	je     402cfb <main+0x906>
+  402c8c:	48 8d 3d 9c 14 00 00 	lea    rdi,[rip+0x149c]        # 40412f <_IO_stdin_used+0x12f>
+  402c93:	e8 98 e3 ff ff       	call   401030 <getenv@plt>
+  402c98:	48 89 c7             	mov    rdi,rax
+  402c9b:	ba 0a 00 00 00       	mov    edx,0xa
+  402ca0:	be 00 00 00 00       	mov    esi,0x0
+  402ca5:	e8 b6 e3 ff ff       	call   401060 <__isoc23_strtoull@plt>
+  402caa:	49 89 c4             	mov    r12,rax
+  402cad:	b8 00 60 00 00       	mov    eax,0x6000
+  402cb2:	49 39 c4             	cmp    r12,rax
+  402cb5:	4c 0f 47 e0          	cmova  r12,rax
+  402cb9:	49 8d 74 24 01       	lea    rsi,[r12+0x1]
+  402cbe:	bf 01 00 00 00       	mov    edi,0x1
+  402cc3:	e8 a8 e4 ff ff       	call   401170 <calloc@plt>
+  402cc8:	48 89 c3             	mov    rbx,rax
+  402ccb:	bd 00 00 00 00       	mov    ebp,0x0
+  402cd0:	48 85 c0             	test   rax,rax
+  402cd3:	75 32                	jne    402d07 <main+0x912>
+  402cd5:	4c 89 b4 24 78 16 00 	mov    QWORD PTR [rsp+0x1678],r14
+  402cdc:	00 
+  402cdd:	4c 89 bc 24 80 16 00 	mov    QWORD PTR [rsp+0x1680],r15
+  402ce4:	00 
+  402ce5:	bf 01 00 00 00       	mov    edi,0x1
+  402cea:	e8 11 e5 ff ff       	call   401200 <exit@plt>
+  402cef:	48 8d 3d 5e 13 00 00 	lea    rdi,[rip+0x135e]        # 404054 <_IO_stdin_used+0x54>
+  402cf6:	e9 48 ff ff ff       	jmp    402c43 <main+0x84e>
+  402cfb:	48 8d 3d 52 13 00 00 	lea    rdi,[rip+0x1352]        # 404054 <_IO_stdin_used+0x54>
+  402d02:	eb 97                	jmp    402c9b <main+0x8a6>
+  402d04:	48 01 c5             	add    rbp,rax
+  402d07:	4c 39 e5             	cmp    rbp,r12
+  402d0a:	73 19                	jae    402d25 <main+0x930>
+  402d0c:	4c 89 e2             	mov    rdx,r12
+  402d0f:	48 29 ea             	sub    rdx,rbp
+  402d12:	48 8d 34 2b          	lea    rsi,[rbx+rbp*1]
+  402d16:	bf 00 00 00 00       	mov    edi,0x0
+  402d1b:	e8 20 e4 ff ff       	call   401140 <read@plt>
+  402d20:	48 85 c0             	test   rax,rax
+  402d23:	7f df                	jg     402d04 <main+0x90f>
+  402d25:	4c 8b a4 24 00 03 00 	mov    r12,QWORD PTR [rsp+0x300]
+  402d2c:	00 
+  402d2d:	4d 85 e4             	test   r12,r12
+  402d30:	0f 84 d0 00 00 00    	je     402e06 <main+0xa11>
+  402d36:	49 8d ac 24 26 01 00 	lea    rbp,[r12+0x126]
+  402d3d:	00 
+  402d3e:	ba 10 01 00 00       	mov    edx,0x110
+  402d43:	be 00 00 00 00       	mov    esi,0x0
+  402d48:	48 89 ef             	mov    rdi,rbp
+  402d4b:	e8 c0 e3 ff ff       	call   401110 <memset@plt>
+  402d50:	48 b8 37 52 45 49 52 	movabs rax,0x434f555249455237
+  402d57:	55 4f 43 
+  402d5a:	49 89 84 24 46 01 00 	mov    QWORD PTR [r12+0x146],rax
+  402d61:	00 
+  402d62:	41 c7 84 24 26 01 00 	mov    DWORD PTR [r12+0x126],0x6c626174
+  402d69:	00 74 61 62 6c 
+  402d6e:	66 41 c7 84 24 2a 01 	mov    WORD PTR [r12+0x12a],0x65
+  402d75:	00 00 65 00 
+  402d79:	48 b8 2f 75 73 72 2f 	movabs rax,0x6e69622f7273752f
+  402d80:	62 69 6e 
+  402d83:	49 89 84 24 56 01 00 	mov    QWORD PTR [r12+0x156],rax
+  402d8a:	00 
+  402d8b:	48 b8 69 6e 2f 74 72 	movabs rax,0x657572742f6e69
+  402d92:	75 65 00 
+  402d95:	49 89 84 24 5c 01 00 	mov    QWORD PTR [r12+0x15c],rax
+  402d9c:	00 
+  402d9d:	83 7c 24 58 00       	cmp    DWORD PTR [rsp+0x58],0x0
+  402da2:	74 12                	je     402db6 <main+0x9c1>
+  402da4:	83 7c 24 54 00       	cmp    DWORD PTR [rsp+0x54],0x0
+  402da9:	74 0b                	je     402db6 <main+0x9c1>
+  402dab:	83 7c 24 50 00       	cmp    DWORD PTR [rsp+0x50],0x0
+  402db0:	0f 84 8a 00 00 00    	je     402e40 <main+0xa4b>
+  402db6:	48 8d 3d 81 13 00 00 	lea    rdi,[rip+0x1381]        # 40413e <_IO_stdin_used+0x13e>
+  402dbd:	e8 5e e4 ff ff       	call   401220 <strdup@plt>
+  402dc2:	48 89 c5             	mov    rbp,rax
+  402dc5:	48 8b 35 44 32 00 00 	mov    rsi,QWORD PTR [rip+0x3244]        # 406010 <stdout@GLIBC_2.2.5>
+  402dcc:	48 89 c7             	mov    rdi,rax
+  402dcf:	e8 2c e3 ff ff       	call   401100 <fputs@plt>
+  402dd4:	48 89 ef             	mov    rdi,rbp
+  402dd7:	e8 64 e2 ff ff       	call   401040 <free@plt>
+  402ddc:	48 89 df             	mov    rdi,rbx
+  402ddf:	e8 5c e2 ff ff       	call   401040 <free@plt>
+  402de4:	48 8d bc 24 50 02 00 	lea    rdi,[rsp+0x250]
+  402deb:	00 
+  402dec:	e8 c4 e8 ff ff       	call   4016b5 <heap_scene_close>
+  402df1:	4c 8b a4 24 68 16 00 	mov    r12,QWORD PTR [rsp+0x1668]
+  402df8:	00 
+  402df9:	4c 8b ac 24 70 16 00 	mov    r13,QWORD PTR [rsp+0x1670]
+  402e00:	00 
+  402e01:	e9 b6 f6 ff ff       	jmp    4024bc <main+0xc7>
+  402e06:	48 8b 0d 03 32 00 00 	mov    rcx,QWORD PTR [rip+0x3203]        # 406010 <stdout@GLIBC_2.2.5>
+  402e0d:	ba 03 00 00 00       	mov    edx,0x3
+  402e12:	be 01 00 00 00       	mov    esi,0x1
+  402e17:	48 8d 3d 20 13 00 00 	lea    rdi,[rip+0x1320]        # 40413e <_IO_stdin_used+0x13e>
+  402e1e:	e8 ed e3 ff ff       	call   401210 <fwrite@plt>
+  402e23:	48 89 df             	mov    rdi,rbx
+  402e26:	e8 15 e2 ff ff       	call   401040 <free@plt>
+  402e2b:	4c 8b a4 24 68 16 00 	mov    r12,QWORD PTR [rsp+0x1668]
+  402e32:	00 
+  402e33:	4c 8b ac 24 70 16 00 	mov    r13,QWORD PTR [rsp+0x1670]
+  402e3a:	00 
+  402e3b:	e9 7c f6 ff ff       	jmp    4024bc <main+0xc7>
+  402e40:	4c 89 b4 24 78 16 00 	mov    QWORD PTR [rsp+0x1678],r14
+  402e47:	00 
+  402e48:	4c 89 bc 24 80 16 00 	mov    QWORD PTR [rsp+0x1680],r15
+  402e4f:	00 
+  402e50:	8b 4c 24 5c          	mov    ecx,DWORD PTR [rsp+0x5c]
+  402e54:	89 4c 24 34          	mov    DWORD PTR [rsp+0x34],ecx
+  402e58:	8b 6c 24 60          	mov    ebp,DWORD PTR [rsp+0x60]
+  402e5c:	89 e8                	mov    eax,ebp
+  402e5e:	48 89 44 24 18       	mov    QWORD PTR [rsp+0x18],rax
+  402e63:	48 89 cf             	mov    rdi,rcx
+  402e66:	48 c1 e7 2c          	shl    rdi,0x2c
+  402e6a:	48 c1 e0 13          	shl    rax,0x13
+  402e6e:	48 31 c7             	xor    rdi,rax
+  402e71:	48 b8 2c 2f 20 3e 24 	movabs rax,0x484570243e202f2c
+  402e78:	70 45 48 
+  402e7b:	48 31 c7             	xor    rdi,rax
+  402e7e:	e8 87 e5 ff ff       	call   40140a <mix64>
+  402e83:	49 89 c7             	mov    r15,rax
+  402e86:	48 89 44 24 08       	mov    QWORD PTR [rsp+0x8],rax
+  402e8b:	8b 4c 24 64          	mov    ecx,DWORD PTR [rsp+0x64]
+  402e8f:	89                   	.byte 0x89

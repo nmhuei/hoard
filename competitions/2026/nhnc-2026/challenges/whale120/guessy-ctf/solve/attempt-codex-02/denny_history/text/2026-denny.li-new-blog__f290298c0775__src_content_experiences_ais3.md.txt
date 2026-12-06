@@ -1,0 +1,8 @@
+<!-- repo=2026-denny.li-new-blog path=src/content/experiences/ais3.md sha=f290298c077598b8c4f393e6ba295fc487439d40 reason=head_or_interesting_path -->
+---
+title: "AIS3 PRE 2026"
+organization: "AIS3"
+pubDate: 2026-05-16
+result: "109"
+---
+

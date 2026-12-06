@@ -1,0 +1,39 @@
+│       ╎   0x00002a3e      invalid
+│       ╎   0x00002a3f      invalid
+│       ╎   0x00002a40      add dword [rax], eax
+│       ╎   0x00002a42      mov rcx, rbx                               ;  ...
+│       ╎   0x00002a45      xor eax, eax
+│       ╎   0x00002a47      mov esi, 0x1000                            ; size_t size
+│       ╎   0x00002a4c      mov rdi, r13                               ; char *s
+│       ╎   0x00002a4f      call sym.imp.snprintf                      ; int snprintf(char *s, size_t size, const char *format, ...)
+│       ╎   0x00002a54      mov edi, 1
+│       ╎   0x00002a59      mov rdx, rbx
+│       ╎   0x00002a5c      xor eax, eax
+│       ╎   0x00002a5e      lea rsi, str.websocket_listening_on__s_n   ; 0xd4f1 ; "websocket listening on %s\n"
+│       ╎   0x00002a65      call sym.imp.__printf_chk
+│       ╎   0x00002a6a      mov rdi, qword [obj.stdout]                ; [0x13040:8]=0 ; FILE *stream
+│       ╎   0x00002a71      call sym.imp.fflush                        ; int fflush(FILE *stream)
+│       ╎   0x00002a76      nop word cs:[rax + rax]
+│       ╎   ; CODE XREFS from main @ 0x2aa1(x), 0x2ab0(x)
+│     ┌┌──> 0x00002a80      xor edx, edx
+│     ╎╎╎   0x00002a82      xor esi, esi
+│     ╎╎╎   0x00002a84      mov edi, ebp
+│     ╎╎╎   0x00002a86      call sym.imp.accept
+│     ╎╎╎   0x00002a8b      mov ebx, eax
+│     ╎╎╎   0x00002a8d      test eax, eax
+│    ┌────< 0x00002a8f      js 0x2aa8
+│    │╎╎╎   0x00002a91      call sym.imp.fork
+│    │╎╎╎   0x00002a96      test eax, eax
+│   ┌─────< 0x00002a98      je 0x2ab7
+│   ││╎╎╎   0x00002a9a      mov edi, ebx                               ; int fildes
+│   ││╎╎╎   0x00002a9c      call sym.imp.close                         ; int close(int fildes)
+│   ││└───< 0x00002aa1      jmp 0x2a80
+    ││ ╎╎   0x00002aa3      nop dword [rax + rax]
+│   ││ ╎╎   ; CODE XREF from main @ 0x2a8f(x)
+│   │└────> 0x00002aa8      call sym.imp.__errno_location
+│   │  ╎╎   0x00002aad      cmp dword [rax], 4
+│   │  └──< 0x00002ab0      je 0x2a80
+│   │   └─< 0x00002ab2      jmp 0x2881
+│   │       ; CODE XREF from main @ 0x2a98(x)
+│   └─────> 0x00002ab7      call fcn.00005e10
+│           0x00002abc      mov edi, ebp                               ; int fildes

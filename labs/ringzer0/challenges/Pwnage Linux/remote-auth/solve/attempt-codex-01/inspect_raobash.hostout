@@ -1,0 +1,11139 @@
+Archive:  competitions/ringzer0/challenges/Reverse Engineering/the-supreme-bash/handout/d113d7e161ffbcbe93740c86cb611d66.zip
+  inflating: competitions/ringzer0/challenges/Pwnage Linux/remote-auth/solve/attempt-codex-01/raobash/raobash  
+competitions/ringzer0/challenges/Pwnage Linux/remote-auth/solve/attempt-codex-01/raobash/raobash: ELF 64-bit MSB *unknown arch 0x3e00* (SYSV)
+ff112f7b150b7f0df7ee8946e56a8b5a439abe8831ad4f5e060b5cc3ea3d8cab  competitions/ringzer0/challenges/Pwnage Linux/remote-auth/solve/attempt-codex-01/raobash/raobash
+/lib64/ld-linux-x86-64.so.2
+ $DJ
+E % 
+0`0 	
+#bB1
+B82 
+pD@kB
+%) P
+ 9E$
+NR l
+ "7$aD
+`% H0A
+F ?$
+Hap5
+	B#%
+@ E<
+($B 
+f. 7
+`	0 
+A!I`
+R	2(
+&51H
+@4Ff
+e")T8*C8
+NAo`
+`0Tr@
+oETj
+U_Ey
+oMOI;r
+ h^k_
+U7cMu=O
+4Yx,
+]bv~
+iFbxY
+][1qo
+,%2R
+w=e%w
+R16XM
+H%MG>O}F
+7'.c
+dq83-
+Q+ld
+G;iR
+JB,+S
+	rJb
+I7Fw]
+SW\o1
+\3^-
+\cK^
+=Un#|
+;CbIw`
+|81t
+wnsB
+:\H 
+]SU--
+Z9Gbu
+3B<TE
+h OG
+@M>>o
+G",[
+)d"4y
+}l0zx
+2j	C
+^MD*
+sB2X
+:BQCI
+[uiy
+H0ZZb
+{EXJ
+"hjg
+k~[v
+;-jS
+)zkI
+:*]2Vfk
+|>8W
+A`(^rM
+?Bas0&
+'6mo
+,zZ/
+IJxV
+E>$a
+'aWr
+Y<Lk61
+z`DQ
+S'&6i
+'&%L;
+U.|3d
+AC!(\
+-}KM
+lUa@
+a8$F
+}=:q
+z?XTY
+C:uY
+D3T9
+Y1o$
+lz6Y
+6bt}
+gbLE
+jOpp
+.Af#
+jl&3
+Ut10
+G su
+`=b`
+=3%>l2}
+7-*3
+jd8Z
+^ry>
+% "p
+WqL_b_
+^	xfUa
+a<\v
+N.6mO
+g^/@_
+X* t\5MS
+)Nd9
+q[E~
+% o7
+hvyd55
+W4=%-
+pRDQ
+7<HV`G6
+libdl.so.2
+_ITM_deregisterTMCloneTable
+__gmon_start__
+_Jv_RegisterClasses
+_ITM_registerTMCloneTable
+dlclose
+dlsym
+dlopen
+dlerror
+libc.so.6
+setuid
+strcasestr
+socket
+fflush
+strcpy
+vasprintf
+__printf_chk
+setgrent
+readdir
+pathconf
+_IO_putc
+setlocale
+mbrtowc
+towlower
+gai_strerror
+strsignal
+strncmp
+dcngettext
+getpwent
+setservent
+strrchr
+__longjmp_chk
+regexec
+__strdup
+dcgettext
+wcrtomb
+getpwuid
+__fdelt_chk
+closedir
+strncpy
+sigprocmask
+regfree
+sigfillset
+getgrent
+__stack_chk_fail
+__lxstat
+unlink
+putchar
+iswprint
+strtold
+towupper
+strpbrk
+getpid
+imaxdiv
+strftime
+sbrk
+iswalnum
+mkstemp
+iswlower
+__ctype_get_mb_cur_max
+endpwent
+strtol
+isatty
+strchrnul
+fgets
+getpwnam
+getppid
+wcschr
+iswctype
+__mbrlen
+setitimer
+sigemptyset
+getaddrinfo
+memset
+localeconv
+strstr
+__errno_location
+tcsetattr
+chdir
+confstr
+memcmp
+getpagesize
+endgrent
+mbsnrtowcs
+mbtowc
+ttyname
+tcflow
+dup2
+clearerr
+unsetenv
+wctob
+vsnprintf
+__fprintf_chk
+sigaddset
+iswupper
+putenv
+wcswidth
+__sigsetjmp
+stdout
+fputc
+mktemp
+getrusage
+fputs
+strnlen
+lseek
+memcpy
+fclose
+pselect
+tcsetpgrp
+__memmove_chk
+wcscmp
+__strtol_internal
+__vsnprintf_chk
+strtoul
+siglongjmp
+killpg
+strcat
+umask
+strcasecmp
+setpgid
+getpeername
+mbsinit
+__strncpy_chk
+getgid
+tzset
+nl_langinfo
+opendir
+__ctype_b_loc
+regcomp
+stderr
+wcwidth
+sigdelset
+ioctl
+group_member
+__snprintf_chk
+getgroups
+getuid
+readlink
+getegid
+setrlimit
+__fpurge
+strncasecmp
+__fxstat
+fileno
+gethostname
+chown
+getcwd
+fwrite
+iconv_close
+gettimeofday
+rename
+sigaction
+geteuid
+__memcpy_chk
+atoi
+waitpid
+localtime
+strchr
+fprintf
+__vfprintf_chk
+mblen
+iconv
+fdopen
+qsort
+iconv_open
+tcgetattr
+__ctype_toupper_loc
+__strcpy_chk
+__ctype_tolower_loc
+freeaddrinfo
+setvbuf
+wcscoll
+fcntl
+__sprintf_chk
+wcsdup
+__xstat
+getrlimit
+getdtablesize
+wmemchr
+memmove
+endservent
+bindtextdomain
+wcsrtombs
+setgid
+faccessat
+__asprintf_chk
+tcgetpgrp
+__libc_start_main
+setpwent
+ferror
+stpcpy
+wcslen
+strcoll
+wcsncmp
+__strtoul_internal
+sysconf
+getservent
+wctomb
+__environ
+sigwinch_sighandler
+sh_modcase
+parse_shellopts
+parse_string
+_rl_set_normal_color
+protected_mode
+rl_show_char
+rl_byte_oriented
+__libc_csu_fini
+rl_filename_quoting_desired
+search_for_command
+_rl_eof_char
+xdupmbstowcs
+_rl_start_using_history
+shell_glob_filename
+_rl_intr_char
+sourcenest_max
+rl_outstream
+sh_get_env_value
+uitos
+clean_itemlist
+rl_discard_keymap
+alloc_pipeline_saver
+rl_vi_domove
+declare_doc
+rl_digit_argument
+count_all_jobs
+command_word_completion_function
+rl_executing_key
+wcsnwidth
+array_dequote_escapes
+find_variable
+ospeed
+running_trap
+break_doc
+jobs_doc
+dirspell
+coproc_fdrestore
+fmtulong
+_rl_last_c_pos
+shopt_setopt
+array_dispose_element
+set_shellopts
+_rl_fix_last_undo_of_type
+pop_args
+_rl_isearch_dispatch
+_rl_block_sigint
+lastpipe_opt
+no_exit_on_failed_exec
+should_ignore_glob_matches
+duplicate_buffered_stream
+rl_bind_key
+rl_completion_append_character
+bashline_reset
+mr_table_entry
+rl_begin_undo_group
+getifs
+executing_builtin
+rl_input_available_hook
+all_digits
+_rl_clean_up_for_exit
+rl_unix_filename_rubout
+tempvar_list
+completions_to_stringlist
+get_current_prompt_level
+malloc_unwatch
+pat_subst
+add_or_supercede_exported_var
+rl_insert_text
+rl_replace_from_history
+show_name_attributes
+top_level_mask
+bash_initialize_history
+unbind_variable_noref
+_rl_input_available
+the_printed_command
+add_unwind_protect
+_rl_want_redisplay
+rl_tilde_expand
+var_lookup
+fd_ispipe
+rl_tty_set_default_bindings
+no_symbolic_links
+strvec_from_word_list
+expand_string_unsplit_to_string
+reset_mail_timer
+the_printed_command_except_trap
+_rl_free_match_list
+set_default_locale
+make_while_command
+assoc_patsub
+emacs_standard_keymap
+executing_line_number
+check_dev_tty
+_rl_keymap
+reset_shell_options
+buffered_ungetchar
+yynerrs
+cleanup_the_pipeline
+u32tocesc
+rl_vi_end_word
+wmatchlen
+read_tty_cleanup
+dispose_function_def_contents
+rl_reset_after_signal
+restricted_shell
+terminate_immediately
+rl_emacs_editing_mode
+malloc_set_trace
+_rl_push_executing_macro
+history_set_history_state
+hash_doc
+zwrite
+array_shift
+signal_is_trapped
+_rl_suppress_redisplay
+bash_tilde_expand
+ulimit_builtin
+logout_doc
+_rl_free_undo_list
+rl_vi_movement_mode
+_rl_init_terminal_io
+get_dirstack_from_string
+rl_vi_column
+zmapfd
+select_doc
+wdcache
+gather_here_documents
+_rl_show_mode_in_prompt
+rl_get_termcap
+rl_prompt
+print_rlimtype
+dstack
+rl_forced_update_display
+_rl_backspace
+trim_pathname
+add_history_time
+run_debug_trap
+close_fd_bitmap
+break_builtin
+find_variable_for_assignment
+sv_histtimefmt
+close_buffered_stream
+bash_getcwd_errstr
+_rl_callback_data
+_rl_digit_value
+breaking
+history_lines_in_file
+_rl_move_cursor_relative
+glob_star
+convert_var_to_array
+rl_unix_line_discard
+bash_copyright
+subshell_envp
+remember_mail_dates
+fg_doc
+builtin_error
+builtin_address
+_rl_current_display_line
+_rl_skip_completed_text
+remove_backslashes
+free_mail_files
+parser_error
+rl_special_prefixes
+rl_backward_kill_word
+rl_last_func
+_rl_executing_keyseq_size
+make_variable_value
+command_errstr
+coproc_fdchk
+mailstat
+expand_words_no_vars
+u32cconv
+it_arrayvars
+_malloc_unblock_signals
+glob_patscan_wc
+reader_loop
+rl_kill_region
+rl_forward_byte
+rl_noninc_forward_search
+local_exported_variables
+sh_syntabsiz
+rl_completion_query_items
+coproc_flush
+make_command
+_rl_interrupt_immediately
+local_builtin
+rl_set_mark
+hostname_list_initialized
+find_path_file
+assoc_insert
+file_exists
+fmtullong
+_rl_to_upper
+zcatfd
+sv_execignore
+caller_doc
+expand_words_shellexp
+rl_bind_keyseq_if_unbound
+_rl_uppercase_p
+rl_bind_keyseq
+which_set_flags
+rltty_set_default_bindings
+ifs_firstc
+strcreplace
+caller_builtin
+bind_keyseq_to_unix_command
+execute_variable_command
+tputs
+builtin_warning
+exit_immediately_on_error
+yydebug
+max_input_history
+where_history
+_rl_dispatching_keymap
+rl_alphabetic
+find_string_in_alist
+push_context
+sigint_sighandler
+_rl_internal_char_cleanup
+primary_prompt
+mbschr
+redirection_expand
+hash_builtin
+shell_initialized
+sh_contains_quotes
+set_compatibility_opts
+rl_reset_line_state
+tt_setnocanon
+fg_percent_doc
+bash_logout
+close_buffered_fd
+ttrestore
+ifs_cmap
+disown_builtin
+find_or_make_array_variable
+glob_patscan
+rl_gnu_readline_p
+rl_attempted_completion_function
+array_remove_quoted_nulls
+sh_stat
+continue_builtin
+glob_ignore_case
+strlist_resize
+coproc_setvars
+bgpids
+find_variable_noref
+rl_forward_word
+rl_binding_keymap
+disable_priv_mode
+falarm
+array_rshift
+shell_version_string
+xbcopy
+strlist_flush
+posix_readline_initialize
+rl_sort_completion_matches
+_rl_vimvcxt
+history_truncate_file
+print_arith_command
+test_command
+rl_completer_quote_characters
+_rl_settracefp
+_rl_susp_char
+suspend_builtin
+fnx_tofs
+wait_intr_flag
+is_basic_table
+rl_callback_handler_install
+coproc_fdsave
+expand_prompt_string
+grouping_braces_doc
+rl_tty_status
+xtrace_reset
+queue_sigchld_trap
+set_sigint_handler
+no_empty_command_completion
+rl_complete_internal
+base_pathname
+alloc_word_desc
+default_buffered_input
+addtimeval
+rl_complete_with_tilde_expansion
+make_coproc_command
+array_expand_index
+alias_expand_word
+rl_variable_bind
+secondary_prompt
+array_modcase
+list_stopped_jobs
+string_list_dollar_star
+pop_var_context
+enable_hostname_completion
+push_scope
+maybe_make_export_env
+array_shift_element
+copy_function_def_contents
+push_stream
+evalnest_max
+_rl_horizontal_scroll_mode
+rl_completion_matches
+_rl_kill_kbd_macro
+get_minus_o_opts
+echo_builtin
+sh_optopt
+_rl_vi_cmd_modestr_len
+buffered_getchar
+rl_free_line_state
+return_EOF
+_rl_strip_prompt
+current_fds_to_close
+rl_read_init_file
+bg_doc
+zgetline
+rl_macro_bind
+dump_word_flags
+rl_set_key
+exit_builtin
+let_doc
+rl_funmap_names
+_rl_read_mbstring
+rl_parse_and_bind
+skip_to_delim
+signal_is_special
+notify_and_cleanup
+rl_vi_put
+make_word
+builtin_doc
+mlocation_register_alloc
+dot_found_in_search
+termsig_sighandler
+locale_mb_cur_max
+read_command
+flush_temporary_env
+_rl_nsearch_cleanup
+ttfd_cbreak
+build_version
+exit_doc
+rl_vi_bracktype
+_rl_parse_colors
+_rl_nscxt
+_rl_term_autowrap
+_rl_sigwinch_resize_terminal
+saved_command_line_count
+current_command_line_count
+copy_command
+_edata
+rl_old_menu_complete
+expand_word_unsplit
+do_word_assignment
+find_shell_builtin
+make_bare_word
+setup_glob_ignore
+read_secondary_line
+shell_eof_token
+dircomplete_expand_relpath
+history_is_stifled
+current_readline_line
+initialize_readline
+copy_function_def
+popd_doc
+sh_quote_reusable
+yyerror
+history_max_entries
+_rl_print_completions_horizontally
+get_locale_var
+unset_bash_input
+rl_forward_char
+readline_internal_teardown
+return_catch_value
+_rl_isearch_cleanup
+print_unix_command_map
+_rl_set_screen_size
+rl_directory_completion_hook
+assoc_dequote_escapes
+rl_echo_signal_char
+rl_set_keymap
+yyparse
+wait_for_job
+sv_strict_posix
+array_patsub
+make_if_command
+it_running
+exportable_function_name
+times_doc
+_rl_add_macro_char
+_rl_keyseq_chain_dispose
+legal_alias_name
+sh_xmalloc
+sh_regmatch
+tgoto
+trapped_signal_received
+rl_complete
+current_command_first_line_saved
+dispose_function_def
+get_history_event
+all_visible_functions
+first_pending_trap
+_rl_set_insert_mode
+rl_blink_matching_paren
+rl_yank_last_arg
+subshell_level
+parse_bashopts
+write_history
+bash_badsub_errmsg
+complete_builtin
+list_string
+_rl_echoctl
+ungetc_with_restart
+set_signal_handler
+already_making_children
+last_made_pid
+zreadintr
+word_split
+find_special_builtin
+sh_optind
+wait_for_background_pids
+wordexp_only
+history_get_history_state
+get_original_tty_job_signals
+sh_eaccess
+rl_forward_search_history
+importable_function_name
+shell_compatibility_level
+sv_shcompat
+quote_string_for_globbing
+_rl_fix_point
+sv_mail
+with_input_from_string
+force_execute_file
+lcurrent
+rl_history_search_backward
+make_local_array_variable
+bind_int_variable
+rl_vi_eWord
+set_login_shell
+rl_vi_eword
+pushed_string_list
+history_inhibit_expansion_function
+ifs_var
+_rl_last_command_was_kill
+find_user_command
+sh_realpath
+_rl_release_sigwinch
+fmtumax
+array_to_assign
+rl_filename_rewrite_hook
+pcomp_curcmd
+nohup_job
+set_maxchild
+set_working_directory
+debug_print_cond_command
+last_command_exit_signal
+shell_is_restricted
+make_function_def
+times_builtin
+shell_tty
+sh_backslash_quote
+rl_rubout
+strlist_print
+save_bash_input
+_rl_arg_getchar
+find_global_variable_last_nameref
+_rl_next_macro_key
+set_signal
+maybe_set_sigchld_trap
+rl_generic_bind
+initialize_shell_options
+_rl_terminal_can_insert
+rl_clear_pending_input
+hash_dispose
+get_name_for_error
+rl_completion_quote_character
+rl_unbind_key_in_map
+rl_add_undo
+find_index_in_alist
+double_quotes_inhibit_history_expansion
+readonly_builtin
+assign_array_element
+describe_pid
+unwind_protect_mem
+rl_display_prompt
+get_working_directory
+set_if_not
+fail_glob_expansion
+localetrans
+assign_array_from_string
+sv_optind
+_rl_scxt_alloc
+sh_getopt_save_istate
+read_history
+_rl_char_search_internal
+return_doc
+sv_opterr
+terminate_stopped_jobs
+_rl_term_forward_char
+dircomplete_expand
+set_default_locale_vars
+rl_vi_start_inserting
+sv_funcnest
+_rl_untranslate_macro_value
+sv_comp_wordbreaks
+command_string_index
+rl_function_of_keyseq
+sh_backslash_quote_for_double_quotes
+pcomp_curcs
+ttnocanon
+sh_nojobs
+until_doc
+set_pwd
+find_function_def
+_rl_output_meta_chars
+_rl_last_v_pos
+rl_set_retained_kills
+phash_remove
+optimize_fork
+_rl_parsing_conditionalized_out
+rl_getc
+rl_callback_sigcleanup
+u32reset
+_rl_free_history_entry
+rl_filename_completion_function
+gen_compspec_completions
+uwcache
+source_builtin
+kill_all_local_variables
+named_function_string
+tt_setonechar
+set_pipestatus_array
+get_numeric_arg
+internal_warning
+hash_copy
+expand_string_to_string
+tilde_expand_word
+tt_setcbreak
+list_minus_o_opts
+find_tempenv_variable
+rl_initialize_funmap
+rl_completion_suppress_quote
+subshell_top_level
+find_shell_variable
+sh_erange
+pop_context
+no_longjmp_on_fatal_error
+with_input_from_stream
+expand_string
+rl_vi_bword
+rl_signal_event_hook
+assoc_to_assign
+_rl_comment_begin
+return_catch
+it_jobs
+array_quote
+netopen
+string_list_dollar_at
+rl_deprep_terminal
+rl_vi_complete
+it_keywords
+array_dispose
+maybe_set_error_trap
+glob_vector
+change_flag
+sv_childmax
+rl_completion_display_matches_hook
+trap_doc
+alloc_history_entry
+it_helptopics
+unset_builtin
+parser_in_command_position
+rl_revert_line
+initialize_shell_builtins
+_rl_make_prompt_for_search
+dequote_list
+find_variable_tempenv
+_rl_erase_entire_line
+bind_function
+unbind_func
+glob_asciirange
+_rl_unget_char
+expand_word_leave_quoted
+set_signal_ignored
+rl_copy_backward_word
+read_history_range
+bashline_reinitialize
+rl_getc_function
+builtin_help
+print_command
+parse_symbolic_mode
+xtrace_fp
+initialize_signals
+rl_num_chars_to_read
+string_rest_of_args
+signal_is_pending
+rl_vi_check
+signal_names
+_rl_clear_screen
+rl_line_buffer
+ps2_prompt
+rl_reset_terminal
+EOF_Reached
+current_history
+rl_variable_dumper
+_rl_erase_at_end_of_line
+_rl_prev_macro_key
+mregister_table_init
+rl_noninc_forward_search_again
+_rl_insert_typein
+sv_terminal
+make_new_array_variable
+sourcenest
+rl_backward_kill_line
+word_token_alist
+check_identifier
+history_multiline_entries
+make_until_command
+command_connect
+bash_add_history
+get_current_flags
+ttfd_noecho
+_rl_output_character_function
+rl_backward_word
+the_printed_command_size
+unquoted_glob_pattern_p
+reset_shopt_options
+malloc_set_tracefp
+push_var_context
+make_cond_command
+sccs_version
+sh_syntaxtab
+rl_vi_overstrike_delete
+rl_newline
+prog_completes
+programming_error
+rl_delete
+save_pipestatus_array
+substring
+job_exit_signal
+new_var_context
+hash_string
+find_in_path
+_rl_prep_non_filename_text
+unlink_fifo_list
+history_offset
+rl_vi_fword
+history_lines_this_session
+sh_physpath
+rl_vi_match
+job_exit_status
+progcomp_remove
+sh_mktmpfd
+source_searches_cwd
+rl_refresh_line
+set_job_control
+get_word_from_string
+rl_tty_unset_default_bindings
+print_var_value
+map_over
+rl_insert_comment
+line_number_for_err_trap
+set_sigchld_handler
+reinit_special_variables
+fc_execute_file
+unbind_function_def
+rl_insert
+logout_builtin
+print_shift_error
+fifos_pending
+ps0_prompt
+copy_fifo_list
+export_builtin
+open_buffered_stream
+rl_noninc_reverse_search_again
+_rl_nsearch_callback
+rl_vi_redo
+_rl_arg_overflow
+rl_execute_next
+tgetflag
+hup_on_exit
+coproc_list
+reset_signal_handlers
+it_users
+push_args
+strvec_mcreate
+initialize_shell_variables
+set_impossible_sigchld_trap
+skipsubscript
+tempenv_assign_error
+_rl_is_mbchar_matched
+echo_doc
+_rl_arg_callback
+phash_flush
+open_files
+array_from_word_list
+rl_reverse_search_history
+array_copy
+wait_doc
+extract_arithmetic_subst
+yy_input_name
+_rl_find_next_mbchar
+kill_current_pipeline
+eval_builtin
+dircomplete_spelling
+u32toutf16
+_rl_find_prev_mbchar
+discard_pipeline
+rl_skip_csi_sequence
+_rl_dispatch
+rl_vi_yank_to
+find_variable_nameref_for_create
+_rl_revert_all_lines
+convert_var_to_assoc
+sh_realloc
+hist_verify
+internal_wstrmatch
+_rl_term_ei
+find_variable_no_invisible
+maybe_execute_file
+rl_vi_goto_mark
+strvec_strcmp
+restart_job_control
+conf_standard_path
+filter_stringlist
+rl_vi_delete_to
+compspec_copy
+compgen_doc
+_rl_term_pc
+makunbound
+phash_search
+rl_insert_close
+_rl_set_the_line
+this_shell_function
+rl_vi_prev_word
+history_expansion_inhibited
+rl_yank
+tgetent
+print_unwind_protect_tags
+array_remove
+rl_basic_quote_characters
+minus_o_option_value
+sync_buffered_stream
+pwd_builtin
+_rl_find_prev_mbchar_internal
+absolute_program
+rl_vi_change_case
+_rl_vi_domove_callback
+progcomp_dispose
+rl_re_read_init_file
+ttfd_onechar
+run_trap_cleanup
+get_group_array
+rl_erase_empty_line
+decode_prompt_string
+mail_warning
+rl_kill_text
+ifs_is_null
+arith_for_doc
+xtrace_init
+history_get
+static_shell_builtins
+set_current_prompt_level
+make_bare_simple_command
+sh_double_quote
+subshell_argv
+zreset
+current_readline_line_index
+eof_encountered
+umatchlen
+_rl_input_queued
+rl_macro_dumper
+assoc_quote_escapes
+rl_startup_hook
+dot_doc
+_rl_sigcleanup
+read_but_dont_execute
+rl_vi_replace
+phash_create
+rl_linefunc
+source_file
+hash_size
+loop_level
+cdable_vars
+privileged_mode
+_rl_read_mbchar
+ifs_value
+rl_end
+maybe_set_debug_trap
+builtin_usage
+_rl_output_some_chars
+check_signals_and_traps
+sh_cfree
+rl_redisplay_function
+_rl_control_keypad
+_rl_vi_ins_modestr_len
+executable_file
+expand_assignment_string_to_string
+bind_var_to_int
+shell_name
+_rl_keyseq_cxt_dispose
+remove_alias
+set_directory_hook
+rl_vi_search
+all_array_variables
+give_terminal_to
+malloc_watch
+just_one_command
+_rl_argcxt
+trap_saved_exit_value
+array_create_element
+_rl_walphabetic
+wait_for_any_job
+_rl_null_function
+command_error
+allow_null_glob_expansion
+_rl_insert_char
+true_doc
+getcoprocbypid
+assign_array_var_from_word_list
+make_new_assoc_variable
+rl_visible_stats
+rl_list_funmap_names
+_rl_vi_ins_mode_str
+debugging_login_shell
+get_new_window_size
+tgetnum
+sh_mktmpfp
+pipefail_opt
+rl_completion_mode
+with_input_from_stdin
+_rl_allow_pathname_alphabetic_chars
+push_token
+builtin_builtin
+want_pending_command
+rl_free_keymap
+rl_completion_mark_symlink_dirs
+ps1_prompt
+_rl_with_macro_input
+interrupt_state
+sigterm_sighandler
+rl_menu_completion_entry_function
+return_builtin
+_rl_possible_meta_prefixes
+restore_funcarray_state
+display_signal_list
+xtrace_fd
+copy_word_list
+string_list_internal
+rl_copy_keymap
+rl_kill_line
+malloc_bucket_stats
+mregister_alloc
+rl_already_prompted
+compspec_create
+ttsave
+redirection_error
+rl_expand_prompt
+restore_pgrp_pipe
+set_var_attribute
+debug_print_pgrps
+complete_doc
+read_doc
+funmap_program_specific_entry_start
+rl_change_environment
+rl_vi_arg_digit
+rl_add_defun
+dispose_variable
+variable_context
+rl_maybe_unsave_line
+rl_transpose_words
+run_sigchld_trap
+_hs_replace_history_data
+rl_completion_word_break_hook
+rl_undo_command
+strlist_create
+coproc_wclose
+__data_start
+strlist_to_word_list
+rl_vi_overstrike
+make_group_command
+set_minus_o_option
+execute_shell_function
+wait_signal_received
+rl_library_version
+_rl_term_ip
+rl_overwrite_mode
+set_bash_input_fd
+_rl_vi_motion_command
+hash_walk
+clear_hostname_list
+wait_builtin
+rl_terminal_name
+_rl_vi_domove_motion_cleanup
+set_buffered_stream
+strvec_to_word_list
+rl_call_last_kbd_macro
+run_unwind_frame
+dispose_command
+_rl_vi_cmd_mode_str
+clear_fifo
+internal_strmatch
+rl_extend_line_buffer
+extract_colon_unit
+promptvars
+compspec_dispose
+strlist_walk
+kill_doc
+_rl_caught_signal
+sh_notbuiltin
+place_keywords_in_env
+_rl_top_level
+history_word_delimiters
+sh_calloc
+expand_string_assignment
+rl_backward_byte
+rl_message
+rl_read_key
+assoc_quote
+rl_set_signals
+do_redirections
+rl_clear_history
+sh_invalidoptname
+tilde_expansion_preexpansion_hook
+last_procsub_child
+sh_set_lines_and_columns
+_rl_enable_keypad
+extract_command_subst
+_rl_completion_prefix_display_length
+disallow_filename_globbing
+initialize_job_signals
+sh_memalign
+rl_completer_word_break_characters
+rl_unix_word_rubout
+print_timeval
+colon_doc
+timeval_to_cpu
+rl_vi_append_mode
+rl_pending_signal
+exec_argv0
+rl_completion_type
+it_hostnames
+coproc_init
+set_pipestatus_from_exit
+match_pattern_wchar
+_rl_overwrite_char
+kill_pid
+test_builtin
+hist_last_line_added
+rl_tab_insert
+_rl_update_final
+free_pushed_string_input
+adjust_shell_level
+update_export_env_inplace
+sv_ifs
+pop_dollar_vars
+_rl_term_DC
+maybe_set_return_trap
+xtrace_set
+rl_make_keymap
+coproc_closeall
+function_trace_mode
+rl_transpose_chars
+rl_executing_keyseq
+sh_opterr
+_rl_scxt_dispose
+_rl_print_color_indicator
+it_commands
+xparse_dolparen
+restore_original_signals
+_rl_trace
+sh_coproc
+_rl_colored_completion_prefix
+brace_expansion
+expand_words
+rl_vi_subst
+sub_append_string
+ttgetattr
+history_file_version
+rl_menu_complete
+ansicstr
+unbind_nameref
+quote_globbing_chars
+rl_yank_pop
+strescape
+init_yy_io
+do_assignment
+reset_mail_files
+zreadc
+shopt_doc
+dump_po_strings
+running_in_background
+sh_init_login
+shift_doc
+rl_reset_screen_size
+parse_and_execute_cleanup
+rl_char_is_quoted_p
+tilde_expansion_failure_hook
+subshell_exit
+zread
+copy_history_entry
+mlocation_write_table
+getmaxgroups
+reset_terminating_signals
+_rl_echoing_p
+rl_bracketed_paste_begin
+word_list_remove_quoted_nulls
+posix_initialize
+find_variable_last_nameref
+bind_doc
+enable_doc
+rl_named_function
+compopt_builtin
+set_original_signal
+glob_dirscan
+tilde_additional_prefixes
+bash_history_disable
+_rl_any_typein
+subshell_environment
+printf_doc
+history_search_prefix
+dispose_fd_bitmap
+without_job_control
+internal_inform
+get_array_value
+strip_trailing_ifs_whitespace
+rl_backward_char
+_rl_pop_executing_macro
+maybe_call_trap_handler
+shell_start_time
+prompt_string_pointer
+typeset_doc
+rl_vi_yank_arg
+exec_builtin
+forced_interactive
+malloc_trace_at_exit
+phash_insert
+source_uses_path
+indirection_level_string
+list_all_jobs
+enable_builtin
+_IO_stdin_used
+_rl_copy_undo_list
+strvec_len
+_rl_ttyflush
+stream_list
+rl_readline_state
+sh_un_double_quote
+_rl_color_indicator
+rl_free
+rl_do_lowercase_version
+alrmbuf
+asynchronous_notification
+delete_all_contexts
+set_locale_var
+patch_level
+rl_do_undo
+signal_name
+make_funcname_visible
+absolute_pathname
+append_process
+emacs_meta_keymap
+get_all_original_signals
+last_asynchronous_pid
+pcomp_curtxt
+malloc_free_blocks
+assoc_to_word_list
+yychar
+getopts_doc
+it_aliases
+rl_restart_output
+array_variable_name
+local_doc
+print_array_assignment
+rl_pre_input_hook
+history_search_delimiter_chars
+coproc_pidchk
+set_dollar_vars_unchanged
+rl_history_substr_search_forward
+sh_single_quote
+rl_undo_list
+sh_validfd
+_rl_term_backspace
+string_to_rlimtype
+rl_discard_argument
+strvec_mresize
+_rl_init_eightbit
+history_length
+command_substitute
+rl_display_fixed
+maybe_make_restricted
+function_doc
+_rl_get_screen_size
+_rl_sigcleanarg
+err_unboundvar
+it_directories
+sh_badjob
+reset_completer_word_break_chars
+rl_filename_quoting_function
+array_quote_escapes
+unbind_args
+coproc_close
+list_rest_of_args
+_rl_utf8locale
+bash_directory_completion_matches
+expand_arith_string
+rl_get_previous_history
+history_search
+rl_translate_keyseq
+current_readline_prompt
+literal_history
+_mstats
+strsub
+interactive_shell
+while_doc
+eof_encountered_limit
+clean_simple_command
+arith_doc
+rl_backward_char_search
+sh_closepipe
+_rl_colored_stats
+array_assign_list
+errexit_flag
+sh_invalidid
+rl_inhibit_completion
+check_hashed_filenames
+sh_exit
+strlist_append
+sys_error
+dispose_redirects
+rl_set_prompt
+programmable_completions
+_rl_history_preserve_point
+make_command_string
+rl_vi_fetch_history
+unfreeze_jobs_list
+ifs_firstchar
+suspend_doc
+_rl_optimize_typeahead
+dispose_word_desc
+assoc_replace
+save_parser_state
+make_absolute
+current_prompt_string
+array_walk
+rl_key_sequence_length
+make_arith_for_command
+rl_upcase_word
+read_tty_modified
+rl_history_search_forward
+getmaxchild
+_rl_completion_case_map
+bash_tilde_find_word
+sh_badpid
+rl_bind_keyseq_if_unbound_in_map
+_rl_completion_case_fold
+strvec_copy
+_hs_append_history_line
+sh_getopt
+array_to_word_list
+sh_mbsnlen
+assoc_flush
+case_doc
+fsleep
+trap_to_sighandler
+rl_callback_handler_remove
+mapfile_builtin
+_rl_overwrite_rubout
+get_variable_value
+dump_translatable_strings
+wait_sigint_cleanup
+uinttostr
+ansiexpand
+signal_in_progress
+rl_end_kbd_macro
+dispose_words
+rl_instream
+get_shopt_options
+history_search_pos
+compgen_builtin
+assoc_remove
+timeval_to_secs
+dollar_dollar_pid
+rl_dump_macros
+get_dollar_var_value
+rl_end_of_line
+hash_pstats
+rl_vi_insert_mode
+no_line_editing
+rl_vi_search_again
+current_token
+binary_test
+assoc_keys_to_word_list
+set_default_lang
+rl_persistent_signal_handlers
+__libc_csu_init
+readline_internal_char
+need_here_doc
+find_variable_notempenv
+internal_error
+parser_save_alias
+jobs_builtin
+file_isdir
+run_pending_traps
+rl_vi_tilde_expand
+ifs_firstc_len
+_rl_keyseq_cxt_alloc
+compopt_doc
+full_pathname
+setup_ignore_patterns
+rl_clear_visible_line
+list_one_job
+_malloc_ckwatch
+rl_bind_key_in_map
+rl_prefer_env_winsize
+type_builtin
+_rl_to_lower
+match_ignore_case
+pop_scope
+ansic_wshouldquote
+_rl_print_prefix_color
+maybe_append_history
+bash_re_edit
+assoc_dispose
+show_all_var_attributes
+rl_vi_eof_maybe
+_rl_strindex
+rl_add_funmap_entry
+make_default_mailpath
+history_no_expand_chars
+delete_all_jobs
+current_command_subst_pid
+_rl_screenchars
+have_unwind_protects
+sigalrm_seen
+num_fifos
+it_disabled
+rl_vi_insert_beg
+sh_invalidopt
+get_string_value
+_rl_adjust_point
+eval_doc
+bash_history_reinit
+get_original_signal
+rl_vi_yank_pop
+disown_doc
+rl_start_kbd_macro
+strvec_create
+exec_doc
+get_exitstat
+rl_quoted_insert
+rl_ignore_completion_duplicates
+_rl_doing_an_undo
+save_input_line_state
+rl_delete_horizontal_space
+init_job_stats
+mark_modified_vars
+history_reediting
+_rl_tropen
+readline_internal_setup
+valid_array_reference
+current_user
+false_builtin
+cdspelling
+string_list_pos_params
+all_exported_variables
+put_command_name_into_env
+rl_vi_editing_mode
+_rl_term_cr
+_rl_digit_p
+sh_invalidsig
+setup_history_ignore
+rl_mark
+array_insert
+_rl_vi_set_last
+ttnoecho
+bind_builtin
+current_command_number
+dirs_builtin
+false_doc
+enable_history_list
+array_keys_to_word_list
+it_builtins
+command_execution_string
+set_or_show_attributes
+rl_ignore_some_completions_function
+bind_variable_value
+assoc_remove_quoted_nulls
+_rl_bell_preference
+history_total_bytes
+rl_vi_bWord
+rl_done
+current_builtin
+cond_expand_word
+run_return_trap
+posixly_correct
+delete_var
+rl_capitalize_word
+global_variables
+_rl_set_cursor
+it_functions
+find_global_variable
+report_error
+_rl_term_IC
+rl_delete_text
+sh_openpipe
+malloc_flags
+xstrmatch
+print_func_list
+rl_modifying
+debug_print_word_list
+check_bash_input
+unwind_protect_tag_on_stack
+array_dequote
+_malloc_nwatch
+_rl_in_stream
+remove_quoted_escapes
+make_select_command
+_rl_complete_mark_symlink_dirs
+rl_crlf
+sigwinch_received
+ttattr
+set_ppid
+_rl_arg_init
+_rl_ttymsg
+time_to_check_mail
+xpg_echo
+xtrace_print_word_list
+file_iswdir
+error_trace_mode
+it_services
+trap_list
+rl_stuff_char
+list_running_jobs
+let_builtin
+type_doc
+export_doc
+rl_pending_input
+sh_neednumarg
+exec_redirection_undo_list
+progcomp_search
+printable_filename
+sv_history_control
+rl_completion_invoking_key
+sh_getopt_dispose_istate
+rl_yank_nth_arg
+global_command
+_rl_release_sigint
+wlcache
+assoc_to_string
+jobs_m_flag
+pop_stream
+it_signals
+sh_get_home_dir
+rl_redisplay
+rl_vi_change_char
+rl_untranslate_keyseq
+wcsmatch
+cmd_init
+show_func_attributes
+coproc_checkfd
+rl_username_completion_function
+strvec_sort
+mk_msgstr
+_rl_pushed_input_available
+_rl_meta_flag
+ttonechar
+find_alias
+alias_expand
+zreadretry
+rl_on_new_line
+rl_print_last_kbd_macro
+malloc_set_register
+_rl_term_goto
+mlocation_table_init
+rl_vi_fWord
+path_dot_or_dotdot
+bind_array_variable
+ulimit_doc
+rl_character_len
+rl_unbind_function_in_map
+reset_internal_getopt
+remember_on_history
+glob_error_return
+progcomp_flush
+mregister_free
+sh_makepath
+malloc_set_tracefn
+rl_exchange_point_and_mark
+progcomp_insert
+rl_vi_change_to
+dispose_saved_dollar_vars
+initialize_job_control
+history_quotes_inhibit_expansion
+rl_cleanup_after_signal
+autocd
+_rl_complete_show_all
+_rl_redisplay_after_sigwinch
+rl_completion_entry_function
+restore_pipeline
+it_variables
+colon_builtin
+rl_function_dumper
+err_readonly
+rl_set_keymap_from_edit_mode
+xtrace_print_assignment
+rl_get_next_history
+_rl_enable_meta_key
+fc_builtin
+interactive_comments
+rl_on_new_line_with_prompt
+xtrace_fdchk
+rl_readline_name
+run_interrupt_trap
+make_simple_command
+_mtrace_fp
+rl_vi_unix_word_rubout
+file_status
+_rl_compare_chars
+_rl_revert_all_at_newline
+find_variable_nameref
+list_reverse
+rl_editing_mode
+sv_xtracefd
+rl_visible_prompt_length
+_rl_emacs_modestr_len
+string_quote_removal
+bash_license
+rl_attempted_completion_over
+_rl_complete_mark_directories
+nohup_all_jobs
+reading_shell_script
+perform_hostname_completion
+rl_dump_variables
+clear_unwind_protect_list
+jump_to_top_level
+_rl_convert_meta_chars_to_ascii
+any_signals_trapped
+rl_initialize
+xtrace_print_for_command_head
+terminate_current_pipeline
+set_tty_state
+comsub_ignore_return
+rl_unbind_command_in_map
+__bss_start
+xtrace_print_arith_cmd
+u32tochar
+xtrace_print_select_command_head
+unalias_doc
+rl_forward
+array_variable_part
+find_global_variable_noref
+tparam
+_rl_block_sigwinch
+rl_tty_set_echoing
+no_invisible_vars
+_rl_complete_show_unmodified
+setup_async_signals
+show_shell_version
+funcnest_max
+stream_on_stack
+set_current_flags
+tilde_initialize
+it_enabled
+sh_xfree
+bg_builtin
+history_number
+pre_process_line
+rl_ding
+readonly_doc
+_rl_menu_complete_prefix_first
+rl_backward
+list_optarg
+initialize_traps
+history_set_pos
+copy_redirects
+sv_histchars
+umask_builtin
+make_pattern_list
+shopt_builtin
+no_options
+mregister_dump_table
+_rl_trclose
+tteightbit
+builtin_ignoring_errexit
+list_optopt
+delete_all_aliases
+_rl_init_line_state
+if_doc
+test_bracket_doc
+restore_parser_state
+return_catch_flag
+close_pgrp_pipe
+make_array_variable_value
+sh_getopt_alloc_istate
+command_oriented_history
+get_current_user_info
+reap_dead_jobs
+rl_executing_macro
+save_token_state
+pcomp_set_readline_variables
+pwd_doc
+sh_mktmpname
+_rl_find_completion_word
+begin_unwind_frame
+strlist_remove
+release_status
+sv_histsize
+isnetconn
+split_at_delims
+mtrace_alloc
+array_create
+make_builtin_argv
+set_var_read_only
+array_unshift_element
+initialize_bashopts
+rl_restore_prompt
+_rl_emacs_mode_str
+history_lines_written_to_file
+execute_command_internal
+terminating_signal
+time_doc
+getcoprocbyname
+initialize_bash_input
+umask_doc
+rl_get_keymap_name
+make_subshell_command
+cd_doc
+rl_point
+rl_clear_message
+_rl_screenheight
+close_new_fifos
+u32toutf8
+strlist_prefix_suffix
+_rl_history_saved_point
+sv_globignore
+find_reserved_word
+sv_tz
+find_token_in_alist
+last_history_line
+_rl_term_dc
+parse_and_execute
+print_var_list
+_rl_dispatch_subseq
+_rl_qsort_string_compare
+_rl_screenwidth
+readarray_doc
+rl_make_bare_keymap
+ansic_quote
+array_to_argv
+read_from_stdin
+rl_prep_term_function
+gnu_error_format
+sh_chkwrite
+maybe_save_shell_history
+strvec_flush
+history_comment_char
+ttsetattr
+make_here_document
+_rl_signal_handler
+coproc_dispose
+rl_save_state
+history_doc
+_rl_disable_tty_signals
+xtrace_print_cond_term
+get_current_options
+hashing_enabled
+_rl_vi_initialize_line
+ttfd_nocanon
+_rl_vi_redoing
+rl_variable_value
+clear_fifo_list
+rl_completion_found_quote
+parser_remaining_input
+save_pgrp_pipe
+dont_save_function_defs
+check_signals
+_rl_abort_internal
+builtin_address_internal
+coproc_rclose
+check_selfref
+fc_doc
+_rl_get_char_len
+ignore_signal
+shift_builtin
+strvec_resize
+rl_invoking_keyseqs
+rl_filename_quote_characters
+get_random_number
+bash_history_enable
+make_case_command
+nameref_invalid_value
+rl_arrow_keys
+evalexp
+array_keys
+_rl_vis_botlin
+polite_directory_format
+dirs_doc
+rl_set_keyboard_input_timeout
+declare_builtin
+executing
+fd_is_bash_input
+copy_redirect
+free_trap_strings
+valid_nameref_value
+_rl_enable_bracketed_paste
+_rl_search_getchar
+invalidate_cached_quoted_dollar_at
+set_signal_hard_ignored
+rl_prep_terminal
+echo_input_at_read
+move_to_high_fd
+strlist_dispose
+make_arith_command
+_rl_page_completions
+_rl_completion_columns
+noglob_dot_filenames
+setifs
+stupidly_hack_special_variables
+shell_function_defs
+_rl_isearch_callback
+show_var_attributes
+_rl_reset_argument
+match_pattern_char
+clear_shell_input_line
+this_shell_builtin
+load_history
+check_add_history
+continuing
+rl_redraw_prompt_last_line
+stdin_redirects
+fg_builtin
+print_assoc_assignment
+subst_assign_varlist
+_rl_possible_control_prefixes
+termsig_handler
+mlocation_dump_table
+force_fignore
+exit_shell
+sh_badopt
+sv_hostfile
+mtrace_free
+rl_vi_next_word
+array_to_string
+indirection_level
+rl_vi_rubout
+hash_bucket
+last_command_subst_pid
+strlist_sort
+save_pipeline
+last_shell_builtin
+mbstrlen
+_rl_lowercase_p
+it_exports
+_rl_disable_meta_key
+rl_event_hook
+continue_doc
+_rl_vi_last_command
+rl_get_keymap_by_name
+parse_and_execute_level
+strip_trailing
+initialize_itemlist
+extended_quote
+_rl_put_indicator
+is_directory
+_rl_char_value
+loptend
+dispose_used_env_vars
+rl_char_search
+mapfile_doc
+assoc_dequote
+var_attribute_string
+copy_word
+test_unop
+rl_beg_of_line
+_rl_term_clrpag
+strvec_remove
+parser_expanding_alias
+array_needs_making
+it_files
+parse_command
+terminal_pgrp
+check_binary_file
+rl_vi_undo
+_rl_replace_text
+run_unwind_protects
+rl_clear_signals
+legal_number
+_rl_pure_alphabetic
+sh_setlinebuf
+make_word_from_token
+it_stopped
+reset_parser
+fprint_malloc_stats
+history_subst_char
+brace_expand
+char_is_quoted
+localeexpand
+_rl_saved_line_for_history
+from_return_trap
+printf_builtin
+force_append_history
+unset_sigwinch_handler
+itrace
+remember_args
+sigterm_received
+_rl_callback_data_dispose
+set_bashopts
+progcomp_create
+expand_compound_array_assignment
+rl_vi_first_print
+tt_seteightbit
+rl_replace_line
+coproc_doc
+set_current_options
+sh_wrerror
+init_mail_dates
+run_exit_trap
+tgetstr
+rl_kill_full_line
+getopts_builtin
+dispose_word
+test_binop
+sh_contains_shell_metas
+_malloc_block_signals
+rl_directory_rewrite_hook
+top_level_cleanup
+rl_vi_delete
+dispose_var_context
+current_host_name
+dispose_cond_node
+_rl_reset_prompt
+rl_executing_keymap
+this_command_name
+rl_catch_sigwinch
+rl_vi_append_eol
+_rl_term_clreol
+rl_rubout_or_delete
+locale_utf8locale
+coproc_unsetvars
+sh_restricted
+rl_vi_back_to_indent
+here_doc_first_line
+make_word_flags
+end_job_control
+_imalloc_fopen
+rl_vi_insertion_mode
+unbind_array_element
+_rl_echo_control_chars
+bashline_set_event_hook
+_rl_rubout_char
+assoc_modcase
+signal_is_hard_ignored
+set_itemlist_dirty
+strlist_from_word_list
+it_groups
+read_builtin
+get_directory_stack
+rl_arg_sign
+list_opttype
+decode_signal
+noclobber
+user_command_matches
+assign_array_var_from_string
+history_get_time
+yylval
+mitos
+input_avail
+do_assignment_no_expand
+rl_filename_stat_hook
+chkexport
+_rl_color_ext_list
+subshell_argc
+expand_string_unsplit
+uwp_init
+bash_brace_completion
+history_arg_extract
+sv_locale
+rl_abort
+set_dirstack_element
+_rl_restore_tty_signals
+zsyncfd
+running_under_emacs
+pushd_doc
+bind_global_variable
+all_variables_matching_prefix
+sh_optarg
+_getenv
+it_setopts
+rl_possible_completions
+mbsmbchar
+_rl_errmsg
+wait_intr_buf
+tvlist_ind
+rl_filename_dequoting_function
+_rl_keyseq_timeout
+evalstring
+rl_filename_completion_desired
+err_badarraysub
+execute_command
+bash_delete_last_history
+same_file
+test_doc
+make_local_variable
+assign_compound_array_list
+check_jobs_at_exit
+_rl_move_vert
+read_octal
+pidstat_table
+sh_valloc
+delete_all_variables
+_rl_quit_char
+assigning_in_environment
+rl_dispatching
+trace_malloc_stats
+unclosed_pair
+unalias_builtin
+progcomp_walk
+set_lang
+rl_insert_completions
+_malloc_trace_buckets
+ttcbreak
+get_job_spec
+skip_to_histexp
+throw_to_top_level
+setup_exec_ignore
+describe_command
+assoc_reference
+extract_array_assignment_list
+rl_end_of_history
+sourcelevel
+source_doc
+make_redirection
+sort_variables
+sh_mkdoublequoted
+rl_explicit_arg
+get_job_by_pid
+tputs_baud_rate
+difftimeval
+strvec_dispose
+_rl_callback_data_alloc
+set_dollar_vars_changed
+hangup_all_jobs
+find_flag
+executing_list
+should_suppress_fork
+ignore_tty_job_signals
+uconvert
+evalnest
+verbose_flag
+glob_char_p
+push_dollar_vars
+unbound_vars_is_error
+rl_beginning_of_history
+sh_unset_nodelay_mode
+check_window_size
+remove_history
+bash_clear_history
+pipeline_pgrp
+other_token_alist
+rl_readline_version
+bash_input_fd_changed
+initialize_aliases
+print_var_function
+executing_command_builtin
+bash_readline_initialized
+sh_needarg
+hist_last_line_pushed
+have_devfd
+unset_doc
+pushd_builtin
+sv_ignoreeof
+rl_bind_key_if_unbound
+make_for_command
+history_tokenize
+file_error
+rl_copy_region_to_kill
+get_alias_value
+rl_dump_functions
+no_args
+de_backslash
+rl_vi_char_search
+original_pgrp
+xtrace_print_case_command_head
+initialize_flags
+rl_restore_state
+rl_line_buffer_len
+history_expand
+echo_command_at_execute
+_rl_vi_done_inserting
+list_length
+_rl_bind_stty_chars
+vi_movement_keymap
+rl_unbind_key
+_rl_kscxt
+alias_expand_all
+rl_deprep_term_function
+sh_free
+malloc_trace
+remove_unwind_protect
+array_flush
+number_of_args
+expanding_redir
+delete_job
+rl_save_prompt
+emacs_ctlx_keymap
+rl_get_keymap
+_rl_copy_undo_entry
+trap_builtin
+help_builtin
+get_job_by_name
+rl_bind_key_if_unbound_in_map
+sh_ttyerror
+unstifle_history
+optflags
+command_doc
+_rl_set_mark_at_pos
+debugging_mode
+bash_servicename_completion_function
+rl_kill_word
+tilde_additional_suffixes
+sh_xrealloc
+bashline_reset_event_hook
+rl_copy_forward_word
+rl_push_macro_input
+_rl_free_saved_history_line
+_rl_arg_dispatch
+restore_input_line_state
+the_current_maintainer
+rl_bind_keyseq_in_map
+rl_end_undo_group
+run_error_trap
+get_hostname_list
+extended_glob
+sv_path
+coproc_alloc
+print_simple_command
+restore_token_state
+malloc_trace_bin
+make_cond_node
+ansic_shouldquote
+make_word_list
+spname
+get_tty_state
+conditional_doc
+legal_identifier
+rl_callback_read_char
+variable_help_doc
+stop_making_children
+rl_backward_menu_complete
+wait_for
+new_fd_bitmap
+rl_catch_signals
+the_current_working_directory
+stop_pipeline
+start_pipeline
+assoc_subrange
+sv_histignore
+history_expansion_char
+_rl_vi_textmod_command
+extract_process_subst
+fd_to_buffered_stream
+rl_delete_or_show_completions
+maybe_add_history
+it_shopts
+last_command_exit_value
+array_slice
+history_write_timestamps
+all_shell_variables
+rl_downcase_word
+check_unbind_variable
+sh_canonpath
+rl_invoking_keyseqs_in_map
+getopts_reset
+executable_or_directory
+history_builtin
+_rl_enable_meta
+shell_pgrp
+parse_string_to_word_list
+get_group_list
+rl_display_match_list
+find_function
+strlist_merge
+bash_dequote_text
+rl_noninc_reverse_search
+unary_test
+rl_numeric_arg
+history_delimiting_chars
+array_subrange
+all_visible_variables
+_rl_reset_completion_state
+_rl_term_up
+coproc_fdclose
+rl_maybe_save_line
+rl_copy_text
+inherit_errexit
+rl_universal_argument
+sh_getopt_restore_istate
+prog_completion_enabled
+rl_get_keymap_name_from_edit_mode
+_rl_forward_char_internal
+pcomp_set_compspec_options
+_rl_term_ic
+complete_fullquote
+_rl_iscxt
+_rl_out_stream
+rl_basic_word_break_characters
+_rl_dispatch_callback
+progcomp_size
+make_child
+startup_state
+rl_vi_set_mark
+bash_groupname_completion_function
+_rl_savestring
+strlist_copy
+sh_notfound
+zreadcintr
+all_shell_functions
+reset_shell_flags
+replace_history_entry
+_rl_term_im
+make_local_assoc_variable
+coproc_reap
+default_tty_job_signals
+_rl_enable_paren_matching
+malloc_register
+shell_execve
+start_job
+signal_is_ignored
+rl_insert_mode
+xmbsrtowcs
+num_shell_builtins
+cd_builtin
+popd_builtin
+tt_setnoecho
+global_error_list
+with_input_from_buffered_stream
+stdin_redir
+sh_malloc
+rl_maybe_replace_line
+rl_completion_suppress_append
+ttfd_eightbit
+wait_for_single_pid
+free_buffered_stream
+sh_invalidnum
+history_lines_read_from_file
+_rl_vi_reset_last
+ifs_is_set
+mregister_describe_mem
+initialize_terminating_signals
+assign_in_env
+history_base
+dist_version
+bind_assoc_variable
+map_over_funcs
+connect_async_list
+sh_readonly
+merge_temporary_env
+extglob_pattern_p
+fnx_fromfs
+bash_delete_histent
+zreadn
+find_variable_nameref_for_assignment
+it_bindings
+sh_getopt_restore_state
+unlink_fifo
+_rl_match_hidden_files
+_rl_callback_func
+restore_default_signal
+bash_default_completion
+rl_stop_output
+parser_restore_alias
+restore_pipestatus_array
+rl_resize_terminal
+_rl_clear_to_eol
+vi_insertion_keymap
+expand_aliases
+add_alias
+_rl_isearch_terminators
+kill_builtin
+rl_set_paren_blink_timeout
+line_number_base
+dispose_exec_redirects
+dequote_string
+shopt_listopt
+discard_unwind_frame
+_rl_undo_group_level
+_rl_mark_modified_lines
+rl_history_substr_search_backward
+GLIBC_2.2.5
+GLIBC_2.11
+GLIBC_2.14
+GLIBC_2.8
+GLIBC_2.15
+GLIBC_2.4
+GLIBC_2.3.4
+GLIBC_2.3
+=yM/
+)~=Hc
+AVAUI
+ATUH
+=Tx/
+[]A\A]A^H
+=>w/
+[]A\A]A^
+AWAVAUATUSH
+D$81
+|$(1
+|$ 1
+t$(uC
+l$ tF
+=ju/
+|$ L
+L$0H
+L$8dH3
+H[]A\A]A^A_
+[]A\A]A^A_
+AVAUATI
+<	v%
+=/C/
+8[]A\A]A^A_
+=A@/
+<-u5H
+ATSH
+[A\]
+ATSH
+0[A\]
+<-u*H
+<su3H
+<hu!H
+<su3H
+<uu!H
+/bin/sh
+/bin/sh
+ATSH
+0[A\]
+=;f8
+=qe8
+ATUSH
+[]A\A]
+[]A\A]
+=B</
+=%$/
+={b8
+5~	/
+=r	/
+=8	/
+=	]8
+AWAVAUATUSH
+=V	/
+([]A\A]A^A_
+ffff.
+P0tyH
+[]A\H
+AUATUSH
+= W8
+=m3/
+[]A\A]
+t#Hc
+ffff.
+==T8
+[]A\A]
+fff.
+=%S8
+ffff.
+ffff.
+=7R8
+=|Q8
+=JQ8
+ffff.
+fffff.
+fffff.
+ffff.
+=*O8
+t=ATI
+@:.u
+[]A\
+=pK8
+ uBH
+ffff.
+AVAUATUSH
+HcL$
+HcL$
+HcD$
+dH34%(
+[]A\A]A^A_
+HcL$
+HcD$
+=qk.
+Hc=3k.
+l$0L
+t	D88
+AWAVA
+AUATUSH
+[]A\A]A^A_
+=?88
+~3Hc
+=S78
+[]A\A]A^A_
+[]A\A]A^A_
+AUATUSH
+\uqE
+=B	/
+[]A\A]A^
+[]A\A]A^
+[]A\A]A^
+AWAVAUATUS
+D$Hf
+l(@Ic
+D$ I
+D$@H
+h[]A\A]A^A_
+l(@Ic
+D$0D
+L$(D
+\$ D
+L$(L
+L$ E
+\$(D
+L$ I
+\$(D
+L$ E
+D$0D
+\$(I
+L$ Lc
+D$0C
+L$(D
+\$ D
+L$(L
+\$ E
+T$(D
+\$ I
+t&Ic
+|#D)
+l(@Ic
+l$0D
+\$ E
+D$(D
+\$ I
+L$XE1
+H=pNq
+D$8D
+t$8Hc
+\$ L
+l$XD
+\$ H
+|$8H
+|$8pNq
+\$ E
+\$ I
+t$8Hc
+\$ L
+l$XD
+\$ H
+|$8H
+HcT$
+l$0A
+HcT$
+@u2H
+l$0A
+\$ E
+L$(D
+\$ I
+\$ A
+|$HH
+[]A\A]A^A_
+\$ E
+\$ I
+t$X1
+\$ H
+D$XH
+l$8L
+L$H1
+t$\1
+l$0D
+L$ E
+\$(D
+L$ I
+L$(D
+\$ D
+D$(D
+D$(D
+l(@Ic
+L$ D
+t$OIc
+\$ E1
+H=pNq
+D$8D
+D$XH
+l$8H
+L$\1
+D$XD
+T$$E
+L$@E1
+\$ A
+L$XA
+\$ H
+L$XE1
+\$ H
+\$ L
+D$(D
+D$(D
+D$8D: 
+L$XE1
+H=pNq
+D$8D
+\$ I
+D$(D
+\$ L
+AUATUSH
+L$0D
+<$'t
+D$0H
+X[]A\A]A^A_
+D;|$
+D;|$
+D;|$
+D$(H
+L$HD
+H=pNq
+D$ D
+t$ Ic
+L$HH
+|$ H
+D9|$
+|$ pNq
+t$ Ic
+L$HH
+|$ H
+D$(H
+L$H1
+H=pNq
+D$ D
+t$ Ic
+L$HH
+|$ H
+D$(E
+|$8H
+[]A\A]A^A_
+L$8L
+D$LH
+|$ 1
+t$LH
+D$HE
+D$(D
+H=pNq
+D$ D
+D$HH
+|$ H
+L$L1
+D$LH
+D$HH
+D$(D
+D$(E
+D$(H
+t$H1
+D$<H
+D$ H
+D$(H
+L$HD
+H=pNq
+D$ D
+AUE1
+ATUSH
+H=pNq
+HcD$
+([]A\A]
+HcD$
+)HcD$
+HcD$
+AWAVAUATUSH
+[]A\A]A^A_
+H=pNq
+,(Hc
+T$@1
+L$@E1
+H=pNq
+4(Hc
+T$@M
+T$0D
+D$(L
+\$8D
+D$(H
+T$0D
+"t	E
+L$@E1
+H=pNq
+D$@L
+t$D1
+l$DH
+|$@M
+T$(D
+D$8D
+D$8H
+T$(A
+L$@A
+H=pNq
+([Ic
+l$@D
+H=pNq
+t$@M
+L$@E1
+t$HL
+D$HHc
+D$$D	
+D$$D	
+D:>Mc
+L$@A
+&u#H
+|u#H
+;u#H
+ t	A
+|?D)
+L$@A
+H=pNq
+D$@H
+L$DH
+T$8D
+T$8HcL$(u
+|$H1
+T$H1
+T$H1
+>tkH
+ATUSH
+[]A\
+[]A\
+[]A\
+8=tq
+AWAVAUATUSH
+D$PI9
+tBM9
+D$/L
+D$ H
+D$PI9
+[]A\A]A^A_
+|$(Hc
+53{.
+=|x.
+D$ H
+=Tx.
+D$/E1
+l$<D
+=	x.
+=yw.
+D$ H
+=Tw.
+5?w.
+D$/D
+Hc\$8H
+Hc\$8
+Hc\$81
+=Tv.
+=(v.
+=Fu.
+=Tt.
+=!t.
+=zs.
+=%s.
+=rr.
+=8r.
+=pq.
+=Dq.
+=eo.
+=9o.
+H!D$
+H!D$HH!D$@1
+T$@H
+H!D$
+H!D$
+=Dg.
+=Vf.
+=%f.
+A	D$
+=\_.
+=+_.
+H!D$
+H!D$
+H!D$
+Hc\$81
+Hc\$8
+Hc\$8H
+AWAVAUATUS
+[]A\A]A^A_
+([]A\A]A^A_
+C`u:H
+fff.
+=&V.
+fff.
+=}T.
+[]A\
+fffff.
+@AVI
+AUATI
+|$0E
+|$0A
+5TQ.
+[]A\A]A^A_
+<+t`<-tD
+0<	wm
+0<	v
+~8Ic
+t3H9
+<	u\H
+ffff.
+0<	w
+ffff.
+ATUH
+ uLH
+[]A\
+[]A\
+fff.
+0<	wJH
+	w8H
+u(<$t$
+ffff.
+[ugE
+[]A\
+AUATA
+[]A\A]
+[]A\A]
+fffff.
+ffff.
+ATUH
+~&Lc
+fffff.
+ATUSH
+[]A\
+<~tw
+$.Hc
+te<:taHc
+ffffff.
+AVAUATUH
+t~<"H
+t!<\th<'td<"f
+[]A\A]A^
+[]A\A]A^
+ffffff.
+?~tb
+t@9=
+[]A\
+=F>.
+5l=.
+=P=.
+fff.
+/bin:/usH
+/sbin:/eH
+tc:/usr/H
+r/bin:/sH
+bin:/usrH
+@(etc
+ffff.
+AUATUH
+dH3<%(
+[]A\A]A^
+fffff.
+ffff.
+ffffff.
+[]A\
+[]A\A]
+fff.
+[]A\A]
+AWAVE1
+AUE1
+ATUS1
+<	tz< tv1
+[]A\A]A^A_
+[]A\A]A^A_
+[]A\A]
+fff.
+[]A\
+fff.
+[]A\
+fff.
+ffffff.
+ffffff.
+[]A\A]
+fff.
+ffffff.
+AWAVAUATUSH
+t$,A
+|$ 1
+D$(I
+D$ H
+8[]A\A]A^A_
+[]A\A]A^A_1
+t$,H
+L$ H
+[]A\A]A^
+[]A\A]A^
+[]A\A]A^
+[]A\A]A^
+fffff.
+[]A\A]A^
+[]A\
+ATUS
+%Hz7
+[]A\
+=J9.
+;=H9.
+=09.
+ffffff.
+AVAUATUSH
+D$81
+t$HH
+T$PH
+L$XL
+D$`H
+D$@L
+t[<%H
+Hc=,8.
+='8.
+D$8dH3
+p[]A\A]A^
+dt@A
+|$ A
+[]A\
+ffff.
+ffffff.
+fffff.
+=*5.
+ffffff.
+=f3.
+fff.
+ATE1
+[]A\
+<-t%
+[]A\
+ffff.
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+[]A\
+ffff.
+-Y*.
+[]A\
+[]A\
+[]A\H
+ffff.
+AVAUATUSH
+D$(1
+|$(dH3<%(
+8[]A\A]A^A_
+-[(.
+tRMc
+}6Hc
+ffffff.
+=)&.
+[]A\
+ATUH
+5A$.
+[]A\H
+=,$.
+=|".
+ffff.
+ffffff.
+[]A\H
+ffffff.
+5S .
+[]A\A]A^H
+ffff.
+fffff.
+fffff.
+ATUSH
+[]A\
+fff.
+fff.
+AVAUATU
+%R|-
+[]A\A]A^A_
+[]A\A]A^A_
+fffff.
+fffff.
+[]A\
+AUATUSH
+[]A\A]
+[]A\A]
+fffff.
+fffff.
+fffff.
+AUATU
+D$(1
+gfffffffL
+gfffffff
+t$(dH34%(
+8[]A\A]
+ffffff.
+ATUH
+=XH7
+[]A\A]
+AWAVAUATUSH
+[]A\A]A^A_
+AUATU
+[]A\A]A^A_
+[]A\H
+fffff.
+ffffff.
+51b-
+ffff.
+ATUSH
+[]A\
+@(f.
+[]A\
+fffff.
+AWAVI
+ATUSH
+[]A\A]A^A_
+=u/7
+-A/7
+5R.7
+,$Hc
+AWAVA
+AUATI
+l$ H
+D$ H
+D$(H
+5 V-
+L$8D	
+L$ u
+=y(7
+X[]A\A]A^A_
+[]A\A]A^A_
+T$ E
+D$0H
+5pQ-
+[]A\A]A^A_
+L$ H
+>cuBA
+D$<H
+T$0H
+T$0D
+D$<tm
+D$<H
+D$<M
+T$0D
+T$0D
+D$0H
+T$(H
+T$(D
+=@"7
+D$0H
+T$(H
+T$(D
+D$0H
+t$ H
+=~!7
+|$ 1
+9D$ 
+|$0E
+t$LL
+AVAUATUSH
+[]A\A]A^A_
+D$>H
+L;0t
+D$8t
+=\Q7
+D$ H
+|$ H
+D$PH
+=KL7
+D$ H
+t$ 1
+l$8L
+|$@M
+l$8L
+|$@H
+5VI7
+D$HD
+l$8L
+T$@E
+\$8A
+L$ D
+\$8D
+L$ A
+t$ 1
+HcD$
+l$`L
+|$XH
+D$xH
+l$@E1
+t$8D
+\$ D
+D9d$@
+~,H;T$x
+|$p1
+D$PH
+l$`L
+D$dH
+l$`L
+|$Xt
+l$`L
+l$`L
+l$`L
+ATUH
+A\A]A^
+fff.
+AWE1
+AUATA
+D$ 1
+[]A\A]A^A_
+t$,E1
+t$,A
+ATUSH
+t$ 1
+[]A\A]A^A_
+AWAVAUATUSH
+L$(L
+D$ dH
+T$tH
+T$xH
+T$|H
+[]A\A]A^A_
+D$|L
+D$@H
+D$`H
+D$DH
+D$HH
+D$X)
+D$@H
+L$0H
+\$8L
+D$DH
+L$HH
+D$hI
+D$dH
+L$XH
+D$`H
+L$PH
+L$lH
+fffff.
+AVAUATUSH
+L$HD
+D$DD
+t$@H
+|$@E
+T$@H
+D$0L
+[]A\A]A^A_
+t$81
+\$@E
+D$HH
+D$@E
+|$D1
+=o!7
+\$ H
+|$(L
+AUATE
+T$pH
+T$pA
+fffff.
+ffffff.
+AWAVA
+t$ 1
+HcD$
+HcL$
+[]A\A]A^A_
+HcL$
+</tQH
+</u@H
+<.uAH
+gfff
+gfff
+gfffffffH
+gfffffffH
+</urH
+AUATSH
+[A\A]]
+AUATSH
+[A\A]]
+dH34%(
+<Iu9H
+<Fu*H
+@ H;E
+ATSH
+@[A\]
+ATSH
+0[A\]
+ATSH
+0[A\]
+ATSH
+%^$-
+D$ I
+D$ H
+@ H;E
+@ H;E
+0[A\]
+ATSH
+ [A\]
+ATSH
+<=t(H
+ [A\]
+AVAUATSH
+txIc
+tUIc
+ [A\A]A^]
+<(u*
+AUATSH
+t.Hc
+tUHc
+[A\A]]
+ATSH
+u"Hc
+[A\]
+<Su(
+<Lu'H
+<.uy
+[]A\
+fff.
+ATE1
+[]A\H
+[]A\
+E(uu
+E [H
+AUATUSH
+[]A\A]A^
+[]A\A]A^
+|$ H
+ATUH
+[]A\
+fff.
+[]A\
+ffff.
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+=D-6
+=2-6
+ffff.
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+ffffff.
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+ffff.
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+T$@H
+L$HL
+D$PL
+L$Xt:
+)D$`
+)L$p
+D$ H
+[]A\
+fffff.
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+fffff.
+ffff.
+ATUSH
+AUE1
+([]A\A]
+AWAVAUATUSH
+D$ H
+D$0H
+D$ H
+D$0H
+D$(H
+|$<]
+|$<]
+X[]A\A]A^A_
+X[]A\A]A^A_
+|$<]H
+D$HH
+-{D,
+%}D,
+D$ H
+D$0H
+D$(H
+D$<]
+L$H1
+XtJI
+&u7@
+ u#H
+fffff.
+PPHc
+AWAVAUATUSH
+[]A\A]A^A_
+-m:,
+%n:,
+5@9,
+-o8,
+%p8,
+5Q8,
+=,8,
+t.x3H
+AWAVI
+AUATUSH
+[]A\A]A^A_
+t;<	uYI
+ATUS
+AWAVAUATUSH
+-w0,
+[]A\A]A^A_
+t	Hc
+t5Hc
+=S',
+=a&,
+ffffff.
+[]A\A]
+}.Hc
+ATE1
+t09Y
+[]A\A]A^
+D9%]#,
+t(9x
+tAHc
+ffff.
+5q!,
+ffff.
+AUATUSJ
+,$I9
+[]A\A]A^
+AWAVA
+AUATUH
+A9D$
+8[]A\A]A^A_
+D$(H
+A9D$
+[]A\A]A^A_
+AVAUA
+[]A\A]A^
+fff.
+AWAVAUATUS
+[]A\A]A^A_
+ffff.
+AWAVAUATUSH
+[]A\A]A^A_
+fff.
+ffff.
+ATE1
+[]A\A]
+AVLc
+uEHc[
+[]A\A]A^
+[]A\A]A^
+fff.
+[]A\A]
+ffff.
+t.;=
+ffff.
+ATUS
+AUATU
+[]A\A]
+tn;=d
+[]A\A]
+HcT$
+AVE1
+AUATUSH
+D$(=
+8[]A\A]A^A_
+|$,Hc
+8[]A\A]A^A_
+|$,H
+|$,H
+[]A\1
+[]A\
+fff.
+ffffff.
+Hc5z
+fffff.
+AWAVI
+ATUSH
+u/;=
+tgLc
+[]A\A]A^A_
+Lc%_
+AVAUATU
+[]A\A]A^
+[]A\A]A^
+ffff.
+[]A\
+[]A\
+5*w,
+fffff.
+5+v,
+ATUS
+[]A\
+ffff.
+5.s,
+AWAVA
+ATMc
+u#D95
+[]A\A]A^A_
+=)S,
+=9P,
+5Qy,
+55y,
+AWAVAUATU
+=vN,
+=qf,
+4$Ic
+=ac,
+= b,
+[]A\A]A^A_
+<unknownH
+t\A9
+[]A\
+=1],
+ATUSH
+[]A\
+ffffff.
+fff.
+AUATI
+<@t2<*u6
+[]A\A]
+[]A\A]
+AUATUH
+D$(1
+L$(dH3
+8[]A\A]
+AWAVA
+AUATUH
+=7i,
+tEE1
+[]A\A]A^A_
+=,Q,
+[]A\A]A^A_
+[]A\A]A^A_
+=1f,
+AUATUSH
+D$X1
+t$ H
+T$(H
+D$(A
+T$ H
+|$<H
+t$<H
+\$(D
+L$XdH3
+h[]A\A]A^A_
+T$ H
+L$@1
+\$@L)
+\$@A
+<'tc
+L$P1
+l$PH
+ffffff.
+0<	v>
+ffff.
+AVAUI
+ATUSH
+x[]A\A]A^A_
+|$`1
+t$hH
+|$XL
+D$hH
+D$0H
+D$XH
+L$,D
+=G`,
+(u0E
+ED$,
+=hH,
+d$HD
+l$@H
+D$ H
+L$0H
+l$@M
+d$HH
+x[]A\A]A^A_
+Hc<$Lc|$
+=qE,
+|$0H
+D$ H
+H;D$8H
+L$0H
+ffff.
+fff.
+=4-,
+=x,,
+=D,,
+=t+,
+=@+,
+@t,H
+ t,H
+=|*,
+=K*,
+@t)H
+=V),
+=(),
+ t)H
+=j(,
+=<(,
+AVAUATUH
+uYE1
+Ic<$
+,$Mc
+[]A\A]A^
+Ic<$H
+8(t%
+AWAVI
+AUATUH
+L$ H
+t$0dH
+|$x1
+L$,H
+D$,E1
+tDE1
+L$`L
+D$ D:8
+L$`L
+|$`Hc
+t$xdH34%(
+[]A\A]A^A_
+HcT$
+L$HD
+L$DL
+D$8D
+L$DH
+L$,L
+L$ H
+\$\H
+t$\H
++T$(
+HcT$(L
+L$HD
+L$DL
+D$8D
+L$DH
+T$,H
+\$\E1
+L$`L
+L$`L
+HcT$@L
+L$HD
+L$DL
+D$8D
+L$DH
+\$@D
+L$,H
+T$ L
+\$\H
+L$,H
+\$\E1
+<'tA
+l$pH)
+D$0HcT$\L
+Hc0H
+HcD$\A
+AWAVA
+AULc
+D$H1
+<{t	@
+|$,Ic
+D$0L
+L$0H
+D$0L
+L$0D
+<'tB
+\$HdH3
+X[]A\A]A^A_
+D$@L
+L$@H
+t$,A
+fff.
+AVAUATUH
+([]A\A]A^A_
+AVAUI
+D$X1
+d$$t
+L$@1
+|$@H)
+|$XdH3<%(
+h[]A\A]A^A_
+T$ H
+D$@H
+L$@1
+D$@H
+L$@1
+D$(H
+\$<Hc
+<'tA
+D$PH
+L$P1
+L$ H
+AWE1
+AVE1
+D$(1
+tEE1
+L$ 1
+|$ H
+|$(dH3<%(
+8[]A\A]A^A_
+D$ H
+L$ 1
+fff.
+AUE1
+t$(H
+D$X1
+\$ D
+d$4Lc
+D$(H
+\$XdH3
+h[]A\A]A^A_
+t*E1
+T$ H
+L$P1
+|$PL)
+|$PA
+(`Lc
+l$LD
+t$L1
+D$8D
+t Hc
+HcT$LLc
+l$LLc
+T$4H
+t$LL
+ATUH
+AWAVAUI
+ATU1
+~/Hc
+~tHc
+dH3<%(
+[]A\A]A^A_
+AVAUATI
+T$ Hc
+D$x1
+?uTE
+D$\A
+t$\L
+|$\Ic
+|$xdH3<%(
+[]A\A]A^A_
+L$`1
+\$`H)
+\$`E1
+L$`1
+T$(H
+\$`H)
+T$(H
+\$`Ic
+<'tX
+tT<\
+T$HD
+L$0L
+L$0D
+T$<D
+L$@H
+D$\A
+T$@D
+T$<L
+D$(D
+T$<H
+L$0Hc
+D$\A
+D$Q(A
+L$p1
+\$pH)
+\$pA
+D$\A
+D$\A
+L$p1
+\$pH)
+\$pA
+T$0L
+D$(H
+t$\A
+L$p1
+\$pH)
+\$pA
+fff.
+AWAVLc
+AUATA
+D$H1
+`trH
+T$HdH3
+X[]A\A]A^A_
+L$01
+\$$D
+D$ D
+D$ D
+\$$H
+\$$D
+D$ D
+D$ D
+L$01
+\$$D
+D$ D
+D$ D
+\$$H
+D$@L
+L$@L)
+\$$D
+D$ D
+D$ D
+\$$H
+AWE1
+AVAUATA
+D$(1
+5O$,
+tDA9
+|$(dH3<%(
+8[]A\A]A^A_
+5J#,
+|$ L
+L$ H)
+~zHc
+D$ H
+L$ 1
+D$ L
+L$ H)
+5C ,
+AUATE1
+D$H1
+D$ D
+D$ D
+E:.t}A
+L$(D
+D$$D
+T$ L
+T$ D
+D$$H
+t$HdH34%(
+X[]A\A]A^A_
+L$01
+D$ D
+d$0H)
+D$ H
+D$ D
+l$@H)
+D$ H
+D$ D
+l$0H)
+D$ H
+AWAVAUATUSH
+L$$H
+t$LD
+D$ L
+L$@H
+L$8dH
+L$X1
+D$0Lc
+L$P1
+|$PA
+L$0Ic
+D$0Mc
+D$ H
+D$KH
+L$,H
+D9t$$
+9\$$
+MD$ 
+L$$9
+D$@H
+D$@H
+L$XdH3
+h[]A\A]A^A_
+D;t$$~
+D$L9D$$
+HcD$$H
+L$ < 
+|$0H
+AWAVAUATI
+([]A\A]A^A_
+[]A\A]A^A_
+AUATI
+[A\A]]
+ffffff.
+AVAUATUH
+D$(1
+v>E1
+ tNA
+Hct$
+\$(dH3
+0[]A\A]A^
+L$ 1
+ffff.
+AWAVAUATUH
+dH3<%(
+([]A\A]A^A_
+AWAVI
+AUATUSH
+dH34%(
+[]A\A]A^A_
+AVAUATUH
+=V~5
+dH3<%(
+[]A\A]A^
+ATUSH
+[]A\A]
+AWAVI
+AUATA
+[A\A]A^A_]
+AVAUATUSH
+=2{5
+dH3<%(
+[]A\A]A^
+*t*H
+AUATUSH
+dH3<%(
+([]A\A]A^A_
+AWAVI
+AUATUSH
+D$(1
+uCHcD$
+v1< t-
+\$(dH3
+8[]A\A]A^A_
+ t\@
+HcD$
+L$ 1
+ffffff.
+uV[H
+[]A\A]A^A_
+ffff.
+ffffff.
+~4S1
+ffff.
+fffff.
+AUATI
+[]A\A]
+[]A\A]
+AVAUATUSH
+[]A\A]A^A_
+D$01
+D$*L
+|0D)
+=2K+
+\$4H
+\$4H
+\$4H
+\$0H
+\$0H
+\$0H
+AVAUATUSH
+D$8H
+L$0D
+D$ D
+L;|$0
+D$8H
+L$0D
+D$0M)
+T$ H
+S@H9
+H[]A\A]A^A_
+H[]A\A]A^A_
+[]A\A]A^A_
+T$(D
+AWAVAUE1
+ATE1
+D$81
+ts<'
+L$8dH3
+H[]A\A]A^A_
+D$ H
+L$ 1
+<'tI
+=>^5
+L$01
+l$0A
+AVAUATE1
+=w\5
+dH3<%(
+([]A\A]A^A_
+AWAVAUATUH
+[]A\A]A^A_
+[]A\A]A^A_
+E(Dt
+9E,tu1
+[]A\A]A^A_
+fffff.
+=%N5
+wJ[H
+ATE1
+StQH
+AWE1
+AVAUATI
+D$(1
+L$ L
+|$(dH3<%(
+8[]A\A]A^A_
+AWAVE
+AUATI
+D$h1
+L$XHc
+D$PH
+D$PH
+T$@1
+D$@:
+D$(H
+D$XH
+t$@H
+D$0Mc
+L$0H
+D$ H
+|$ H
+t$@L
+D$ L
+d$ H
+l$PH
+|$PH
+|$hdH3<%(
+x[]A\A]A^A_
+L$`1
+|$`D)
+|$`A
+D$XD
+@(@H
+D$0LcH
+d$(D+l$ 
+==J5
+L$`1
+|$`D)
+|$`A
+t$(H
+|$PH
+D$8LcH
+D$(M
+D$8L
+x	L9
+|$PD
+AWAVAUI
+ATUH
+L$0L
+HcT$|
+D$x9
+D$|A
+dH34%(
+[]A\A]A^A_
+<!u|HcT$|
+D$x9
+~xHc
+D$x+D$|H
+D$x+D$|H
+D$xHcT$|
+HcT$|
+D$xH
+HcD$|
+HcD$|
+HcD$|
+HcD$|1
+D$|A
+HcD$|I
+T$@1
+t$@H
+T$@E1
+D$HH
+<	v!D
+T$@L
+D$ H
+D$@H
+L$HH
+L$HH
+}t	E
+D$|H
+D$Du
+l$(E
+L$ L
+HcD$|
+t$@1
+L$ H
+T$@H
+t$|H
+L$\D
+D$|D
+D$XD
+L$\Hc
+T$8E
+D$ H
+t$@Hc
+|$P^
+|$P,
+|$P~L
+T$(H
+l$hL
+D$ H
+L$@L
+D$(H
+<$/@
+t$@H
+D$(I
+l$`H
+HcD$|
+HcD$|
+T$|A
+D$xHcT$|
+L$ H
+t$@H
+t$@L
+t$@L
+@(@H
+L$(E
+\$8L
+|$0H
+l$(L
+|$0%
+t$`L
+t$@L
+D$ Hc
+L$@L
+t$@I
+D$(L
+T$(H
+@(@H
+t$(H
+l$DH
+l$DL
+l$0H
+t$hL
+D$ H
+L$@L
+D$|H
+L$@L
+D$(@
+L$@L
+t$@H
+D$|A
+L$ H
+D$@D
+set -- 
+ffff.
+ATUH
+D$X1
+t$(L
+t$(M
+Hc=v
+Hc=E
+t$(I
+\$XdH3
+h[]A\A]A^A_
+D$,D
+D$(t
+t$(E1
+t$(Hc
+t$,E1
+L$,A
+D$,M
+t$0L
+D$0E
+u3E1
+t$(Hc
+4$tW
+L$(D
+T$(9
+t$(E1
+D$0$
+t$(E1
+t$(E1
+D$,H
+T$(H
+HcD$,H
+<\t}<"tV
+D;$$
+<'tA
+L$P1
+t$PH)
+t$PA
+L$@1
+t$@D)
+t$@A
+D$@H
+L$@1
+ffffff.
+AWAVAUATUSH
+T$,H
+L$@L
+D$`H
+D$PH
+D$@H
+D$XH
+L$ L
+D$XI
+D$XH
+L$ L
+D$XI
+T$,B#
+D$hH
+L$XD
+\$ H
+L$XI
+D$ H
+\$H1
+D$L	
+L$,E
+D$0H
+L$ I
+D$ 9
+L$XH
+D$0H
+L$LH=
+T$HE
+[]A\A]A^A_
+L$ I
+L$ H
+D$dA
+D$,E
+D$XH
+L$ L
+D$XI
+9D$d
+T$,E
+D$@H
+D$0H
+T$ H
+D$8f
+<'tJ
+L$ H
+/dev/fd/I
+0HcD$ H
+t	9D$ H
+9D$ |
+t$pH
+L$pHc
+L$pH
+D$pt	
+=Bt+
+T$PH
+D$PL
+D$ H
+D$XH
+L$ L
+D$XI
+\$XD
+L$ E
+D$hD
+\$XH
+L$ A
+L$ H
+D$ H
+D$8H)
+D$ A
+D$XH
+L$ L
+D$XI
+|$ I
+D$HI
+D$ M
+D$ I
+t$0H
+D$ I
+D$ I
+\$ H
+T$PH
+D$PH
+T$PH
+D$ L
+D$ H
+D$XI
+T$PH
+T$PH
+D$XD
+\$ L
+\$ L
+D$XH
+D$XD
+D$XD
+D$XH
+L$ D
+D$ H
+|$X9
+=<c+
+=@L+
+|$ E1
+thH=
+ffffff.
+t>USH
+ATU1
+[]A\
+tNUSH
+ATUSH
+[]A\
+Hc=X
+[]A\
+=p]+
+HcD$
+HcD$
+HcD$
+t>USH
+fff.
+t>USH
+fffff.
+t$0H
+D$(H
+D$(H
+|$(H
+t$8E1
+@[]A\A]A^
+t$(1
+D$8H
+L$$H
+D$8H
+|$(H
+@[]A\A]A^
+D$8H
+L$$H
+AUATA
+tfE1
+[]A\A]
+[]A\A]
+AVAUE
+D$`H
+L$`L
+([]A\A]A^A_
+\$`A
+D$`H
+([]A\A]A^A_
+<	v5
+*ta1
+\$`A
+\$`H
+D$`H
+[]A\A]A^A_
+\$`E1
+\$`E1
+t$`E
+AWAVAUATUSH
+t$@I
+D$0-
+D$0-I
+T$@1
+|$0I
+D$(H
+L$,1
+T$(H
+=hW+
+[]A\A]A^A_
+-I)+
+=%S+
+=0S+
+fffff.
+tFS1
+5@R+
+[]A\A]A^
+5TQ+
+53Q+
+t>[]H
+<$.t/L
+/u(L
+tUHc
+ffff.
+AWAVI
+AUATUSH
+D$(A
+L$(H
+D$ I
+8[]A\A]A^A_
+ffff.
+AVAUATUSH
+tEIc
+t(9k
+D8/u
+[]A\A]A^A_
+AWAVI
+AUATUSH
+tSE1
+D8?u
+[]A\A]A^A_
+fffff.
+AUATI
+[]A\A]
+[]A\A]
+AWAVI
+AUATUSH
+[]A\A]A^A_
+AUATI
+A;D$
+[]A\A]
+[]A\A]
+ATUSH
+[]A\A]
+T$HH
+T$XH
+AWAVAUATUSH
+:D8?u
+T$XJ
+T$hH
+[]A\A]A^A_
+ffff.
+/var/maiH
+C	/H
+?tIH
+=HB+
+AVAUATUSH
+L;t$h
+L;t$X
+9-E@+
+[]A\A]A^A_
+H;D$@
+T$XH
+ATSH
+u'Hc
+t$Hc
+utHc
+[A\]
+CurH
+t)Hc
+ffff.
+fffff.
+[]A\
+ffff.
+=_h*
+;=+h*
+9=rC4
+Nl$0H
+[]A\A]
+fff.
+t<Hc/H
+ffffff.
+AWAVAUATUHc
+=zA4
+[]A\A]A^A_
+[]A\A]A^A_
+x4;=
+ffffff.
+tEHc
+H+s(u
+[]A\
+=s>4
+;=yb*
+?HcV
+ffff.
+ffff.
+AUATUSH
+[]A\A]
+fff.
+fffff.
+[]A\A]
+?.tl
+AVAUATI
+[]A\L
+A]A^
+AUATE1
+?tA~)
+dH34%(
+[]A\A]
+fffff.
+AWAVA
+AUATUSH
+[]A\A]A^A_
+]t%E
+HcL$
+fff.
+AVAUATUSH
+dH3<%(
+[]A\A]A^
+ffffff.
+AWAVAUATUH
+[]A\A]A^A_
+D9l$
+Hct$
+[]A\A]A^A_
+[]A\A]A^A_
+ffffff.
+ffff.
+=d'4
+4$te
+ffff.
+ffffff.
+AVAUATUH
+l$hL
+[]A\A]A^A_
+L;l$
+L;l$
+fff.
+ []A\
+H9D$
+H9D$
+H9D$
+H9D$
+H9D$
+H9D$
+<u?E
+u:<>L
+fff.
+<$Hc
+D$XH9D$H
+D$ 9
+AUATUSH
+[]A\A]
+[]A\A]
+<-u 
+=ta1
+ATHc
+<=tN
+<!tR<-uT
+fffff.
+AUATUSH
+<-tMJ
+[]A\A]
+[]A\A]
+D;-?
+[]A\
+fffff.
+9!u&
+u A9
+-t/1
+[]A\
+tB[]A\
+[]A\
+fff.
+fff.
+HcD$
+HcD$
+fffff.
+ffff.
+ffff.
+[]A\
+ tVL
+[]A\
+tTS1
+fffff.
+t2Hc
+fff.
+AWAVI
+AUE1
+ATE1
+<$Hc
+L$ L
+<$Hc
+<$Hc
+8[]A\A]A^A_
+AUATUH
+[]A\A]
+fffff.
+USt\H
+I9\$
+USt\H
+I9\$
+USt\H
+I9\$
+USt\H
+I9\$
+ffffff.
+[]A\
+[]A\
+ATUH
+$tX1
+A\A]
+t8[]A\
+fffff.
+H;=?
+AUATI
+I;l$
+t	I9
+txH9
+[]A\A]
+[]A\A]
+[]A\A]
+[]A\A]
+H90t
+fffff.
+tlH9w
+H90t+H
+H;0|
+fffff.
+USt\
+I9\$
+[]A\H
+[]A\
+ATUSH
+tjE1
+[]A\A]
+[]A\A]
+[]A\A]
+fff.
+AWAVAUI
+ATUSH
+[]A\A]A^A_
+AWAVAUATU1
+L$(1
+=tFHc
+I9D$
+L$(dH3
+8[]A\A]A^A_
+AWAVAUATUSH
+}~Hc
+I;D$
+L9d$
+([]A\A]A^A_
+([]A\A]A^A_
+[]A\A]A^A_
+[]A\
+[]A\
+ffff.
+AWAVI
+ toH
+[]A\A]A^A_
+AWAVA
+ trH
+[]A\A]A^A_
+ATUSL
+[]A\
+fffff.
+ATUSL
+[]A\
+ffffff.
+AWAVAUI
+C(@H
+[]A\A]A^A_
+[]A\A]A^A_
+[]A\A]
+C(@H
+[]A\A]
+[]A\L
+fff.
+[]A\
+C(DH
+[]A\
+[]A\
+[]A\
+AUATI
+[]A\A]
+AWAVAUATI
+D$H1
+C(@t@L9
+|$HdH3<%(
+X[]A\A]A^A_
+t$<L
+$uvA
+=	*4
+D$@H
+L$@1
+D$@A
+|$ L
+L$,H)
+HcL$(H
+[]A\
+[]A\
+[]A\A]
+[]A\A]
+AWAVI
+AUATUH
+@u.1
+D$ H
+8[]A\A]A^A_
+E(@ue
+T$ L
+D$(tR
+D$$O
+[]A\
+AUATUH
+<@u.
+[]A\A]
+[]A\A]
+[]A\A]
+A\A]
+AWAVAUI
+~	Ic
+]tWH
+[]A\A]A^A_
+[]A\A]A^A_
+ffffff.
+AWAVA
+HcT$
+@(@ukH
+([]A\A]A^A_
+[]A\A]A^A_
+fff.
+AVAUA
+HcT$
+([]A\A]A^A_
+([]A\A]A^A_
+@t3L
+[]A\A]A^A_
+([]A\A]A^A_
+[]A\A]A^A_
+([]A\A]A^A_
+HcD$
+]ugH
+@t^f
+[]A\
+[]A\
+AWAVI
+AUATUSH
+[]A\A]A^A_
+[]A\A]A^A_
+[]A\A]A^A_
+fffff.
+fffff.
+thH9h
+[]A\
+ffffff.
+t^H9h
+[]A\
+fff.
+ffff.
+AUATUStr
+[]A\A]L
+[]A\A]1
+AUATUStr
+[]A\A]L
+[]A\A]1
+AUATUStr
+[]A\A]L
+[]A\A]1
+AUATUStr
+[]A\A]L
+[]A\A]1
+ATUSH
+[]A\A]
+[]A\A]
+AUATI
+[]A\A]A^A_
+[]A\A]A^A_
+ffff.
+AWAVAUATE1
+,[Hc
+=tFHc
+ L9u
+[]A\A]A^A_
+AVAUATUSH
+[]A\A]A^A_
+[]A\A]A^A_
+ffff.
+AWAVAUE1
+ tiH
+[]A\A]A^A_
+AVAUATUSH
+ t~L
+([]A\A]A^A_
+[]A\A]A^A_
+AWAVAUATUSH
+|$(H
+|$(L
+HcD$
+L$ L
+H;l$
+Hc\$
+D$ H
+8[]A\A]A^A_
+D$(H
+8[]A\A]A^A_
+8[]A\A]A^A_
+AWAVAUATI
+|$81
+<.u"
+"tUA
+`tOD9
+t$,A
+L$01
+l$0H
+l$0A
+L$01
+l$0H
+l$0A
+|$8dH3<%(
+H[]A\A]A^A_
+AWAVAUATUSH
+D$`H
+HcT$`I
+HcT$`A
+[]A\A]A^A_
+D$`H
+T$`H
+d$`H
+tY<\
+T$dH
+L$0H
+|$0H
+D$@H
+u <-t
+|$@H
+t$p1
+D$ A
+8"t#L
+d$pM
+HcD$`
+t$(I
+T$`I
+HcD$`M
+D$dL
+T$x1
+|$ I
+T$xD
+D$xL
+|$ H
+|$ H
+D$@L
+T$pH
+D9l$
+L;d$ }
+H9D$
+H9D$ |6H
+D$ H
+\$PH
+D$8H
+D$xt
+D$8H)
+H9D$
+H9\$ 
+H9\$ 
+H9D$
+|$0Ic
+T$xIc
+D$xI
+L;d$ 
+D$xD
+H9D$ 
+D$HD
+T$pH
+L$8L
+D$HI)
+t$8H
+AWAVA
+AUATA
+t$0u-Hc
+H[]A\A]A^A_
+L$0H
+D$(A
+T$ H
+T$ M
+D;L$0D
+t<D9d$8t5
+Hct$
+L$ A
+t$(L
+L$ H
+d$(L
+[]A\A]A^A_
+AUATI
+[]A\A]
+-qI*
+A\A]L
+&t3H
+AUATUH
+[]A\
+[]A\A]
+[]A\A]
+=-F*
+~6USH
+AVAUATUSH
+[]A\A]A^
+AWAVAUA
+[]A\A]A^A_
+[]A\A]A^A_
+ uQH
+	u4H
+fff.
+AVAUATA
+tSD8
+[]A\A]A^
+=>?*
+fff.
+ffff.
+AUATE1
+[]A\A]A^A_
+AVAUATUH
+[]A\A]A^A_
+\u~A
+fffff.
+ATUSH
+%fq*
+[]A\A]A^
+[]A\
+AWAVAUATI
+[]A\A]A^A_
+([]A\A]A^A_
+ffff.
+AUATUH
+5GI*
+[]A\A]A^
+[]A\A]A^
+=Z^*
+-J]*
+Lc%b\*
+5Z\*
+-5\*
+<#Hc
+[]A\
+ffffff.
+=;e*
+-Zg*
+-,g*
+%7g*
+-pg*
+A\A]L
+5mg*
+AWAVAUATUSH
+tzHc
+t:Hc
+5uY*
+Hc5 Y*
+=!Y*
+[]A\A]A^A_
+[]A\A]A^A_
+=`X*
+%gd*
+5`d*
+-Hd*
+-"d*
+%)d*
+%Mc*
+-uc*
+5>c*
+-'c*
+-	c*
+[]A\A]A^
+[]A\A]A^
+USt0Hc
+=VU*
+=[U*
+[]A\
+[]A\
+=IQ*
+Hc=VP*
+- P*
+AUATUSH
+t!< t
+[]A\A]A^
+AWAVAUATUSH
+-OJ*
+Hc=PJ*
+-'J*
+[]A\A]A^A_
+fff.
+=pS*
+fffff.
+=|H*
+ffff.
+=}Q*
+fff.
+t&< 
+<	u@A
+\t;9
+AVAUATUH
+[]A\A]A^A_
+=yC*
+AWAVAUA
+ATUH
+=n?*
+=?=*
+=1=*
+8[]A\A]A^A_
+%J;*
+8[]A\A]A^A_
+=p9*
+=^8*
+5h7*
+|$(H
+=l6*
+=>5*
+%s5*
+[]A\A]A^A_
+=94*
+5#3*
+=$3*
+ffff.
+AVAUATUSH
+Lc-^
+}:Hc
+=a:*
+tVE1
+~6Hc
+[]A\A]A^A_
+AUATUSH
+=	9*
+tW<'u
+=q7*
+=27*
+[]A\A]
+,$H)
+,$H)
+=Z5*
+,$H)
+,$H)
+=I4*
+[]A\
+[]A\
+fffff.
+AUATUSH
+<	u,H
+[]A\A]
+[]A\A]
+[]A\A]
+ATUSH
+=O0*
+[]A\
+[]A\
+[]A\1
+ffffff.
+ffffff.
+=5-*
+[]A\
+[]A\
+fff.
+"'><=
+;|&(H
+"'@><
+=;|&H
+AUATUSHc
+-v-*
+[]A\A]
+[]A\A]
+[]A\A]
+"'@><
+=;|&H
+"'><=
+;|&(H
+==p)
+tYU1
+t	D9
+?~t#
+[]A\
+AWAVA
+AUATUH
+</(t
+</`A
+8[]A\A]A^A_
+'t]@
+8[]A\A]A^A_
+|=Hc
+|	Hc
+D;L$
+D;L$
+D$,1
+D;t$
+D;t$
+D;L$
+D;t$
+D$,D
+t`E1
+HcD$
+AUATUSulH
+D:#u
+[]A\A]A^
+]A\A]A^
+[]A\A]1
+SucH
+tWHc
+AUATUH
+:tG1
+[]A\A]
+[]A\A]
+[]A\
+<'u	
+ffff.
+[]A\A]
+[]A\A]
+t!9~
+$t7H
+[]A\A]
+[]A\A]
+[]A\
+AVAUE1
+ATE1
+D$,Ic
+D$0Mc
+D$ :
+H[]A\A]A^A_
+T$0L
+T$8D
+T$,f
+[]A\A]A^A_
+AWAVAUATI
+t:L)
+}HMc
+[]A\A]A^A_
+D$(D
+|$ L
+HcD$(
+~_US1
+u&Hc
+fffff.
+fffff.
+ATUH
+AUATUH
+[]A\A]
+Pt)H
+[]A\A]
+[]A\A]
+fff.
+"t&H
+LcL$
+[]A\A]A^A_
+[]A\A]A^A_
+[]A\A]A^A_
+[]A\A]A^A_
+fff.
+ffff.
+@uXA
+[]A\A]A^
+ffffff.
+[]A\A]A^
+Hc\$
+[]A\A]A^
+[]A\A]A^
+fff.
+ffffff.
+AWAVAUA
+[]A\A]A^A_
+[]A\A]A^A_
+AVAUATUSH
+[]A\A]A^
+HcD$
+HcD$
+AVAUATUS
+[]A\A]A^A_
+[]A\A]A^A_
+ffffff.
+fff.
+ATUS
+[]A\
+AUATA
+Hc{ 
+[]A\A]
+[]A\A]
+Hc{ 
+fff.
+AWAVAUA
+ATSH
+G dH
+dH34%(
+[A\A]A^A_]
+u?E9
+=&()
+5a&)
+UStr1
+$ A\
+AWAVAUATUSH
+H;\$
+[]A\A]A^A_
+[]A\A]A^A_
+fffff.
+ATUH
+[]A\
+ffff.
+AVAUA
+D$(1
+Hc=T
+Hc=k43
+D$(dH3
+8[]A\A]A^A_
+Hc|$
+fff.
+AUATI
+[]A\A]A^A_
+fffff.
+5A13
+<"u8:C
+5h03
+AVAUATUSH
+H;\$
+([]A\A]A^A_
+([]A\A]A^A_
+AUATUSH
+IcT$
+[]A\A]A^A_
+fff.
+ffff.
+fff.
+AWAVAUATUH
+A9L$
+([]A\A]A^A_
+AVAUATUSH
+ugHcC
+L9d$
+[]A\A]A^A_
+[]A\A]A^A_
+AWAVAUATI
+[]A\A]A^A_
+[]A\A]A^A_
+fffff.
+AUATI
+]A\A]A^
+]A\A]A^
+AWAVAUATUSH
+t$@H
+L$0D
+D$8L
+|$(I
+l$PH
+D$XA
+L$$Lc
+T$XH
+|$PE
+l$8H
+D$8H
+D$lL
+L$hA
+l$lD+l$0
+T$(H
+t$@A
+|$pH
+t$p1
+D$PH
+l$lL
++t$0H
+T$(A
+t$@L
+D$0A
+|$8H
+D$HH
+T$(1
+[]A\A]A^A_
+IcT$
+IcT$
+IcT$
+AWAVAUI
+[]A\A]A^A_
+fffff.
+AUATU
+l$(H
+L$ D
+L$ D
+t$ H
+L$ D
+T$ H
+|$(H
+[]A\A]A^A_
+ffff.
+fffff.
+[]A\
+fff.
+ffff.
+fffff.
+fff.
+tIS1
+[]A\
+[]A\
+ffff.
+fff.
+[]A\H
+ffff.
+[]A\D
+A]A^1
+ffffff.
+fffff.
+[]A\A]
+[]A\A]
+ffff.
+[]A\A]
+[]A\A]
+ffff.
+[]A\H
+AUATUH
+[]A\A]A^
+[]A\A]
+t6<=t2I
+=tYL
+[]A\A]A^1
+AWAVAUATUH
+[]A\A]A^A_
+[]A\A]A^A_
+fffff.
+>-tR
+~DHc
+>-tR
+~DHc
+AVAUATUSH
+[]A\A]A^
+[]A\A]A^
+[]A\A]A^
+ffff.
+AVAUATA
+[]A\A]
+[]A\A]1
+]A\A]A^
+[]A\A]1
+[]A\
+[]A\
+[]A\
+AUATA
+tkH;-\
+[]A\A]
+[]A\A]
+fffff.
+AWAVAUATUSH
+([]A\A]A^A_
+[]A\A]A^A_
+[]A\A]A^A_
+[]A\
+ffff.
+AUATE1
+Vtbf
+[]A\A]
+[]A\A]
+tPA	
+=CI)
+fffff.
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+=RG)
+=4G)
+=jF)
+fff.
+ffff.
+ffff.
+ffff.
+ffff.
+ffff.
+ffff.
+ffff.
+ffff.
+ffff.
+ffff.
+ffff.
+ffff.
+=NA)
+=.A)
+fffff.
+=sr)
+AUATUH
+[]A\A]
+[]A\A]
+?-tkH
+?-tFH
+StoH
+[]A\
+=`<)
+=%n)
+AWAVAUI
+ATUS
+D$(H
+T$(L
+8[]A\A]A^A_
+=^l)
+[]A\A]A^A_
+fffff.
+<%th
+	vH<+
+~&<-
+t\<%tXH
+ATE1
+=Wj)
+[]A\A]
+AWAVAUATUSH
+[]A\A]A^A_
+fff.
+Hc5i
+AWAVAUATUH
+d$\H
+h[]A\A]A^A_
+[]A\A]A^A_
+D$8E
+\$X1
+t$ I
+\$0L
+t$ E
+T$@E
+L$@1
+t$ L
+t$L1
+t$ L
+t$ E1
+L$41
+t$ L
+t$ A
+T$ I
+T$ I
+t$ f
+h[]A\A]A^A_
+t$4L
+d$\A
+L$41
+D$0D
+t$@!
+\$4E
+T$ D
+D$(A
+L$@	
+	\$X
+D$\	
+D$\t
+A!E(L
+D$4A	
+L$@D
+D$0L
+L$@D
+D$0L
+D$D1
+t$ L
+T$<E
+L$8E
+T$H1
+A9E,
+t$ 1
+A9B,
+L$XD
+L$@D
+T$(H
+[]A\A]A^A_
+L$HE
+L$41
+D$0E
+D$\A
+L$@D!
+T$(H
+T$(H
+P(~	
+t$H1
+T$0D
+D$ L
+L$(H
+T$ A
+L$@D
+D$0L
+L$@D
+D$0L
+AWAVAUATUH
+=.M)
+<$-uL
+[]A\A]A^A_
+t)<etH<ntT<Ef
+AWAVAUATU1
+[]A\A]A^A_
+0L;p(
+_builtinL
+_unload
+H+-s
+_struct
+_builtinA
+_loafE
+T$(Hc
+AWAVAUATUS
+L$(1
+\$0E
+D$hH
+[]A\A]A^A_
+t$<H
+T$@M
+D$PL
+D$PH
+l$pL
+d$xL
+d$0L
+L$(1
+l$pL
+D$8H
+D$XL
+T$4H
+L$(1
+T$01
+|$ H
+|$ 1
+fff.
+ffff.
+=uY2
+AUATI
+-tX2
+[]A\A]
+fff.
+fff.
+fff.
+AUATU
+T$01
+=AU2
+D$$H
+[]A\A]A^
+D$(H
+D$(H
+D$(H
+t$01
+D$(H
+t$(1
+D$(H
+D$(H
+D$(H
+D$(H
+D$(H
+D$(H
+D$(H
+D$(H
+D$$H
+=WQ2
+fff.
+T$01
+t$01
+-iM2
+-!M2
+D$(H
+D$$H
+AWAVAUE1
+ATE1
+atl~
+[]A\A]A^A_
+[]A\A]A^A_
+L;;t
+>-tF
+>-tC
+AVAUATI
+tBHc
+0D:6u
+[]A\A]A^A_
+xQu?A
+[]A\A]A^A_
+AWE1
+ATE1
+8[]A\A]A^A_
+[]A\A]A^A_
+D;t$
+uyIc
+D;t$
+|$(H
+L$(H
+LcD$
+D9D$
+L$(H
+|$(H
+L$(H
+[]A\
+>-t;
+>-t;
+L9 t
+AWAVAUATUSH
+5t_(
+[]A\A]A^A_
+[]A\A]A^A_
+[]A\A]A^A_
+AWHc
+AVAUATL
+$@UI
+Lc|$
+]A\A]A^A_
+[]A\A]A^A_
+[]A\
+>/tRH
+ffffff.
+fffff.
+AWAVAUATUSH
+[]A\A]A^A_
+D$HH
+D$HA
+D$8E
+D$XH
+D$XB
+t  1
+D$XE1
+D$XH
+D$HH
+D$XH
+D$XB
+t$XD
+t$XD
+\$HA
+D$ Hc
+D$@Hc
+D$0H
+C|$H
+t$(L
+ D;|$
+D$@1
+L9|$0HcD$
+0H;l$ 
+ ;T$
+AWAVAUATUH
+%Sl2
+rt{~9
+([]A\A]A^A_
+[]A\A]A^A_
+=Yh2
+AUE1
+ATE1
+[]A\A]
+[]A\A]
+t}Hc
+Ic|$
+AUE1
+ATE1
+ath~
+ru)A
+[]A\A]
+[]A\A]
+[]A\A]
+AWAVAUATUSH
+[]A\A]A^A_
+Lu,H
+0tOD
+AWE1
+AUE1
+d$hM
+|$hH
+|$hM
+=8Y2
+l$hH
+[]A\A]A^A_
+l$hM
+DD$D
+D$xD
+t$8H
+l$HL
+|$PL
+d$X1
+D$0H
+d$@D
+t$DH
+D$(I
+T$0E
+t$8H
+l$HL
+|$PL
+D$@L
+d$DL
+|$8H
+|$ 1
+L$@H
+t$(E
+T$pH
+;T$P
+|$0H
+\$HI
+D$0L
+T$H1
+D$ H
+D$xH
+D$0H
+D$pH
+x<H9
+ffff.
+St#H
+fff.
+AVAUATUSH
+[]A\A]A^
+[]A\A]A^
+[]A\A]A^
+ffffff.
+AVAUATI
+<-tl<+
+<ntb<-
+H+D$
+[]A\A]A^
+'x$L
+[]A\A]A^
+AUATUSH
+-tM@
++t]@
+[]A\A]
+<nt><-tJI
++uQ)
+[]A\A]
+[]A\A]
+<+ug
+AUATUSH
+[]A\A]
+[]A\A]
+fffff.
+fff.
+fff.
+AWAVAUATU1
+[]A\A]A^A_
+d$XH
+\$(H
+D$xt.D
+\$8E
+T$<E
+D$xH
+D$4L
+L$HH
+HcD$0
+D$ 9D$
+D$x1
+D$xH
+D$`H
+D$(A
+L$@H
+L$lE
+D$4E
+-W52
+-152
+t$pA
++T$ H
+D$`H
+=832
+l$8E
+d$<E
+|$PH
+L$lH
+L$lE
+D$xH
+\$XE
+D$XE
+d$xH
+D$xH
+D$xH
+D$xH
+t$PH
+D$x1
+D$xH
+D$xL
+fffff.
+>-tCH
+ffff.
+ATU1
+tPD8&u
+[]A\A]
+[]A\A]
+[]A\A]
+ffffff.
+tdD9
+[]A\A]
+fff.
+[]A\A]
+AUATE1
+tgD8+u
+[]A\A]A^A_
+AVAUE1
+D$(1
+D$(dH3
+[]A\A]A^
+ffff.
+AWAVAUATUSH
+([]A\A]A^A_
+[]A\A]A^A_
+([]A\A]A^A_
+([]A\A]A^A_
+<+t{
+t~E1
+AWAVE1
+AUE1
+ATUH
+ftg~
+vu)A
+H[]A\A]A^A_
+[]A\A]A^A_
+t$*H
+t$8H
+D$ H
+T$,H
+L$ L
+T$,M
+t$81
+t$8H
+2uHc
+2fHc
+fffff.
+AUATA
+([]A\A]
+<$ft
+[]A\
+[]A\
+P(D	
+[]A\A]
+D	e(H
+S(D	
+S(D	
+[]A\A]
+AVE1
+AUE1
+D$X1
+L$XdH3
+h[]A\A]A^A_
+D$HD
+!B(H
+D$(H
+L$ D
+L$ L
+|$HL
+D$P-
+D$Qg
+D$Rr
+|$PH
+D$8H
+L$0D
+L$(L
+\$@H
+L$(H
+L$0L
+D$8E
+D	b(
+T$L1
+D$(H
+L$ D
+ATUS
+[]A\
+[]A\
+=$b(
+ffffff.
+=-^(
+=X](
+AUATE1
+[]A\A]
+[]A\A]
+[]A\A]
+AWAVAUA
+ ueD
+([]A\A]A^A_
+/t+L
+[]A\A]A^A_
+AUATUSH
+8-uTD
+[]A\A]
+[]A\A]
+[]A\A]
+[]A\A]
+AUATLc
+D$H1
+t~Hc
+D$HdH3
+X[]A\A]
+AWAVAUATUH
+8[]A\A]A^A_
+StZA
+[]A\A]A^A_
+[]A\A]A^A_
+T$ H
+t$ D
+t$(H
+t$ D
+L$(0
+H9L$ L
+D$(1
+D$ r
+D$ H
+D$(dH3
+AWAVA
+ATUSH
+<gtw~U<otaD
+[]A\A]A^A_
+<wtp<xt\
+[]A\A]A^A_
+[]A\A]A^A_
+ATE1
+[]A\
+0<	v_
+uH[]A\1
+<%ttH
+t$ 1
+}?Hc
+fff.
+=Fr(
+ffffff.
+AWAVAUATUSH
+D$81
+t$8dH34%(
+H[]A\A]A^A_
+t)Ic
+gfffL
+ffff.
+fffff.
+ATU1
+t D8&u
+[]A\A]
+[]A\A]
+fff.
+=~k(
+5pk(
+=7k(
+[]A\
+fff.
+ffff.
+ffff.
+[]A\A]
+AUATE1
+D$81
+D$8dH3
+[]A\A]A^
+AUATUSH
+[]A\A]
+AWAVAUATUH
+pt}~+
+[]A\A]A^A_
+[]A\A]A^A_
+[]A\A]A^A_
+[]A\A]A^A_
+[]A\A]A^A_
+fffff.
+AVAUI
+ATUH
+t2L9
+[]A\A]A^
+]A\A]A^
+fffff.
+ATUSH
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+D$ H
+59\(
+[]A\
+5u[(
+HcD$
+ffffff.
+ATUSH
+<"tI<'tE
+<$"teH
+ []A\
+ []A\
+[]A\
+fffff.
+ATUH
+[]A\A]
+[]A\
+5xW(
+AWAVI
+AUATI
+|$ u
+5q"(
+=dO(
+D$  
+8[]A\A]
+D$  
+56!(
+=$N(
+<	w+f
+AWAVAUATUSH
+vuRH
+=4S(
+[]A\A]A^A_
+=8R(
+D$0H
+.u3A
+=YI(
+t$(H
+D$?A
+5^N(
+t$(L
+L$lH
+T$pH
+|$lHc
+;t$p|
+D$?L
+t$p1
+T$pH
+=2J(
+=AJ(
+T$h1
+t$hH
+;D$h}]
+|$pu
+=MH(
+=\H(
+=ZH(
+D$p%
+D$(A
+L$0H;
+=?@(
+|$8E
+t$(L
+t$(H
+=NE(
+=]E(
+\$8E
+t$(H
+T$(M
+=kD(
+T$DE
+t$@L
+D$@M
+5jB(
+=[B(
+=OB(
+=];(
+L$(L
+T$(A
+=RA(
+T$(L
+=Z@(
+=i@(
+T$(I
+L$DE
+=<@(
+t$@H
+T$(H
+|$pH
+t$@H
+L$(H
+=>8(
+=#7(
+T$(H
+T$(H
+T$@L
+=0=(
+T$@H
+=Z<(
+= <(
+T$@H
+=c:(
+5]:(
+=N:(
+=B:(
+=M3(
+=o9(
+5p9(
+=\9(
+=$9(
+=#9(
+=B8(
+598(
+=*8(
+=,1(
+AWAVA
+AUATUSH
+[]A\A]A^A_
+fff.
+fff.
+AWE1
+AVAUATUSH
+H;=u4(
+=^4(
+=L4(
+vO<#
+[]A\A]A^A_
+[]A\A]A^A_
+[]A\A]A^A_
+-92(
+%"2(
+t!@8.u
+[]A\
+AWAVAUI
+ATE1
+H	D$
+ti@8.u
+([]A\A]A^A_
+[]A\A]A^A_
+[]A\A]A^A_
+[]A\A]A^
+AVAUATUSH
+D$(H
+|$,E1
+0[]A\A]A^
+0[]A\A]A^
+[]A\A]A^
+[]A\A]A^
+EPtaL
+ATUSH
+[]A\A]
+[]A\A]
+[]A\A]
+AWAVE1
+AUE1
+ATUSH
+([]A\A]A^A_
+[]A\A]A^A_
+[]A\A]A^A_
+!<<wT
+\tX1
+>.t1
+ffffff.
+AVAUA
+ATUSH
+D$H%
+T$(H
+D$ H
+T$(H
+D$H%
+[]A\A]A^A_
+ATUH
+ []A\
+AWAVAUA
+ATUH
+[]A\A]A^A_
+;)uZ
+AWAVAUA
+<$.u1A
+[]A\A]A^A_
+$t^H
+$H9D$
+L9|$
+[]A\A]A^A_
+fff.
+AWAVAUI
+ATSH
+[A\A]A^A_]
+AWAVAUATUH
+H[]A\A]A^A_
+[]A\A]A^A_
+[]A\A]A^A_
+D$ H
+l$ A
+D$<f
+D$(t
+\$(E
+Dl$8
+D$ 1
+l$ H
+ffffff.
+AWAVAUATL
+t+D83u
+A\A]A^A_
+AVAUATUSH
+t+D93u
+([]A\A]A^A_
+ffffff.
+u\<[
+vj<]t>
+t2H9
+<(t,<)f
+uCL9
+AWAVAUATI
+|$PH
+L$ D
+T$DD
+L9|$
+D$ H9D$
+H9D$ A
+H9D$ 
+D$ H9D$
+l$@L
+l$ A
+H9D$
+L$@H
+H9D$
+l$(I
+L;|$Pt
+[]A\A]A^A_
+L;|$
+\$DE
+l$jt
+D$jA
+L$jL
+|$HH
+T$0H
+D$0H
+D$8D
+L$0I
+L$0D
+t$|H
+|$jH
+D$@L
+D$ L
+L9|$PD
+L9|$Pf
+|$,1
+|$,1
+t$|L
+D$|I
+|$,1
+\$0L
+t$8E1
+t$8A
+L;|$P
+T$(E
+l$(H
+|$@1
+|$j[L
+|$HL
+|$PL;|$
+D$|E
+|$HL
+D$kD
+L$`H
+|$,_
+D$|I
+L$`H
+|$`H
+L$`H
+L$`H
+|$`H
+L$`H
+L$`H
+L$`H
+L$`H
+L$`H
+L$`H
+L$l1
+L9|$
+t$@H
+<$(t
+L$ H
+D$@H
+L$ I
+L$@I
+|$j[
+|$`H
+|$HH
+AWAVM
+L9t$
+D$(H
+L$ H
+D$(H
+D$8H
+D$(H
+[]A\A]A^A_
+H;\$
+D$ wnL
+L;l$
+D$ L9
+L9d$
+l$ D
+D$ H
+T$0L
+H9D$8t
+D$8H
+D$ 1
+H9D$(
+AUATUSH
+]A\A]
+[]A\A]
+t*H9
+u;L9
+ffffff.
+AWAVAUATUH
+D$h1
+|$8H
+L$ D
+L$0H
+H9D$
+D$ H9D$
+H9D$ 
+H9D$ 
+D$ H9D$
+T$(L
+|$ A
+H9D$
+L$(H
+H9D$
+d$,I
+D$8H9D$
+t$hdH34%(
+x[]A\A]A^A_
+H9D$
+l$4E
+t$,I
+T$,t
+T$,H
+D$(E1
+D$,u
+|$41
+T$,x
+|$41
+D$(L
+D$ H
+L9l$8D
+L9l$8
+t$TH
+T$TH
+;D$4
+l$4A
+T$Tu
+D$TE
+D$8H9D$
+T$0E
+D$HH
+L$`H
+t$XL
+D$HH
+L$,H
+|$4D
+t$TL
+l$TI
+d$,H
+T$(1
+L;l$
+D$X8
+D$4D
+L9l$
+t$(H
+l$(D
+t$(M
+|$([tWD
+\$@A
+L$ H
+D$(H
+L$ I
+L$(I
+l$4I
+L9t$
+D$(H
+L$ H
+D$(H
+D$8H
+D$(H
+[]A\A]A^A_
+H;\$
+D$ wnL
+L;l$
+D$ L9
+L9d$
+l$ D
+D$ H
+T$0L
+H9D$8t
+D$8H
+D$ 1
+H9D$(
+fffff.
+AUATUSH
+]A\A]
+[]A\A]
+[]A\
+[]A\
+AWAVI
+ATUSH
+D$(1
+H;l$
+L$(dH3
+8[]A\A]A^A_
+L$ H
+AWAVAUATUSH
+D$H1
+D$(C
+D$(K
+<\u]
+D$(\
+L$HdH3
+X[]A\A]A^A_
+L$@H
+T$ E1
+D$0H
+\$(H
+D$@I
+D$@H
+t$(1
+D$(H
+D$0H
+D$@N
+D$0H
+t$ L)
+\$ M
+\$ f
+D$@H
+D$0H
+D$(H
+ATUH
+[]A\
+?*[]A\
+]uWf.
+]t@H
+]t-H
+.u	E
+AUATUSH
+[]A\A]
+[]A\A]
+[]A\
+[]A\A]
+]t?H
+]t-H
+AUATUSH
+(u=M
+[]A\L
+A]A^
+AVAUATUS
+[]A\A]A^
+[]A\A]1
+fff.
+<+=uZH
+Q([]A\
+[]A\
+ffffff.
+ffff.
+[]A\A]
+]A\A]A^
+H+5f
+D$H1
+D$ H
+D$(H
+T$HdH3
+ffffff.
+D$H1
+D$ H
+D$(H
+L$HdH3
+fffff.
+D$H1
+D$ H
+D$(H
+T$HdH3
+ffffff.
+D$H1
+D$ H
+D$(H
+L$HdH3
+D$H1
+D$ H
+D$(H
+T$HdH3
+AVAUA
+ATUH
+\$ H
+[]A\A]A^A_
+D$PL
+umHc
+L9D$Ps
+[]A\
+/dev/fd/H
+[]A\
+x	ru
+D$(Iu
+;D$,uY
+D$(1
+L$(dH3
+AUATUSH
+[]A\A]
+gfffffffI
+AVAUA
+ATUH
+[]A\A]A^
+AVAUATI
+tg</
+[]A\A]A^A_
+L;4$I
+L;4$u
+AWAVAUATUH
+H),$M
+[]A\A]A^A_
+D$ L
+t$ H
+>/t	I
+AUATUSH
+[]A\A]
+[]A\A]
+[]A\A]
+[]A\
+[]A\A]
+th;w
+fffff.
+AWAVAUI
+ATUSH
+[]A\A]A^A_
+[]A\A]A^A_
+AVAUATUH
+L;$$I
+HcD$
+Lcd$
+L;<$I
+HcD$
+[]A\A]A^A_
+fff.
+AWAVI
+AUATUSH
+[]A\A]A^A_
+[]A\A]A^L
+[]A\A]A^A_
+[]A\A]A^A_
+AVAUATUSH
+[]A\A]A^A_
+AUATUH
+[]A\A]
+fffff.
+[]A\
+fffff.
+AWAVAUATI
+[]A\A]A^A_
+[]A\A]A^A_
+[]A\A]A^A_
+ffff.
+AWAVAUATI
+[]A\A]A^A_
+[]A\A]A^A_
+ffffff.
+AVAUATI
+[]A\A]A^
+fffff.
+fffff.
+AVAUATU
+[]A\A]A^A_
+[]A\A]A^H
+[]A\A]A^
+AWAVAUATUH
+|$(H
+t$ H
+T$0u
+dH34%(
+[]A\A]A^A_
+8.t	
+t$ H
+;'tSH
+AUATI
+D$(1
+D$ H
+L$ 1
+|$(dH3<%(
+8[]A\A]A^A_
+tFL9
+#t8E
+:uRf.
+ffffff.
+ffff.
+AWAVAUATUSH
+<VwC
+([]A\A]A^A_
+[]A\A]A^A_
+[]A\A]A^A_
+AVAUATUH
+[]A\A]A^A_
+@u5D
+[]A\A]A^A_
+ffff.
+[]A\A]A^A_
+[]A\A]A^A_
+[]A\A]A^A_
+fff.
+[]A\
+wk[H
+-t"A
+AWAVI
+ATUSH
+C0~A
+C4~W
+C0~D
+[]A\A]A^A_
+[]A\A]A^A_
+S(E1
+==i'
+ffffff.
+AWAVI
+ATUSH
+C0~A
+C4~W
+C0~D
+[]A\A]A^A_
+[]A\A]A^A_
+S(E1
+=}b'
+ffffff.
+fffff.
+ffffff.
+AVAUATI
+D$,+
+|$,-
+[]A\A]A^A_
+D$,-
+|$,-
+ATUSH
+ t5f
+c(tLA
+C0~n
+([]A\A]
+AVAUATUSH
+=iO'
+C0~pA
+C0~n
+8[]A\A]A^A_
+t$(y
+AWAVAUATUSH
+D$h1
+|$@H
+L$@H
+HcS4H
+L$@H
+t$8H
+C0D)
+T$@D
+C0D)
+|$hdH3<%(
+x[]A\A]A^A_
+s(f.
+L$@H
+C0~D
+L$@H
+C0~?
+L$@H
+t$81
+L$@H
+t$8L
+L$xL
+|$(H
+t$ H
+@[]A\
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+AVAUATUH
+[]A\A]A^A_
+t$@D
+|$DH
+\$HH
+D$8D+|$8
+D$8L
+|$8H
+D$(H
+|$DH
+\$HH
+T$(E
+T$ D
+\$hH
+gfff
+gfffffff
+gfff
+gfffffff
+gfff
+gfffffff
+AUATA
+|*H)
+[]A\A]A^A_
+AWAVAUATI
+([]A\A]A^A_
+t%<.teD
+	wyA
+T$ H
+D$0H
+T$0H
+fff.
+AWAVAUATUH
+D$x1
+\$xdH3
+[]A\A]A^A_
+D$(Hc
+D$ D
+=kw0
+L$ Ic
+=:v0
+L$@1
+|$@)
+L$@H
+|$8L
+HcT$
+L$ Ic
+|$<H
+L$PL
+|$<L
+D$@H
+L$@1
+T$@H
+|$ H
+t$`E
+|$ D
+HcT$
+AVAUATUS
+[]A\A]A^
+fff.
+fff.
+fff.
+ATUH
+D$H1
+d$ E1
+L$HdH3
+P[]A\
+ASCIf
+AUATE1
+tzLc
+[]A\A]
+ffff.
+dH3<%(
+AUATI
+dH3<%(
+[]A\A]A^A_
+AWAVAUATUH
+t?w]A
+[]A\A]A^A_
+H+D$
+[]A\A]A^H
+H+D$
+[]A\A]A^H
+H+D$
+[]A\A]A^H
+=!g0
+dH34%(
+[]A\
+AUE1
+[]A\A]A^D)
+[]A\A]A^A_
+[]A\A]A^A_
+fffff.
+=$q&
+fff.
+5Nf0
+=<f0
+==	'
+[]A\
+=mm&
+fffff.
+fffff.
+ATUH
+=bk&
+]A\A]A^
+[]A\A]A^
+]A\A]A^
+]A\A]A^
+=ri&
+5&_0
+[]A\A]A^
+5dg&
+=[f&
+5n[0
+AUATUS
+[]A\A]
+[]A\A]
+[]A\A]
+5:X0
+=`q&
+=a^&
+ffffff.
+fff.
+HcG(H
+[]A\
+ffff.
+ffff.
+-xO0
+5jO0
+AUATA
+[]A\A]
+[]A\A]
+%SV&
+AUATUSH
+[]A\A]
+5)L0
+=3L0
+=qK0
+5[K0
+5-K0
+=7K0
+5gJ0
+D;%	J0
+ffff.
+ffff.
+=|Q&
+5rQ&
+5QP&
+5jG0
+auLH
+ffffff.
+	t-A9
+	uKA9
+~pHc
+<	t*< t&A
+t<Hc
+<	uw
+5BC0
+55C0
+5FB0
+~`Hc
+~:Hc
+	u!9
+~?Ic
+	u!9
+fffff.
+AWAVAUA
+ATUSH
+<_tl<	t%< t!
+[]A\A]A^A_
+fff.
+AVAUATA
+	t5A
+ t/A
+~5Hc
+[]A\A]1
+xlUH
+xlUH
+AWAVAUATUSH
+-/<0
+~@Ic
+	uQD9
+D;d$
+5h<0
+D;t$
+[]A\A]A^A_
+5=<0
+_taA
+ t:E9
+ffffff.
+5P70
+;5n60
+=e60
+AWAVAUI
+5<50
+ctI9
+[]A\A]A^A_
+[]A\A]A^A_
+5 <&
+ATUH
+[]A\
+[]A\
+]A\H
+[]A\
+ffff.
+[]A\
+[]A\
+[]A\
+[]A\
+[]A\
+[]A\
+AUATUSH
+D$81
+L$8dH3
+H[]A\A]
+Hc5q*0
+=d)0
+=\)0
+=8)0
+[]A\
+AUATA
+-v(0
+[]A\A]
+fff.
+AWAVAUATUSH
+5s'0
+teIc
+5s&0
+[]A\A]A^A_
+5b$0
+fffff.
+AUATUSH
+~@<{
+[]A\A]
+<(tt<)
+[]A\A]
+<}tN<]tJ
+ffff.
+[tS~)
+ffffff.
+=8&&
+ATHc
+[]A\
+fff.
+AUATUSH
+[]A\A]
+AUATUS
+^tBD
+[]A\A]
+ATE1
+ttH)
+[]A\A]
+[]A\A]
+fff.
+[]A\
+fff.
+=ih&
+ATUSH
+D$H1
+D$HdH3
+P[]A\
+D$ H
+D$(H
+D$0H
+ffff.
+D$H1
+D$HdH3
+fffff.
+[]A\
+[]A\
+[]A\
+AUATI
+D:t2
+tx[]A\L
+A]A^
+[]A\A]A^
+ffffff.
+[]A\
+D$(%
+u<H9
+:/t+H
+AWAVAUI
+D$81
+L$0H
+|$,H
+t$8dH34%(
+H[]A\A]A^A_
+AWAVAUA
+ATUH
+[]A\A]A^A_
+t4H9
+tU</t1H
+AWAVAUATUSH
+D$h1
+L$(A
+D$@I
+L$PI
+T$@A
+L;|$
+D$(D
+D9l$
+t$ L
+D$(H
+D9l$
+D$(H
+L$hdH3
+x[]A\A]A^A_
+L$@H
+|$8H
+L$PH
+|$<H
+|$8L
+D$(H
+L$(H
+L$(H
+L$(H
+D$ I
+ffffff.
+AWAVAUATUSH
+5KK&
+8[]A\A]A^A_
+[]A\A]A^A_
+AWAVAUATUSH
+D$H1
+L$HdH3
+X[]A\A]A^A_
+L$0H
+L$@H
+|$,L
+D$,9
+L$0H
+L$@H
+|$,L
+|$(M
+L;,$
+ffffff.
+[]A\
+ATU1
+([]A\A]
+ffffff.
+AWAVAUATUSH
+=Uz&
+=<:&
+=ty&
+[]A\A]A^A_
+=	v&
+=Kt&
+=6t&
+AWAVA
+AUATUSH
+D9t$
+Hct$
+8[]A\A]A^A_
+D9t$
+D;d$
+5	4&
+9D$$|
+9D$ }
+D$$x
+D$ 9D$
+8[]A\A]A^A_
+L$(H
+L$ 9
+D$(H
+5ao&
+-Vr&
+fffff.
+ATUSH
+[]A\L
+[]A\A]
+[]A\A]
+=am&
+=Fm&
+ATU1
+tTHc
+[]A\A]A^A_
+=2q&
+=ap&
+=*p&
+AWAVAUE1
+ATUS
+D$$L
+=/l&
+|$(H
+=&h&
+%gh&
+t$ H
+[]A\A]A^A_
+I;,$t
+@ta1
+|$(H
+\$(H
+\$(H
+\$(H
+\$(H
+|$(H
+=[d&
+=Pg&
+=5g&
+=Ff&
+5-f&
+%0b&
+5ae&
+5Le&
+5gd&
+-Jd&
+5#d&
+H=P,K
+=pc&
+=Wc&
+=db&
+5=b&
+=8b&
+5Ma&
+5R`&
+%q]&
+[]A\
+5$`&
+[]A\
+=]_&
+[]A\
+5q^&
+=M^&
+AVAUATUS
+[]A\A]A^
+[]A\A]A^
+[]A\A]A^
+ffffff.
+fff.
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+5jW&
+=]W&
+5CW&
+=OR&
+t><	
+-9R&
+50Q&
+tE~*H
+AWAVI
+([]A\A]A^1
+ffff.
+AVAUI
+ATUSH
+8[]A\A]A^A_
+T$,H
+D$,L
+$t%H
+D$,A
+D$,H
+fff.
+tXHc
+fffff.
+[]A\A]
+ffffff.
+ffffff.
+=1I&
+HcD$
+ffffff.
+ATUSH
+[]A\A]
+AWAVAUATU
+[]A\A]A^A_
+ffff.
+AWAVAUATI
+[]A\A]A^A_
+[]A\
+[]A\
+[]A\1
+ffffff.
+fff.
+AVAUATUH
+xiHc
+u?[]A\A]1
+]A\A]A^
+=BH&
+AWAVAUATUSH
+	tEIc
+[]A\A]A^A_
+AWAVAUA
+ATUSH
+t$@I
+	uKH
+[]A\A]A^A_
+u\AU
+ATUSH
+-T-&
+%E-&
+-;-&
+-(-&
+[]A\A]
+fffff.
+=1'&
+AWE1
+AVE1
+AUATUSH
+|$ H
+t$XH
+D$(t
+D$0H
+T$@HcT$
+D$4H
+Hct$
+T$ H9P
+HcT$
+D$49D$0A
+L$Ht6H
+T$@H
+T$@H
+D$@t
+T$@H
+T$HH
+T$8H
+T$@H
+[]A\A]A^A_
+Hct$
+\C-?
+AWAVAUA
+ATUSH
+5$#&
+[]A\A]A^A_
+=="&
+=d!&
+=9!&
+=G &
+[]A\
+AUATUH
+i-searchA
+#': 
+[]A\A]A^H
+reverse-A
+failed 
+[]A\
+AVAUATUS
+oPHc
+OP~_IcGh
+[]A\A]A^A_
+lv-D
+([]A\A]A^A_
+}?Hc
+IcW8I
+HcD$
+D+l$
+tPHc
+_dIcO`
+D;L$
+E;o(
+[]A\A]A^A_
+IcW`I
+pIcO
+xrHcW8H
+C89C<t#H
+[]A\
+ffffff.
+}:Hc
+Hc=F
+ffffff.
+AVAUATA
+([]A\A]A^A_
+~SHc
+~dHc
+AVAUATUSH
+hH;=
+|$8H
+T$@H
+L$PL
+D$XL
+L$HH
+H+D$ E1
+D$,L
+D$@;
+D$PH
+D$XH
+D$HH
+D$8H
+\$ H9
+[]A\A]A^A_
+D$8H9D$
+\$@H
+D$PH
+D$XH
+D$@H
+t$HH
+=5x%
+=(x%
+|$8L
+-ro/
+%Zo/
+-;o/
+%+o/
+fff.
+ffffff.
+ATUSH
+=Z	&
+=A	&
+[]A\
+fff.
+AWAVI
+ATUSH
+[]A\A]A^A_
+Hc=e
+=>g/
+StX;=
+[]A\
+ffffff.
+ffffff.
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+L$ L
+ffffff.
+fff.
+u*Hc
+ffffff.
+AWAVI
+AUATUSH
+HcL$
+T$ L
+H+D$
+l$@L
+d$HH
+d$`H
+\$xL
+l$PM
+D$(H
+l$pE
+L;d$PvOL;|$`vHH
+t$(H
+D$0L
+l$pH
+\$xL
+l$PM
+\$0u
+t$0t
+D$0D
+Lc,$H
+[]A\A]A^A_
+HcL$
+d$HL)
+t$ H
+t$ 1
+t$X1
+d$HM
+l$@L)
+D$XD
+;T$ }
+;T$X
+\$0E
+\$0~
+;D$ 
+;D$X
+|$ L
+T$HL+D$@A
+9D$(
++D$(E
+D+\$@A
+t$XH
+L$8L
+D$0H)
+\$ D
+L$8L
+D$0D
+\$ E
+H+|$
+H+T$@E
+H;t$h
+9T$\
+=`R/
+|$(E
+t$(;5	
+D;D$
+H;T$h
+|$ L
+D$HL+D$@L)
+t$XL
+L$8L
+D$0H)
+t$ L
+L$8L
+D$0A)
+H;L$h
+|$ I
+L$(H
+H;D$ 
+L$(H
+T$0A
+d$HL
+l$@D)
+D$ L
+H+D$
+~ Hc5J
+H;t$h|
+D$\9D$
+;D$ 
+H;L$h
+D$@L
+t$HI
+D;d$ 
+\$0v
+6@80
+d$HN
+,9D)
+D$ L
+l$@H)
+|$@L
+H;L$h
+\$(H
+;D$X
+H+L$
+d$ M
+d$ L
+D;D$
+=SE/
+AWAVAUATUSH
+D$h1
+D$8E
+D$hdH3
+x[]A\A]A^A_
+L;%t
+<(Ic
+l$(H
+D$81
+;l$ 
+|9D)
+|$(E
+D;%Y
+D;5m
+\$DL
+l$HE1
+T$(A
+\$ H
+T$(L
+\$ I
+Hc5@
+|$0A
+D9%];/
+|$0E1
+L$`H
+|$\Hc
+8D;%
+|$0E
+\$(H
+D$ H
+T$0L
+\$(L
+D$ H
+<.I9
+49Mc
+\$ L
+|$(E1
+\$ L
+VUUU
+t$0L
+l$HA
+D$ A
+D$ I
+D$ A
+T$ A
+T$ I
+~	A9
+L$`H
+|$\H
+D;5a
+=Z//
+~eD9
+|`Mc
+D$@;
+D$(A
+==,/
+HcT$@
+Hc5Z
+fff.
+=9*/
+=	*/
+;=@)/
+=B(/
+=a'/
+[]A\
+[]A\
+[]A\
+[]A\
+ffffff.
+fff.
+fffff.
+ffffff.
+fff.
+ffff.
+[]A\
+AUATUS
+~tJA
+~tG[]A\A]1
+[]A\A]1
+ffff.
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+=ht%
+5Ot%
+=>t%
+t$(H
+T$0H
+L$8L
+D$@L
+L$Ht7
+)D$P
+)L$`
+)T$p
+=xs%
+5_s%
+=Ns%
+AVAUATUH
+[]A\A]A^
+[]A\A]1
+ffff.
+fff.
+fffff.
+fffff.
+t$8H
+T$@H
+L$HL
+D$PL
+L$Xt:
+)D$`
+)L$p
+D$ H
+D$(H
+AWAVAUATA
+[]A\A]A^A_
+ffff.
+UH=@
+t!Ic
+t!Ic
+ffffff.
+AVAUA
+[]A\A]
+[]A\A]1
+[]A\A]
+ffff.
+ffff.
+fff.
+[]A\
+[]A\
+AUATU
+[]A\A]A^A_
+[]A\A]
+AVAUATUH
+[]A\A]A^
+[]A\
+AWAVAUE1
+ATE1
+t	H9
+[]A\A]A^A_
+[]A\A]A^A_
+fffff.
+fffff.
+fff.
+Ht	Hc
+ffffff.
+ffff.
+=VX%
+ffffff.
+AUATUSH
+[]A\A]
+[]A\
+[]A\A]
+ffff.
+ffff.
+ffff.
+ffffff.
+fffff.
+AVAUATUSH
+[]A\A]A^
+[]A\A]
+fffff.
+fffff.
+AVAUATUSH
+[]A\A]A^
+[]A\A]A^
+fff.
+AUATUSH
+D$(1
+T$(dH3
+8[]A\A]
+D$ H
+[]A\A]
+ffff.
+ t7H
+ffffff.
+[]A\
+=E}%
+=%}%
+=g@%
+ATUSH
+[]A\
+[]A\
+=Yw%
+tsAUI
+ATUS1
+@8/u
+[]A\A]
+[]A\A]
+fff.
+fff.
+ffffff.
+AUATUSH
+=is%
+=Cs%
+=&s%
+[]A\A]A^A_
+[]A\A]A^A_
+=lr%
+ []A\
+ffff.
+fffff.
+ATE1
+;=+q%
+AWAVAUATU
+D$81
+~?Ic
+,$D9|$
+L$8dH3
+H[]A\A]A^A_
+ATUSH
+[]A\A]
+[]A\
+=?j%
+[]A\
+xpta
+ffff.
+x}t;
+=]h%
+ffffff.
+xmt%
+ffffff.
+=nf%
+=Pf%
+= e%
+=dd%
+=Cd%
+AWAVA
+AUATU
+D$H1
+~HIc
+=Lc%
+L$HdH3
+X[]A\A]A^A_
+L$ H
+T$ H
+[]A\
+ffff.
+ffffff.
+ffff.
+59^%
+ffff.
+ffff.
+ATUS
+[]A\A]1
+[]A\A]
+[]A\
+[]A\
+ []A\
+ATUS
+[]A\
+[]A\
+	uQD9
+fffff.
+5mV%
+AWAVAUATE1
+[]A\A]A^A_
+[]A\
+=LS%
+UtN1
+<CtL<PtX
+%dP%
+ffff.
+x!Hc
+%7O%
+%^N%
+%IN%
+%pL%
+fffff.
+-IJ%
+ffff.
+=9\%
+ffff.
+AWAVAUATUSH
+-(W%
+tqH9
+-cV%
+[]A\A]A^A_
+fff.
+AVAUL
+ATUS
+[]A\L
+xtt=
+ffff.
+AUATUSH
+[]A\A]
+fffff.
+ffff.
+ffff.
+[]A\
+ffffff.
+t[USH
+ffff.
+tEHc
+fff.
+D$H1
+D$HdH3
+=_R%
+=6R%
+[]A\
+AUATUHc
+Sx{;-
+[]A\A]A^
+AUHc
+ATUSH
+[]A\A]
+[]A\A]
+t	H9p
+ffff.
+AUATU1
+[]A\A]
+<'tJ
+<'t)
+AVAUATLc
+[]A\A]A^A_
+[]A\A]A^A_
+<	w'K
+(uPD
+>t"A
+	w I
+AVAUI
+ATLc
+[]A\A]A^
+AWAVAUATUSH
+t$4 
+T$3t
+H[]A\A]A^A_
+D;|$4
+9\$4}
+;D$,
+L$ L
+L$ C
+Hct$,H
+AVAUATUSH
+T$ H
+4#dH
+L$(1
+tU;D$
+t$ L
+},Mc
+D;T$
+T$(dH3
+9u)H
+8[]A\A]A^A_
+AVAUI
+ATUSH
+t$81
+=LD%
+t$8dH34%(
+H[]A\A]A^A_
+=MC%
+t$0H
+=CB%
+=*B%
+-+B%
+D$,9
+ffff.
+AWAVAUA
+ATUS
+|<E1
+[]A\A]A^A_
+AWAVAUATUSH
+=j>%
+5	>%
+l$tMc
+t	A8
+t$tA
+[]A\A]A^A_
+D$tH
+D$ H
+,/Hc
+/\Hc
+l$(H
+t$H1
+HcD$tL
+Hc|$tH
+Hct$
+HcT$tA
+d$ f.
+D$tH
+D$tH
+D;l$
+/"Hc
+5r7%
+t)Hc
+Hct$tH
+D9l$
+d$tIc
+"u	@
+D$8Ic
+d$xA
+|$8H
+T$0E
+/'Hc
+Hct$
+t$tL
+D$t1
+D$t)
+D;l$
+Hct$
+Hct$
+HcT$tA
+HcT$tA
+Hct$
+Hct$
+t$|H
+|$p1
+T$xM
+T$xHc
+D$Px
+D$xI
+D$Pq
+D$gf
+D;|$@Mc
+t2<	
+D$xL
+|$8H
+T$xHc
+L$THc
+HcL$TL
+T$LE
+T$xI
+Hct$
+T$xH
+D$xL
+D$xv
+t$x1
+D$xA
+t$xA
+=u,%
+D;%-,%
+T$@L
+l$lL
+|$XL
+T$xE
+|$Pq
+|$Px
+l$8L
+\$xtjH
+D9l$
+t$8H)
+L$@Hc
+T$xH
+T$xH
+|$XH
+|$XH
+HcD$xH
+l$(1
+L$TE
+gfff
+.tmp
+[]A\
+.historyH
+fff.
+AWAVAUA
+T$ H
+=e#%
+6t H
+D$8H
+[]A\A]A^A_
+t$<H
+AUATUS
+|$PI
+[]A\A]A^A_
+}`I9
+AVAUA
+ATUSH
+D$(%
+[]A\A]A^A_
+t$,H
+\$@H
+t'I9
+,$I9
+E8,$
+5Bp.
+AUATUH
+T$ @
+D$$x2
+E:,$
+D$(xI
+\$$A
+E:4$
+9D$(}
+\$$D
+8[]A\A]A^A_
+[]A\A]A^A_
+fffff.
+AUATA
+[]A\A]
+AWAVA
+AUATI
+D$(1
+L$ )
+L$(dH3
+8[]A\A]A^A_
+USHc
+~#Ic
+[]A\A]A^A_
+AVAUI
+[]A\A]A^
+fff.
+~-Hc
+1@87u.A
+AWAVAUATE1
+dH34%(
+([]A\A]A^A_
+AUATLc
+[]A\A]
+AUATUSH
+</u1
+[]A\A]H
+[]A\A]
+[]A\A]
+[]A\A]
+fff.
+AUATUSH
+D$ L
+|$ M
+t$ H
+Hc|$(H
+H;l$
+Lc|$(H
+8[]A\A]A^A_
+D$(9D$,
+ffffff.
+ATUSH
+	t2=
+[]A\
+[]A\
+IuZH
+$A\A^
+ffffff.
+ []A\
+:=te1
+tG@8.Lc
+$`Kq
+$hKq
+:=t.H
+AWAVAUA
+ATUSH
+[]A\A]A^A_
+$u>H
+-9R.
+=2R.
+ffff.
+\tSH
+t(<:
+ffff.
+t8<:
+ffff.
+AUATUH
+%=N.
+[]A\A]
+AWAVAUATUSH
+t$0t
+d$ H
+D$(1
+|$ I
+T$<D
+D$0H9D$
+|$(A
+d$ D
+ctAH
+|$ 1
+\$(L
+d$ D
+H[]A\A]A^A_
+<$I)
+|$0H
+</t_
+|$0H
+ct)H
+fff.
+B(AVI
+AUATI
+L$0N
+D$(H
+%tCI
+c~RA
+gfffA)
+gfffL
+t$8A
+t$8I
+gfffH
+D$8D
+D$,A
+[]A\A]A^A_
+[]A\A]A^1
+AWAVAUATUSH
+t+<T
+~WLcD$
+]A\A]A^A_
+5<A.
+([]A\A]A^A_
+AWAVA
+ wRI
+[]A\A]A^A_
+%|;.
+H91r
+-	:.
+H)D$
+twI9C
+D$8tl1
+\$0H
+D$(L
+T$ A
+D$(L
+T$ L
+\$0L;P
+D$8M
+ffffff.
+AWAVAUA
+[]A\A]A^A_
+[]A\D
+A]A^A_
+ffffff.
+[]A\Hc
+ffff.
+ffff.
+D$h1
+D$hdH3
+AWAVAUATU
+[]A\A]A^A_
+AVAUATUSH
+t$(H
+l$0D
+|$4D
+T$LH
+\$(M
+[]A\A]A^A_1
+ATE1
+t$ L
+[]A\A]A^
+D$ I
+dH3<%(
+[]A\
+D$h1
+D$hdH3
+Hc-!
+[]A\A]
+uVHc
+H98u
+AVAUA
+[]A\A]A^
+[]A\A]A^
+=h~$
+AVAUATA
+S0tyH
+;-O}$
+|$ A
+@[]A\A]A^
+ATUS
+r/;k
+[]A\A]A^
+[]A\A]
+AUATI
+[]A\A]A^A_
+fff.
+=Yz$
+D$h1
+D$hdH3
+x>ATM
+[]A\
+t[Hc
+x*Hc
+~+H9=
+AWAVA
+AUATL
+[]A\A]A^A_
+~/.bashrc
+debug
+debugger
+dump-po-strings
+dump-strings
+help
+init-file
+login
+noediting
+noprofile
+norc
+posix
+rcfile
+restricted
+verbose
+version
+POSIXLY_CORRECT
+POSIX_PEDANTIC
+login_shell
+%s: option requires an argument
+/proc/%d/cmdline
+bash
+TERM
+EMACS
+INSIDE_EMACS
+,term:
+ (term:
+emacs
+dumb
+eterm
+%s: invalid option
+%c%c: invalid option
+shell.c
+/etc/profile
+~/.profile
+~/.bash_profile
+~/.bash_login
+BASH_ENV
+rbash
+PATH
+SHELL
+cannot set uid to %d: effective uid %d
+cannot set gid to %d: effective gid %d
+run_one_command
+/usr/local/share/bashdb/bashdb-main.inc
+cannot start debugger; debugging mode disabled
+FUNCNAME
+BASH_SOURCE
+BASH_LINENO
+main
+%s: cannot execute binary file
+I have no name!
+??host??
+\s-\v\$ 
+GNU bash, version %s-(%s)
+x86_64-unknown-linux-gnu
+Usage:	%s [GNU long option] [option] ...
+	%s [GNU long option] [option] script-file ...
+GNU long options:
+	--%s
+Shell options:
+	-ilrsD or -c command or -O shopt_option		(invocation only)
+	-%s or -o option
+Type `%s -c "help set"' for more information about shell options.
+Type `%s -c help' for more information about shell builtin commands.
+Use the `bashbug' command to report bugs.
+bash home page: <http://www.gnu.org/software/bash>
+General help using GNU software: <http://www.gnu.org/gethelp/>
+timed out waiting for input: auto-logout
+PROMPT_COMMAND
+eterm
+eval.c
+TMOUT
+reader_loop
+/usr/homes/chet/src/bash/src/parse.y
+syntax error near unexpected token `%s'
+syntax error: unexpected end of file
+maximum here-document count exceeded
+shell_getc: shell_input_line_size (%zu) exceeds SIZE_MAX (%lu): line truncated
+unexpected EOF while looking for matching `%c'
+unexpected EOF while looking for matching `)'
+unexpected EOF while looking for `]]'
+syntax error in conditional expression: unexpected token `%s'
+syntax error in conditional expression
+unexpected token `%s', expected `)'
+unexpected argument `%s' to conditional unary operator
+unexpected argument to conditional unary operator
+unexpected token `%s', conditional binary operator expected
+conditional binary operator expected
+unexpected argument `%s' to conditional binary operator
+unexpected argument to conditional binary operator
+unexpected token `%c' in conditional command
+unexpected token `%s' in conditional command
+unexpected token %d in conditional command
+Reducing stack by rule %d (line %lu):
+xparse_dolparen:%d: ep[-1] != RPAREN (%d), ep = `%s'
+xparse_dolparen:%d: base[%d] != RPAREN (%d), base = `%s'
+Stack now
+nterm
+%s %s (
+Deleting
+	;|&
+syntax error near `%s'
+syntax error
+readline stdin
+%a %b %d
+%H:%M:%S
+%I:%M:%S
+%I:%M %p
+%H:%M
+%s.%d
+HOME
+esac
+done
+then
+else
+elif
+#%^,~:-=?+/
+eval
+expected `)'
+Starting parse
+y.tab.c
+Stack size increased to %lu
+Entering state %d
+Reading a token: 
+Now at end of input.
+Next token is
+Shifting
+   $%d = 
+Use "%s" to leave the shell.
+"$@"
+COPROC
+-> $$ =
+Error: discarding
+Error: popping
+Cleanup: discarding lookahead
+Cleanup: popping
+command substitution
+select
+while
+until
+coproc
+$end
+$undefined
+THEN
+ELSE
+ELIF
+CASE
+ESAC
+SELECT
+WHILE
+UNTIL
+DONE
+FUNCTION
+COND_START
+COND_END
+COND_ERROR
+BANG
+TIMEOPT
+TIMEIGN
+ASSIGNMENT_WORD
+REDIR_WORD
+NUMBER
+ARITH_CMD
+ARITH_FOR_EXPRS
+COND_CMD
+AND_AND
+OR_OR
+LESS_AND
+LESS_LESS_LESS
+GREATER_AND
+SEMI_SEMI
+SEMI_SEMI_AND
+LESS_LESS_MINUS
+AND_GREATER
+AND_GREATER_GREATER
+LESS_GREATER
+GREATER_BAR
+BAR_AND
+'\n'
+yacc_EOF
+$accept
+inputunit
+word_list
+redirection
+simple_command_element
+redirection_list
+shell_command
+arith_for_command
+select_command
+case_command
+function_def
+function_body
+subshell
+if_command
+group_command
+arith_command
+cond_command
+elif_clause
+case_clause
+pattern_list
+case_clause_sequence
+pattern
+compound_list
+list0
+simple_list_terminator
+newline_list
+simple_list
+simple_list1
+pipeline_command
+timespec
+\s-\v\$ 
+=>>>>??@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@AAABBCCDDDDDEEEEEEEEEEEFFFFFFFFGGGGHHHHHHIIIJJJKKLMMMMMNNNOPQRRRSSTTTTUUUUUUVVWXXYYYZZZZZZ[[\\\]]^^^_____`````aaabbb
+#$%&'+,-./34679;>@ACDEFGHIJLMNOPQ^_`ab3WX]
+CE 234\`
+;#$%&'+./67#$%&'+./67
+A@B34[!"1205\`
+3YZ`]2]
+9\2]
+;]EB
+:<@]]__]]X!"123
+9XX]]
+9XX<EKB]__aa
+R]]]]]STU]
+9W]?W
+]BKXX
+ZZZZZ	()*T]	
+;VXX
+\]:XXWW
+Z\:K
+()*	V5<
+:]X<
+RX]XX
+:WWX
+<@JDA>F?EGHI
+4:7=
+_z|~u
+STYZ
+rOP[\
+ !"#$%&'()*+,-./04OLDPWD
+general.c
+`%s': not a valid identifier
+/dev/tty
+PROMPT_DIRTRIM
+getcwd: cannot access parent directories
+make_cmd.c
+syntax error: `;' unexpected
+syntax error: `((%s))'
+main
+environment
+BASH_SOURCE
+clean_simple_command
+syntax error: arithmetic expression required
+make_here_document: bad instruction type %d
+here-document at line %d delimited by end-of-file (wanted `%s')
+make_redirection: redirection instruction `%d' out of range
+print_cmd.c
+{%s}
+<<%s%s
+>| %s
+<> %s
+<<< %s
+{%s}<&%d
+%d<&%d
+{%s}>&%d
+%d>&%d
+{%s}<&%s
+%d<&%s
+{%s}>&%s
+%d>&%s
+{%s}<&%d-
+%d<&%d-
+{%s}>&%d-
+%d>&%d-
+{%s}<&%s-
+%d<&%s-
+{%s}>&%s-
+%d>&%s-
+{%s}>&-
+%d>&-
+&> %s
+&>> %s
+ && 
+ || 
+xtrace_set: NULL file pointer
+%s=(%s)
+''%s
+for %s in 
+select %s in 
+case %s in 
+case %s in
+%s: 
+DEBUG: 
+time 
+for ((
+ then
+else
+function %s () 
+coproc %s 
+print_command
+function 
+cprintf: `%c': invalid format character
+xtrace_set: %d: invalid file descriptor
+xtrace fd (%d) != fileno xtrace fp (%d)
+print_command: bad connector `%d'
+dispose_cmd.c
+dispose_command
+execute_cmd.c
+execute_cond_node
+FUNCNAME
+/dev/null
+eval_builtin
+builtin_env
+return_temp_env
+close
+open
+pid %ld open files:
+ %d (%s)
+%s_PID
+%s: %s: bad interpreter
+simple-command
+auto_resume
+exact
+substring
+saved-redirects
+command_not_found_handle
+%s: command not found
+loop_redirections
+COLUMNS
+execute_connection
+`%s': is a special builtin
+%s: readonly function
+execute_command
+%*d%s%s
+real %2R
+user %2U
+sys %2S
+user	%2lU
+sys	%2lS
+real	%3lR
+user	%3lU
+sys	%3lS
+BASH_LINENO
+function_calling
+OPTIND
+execute-shell-function
+pipe error
+pipe-file-descriptors
+lastpipe-exec
+cannot duplicate fd %d to fd %d
+cannot redirect standard input from /dev/null: %s
+eval: maximum eval nesting level exceeded (%d)
+%s: maximum source nesting level exceeded (%d)
+%s: cannot execute binary file: %s
+%s: restricted: cannot specify `/' in command names
+execute_coproc: coproc [%d:%s] still exists
+TIMEFORMAT: `%c': invalid format character
+%s: maximum function nesting level exceeded (%d)
+BASH_FUNC_
+() {
+variables.c
+error importing function definition for `%s'
+SHELLOPTS
+/usr/local/bin:/usr/local/sbin:/usr/bin:/usr/sbin:/bin:/sbin:.
+PATH
+dumb
+TERM
+MAILCHECK
+OPTIND
+OPTERR
+BASH
+BASH_VERSION
+BASH_EXECUTION_STRING
+POSIXLY_CORRECT
+POSIX_PEDANTIC
+~/.sh_history
+~/.bash_history
+HISTFILE
+IGNOREEOF
+ignoreeof
+HISTCONTROL
+HISTIGNORE
+HISTTIMEFORMAT
+BASH_XTRACEFD
+BASH_COMPAT
+FUNCNEST
+x86_64
+HOSTTYPE
+linux-gnu
+OSTYPE
+x86_64-unknown-linux-gnu
+MACHTYPE
+HOSTNAME
+HOME
+SHELL
+SHLVL
+shell level (%d) too high, resetting to 1
+shell_init
+shell-init
+OLDPWD
+PPID
+EUID
+BASH_VERSINFO
+LINES
+COLUMNS
+SECONDS
+FUNCNAME
+BASH_COMMAND
+BASH_SUBSHELL
+RANDOM
+LINENO
+BASHPID
+HISTCMD
+COMP_WORDBREAKS
+DIRSTACK
+GROUPS
+BASH_ARGC
+BASH_ARGV
+BASH_SOURCE
+BASH_LINENO
+BASH_CMDS
+BASH_ALIASES
+%s: circular name reference
+%s: removing nameref attribute
+make_local_variable: no function context at current scope
+%s: variable may not be assigned value
+%s: nameref variable self references not allowed
+%s: assigning integer to name reference
+%s: cannot unset: readonly %s
+variable
+all_local_variables: no function context at current scope
+%s has null exportstr
+invalid character %d in exportstr for %s
+no `=' in exportstr for %s
+pop_var_context: head of shell_variables not a function context
+pop_var_context: no global_variables context
+pop_scope: head of shell_variables not a temporary environment scope
+CHILD_MAX
+EXECIGNORE
+GLOBIGNORE
+HISTFILESIZE
+HISTSIZE
+HOSTFILE
+LANG
+LC_ALL
+LC_COLLATE
+LC_CTYPE
+LC_MESSAGES
+LC_NUMERIC
+LC_TIME
+MAIL
+MAILPATH
+TERMCAP
+TERMINFO
+TEXTDOMAIN
+TEXTDOMAINDIR
+histchars
+ignorespace
+ignoredups
+ignoreboth
+erasedups
+PIPESTATUS
+%s: %s: cannot open as FILE
+%s: %s: invalid value for trace file descriptor
+%s: %s: compatibility value out of range
+copy_cmd.c
+bash
+ line 
+(null)
+last command: %s
+Aborting...
+warning: 
+INFORM: 
+%s: %s:%s%d: 
+error.c
+TRACE: pid %ld: 
+/tmp/bash-trace.log
+%s: %s: %d
+%s: unbound variable
+%s: readonly variable
+unknown command error
+bad command type
+bad connector
+bad jump
+bash-maintainers@gnu.org
+expr.c
+%s[%s]
+invalid number
+invalid arithmetic base
+value too great for base
+*/%+-&^|
+syntax error in expression
+recursion stack underflow
+missing `)'
+exponent less than 0
+division by 0
+expression expected
+bug: bad expassign token
+%s%s%s: %s (error token is "%s")
+syntax error: operand expected
+syntax error: invalid arithmetic operator
+expression recursion level exceeded
+identifier expected after pre-increment or pre-decrement
+`:' expected for conditional expression
+attempted assignment to non-variable
+flags.c
+jobs.c
+bgp_delete: deleting %d
+<unknown>
+Signal %d
+     
+[%d]%c 
+%5ld
+Done
+Stopped
+Stopped(%s)
+Running
+Done(%d)
+Exit %d
+Unknown status
+(core dumped) 
+  (wd: %s)
+%s: line %d: 
+ (core dumped)
+(wd now: %s)
+notify_of_job_status
+start_pipeline: pgrp pipe
+[%d] %ld
+[%ld: %d (%d)] tcsetattr
+SIGCHLD trap
+fork: retry
+child setpgid (%ld to %ld)
+fork
+%s: job has terminated
+[%d]%s
+	(wd: %s)
+no job control in this shell
+job-working-directory
+find_job: job %d non-null before js.j_firstj (%d)
+find_job: job %d non-null after js.j_lastj (%d)
+map_over_jobs: job %d non-null before js.j_firstj (%d)
+map_over_jobs: job %d non-null after js.j_lastj (%d)
+mark_dead_jobs_as_notified: job %d non-null before js.j_firstj (%d)
+mark_dead_jobs_as_notified: job %d non-null after js.j_lastj (%d)
+mark_dead_jobs_as_notified: ndead (%d) != js.j_ndead (%d)
+deleting stopped job %d with process group %ld
+delete_job (%d pgrp %d): js.c_reaped (%d) < 0 ndel = %d js.j_ndead = %d
+describe_pid: %ld: no such pid
+waitchld: turning on WNOHANG to avoid indefinite block
+cleanup_dead_jobs: job %d non-null before js.j_firstj (%d)
+cleanup_dead_jobs: job %d non-null after js.j_lastj (%d)
+original_pgrp = %ld shell_pgrp = %ld terminal_pgrp = %ld
+tcgetpgrp(%d) -> %ld, getpgid(0) -> %ld
+delete_old_job: found pid %d in job %d with state %d
+forked pid %d appears in running job %d
+wait_for: No record of process %ld
+wait: pid %ld is not a child of this shell
+wait_for_background_pids: job %d non-null before js.j_firstj (%d)
+wait_for_background_pids: job %d non-null after js.j_lastj (%d)
+wait_for_job: job %d is stopped
+%s: job %d already in background
+initialize_job_control: getpgrp failed
+initialize_job_control: setpgid
+cannot set terminal process group (%d)
+%d: maybe_give_terminal_to: terminal pgrp == %d shell pgrp = %d new pgrp = %d in_background = %d
+delete_all_jobs: job %d non-null before js.j_firstj (%d)
+delete_all_jobs: job %d non-null after js.j_lastj (%d)
+count_all_jobs: job %d non-null before js.j_firstj (%d)
+count_all_jobs: job %d non-null after js.j_lastj (%d)
+subst.c
+declare -%s %s=%s
+%d -> 
+W_ARRAYIND%s
+W_ASSIGNASSOC%s
+W_ASSIGNARRAY%s
+W_HASCTLESC%s
+W_NOPROCSUB%s
+W_DQUOTE%s
+W_HASQUOTEDNULL%s
+W_ASSIGNARG%s
+W_ASSNBLTIN%s
+W_ASSNGLOBAL%s
+W_COMPASSIGN%s
+W_NOEXPAND%s
+W_ITILDE%s
+W_NOTILDE%s
+W_ASSIGNRHS%s
+W_NOCOMSUB%s
+W_DOLLARSTAR%s
+W_DOLLARAT%s
+W_TILDEEXP%s
+W_NOSPLIT2%s
+W_NOSPLIT%s
+W_NOBRACE%s
+W_NOGLOB%s
+W_SPLITSPACE%s
+W_ASSIGNMENT%s
+W_QUOTED%s
+W_HASDOLLAR%s
+W_COMPLETE%s
+?*+!@
+%s: substring expression < 0
+#%^,~:-=?+/@}
+#%:-=?+/@}
+%:=+/
+%s: bad substitution
+%s: parameter null or not set
+process substitution
+%s: invalid variable name
+no match: %s
+bad substitution: no closing `%s' in %s
+dequote_string: string with bare CTLESC
+cannot make pipe for command substitution
+cannot make child for command substitution
+command_substitute: cannot duplicate pipe as fd 1
+command substitution: ignored null byte in input
+%s: cannot assign list to array member
+$%s: cannot assign in this way
+%s: invalid variable name for name reference
+cannot make pipe for process substitution
+cannot make child for process substitution
+cannot duplicate named pipe %s as fd %d
+bad substitution: no closing "`" in %s
+%s: invalid indirect expansion
+hashcmd.c
+hashlib.c
+unknown hash table
+%s: %d buckets; %d items
+	slot %3d: 
+mailcheck.c
+MAILCHECK
+MAILPATH
+MAIL
+You have mail in $_
+You have new mail in $_
+The mail in %s has been read
+EXIT
+SIGHUP
+SIGINT
+SIGQUIT
+SIGILL
+SIGTRAP
+SIGABRT
+SIGBUS
+SIGFPE
+SIGKILL
+SIGUSR1
+SIGSEGV
+SIGUSR2
+SIGPIPE
+SIGALRM
+SIGTERM
+SIGSTKFLT
+SIGCHLD
+SIGCONT
+SIGSTOP
+SIGTSTP
+SIGTTIN
+SIGTTOU
+SIGURG
+SIGXCPU
+SIGXFSZ
+SIGVTALRM
+SIGPROF
+SIGWINCH
+SIGIO
+SIGPWR
+SIGSYS
+SIGJUNK(32)
+SIGJUNK(33)
+SIGRTMIN
+SIGRTMIN+1
+SIGRTMIN+2
+SIGRTMIN+3
+SIGRTMIN+4
+SIGRTMIN+5
+SIGRTMIN+6
+SIGRTMIN+7
+SIGRTMIN+8
+SIGRTMIN+9
+SIGRTMIN+10
+SIGRTMIN+11
+SIGRTMIN+12
+SIGRTMIN+13
+SIGRTMIN+14
+SIGRTMIN+15
+SIGRTMAX-14
+SIGRTMAX-13
+SIGRTMAX-12
+SIGRTMAX-11
+SIGRTMAX-10
+SIGRTMAX-9
+SIGRTMAX-8
+SIGRTMAX-7
+SIGRTMAX-6
+SIGRTMAX-5
+SIGRTMAX-4
+SIGRTMAX-3
+SIGRTMAX-2
+SIGRTMAX-1
+SIGRTMAX
+DEBUG
+RETURN
+:0~|
+}[,U
+B'J*j`pB
+-...
+sSMX
+000000003
+sSMX
+N40000
+DEFAULT_SIG
+IGNORE_SIG
+IMPOSSIBLE_TRAP_HANDLER
+NULL
+invalid signal number
+run_pending_traps: recursive invocation while running trap for signal %d
+run_pending_traps: bad value in trap_list[%d]: %p
+run_pending_traps: signal handler is SIG_DFL, resending %d (%s) to myself
+trap.c
+trap
+trap_handler: signal %d: signal not trapped
+trap_handler: bad signal %d
+exit trap
+debug trap
+error trap
+return trap
+interrupt trap
+input.c
+cannot reset nodelay mode for fd %d
+cannot allocate new file descriptor for bash input from fd %d
+save_bash_input: buffer already exists for new fd %d
+unwind_prot.c
+tag: %s
+unwind_frame_run: %s: frame not found
+unwind_frame_discard: %s: frame not found
+pathexp.c
+GLOBIGNORE
+%s: integer expression expected
+argument expected
+%s: unary operator expected
+%s: binary operator expected
+`)' expected
+`)' expected, found %s
+missing `]'
+too many arguments
+@(#)Bash version 4.4.0(18) rc2 GNU
+Copyright (C) 2015 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+%s.%d(%d)-%s
+%s.%d(%d)
+GNU bash, version %s (%s)
+x86_64-unknown-linux-gnu
+This is free software; you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+alias.c
+;|&(
+;|&()
+array.c
+arrayfunc.c
+array assign
+'()'
+bad array subscript
+%s[%s: %s
+[%s]: %s
+%s: removing nameref attribute
+%s: cannot convert indexed to associative array
+%s: invalid associative array key
+%s: cannot assign to non-numeric index
+%s: %s: must use subscript when assigning associative array
+assoc.c
+braces.c
+%0*d
+brace expansion: failed to allocate memory for %d elements
+brace expansion: failed to allocate memory for `%s'
+brace expansion: cannot allocate memory for %s
+bracecomp.c
+histchars
+HISTCONTROL
+HISTIGNORE
+HISTSIZE
+HISTFILESIZE
+HISTFILE
+%s: cannot create: %s
+bashhist.c
+%s%s%s
+bashline.c
+C-xC-e
+%s %d
+input-meta
+symlink-hook
+;|&{(`
+$include 
+/etc/hosts
+HOSTFILE
+hostname_completion_file
+no closing `%c' in %s
+\"'@<>=;|&()#$`?*[!:{~
+completion-ignore-case
+fc -e vi
+READLINE_LINE
+READLINE_POINT
+bash_execute_unix_command
+comment-begin
+TERM
+Bash
+shell-expand-line
+history-expand-line
+magic-space
+shell-forward-word
+shell-backward-word
+shell-kill-word
+shell-backward-kill-word
+history-and-alias-expand-line
+insert-last-argument
+operate-and-get-next
+display-shell-version
+edit-and-execute-command
+complete-into-braces
+complete-filename
+possible-filename-completions
+complete-username
+possible-username-completions
+complete-hostname
+possible-hostname-completions
+complete-variable
+possible-variable-completions
+complete-command
+possible-command-completions
+glob-complete-word
+glob-expand-word
+glob-list-expansions
+dynamic-complete-history
+dabbrev-expand
+()<>;&| 	
+_EmptycmD_
+%s: missing colon separator
+FIGNORE
+fc -e "${VISUAL:-${EDITOR:-emacs}}"
+%s: first non-whitespace character is not `"'
+fc -e "${VISUAL:-${EDITOR:-vi}}"
+bash_execute_unix_command: cannot find keymap for command
+stringlib.c
+locale.c
+/usr/local/share/locale
+LC_CTYPE
+LC_COLLATE
+LC_MESSAGES
+LC_NUMERIC
+LC_TIME
+TEXTDOMAIN
+TEXTDOMAINDIR
+LC_ALL
+LANG
+POSIX
+setlocale: LC_ALL: cannot change locale (%s)
+setlocale: LC_ALL: cannot change locale (%s): %s
+setlocale: %s: cannot change locale (%s)
+setlocale: %s: cannot change locale (%s): %s
+#: %s:%d
+msgid %s%s
+msgstr ""
+findcmd.c
+EXECIGNORE
+redirection error: cannot duplicate fd
+%s: cannot overwrite existing file
+%s: restricted: cannot redirect output
+cannot create temp file for here-document: %s
+%s: cannot assign fd to variable
+redir.c
+file descriptor out of range
+%s: ambiguous redirect
+sh-thd
+/dev/tcp/*/*
+/dev/udp/*/*
+pcomplete.c
+COMP_LINE
+COMP_POINT
+COMP_TYPE
+COMP_KEY
+COMP_WORDS
+COMP_CWORD
+gen-shell-function-matches
+COMPREPLY
+_DefaultCmD_
+completion: function `%s' not found
+programmable_completion: %s: possible retry loop
+pcomplib.c
+progcomp_insert: %s: NULL COMPSPEC
+%s: cannot allocate %lu bytes (%lu bytes allocated)
+%s: %s:%d: cannot allocate %lu bytes (%lu bytes allocated)
+xmalloc: %s:%d: size argument is 0
+xrealloc: %s:%d: size argument is 0
+xmalloc: size argument is 0
+xmalloc
+xrealloc: size argument is 0
+xrealloc
+Read lines from a file into an array variable.
+    
+    A synonym for `mapfile'.
+Read lines from the standard input into an indexed array variable.
+    
+    Read lines from the standard input into the indexed array variable ARRAY, or
+    from file descriptor FD if the -u option is supplied.  The variable MAPFILE
+    is the default ARRAY.
+    
+    Options:
+      -d delim	Use DELIM to terminate lines, instead of newline
+      -n count	Copy at most COUNT lines.  If COUNT is 0, all lines are copied
+      -O origin	Begin assigning to ARRAY at index ORIGIN.  The default index is 0
+      -s count	Discard the first COUNT lines read
+      -t	Remove a trailing DELIM from each line read (default newline)
+      -u fd	Read lines from file descriptor FD instead of the standard input
+      -C callback	Evaluate CALLBACK each time QUANTUM lines are read
+      -c quantum	Specify the number of lines read between each call to
+    			CALLBACK
+    
+    Arguments:
+      ARRAY	Array variable name to use for file data
+    
+    If -C is supplied without -c, the default quantum is 5000.  When
+    CALLBACK is evaluated, it is supplied the index of the next array
+    element to be assigned and the line to be assigned to that element
+    as additional arguments.
+    
+    If not supplied with an explicit origin, mapfile will clear ARRAY before
+    assigning to it.
+    
+    Exit Status:
+    Returns success unless an invalid option is given or ARRAY is readonly or
+    not an indexed array.
+Modify or display completion options.
+    
+    Modify the completion options for each NAME, or, if no NAMEs are supplied,
+    the completion currently being executed.  If no OPTIONs are given, print
+    the completion options for each NAME or the current completion specification.
+    
+    Options:
+    	-o option	Set completion option OPTION for each NAME
+    	-D		Change options for the "default" command completion
+    	-E		Change options for the "empty" command completion
+    
+    Using `+o' instead of `-o' turns off the specified option.
+    
+    Arguments:
+    
+    Each NAME refers to a command for which a completion specification must
+    have previously been defined using the `complete' builtin.  If no NAMEs
+    are supplied, compopt must be called by a function currently generating
+    completions, and the options for that currently-executing completion
+    generator are modified.
+    
+    Exit Status:
+    Returns success unless an invalid option is supplied or NAME does not
+    have a completion specification defined.
+Display possible completions depending on the options.
+    
+    Intended to be used from within a shell function generating possible
+    completions.  If the optional WORD argument is supplied, matches against
+    WORD are generated.
+    
+    Exit Status:
+    Returns success unless an invalid option is supplied or an error occurs.
+Specify how arguments are to be completed by Readline.
+    
+    For each NAME, specify how arguments are to be completed.  If no options
+    are supplied, existing completion specifications are printed in a way that
+    allows them to be reused as input.
+    
+    Options:
+      -p	print existing completion specifications in a reusable format
+      -r	remove a completion specification for each NAME, or, if no
+    		NAMEs are supplied, all completion specifications
+      -D	apply the completions and actions as the default for commands
+    		without any specific completion defined
+      -E	apply the completions and actions to "empty" commands --
+    		completion attempted on a blank line
+    
+    When completion is attempted, the actions are applied in the order the
+    uppercase-letter options are listed above.  The -D option takes
+    precedence over -E.
+    
+    Exit Status:
+    Returns success unless an invalid option is supplied or an error occurs.
+Formats and prints ARGUMENTS under control of the FORMAT.
+    
+    Options:
+      -v var	assign the output to shell variable VAR rather than
+    		display it on the standard output
+    
+    FORMAT is a character string which contains three types of objects: plain
+    characters, which are simply copied to standard output; character escape
+    sequences, which are converted and copied to the standard output; and
+    format specifications, each of which causes printing of the next successive
+    argument.
+    
+    In addition to the standard format specifications described in printf(1),
+    printf interprets:
+    
+      %b	expand backslash escape sequences in the corresponding argument
+      %q	quote the argument in a way that can be reused as shell input
+      %(fmt)T	output the date-time string resulting from using FMT as a format
+    	        string for strftime(3)
+    
+    The format is re-used as necessary to consume all of the arguments.  If
+    there are fewer arguments than the format requires,  extra format
+    specifications behave as if a zero value or null string, as appropriate,
+    had been supplied.
+    
+    Exit Status:
+    Returns success unless an invalid option is given or a write or assignment
+    error occurs.
+Set and unset shell options.
+    
+    Change the setting of each shell option OPTNAME.  Without any option
+    arguments, list all shell options with an indication of whether or not each
+    is set.
+    
+    Options:
+      -o	restrict OPTNAMEs to those defined for use with `set -o'
+      -p	print each shell option with an indication of its status
+      -q	suppress output
+      -s	enable (set) each OPTNAME
+      -u	disable (unset) each OPTNAME
+    
+    Exit Status:
+    Returns success if OPTNAME is enabled; fails if an invalid option is
+    given or OPTNAME is disabled.
+Display directory stack.
+    
+    Display the list of currently remembered directories.  Directories
+    find their way onto the list with the `pushd' command; you can get
+    back up through the list with the `popd' command.
+    
+    Options:
+      -c	clear the directory stack by deleting all of the elements
+      -l	do not print tilde-prefixed versions of directories relative
+    		to your home directory
+      -p	print the directory stack with one entry per line
+      -v	print the directory stack with one entry per line prefixed
+    		with its position in the stack
+    
+    Arguments:
+      +N	Displays the Nth entry counting from the left of the list
+    		shown by dirs when invoked without options, starting with
+    		zero.
+    
+      -N	Displays the Nth entry counting from the right of the list
+    		shown by dirs when invoked without options, starting with
+    		zero.
+    
+    Exit Status:
+    Returns success unless an invalid option is supplied or an error occurs.
+Remove directories from stack.
+    
+    Removes entries from the directory stack.  With no arguments, removes
+    the top directory from the stack, and changes to the new top directory.
+    
+    Options:
+      -n	Suppresses the normal change of directory when removing
+    		directories from the stack, so only the stack is manipulated.
+    
+    Arguments:
+      +N	Removes the Nth entry counting from the left of the list
+    		shown by `dirs', starting with zero.  For example: `popd +0'
+    		removes the first directory, `popd +1' the second.
+    
+      -N	Removes the Nth entry counting from the right of the list
+    		shown by `dirs', starting with zero.  For example: `popd -0'
+    		removes the last directory, `popd -1' the next to last.
+    
+    The `dirs' builtin displays the directory stack.
+    
+    Exit Status:
+    Returns success unless an invalid argument is supplied or the directory
+    change fails.
+Add directories to stack.
+    
+    Adds a directory to the top of the directory stack, or rotates
+    the stack, making the new top of the stack the current working
+    directory.  With no arguments, exchanges the top two directories.
+    
+    Options:
+      -n	Suppresses the normal change of directory when adding
+    		directories to the stack, so only the stack is manipulated.
+    
+    Arguments:
+      +N	Rotates the stack so that the Nth directory (counting
+    		from the left of the list shown by `dirs', starting with
+    		zero) is at the top.
+    
+      -N	Rotates the stack so that the Nth directory (counting
+    		from the right of the list shown by `dirs', starting with
+    		zero) is at the top.
+    
+      dir	Adds DIR to the directory stack at the top, making it the
+    		new current working directory.
+    
+    The `dirs' builtin displays the directory stack.
+    
+    Exit Status:
+    Returns success unless an invalid argument is supplied or the directory
+    change fails.
+Common shell variable names and usage.
+    
+    BASH_VERSION	Version information for this Bash.
+    CDPATH	A colon-separated list of directories to search
+    		for directories given as arguments to `cd'.
+    GLOBIGNORE	A colon-separated list of patterns describing filenames to
+    		be ignored by pathname expansion.
+    HISTFILE	The name of the file where your command history is stored.
+    HISTFILESIZE	The maximum number of lines this file can contain.
+    HISTSIZE	The maximum number of history lines that a running
+    		shell can access.
+    HOME	The complete pathname to your login directory.
+    HOSTNAME	The name of the current host.
+    HOSTTYPE	The type of CPU this version of Bash is running under.
+    IGNOREEOF	Controls the action of the shell on receipt of an EOF
+    		character as the sole input.  If set, then the value
+    		of it is the number of EOF characters that can be seen
+    		in a row on an empty line before the shell will exit
+    		(default 10).  When unset, EOF signifies the end of input.
+    MACHTYPE	A string describing the current system Bash is running on.
+    MAILCHECK	How often, in seconds, Bash checks for new mail.
+    MAILPATH	A colon-separated list of filenames which Bash checks
+    		for new mail.
+    OSTYPE	The version of Unix this version of Bash is running on.
+    PATH	A colon-separated list of directories to search when
+    		looking for commands.
+    PROMPT_COMMAND	A command to be executed before the printing of each
+    		primary prompt.
+    PS1		The primary prompt string.
+    PS2		The secondary prompt string.
+    PWD		The full pathname of the current directory.
+    SHELLOPTS	A colon-separated list of enabled shell options.
+    TERM	The name of the current terminal type.
+    TIMEFORMAT	The output format for timing statistics displayed by the
+    		`time' reserved word.
+    auto_resume	Non-null means a command word appearing on a line by
+    		itself is first looked for in the list of currently
+    		stopped jobs.  If found there, that job is foregrounded.
+    		A value of `exact' means that the command word must
+    		exactly match a command in the list of stopped jobs.  A
+    		value of `substring' means that the command word must
+    		match a substring of the job.  Any other value means that
+    		the command must be a prefix of a stopped job.
+    histchars	Characters controlling history expansion and quick
+    		substitution.  The first character is the history
+    		substitution character, usually `!'.  The second is
+    		the `quick substitution' character, usually `^'.  The
+    		third is the `history comment' character, usually `#'.
+    HISTIGNORE	A colon-separated list of patterns used to decide which
+    		commands should be saved on the history list.
+Execute conditional command.
+    
+    Returns a status of 0 or 1 depending on the evaluation of the conditional
+    expression EXPRESSION.  Expressions are composed of the same primaries used
+    by the `test' builtin, and may be combined using the following operators:
+    
+      ( EXPRESSION )	Returns the value of EXPRESSION
+      ! EXPRESSION		True if EXPRESSION is false; else false
+      EXPR1 && EXPR2	True if both EXPR1 and EXPR2 are true; else false
+      EXPR1 || EXPR2	True if either EXPR1 or EXPR2 is true; else false
+    
+    When the `==' and `!=' operators are used, the string to the right of
+    the operator is used as a pattern and pattern matching is performed.
+    When the `=~' operator is used, the string to the right of the operator
+    is matched as a regular expression.
+    
+    The && and || operators do not evaluate EXPR2 if EXPR1 is sufficient to
+    determine the expression's value.
+    
+    Exit Status:
+    0 or 1 depending on value of EXPRESSION.
+Evaluate arithmetic expression.
+    
+    The EXPRESSION is evaluated according to the rules for arithmetic
+    evaluation.  Equivalent to "let EXPRESSION".
+    
+    Exit Status:
+    Returns 1 if EXPRESSION evaluates to 0; returns 0 otherwise.
+Resume job in foreground.
+    
+    Equivalent to the JOB_SPEC argument to the `fg' command.  Resume a
+    stopped or background job.  JOB_SPEC can specify either a job name
+    or a job number.  Following JOB_SPEC with a `&' places the job in
+    the background, as if the job specification had been supplied as an
+    argument to `bg'.
+    
+    Exit Status:
+    Returns the status of the resumed job.
+Group commands as a unit.
+    
+    Run a set of commands in a group.  This is one way to redirect an
+    entire set of commands.
+    
+    Exit Status:
+    Returns the status of the last command executed.
+Define shell function.
+    
+    Create a shell function named NAME.  When invoked as a simple command,
+    NAME runs COMMANDs in the calling shell's context.  When NAME is invoked,
+    the arguments are passed to the function as $1...$n, and the function's
+    name is in $FUNCNAME.
+    
+    Exit Status:
+    Returns success unless NAME is readonly.
+Create a coprocess named NAME.
+    
+    Execute COMMAND asynchronously, with the standard output and standard
+    input of the command connected via a pipe to file descriptors assigned
+    to indices 0 and 1 of an array variable NAME in the executing shell.
+    The default NAME is "COPROC".
+    
+    Exit Status:
+    The coproc command returns an exit status of 0.
+Execute commands as long as a test does not succeed.
+    
+    Expand and execute COMMANDS as long as the final command in the
+    `until' COMMANDS has an exit status which is not zero.
+    
+    Exit Status:
+    Returns the status of the last command executed.
+Execute commands as long as a test succeeds.
+    
+    Expand and execute COMMANDS as long as the final command in the
+    `while' COMMANDS has an exit status of zero.
+    
+    Exit Status:
+    Returns the status of the last command executed.
+Execute commands based on conditional.
+    
+    The `if COMMANDS' list is executed.  If its exit status is zero, then the
+    `then COMMANDS' list is executed.  Otherwise, each `elif COMMANDS' list is
+    executed in turn, and if its exit status is zero, the corresponding
+    `then COMMANDS' list is executed and the if command completes.  Otherwise,
+    the `else COMMANDS' list is executed, if present.  The exit status of the
+    entire construct is the exit status of the last command executed, or zero
+    if no condition tested true.
+    
+    Exit Status:
+    Returns the status of the last command executed.
+Execute commands based on pattern matching.
+    
+    Selectively execute COMMANDS based upon WORD matching PATTERN.  The
+    `|' is used to separate multiple patterns.
+    
+    Exit Status:
+    Returns the status of the last command executed.
+Report time consumed by pipeline's execution.
+    
+    Execute PIPELINE and print a summary of the real time, user CPU time,
+    and system CPU time spent executing PIPELINE when it terminates.
+    
+    Options:
+      -p	print the timing summary in the portable Posix format
+    
+    The value of the TIMEFORMAT variable is used as the output format.
+    
+    Exit Status:
+    The return status is the return status of PIPELINE.
+Select words from a list and execute commands.
+    
+    The WORDS are expanded, generating a list of words.  The
+    set of expanded words is printed on the standard error, each
+    preceded by a number.  If `in WORDS' is not present, `in "$@"'
+    is assumed.  The PS3 prompt is then displayed and a line read
+    from the standard input.  If the line consists of the number
+    corresponding to one of the displayed words, then NAME is set
+    to that word.  If the line is empty, WORDS and the prompt are
+    redisplayed.  If EOF is read, the command completes.  Any other
+    value read causes NAME to be set to null.  The line read is saved
+    in the variable REPLY.  COMMANDS are executed after each selection
+    until a break command is executed.
+    
+    Exit Status:
+    Returns the status of the last command executed.
+Arithmetic for loop.
+    
+    Equivalent to
+    	(( EXP1 ))
+    	while (( EXP2 )); do
+    		COMMANDS
+    		(( EXP3 ))
+    	done
+    EXP1, EXP2, and EXP3 are arithmetic expressions.  If any expression is
+    omitted, it behaves as if it evaluates to 1.
+    
+    Exit Status:
+    Returns the status of the last command executed.
+Execute commands for each member in a list.
+    
+    The `for' loop executes a sequence of commands for each member in a
+    list of items.  If `in WORDS ...;' is not present, then `in "$@"' is
+    assumed.  For each element in WORDS, NAME is set to that element, and
+    the COMMANDS are executed.
+    
+    Exit Status:
+    Returns the status of the last command executed.
+Wait for job completion and return exit status.
+    
+    Waits for each process identified by an ID, which may be a process ID or a
+    job specification, and reports its termination status.  If ID is not
+    given, waits for all currently active child processes, and the return
+    status is zero.  If ID is a a job specification, waits for all processes
+    in that job's pipeline.
+    
+    If the -n option is supplied, waits for the next job to terminate and
+    returns its exit status.
+    
+    Exit Status:
+    Returns the status of the last ID; fails if ID is invalid or an invalid
+    option is given.
+Display or set file mode mask.
+    
+    Sets the user file-creation mask to MODE.  If MODE is omitted, prints
+    the current value of the mask.
+    
+    If MODE begins with a digit, it is interpreted as an octal number;
+    otherwise it is a symbolic mode string like that accepted by chmod(1).
+    
+    Options:
+      -p	if MODE is omitted, output in a form that may be reused as input
+      -S	makes the output symbolic; otherwise an octal number is output
+    
+    Exit Status:
+    Returns success unless MODE is invalid or an invalid option is given.
+Modify shell resource limits.
+    
+    Provides control over the resources available to the shell and processes
+    it creates, on systems that allow such control.
+    
+    Options:
+      -S	use the `soft' resource limit
+      -H	use the `hard' resource limit
+      -a	all current limits are reported
+      -b	the socket buffer size
+      -c	the maximum size of core files created
+      -d	the maximum size of a process's data segment
+      -e	the maximum scheduling priority (`nice')
+      -f	the maximum size of files written by the shell and its children
+      -i	the maximum number of pending signals
+      -k	the maximum number of kqueues allocated for this process
+      -l	the maximum size a process may lock into memory
+      -m	the maximum resident set size
+      -n	the maximum number of open file descriptors
+      -p	the pipe buffer size
+      -q	the maximum number of bytes in POSIX message queues
+      -r	the maximum real-time scheduling priority
+      -s	the maximum stack size
+      -t	the maximum amount of cpu time in seconds
+      -u	the maximum number of user processes
+      -v	the size of virtual memory
+      -x	the maximum number of file locks
+      -P	the maximum number of pseudoterminals
+      -T	the maximum number of threads
+    
+    Not all options are available on all platforms.
+    
+    If LIMIT is given, it is the new value of the specified resource; the
+    special LIMIT values `soft', `hard', and `unlimited' stand for the
+    current soft limit, the current hard limit, and no limit, respectively.
+    Otherwise, the current value of the specified resource is printed.  If
+    no option is given, then -f is assumed.
+    
+    Values are in 1024-byte increments, except for -t, which is in seconds,
+    -p, which is in increments of 512 bytes, and -u, which is an unscaled
+    number of processes.
+    
+    Exit Status:
+    Returns success unless an invalid option is supplied or an error occurs.
+Display information about command type.
+    
+    For each NAME, indicate how it would be interpreted if used as a
+    command name.
+    
+    Options:
+      -a	display all locations containing an executable named NAME;
+    		includes aliases, builtins, and functions, if and only if
+    		the `-p' option is not also used
+      -f	suppress shell function lookup
+      -P	force a PATH search for each NAME, even if it is an alias,
+    		builtin, or function, and returns the name of the disk file
+    		that would be executed
+      -p	returns either the name of the disk file that would be executed,
+    		or nothing if `type -t NAME' would not return `file'
+      -t	output a single word which is one of `alias', `keyword',
+    		`function', `builtin', `file' or `', if NAME is an alias,
+    		shell reserved word, shell function, shell builtin, disk file,
+    		or not found, respectively
+    
+    Arguments:
+      NAME	Command name to be interpreted.
+    
+    Exit Status:
+    Returns success if all of the NAMEs are found; fails if any are not found.
+Trap signals and other events.
+    
+    Defines and activates handlers to be run when the shell receives signals
+    or other conditions.
+    
+    ARG is a command to be read and executed when the shell receives the
+    signal(s) SIGNAL_SPEC.  If ARG is absent (and a single SIGNAL_SPEC
+    is supplied) or `-', each specified signal is reset to its original
+    value.  If ARG is the null string each SIGNAL_SPEC is ignored by the
+    shell and by the commands it invokes.
+    
+    If a SIGNAL_SPEC is EXIT (0) ARG is executed on exit from the shell.  If
+    a SIGNAL_SPEC is DEBUG, ARG is executed before every simple command.  If
+    a SIGNAL_SPEC is RETURN, ARG is executed each time a shell function or a
+    script run by the . or source builtins finishes executing.  A SIGNAL_SPEC
+    of ERR means to execute ARG each time a command's failure would cause the
+    shell to exit when the -e option is enabled.
+    
+    If no arguments are supplied, trap prints the list of commands associated
+    with each signal.
+    
+    Options:
+      -l	print a list of signal names and their corresponding numbers
+      -p	display the trap commands associated with each SIGNAL_SPEC
+    
+    Each SIGNAL_SPEC is either a signal name in <signal.h> or a signal number.
+    Signal names are case insensitive and the SIG prefix is optional.  A
+    signal may be sent to the shell with "kill -signal $$".
+    
+    Exit Status:
+    Returns success unless a SIGSPEC is invalid or an invalid option is given.
+Display process times.
+    
+    Prints the accumulated user and system times for the shell and all of its
+    child processes.
+    
+    Exit Status:
+    Always succeeds.
+Evaluate conditional expression.
+    
+    This is a synonym for the "test" builtin, but the last argument must
+    be a literal `]', to match the opening `['.
+Evaluate conditional expression.
+    
+    Exits with a status of 0 (true) or 1 (false) depending on
+    the evaluation of EXPR.  Expressions may be unary or binary.  Unary
+    expressions are often used to examine the status of a file.  There
+    are string operators and numeric comparison operators as well.
+    
+    The behavior of test depends on the number of arguments.  Read the
+    bash manual page for the complete specification.
+    
+    File operators:
+    
+      -a FILE        True if file exists.
+      -b FILE        True if file is block special.
+      -c FILE        True if file is character special.
+      -d FILE        True if file is a directory.
+      -e FILE        True if file exists.
+      -f FILE        True if file exists and is a regular file.
+      -g FILE        True if file is set-group-id.
+      -h FILE        True if file is a symbolic link.
+      -L FILE        True if file is a symbolic link.
+      -k FILE        True if file has its `sticky' bit set.
+      -p FILE        True if file is a named pipe.
+      -r FILE        True if file is readable by you.
+      -s FILE        True if file exists and is not empty.
+      -S FILE        True if file is a socket.
+      -t FD          True if FD is opened on a terminal.
+      -u FILE        True if the file is set-user-id.
+      -w FILE        True if the file is writable by you.
+      -x FILE        True if the file is executable by you.
+      -O FILE        True if the file is effectively owned by you.
+      -G FILE        True if the file is effectively owned by your group.
+      -N FILE        True if the file has been modified since it was last read.
+    
+      FILE1 -nt FILE2  True if file1 is newer than file2 (according to
+                       modification date).
+    
+      FILE1 -ot FILE2  True if file1 is older than file2.
+    
+      FILE1 -ef FILE2  True if file1 is a hard link to file2.
+    
+    String operators:
+    
+      -z STRING      True if string is empty.
+    
+      -n STRING
+         STRING      True if string is not empty.
+    
+      STRING1 = STRING2
+                     True if the strings are equal.
+      STRING1 != STRING2
+                     True if the strings are not equal.
+      STRING1 < STRING2
+                     True if STRING1 sorts before STRING2 lexicographically.
+      STRING1 > STRING2
+                     True if STRING1 sorts after STRING2 lexicographically.
+    
+    Other operators:
+    
+      -o OPTION      True if the shell option OPTION is enabled.
+      -v VAR         True if the shell variable VAR is set.
+      -R VAR         True if the shell variable VAR is set and is a name
+                     reference.
+      ! EXPR         True if expr is false.
+      EXPR1 -a EXPR2 True if both expr1 AND expr2 are true.
+      EXPR1 -o EXPR2 True if either expr1 OR expr2 is true.
+    
+      arg1 OP arg2   Arithmetic tests.  OP is one of -eq, -ne,
+                     -lt, -le, -gt, or -ge.
+    
+    Arithmetic binary operators return true if ARG1 is equal, not-equal,
+    less-than, less-than-or-equal, greater-than, or greater-than-or-equal
+    than ARG2.
+    
+    Exit Status:
+    Returns success if EXPR evaluates to true; fails if EXPR evaluates to
+    false or an invalid argument is given.
+Suspend shell execution.
+    
+    Suspend the execution of this shell until it receives a SIGCONT signal.
+    Unless forced, login shells cannot be suspended.
+    
+    Options:
+      -f	force the suspend, even if the shell is a login shell
+    
+    Exit Status:
+    Returns success unless job control is not enabled or an error occurs.
+Execute commands from a file in the current shell.
+    
+    Read and execute commands from FILENAME in the current shell.  The
+    entries in $PATH are used to find the directory containing FILENAME.
+    If any ARGUMENTS are supplied, they become the positional parameters
+    when FILENAME is executed.
+    
+    Exit Status:
+    Returns the status of the last command executed in FILENAME; fails if
+    FILENAME cannot be read.
+Shift positional parameters.
+    
+    Rename the positional parameters $N+1,$N+2 ... to $1,$2 ...  If N is
+    not given, it is assumed to be 1.
+    
+    Exit Status:
+    Returns success unless N is negative or greater than $#.
+Mark shell variables as unchangeable.
+    
+    Mark each NAME as read-only; the values of these NAMEs may not be
+    changed by subsequent assignment.  If VALUE is supplied, assign VALUE
+    before marking as read-only.
+    
+    Options:
+      -a	refer to indexed array variables
+      -A	refer to associative array variables
+      -f	refer to shell functions
+      -p	display a list of all readonly variables or functions,
+    		depending on whether or not the -f option is given
+    
+    An argument of `--' disables further option processing.
+    
+    Exit Status:
+    Returns success unless an invalid option is given or NAME is invalid.
+Set export attribute for shell variables.
+    
+    Marks each NAME for automatic export to the environment of subsequently
+    executed commands.  If VALUE is supplied, assign VALUE before exporting.
+    
+    Options:
+      -f	refer to shell functions
+      -n	remove the export property from each NAME
+      -p	display a list of all exported variables and functions
+    
+    An argument of `--' disables further option processing.
+    
+    Exit Status:
+    Returns success unless an invalid option is given or NAME is invalid.
+Unset values and attributes of shell variables and functions.
+    
+    For each NAME, remove the corresponding variable or function.
+    
+    Options:
+      -f	treat each NAME as a shell function
+      -v	treat each NAME as a shell variable
+      -n	treat each NAME as a name reference and unset the variable itself
+    		rather than the variable it references
+    
+    Without options, unset first tries to unset a variable, and if that fails,
+    tries to unset a function.
+    
+    Some variables cannot be unset; also see `readonly'.
+    
+    Exit Status:
+    Returns success unless an invalid option is given or a NAME is read-only.
+Set or unset values of shell options and positional parameters.
+    
+    Change the value of shell attributes and positional parameters, or
+    display the names and values of shell variables.
+    
+    Options:
+      -a  Mark variables which are modified or created for export.
+      -b  Notify of job termination immediately.
+      -e  Exit immediately if a command exits with a non-zero status.
+      -f  Disable file name generation (globbing).
+      -h  Remember the location of commands as they are looked up.
+      -k  All assignment arguments are placed in the environment for a
+          command, not just those that precede the command name.
+      -m  Job control is enabled.
+      -n  Read commands but do not execute them.
+      -o option-name
+          Set the variable corresponding to option-name:
+              allexport    same as -a
+              braceexpand  same as -B
+              emacs        use an emacs-style line editing interface
+              errexit      same as -e
+              errtrace     same as -E
+              functrace    same as -T
+              hashall      same as -h
+              histexpand   same as -H
+              history      enable command history
+              ignoreeof    the shell will not exit upon reading EOF
+              interactive-comments
+                           allow comments to appear in interactive commands
+              keyword      same as -k
+              monitor      same as -m
+              noclobber    same as -C
+              noexec       same as -n
+              noglob       same as -f
+              nolog        currently accepted but ignored
+              notify       same as -b
+              nounset      same as -u
+              onecmd       same as -t
+              physical     same as -P
+              pipefail     the return value of a pipeline is the status of
+                           the last command to exit with a non-zero status,
+                           or zero if no command exited with a non-zero status
+              posix        change the behavior of bash where the default
+                           operation differs from the Posix standard to
+                           match the standard
+              privileged   same as -p
+              verbose      same as -v
+              vi           use a vi-style line editing interface
+              xtrace       same as -x
+      -p  Turned on whenever the real and effective user ids do not match.
+          Disables processing of the $ENV file and importing of shell
+          functions.  Turning this option off causes the effective uid and
+          gid to be set to the real uid and gid.
+      -t  Exit after reading and executing one command.
+      -u  Treat unset variables as an error when substituting.
+      -v  Print shell input lines as they are read.
+      -x  Print commands and their arguments as they are executed.
+      -B  the shell will perform brace expansion
+      -C  If set, disallow existing regular files to be overwritten
+          by redirection of output.
+      -E  If set, the ERR trap is inherited by shell functions.
+      -H  Enable ! style history substitution.  This flag is on
+          by default when the shell is interactive.
+      -P  If set, do not resolve symbolic links when executing commands
+          such as cd which change the current directory.
+      -T  If set, the DEBUG and RETURN traps are inherited by shell functions.
+      --  Assign any remaining arguments to the positional parameters.
+          If there are no remaining arguments, the positional parameters
+          are unset.
+      -   Assign any remaining arguments to the positional parameters.
+          The -x and -v options are turned off.
+    
+    Using + rather than - causes these flags to be turned off.  The
+    flags can also be used upon invocation of the shell.  The current
+    set of flags may be found in $-.  The remaining n ARGs are positional
+    parameters and are assigned, in order, to $1, $2, .. $n.  If no
+    ARGs are given, all shell variables are printed.
+    
+    Exit Status:
+    Returns success unless an invalid option is given.
+Return from a shell function.
+    
+    Causes a function or sourced script to exit with the return value
+    specified by N.  If N is omitted, the return status is that of the
+    last command executed within the function or script.
+    
+    Exit Status:
+    Returns N, or failure if the shell is not executing a function or script.
+Read a line from the standard input and split it into fields.
+    
+    Reads a single line from the standard input, or from file descriptor FD
+    if the -u option is supplied.  The line is split into fields as with word
+    splitting, and the first word is assigned to the first NAME, the second
+    word to the second NAME, and so on, with any leftover words assigned to
+    the last NAME.  Only the characters found in $IFS are recognized as word
+    delimiters.
+    
+    If no NAMEs are supplied, the line read is stored in the REPLY variable.
+    
+    Options:
+      -a array	assign the words read to sequential indices of the array
+    		variable ARRAY, starting at zero
+      -d delim	continue until the first character of DELIM is read, rather
+    		than newline
+      -e	use Readline to obtain the line in an interactive shell
+      -i text	use TEXT as the initial text for Readline
+      -n nchars	return after reading NCHARS characters rather than waiting
+    		for a newline, but honor a delimiter if fewer than
+    		NCHARS characters are read before the delimiter
+      -N nchars	return only after reading exactly NCHARS characters, unless
+    		EOF is encountered or read times out, ignoring any
+    		delimiter
+      -p prompt	output the string PROMPT without a trailing newline before
+    		attempting to read
+      -r	do not allow backslashes to escape any characters
+      -s	do not echo input coming from a terminal
+      -t timeout	time out and return failure if a complete line of
+    		input is not read within TIMEOUT seconds.  The value of the
+    		TMOUT variable is the default timeout.  TIMEOUT may be a
+    		fractional number.  If TIMEOUT is 0, read returns
+    		immediately, without trying to read any data, returning
+    		success only if input is available on the specified
+    		file descriptor.  The exit status is greater than 128
+    		if the timeout is exceeded
+      -u fd	read from file descriptor FD instead of the standard input
+    
+    Exit Status:
+    The return code is zero, unless end-of-file is encountered, read times out
+    (in which case it's greater than 128), a variable assignment error occurs,
+    or an invalid file descriptor is supplied as the argument to -u.
+Evaluate arithmetic expressions.
+    
+    Evaluate each ARG as an arithmetic expression.  Evaluation is done in
+    fixed-width integers with no check for overflow, though division by 0
+    is trapped and flagged as an error.  The following list of operators is
+    grouped into levels of equal-precedence operators.  The levels are listed
+    in order of decreasing precedence.
+    
+    	id++, id--	variable post-increment, post-decrement
+    	++id, --id	variable pre-increment, pre-decrement
+    	-, +		unary minus, plus
+    	!, ~		logical and bitwise negation
+    	**		exponentiation
+    	*, /, %		multiplication, division, remainder
+    	+, -		addition, subtraction
+    	<<, >>		left and right bitwise shifts
+    	<=, >=, <, >	comparison
+    	==, !=		equality, inequality
+    	&		bitwise AND
+    	^		bitwise XOR
+    	|		bitwise OR
+    	&&		logical AND
+    	||		logical OR
+    	expr ? expr : expr
+    			conditional operator
+    	=, *=, /=, %=,
+    	+=, -=, <<=, >>=,
+    	&=, ^=, |=	assignment
+    
+    Shell variables are allowed as operands.  The name of the variable
+    is replaced by its value (coerced to a fixed-width integer) within
+    an expression.  The variable need not have its integer attribute
+    turned on to be used in an expression.
+    
+    Operators are evaluated in order of precedence.  Sub-expressions in
+    parentheses are evaluated first and may override the precedence
+    rules above.
+    
+    Exit Status:
+    If the last ARG evaluates to 0, let returns 1; let returns 0 otherwise.
+Send a signal to a job.
+    
+    Send the processes identified by PID or JOBSPEC the signal named by
+    SIGSPEC or SIGNUM.  If neither SIGSPEC nor SIGNUM is present, then
+    SIGTERM is assumed.
+    
+    Options:
+      -s sig	SIG is a signal name
+      -n sig	SIG is a signal number
+      -l	list the signal names; if arguments follow `-l' they are
+    		assumed to be signal numbers for which names should be listed
+      -L	synonym for -l
+    
+    Kill is a shell builtin for two reasons: it allows job IDs to be used
+    instead of process IDs, and allows processes to be killed if the limit
+    on processes that you can create is reached.
+    
+    Exit Status:
+    Returns success unless an invalid option is given or an error occurs.
+Remove jobs from current shell.
+    
+    Removes each JOBSPEC argument from the table of active jobs.  Without
+    any JOBSPECs, the shell uses its notion of the current job.
+    
+    Options:
+      -a	remove all jobs if JOBSPEC is not supplied
+      -h	mark each JOBSPEC so that SIGHUP is not sent to the job if the
+    		shell receives a SIGHUP
+      -r	remove only running jobs
+    
+    Exit Status:
+    Returns success unless an invalid option or JOBSPEC is given.
+Display status of jobs.
+    
+    Lists the active jobs.  JOBSPEC restricts output to that job.
+    Without options, the status of all active jobs is displayed.
+    
+    Options:
+      -l	lists process IDs in addition to the normal information
+      -n	lists only processes that have changed status since the last
+    		notification
+      -p	lists process IDs only
+      -r	restrict output to running jobs
+      -s	restrict output to stopped jobs
+    
+    If -x is supplied, COMMAND is run after all job specifications that
+    appear in ARGS have been replaced with the process ID of that job's
+    process group leader.
+    
+    Exit Status:
+    Returns success unless an invalid option is given or an error occurs.
+    If -x is used, returns the exit status of COMMAND.
+Display or manipulate the history list.
+    
+    Display the history list with line numbers, prefixing each modified
+    entry with a `*'.  An argument of N lists only the last N entries.
+    
+    Options:
+      -c	clear the history list by deleting all of the entries
+      -d offset	delete the history entry at position OFFSET.
+    
+      -a	append history lines from this session to the history file
+      -n	read all history lines not already read from the history file
+    		and append them to the history list
+      -r	read the history file and append the contents to the history
+    		list
+      -w	write the current history to the history file
+    
+      -p	perform history expansion on each ARG and display the result
+    		without storing it in the history list
+      -s	append the ARGs to the history list as a single entry
+    
+    If FILENAME is given, it is used as the history file.  Otherwise,
+    if HISTFILE has a value, that is used, else ~/.bash_history.
+    
+    If the HISTTIMEFORMAT variable is set and not null, its value is used
+    as a format string for strftime(3) to print the time stamp associated
+    with each displayed history entry.  No time stamps are printed otherwise.
+    
+    Exit Status:
+    Returns success unless an invalid option is given or an error occurs.
+Display information about builtin commands.
+    
+    Displays brief summaries of builtin commands.  If PATTERN is
+    specified, gives detailed help on all commands matching PATTERN,
+    otherwise the list of help topics is printed.
+    
+    Options:
+      -d	output short description for each topic
+      -m	display usage in pseudo-manpage format
+      -s	output only a short usage synopsis for each topic matching
+    		PATTERN
+    
+    Arguments:
+      PATTERN	Pattern specifiying a help topic
+    
+    Exit Status:
+    Returns success unless PATTERN is not found or an invalid option is given.
+Remember or display program locations.
+    
+    Determine and remember the full pathname of each command NAME.  If
+    no arguments are given, information about remembered commands is displayed.
+    
+    Options:
+      -d	forget the remembered location of each NAME
+      -l	display in a format that may be reused as input
+      -p pathname	use PATHNAME as the full pathname of NAME
+      -r	forget all remembered locations
+      -t	print the remembered location of each NAME, preceding
+    		each location with the corresponding NAME if multiple
+    		NAMEs are given
+    Arguments:
+      NAME	Each NAME is searched for in $PATH and added to the list
+    		of remembered commands.
+    
+    Exit Status:
+    Returns success unless NAME is not found or an invalid option is given.
+Move jobs to the background.
+    
+    Place the jobs identified by each JOB_SPEC in the background, as if they
+    had been started with `&'.  If JOB_SPEC is not present, the shell's notion
+    of the current job is used.
+    
+    Exit Status:
+    Returns success unless job control is not enabled or an error occurs.
+Move job to the foreground.
+    
+    Place the job identified by JOB_SPEC in the foreground, making it the
+    current job.  If JOB_SPEC is not present, the shell's notion of the
+    current job is used.
+    
+    Exit Status:
+    Status of command placed in foreground, or failure if an error occurs.
+Display or execute commands from the history list.
+    
+    fc is used to list or edit and re-execute commands from the history list.
+    FIRST and LAST can be numbers specifying the range, or FIRST can be a
+    string, which means the most recent command beginning with that
+    string.
+    
+    Options:
+      -e ENAME	select which editor to use.  Default is FCEDIT, then EDITOR,
+    		then vi
+      -l 	list lines instead of editing
+      -n	omit line numbers when listing
+      -r	reverse the order of the lines (newest listed first)
+    
+    With the `fc -s [pat=rep ...] [command]' format, COMMAND is
+    re-executed after the substitution OLD=NEW is performed.
+    
+    A useful alias to use with this is r='fc -s', so that typing `r cc'
+    runs the last command beginning with `cc' and typing `r' re-executes
+    the last command.
+    
+    Exit Status:
+    Returns success or status of executed command; non-zero if an error occurs.
+Exit a login shell.
+    
+    Exits a login shell with exit status N.  Returns an error if not executed
+    in a login shell.
+Exit the shell.
+    
+    Exits the shell with a status of N.  If N is omitted, the exit status
+    is that of the last command executed.
+Replace the shell with the given command.
+    
+    Execute COMMAND, replacing this shell with the specified program.
+    ARGUMENTS become the arguments to COMMAND.  If COMMAND is not specified,
+    any redirections take effect in the current shell.
+    
+    Options:
+      -a name	pass NAME as the zeroth argument to COMMAND
+      -c	execute COMMAND with an empty environment
+      -l	place a dash in the zeroth argument to COMMAND
+    
+    If the command cannot be executed, a non-interactive shell exits, unless
+    the shell option `execfail' is set.
+    
+    Exit Status:
+    Returns success unless COMMAND is not found or a redirection error occurs.
+Parse option arguments.
+    
+    Getopts is used by shell procedures to parse positional parameters
+    as options.
+    
+    OPTSTRING contains the option letters to be recognized; if a letter
+    is followed by a colon, the option is expected to have an argument,
+    which should be separated from it by white space.
+    
+    Each time it is invoked, getopts will place the next option in the
+    shell variable $name, initializing name if it does not exist, and
+    the index of the next argument to be processed into the shell
+    variable OPTIND.  OPTIND is initialized to 1 each time the shell or
+    a shell script is invoked.  When an option requires an argument,
+    getopts places that argument into the shell variable OPTARG.
+    
+    getopts reports errors in one of two ways.  If the first character
+    of OPTSTRING is a colon, getopts uses silent error reporting.  In
+    this mode, no error messages are printed.  If an invalid option is
+    seen, getopts places the option character found into OPTARG.  If a
+    required argument is not found, getopts places a ':' into NAME and
+    sets OPTARG to the option character found.  If getopts is not in
+    silent mode, and an invalid option is seen, getopts places '?' into
+    NAME and unsets OPTARG.  If a required argument is not found, a '?'
+    is placed in NAME, OPTARG is unset, and a diagnostic message is
+    printed.
+    
+    If the shell variable OPTERR has the value 0, getopts disables the
+    printing of error messages, even if the first character of
+    OPTSTRING is not a colon.  OPTERR has the value 1 by default.
+    
+    Getopts normally parses the positional parameters ($0 - $9), but if
+    more arguments are given, they are parsed instead.
+    
+    Exit Status:
+    Returns success if an option is found; fails if the end of options is
+    encountered or an error occurs.
+Execute arguments as a shell command.
+    
+    Combine ARGs into a single string, use the result as input to the shell,
+    and execute the resulting commands.
+    
+    Exit Status:
+    Returns exit status of command or success if command is null.
+Enable and disable shell builtins.
+    
+    Enables and disables builtin shell commands.  Disabling allows you to
+    execute a disk command which has the same name as a shell builtin
+    without using a full pathname.
+    
+    Options:
+      -a	print a list of builtins showing whether or not each is enabled
+      -n	disable each NAME or display a list of disabled builtins
+      -p	print the list of builtins in a reusable format
+      -s	print only the names of Posix `special' builtins
+    
+    Options controlling dynamic loading:
+      -f	Load builtin NAME from shared object FILENAME
+      -d	Remove a builtin loaded with -f
+    
+    Without options, each NAME is enabled.
+    
+    To use the `test' found in $PATH instead of the shell builtin
+    version, type `enable -n test'.
+    
+    Exit Status:
+    Returns success unless NAME is not a shell builtin or an error occurs.
+Write arguments to the standard output.
+    
+    Display the ARGs, separated by a single space character and followed by a
+    newline, on the standard output.
+    
+    Options:
+      -n	do not append a newline
+      -e	enable interpretation of the following backslash escapes
+      -E	explicitly suppress interpretation of backslash escapes
+    
+    `echo' interprets the following backslash-escaped characters:
+      \a	alert (bell)
+      \b	backspace
+      \c	suppress further output
+      \e	escape character
+      \E	escape character
+      \f	form feed
+      \n	new line
+      \r	carriage return
+      \t	horizontal tab
+      \v	vertical tab
+      \\	backslash
+      \0nnn	the character whose ASCII code is NNN (octal).  NNN can be
+    		0 to 3 octal digits
+      \xHH	the eight-bit character whose value is HH (hexadecimal).  HH
+    		can be one or two hex digits
+    
+    Exit Status:
+    Returns success unless a write error occurs.
+Define local variables.
+    
+    Create a local variable called NAME, and give it VALUE.  OPTION can
+    be any option accepted by `declare'.
+    
+    Local variables can only be used within a function; they are visible
+    only to the function where they are defined and its children.
+    
+    Exit Status:
+    Returns success unless an invalid option is supplied, a variable
+    assignment error occurs, or the shell is not executing a function.
+Set variable values and attributes.
+    
+    A synonym for `declare'.  See `help declare'.
+Set variable values and attributes.
+    
+    Declare variables and give them attributes.  If no NAMEs are given,
+    display the attributes and values of all variables.
+    
+    Options:
+      -f	restrict action or display to function names and definitions
+      -F	restrict display to function names only (plus line number and
+    		source file when debugging)
+      -g	create global variables when used in a shell function; otherwise
+    		ignored
+      -p	display the attributes and value of each NAME
+    
+    Options which set attributes:
+      -a	to make NAMEs indexed arrays (if supported)
+      -A	to make NAMEs associative arrays (if supported)
+      -i	to make NAMEs have the `integer' attribute
+      -l	to convert NAMEs to lower case on assignment
+      -n	make NAME a reference to the variable named by its value
+      -r	to make NAMEs readonly
+      -t	to make NAMEs have the `trace' attribute
+      -u	to convert NAMEs to upper case on assignment
+      -x	to make NAMEs export
+    
+    Using `+' instead of `-' turns off the given attribute.
+    
+    Variables with the integer attribute have arithmetic evaluation (see
+    the `let' command) performed when the variable is assigned a value.
+    
+    When used in a function, `declare' makes NAMEs local, as with the `local'
+    command.  The `-g' option suppresses this behavior.
+    
+    Exit Status:
+    Returns success unless an invalid option is supplied or a variable
+    assignment error occurs.
+Execute a simple command or display information about commands.
+    
+    Runs COMMAND with ARGS suppressing  shell function lookup, or display
+    information about the specified COMMANDs.  Can be used to invoke commands
+    on disk when a function with the same name exists.
+    
+    Options:
+      -p    use a default value for PATH that is guaranteed to find all of
+            the standard utilities
+      -v    print a description of COMMAND similar to the `type' builtin
+      -V    print a more verbose description of each COMMAND
+    
+    Exit Status:
+    Returns exit status of COMMAND, or failure if COMMAND is not found.
+Return an unsuccessful result.
+    
+    Exit Status:
+    Always fails.
+Return a successful result.
+    
+    Exit Status:
+    Always succeeds.
+Null command.
+    
+    No effect; the command does nothing.
+    
+    Exit Status:
+    Always succeeds.
+Print the name of the current working directory.
+    
+    Options:
+      -L	print the value of $PWD if it names the current working
+    		directory
+      -P	print the physical directory, without any symbolic links
+    
+    By default, `pwd' behaves as if `-L' were specified.
+    
+    Exit Status:
+    Returns 0 unless an invalid option is given or the current directory
+    cannot be read.
+Change the shell working directory.
+    
+    Change the current directory to DIR.  The default DIR is the value of the
+    HOME shell variable.
+    
+    The variable CDPATH defines the search path for the directory containing
+    DIR.  Alternative directory names in CDPATH are separated by a colon (:).
+    A null directory name is the same as the current directory.  If DIR begins
+    with a slash (/), then CDPATH is not used.
+    
+    If the directory is not found, and the shell option `cdable_vars' is set,
+    the word is assumed to be  a variable name.  If that variable has a value,
+    its value is used for DIR.
+    
+    Options:
+      -L	force symbolic links to be followed: resolve symbolic
+    		links in DIR after processing instances of `..'
+      -P	use the physical directory structure without following
+    		symbolic links: resolve symbolic links in DIR before
+    		processing instances of `..'
+      -e	if the -P option is supplied, and the current working
+    		directory cannot be determined successfully, exit with
+    		a non-zero status
+      -@	on systems that support it, present a file with extended
+    		attributes as a directory containing the file attributes
+    
+    The default is to follow symbolic links, as if `-L' were specified.
+    `..' is processed by removing the immediately previous pathname component
+    back to a slash or the beginning of DIR.
+    
+    Exit Status:
+    Returns 0 if the directory is changed, and if $PWD is set successfully when
+    -P is used; non-zero otherwise.
+Return the context of the current subroutine call.
+    
+    Without EXPR, returns "$line $filename".  With EXPR, returns
+    "$line $subroutine $filename"; this extra information can be used to
+    provide a stack trace.
+    
+    The value of EXPR indicates how many call frames to go back before the
+    current one; the top frame is frame 0.
+    
+    Exit Status:
+    Returns 0 unless the shell is not executing a shell function or EXPR
+    is invalid.
+Execute shell builtins.
+    
+    Execute SHELL-BUILTIN with arguments ARGs without performing command
+    lookup.  This is useful when you wish to reimplement a shell builtin
+    as a shell function, but need to execute the builtin within the function.
+    
+    Exit Status:
+    Returns the exit status of SHELL-BUILTIN, or false if SHELL-BUILTIN is
+    not a shell builtin..
+Resume for, while, or until loops.
+    
+    Resumes the next iteration of the enclosing FOR, WHILE or UNTIL loop.
+    If N is specified, resumes the Nth enclosing loop.
+    
+    Exit Status:
+    The exit status is 0 unless N is not greater than or equal to 1.
+Exit for, while, or until loops.
+    
+    Exit a FOR, WHILE or UNTIL loop.  If N is specified, break N enclosing
+    loops.
+    
+    Exit Status:
+    The exit status is 0 unless N is not greater than or equal to 1.
+Set Readline key bindings and variables.
+    
+    Bind a key sequence to a Readline function or a macro, or set a
+    Readline variable.  The non-option argument syntax is equivalent to
+    that found in ~/.inputrc, but must be passed as a single argument:
+    e.g., bind '"\C-x\C-r": re-read-init-file'.
+    
+    Options:
+      -m  keymap         Use KEYMAP as the keymap for the duration of this
+                         command.  Acceptable keymap names are emacs,
+                         emacs-standard, emacs-meta, emacs-ctlx, vi, vi-move,
+                         vi-command, and vi-insert.
+      -l                 List names of functions.
+      -P                 List function names and bindings.
+      -p                 List functions and bindings in a form that can be
+                         reused as input.
+      -S                 List key sequences that invoke macros and their values
+      -s                 List key sequences that invoke macros and their values
+                         in a form that can be reused as input.
+      -V                 List variable names and values
+      -v                 List variable names and values in a form that can
+                         be reused as input.
+      -q  function-name  Query about which keys invoke the named function.
+      -u  function-name  Unbind all keys which are bound to the named function.
+      -r  keyseq         Remove the binding for KEYSEQ.
+      -f  filename       Read key bindings from FILENAME.
+      -x  keyseq:shell-command	Cause SHELL-COMMAND to be executed when
+    				KEYSEQ is entered.
+      -X                 List key sequences bound with -x and associated commands
+                         in a form that can be reused as input.
+    
+    Exit Status:
+    bind returns 0 unless an unrecognized option is given or an error occurs.
+Remove each NAME from the list of defined aliases.
+    
+    Options:
+      -a	remove all alias definitions
+    
+    Return success unless a NAME is not an existing alias.
+Define or display aliases.
+    
+    Without arguments, `alias' prints the list of aliases in the reusable
+    form `alias NAME=VALUE' on standard output.
+    
+    Otherwise, an alias is defined for each NAME whose VALUE is given.
+    A trailing space in VALUE causes the next word to be checked for
+    alias substitution when the alias is expanded.
+    
+    Options:
+      -p	print all defined aliases in a reusable format
+    
+    Exit Status:
+    alias returns true unless a NAME is supplied for which no alias has been
+    defined.
+alias [-p] [name[=value] ... ]
+bind [-lpsvPSVX] [-m keymap] [-f filename] [-q name] [-u name] [-r keyseq] [-x keyseq:shell-command] [keyseq:readline-function or readline-command]
+builtin [shell-builtin [arg ...]]
+command [-pVv] command [arg ...]
+declare [-aAfFgilnrtux] [-p] [name[=value] ...]
+typeset [-aAfFgilnrtux] [-p] name[=value] ...
+local [option] name[=value] ...
+enable [-a] [-dnps] [-f filename] [name ...]
+exec [-cl] [-a name] [command [arguments ...]] [redirection ...]
+fc [-e ename] [-lnr] [first] [last] or fc -s [pat=rep] [command]
+hash [-lr] [-p pathname] [-dt] [name ...]
+history [-c] [-d offset] [n] or history -anrw [filename] or history -ps arg [arg...]
+jobs [-lnprs] [jobspec ...] or jobs -x command [args]
+disown [-h] [-ar] [jobspec ... | pid ...]
+kill [-s sigspec | -n signum | -sigspec] pid | jobspec ... or kill -l [sigspec]
+read [-ers] [-a array] [-d delim] [-i text] [-n nchars] [-N nchars] [-p prompt] [-t timeout] [-u fd] [name ...]
+set [-abefhkmnptuvxBCHP] [-o option-name] [--] [arg ...]
+unset [-f] [-v] [-n] [name ...]
+export [-fn] [name[=value] ...] or export -p
+readonly [-aAf] [name[=value] ...] or readonly -p
+trap [-lp] [[arg] signal_spec ...]
+ulimit [-SHabcdefiklmnpqrstuvxPT] [limit]
+for NAME [in WORDS ... ] ; do COMMANDS; done
+for (( exp1; exp2; exp3 )); do COMMANDS; done
+select NAME [in WORDS ... ;] do COMMANDS; done
+case WORD in [PATTERN [| PATTERN]...) COMMANDS ;;]... esac
+if COMMANDS; then COMMANDS; [ elif COMMANDS; then COMMANDS; ]... [ else COMMANDS; ] fi
+while COMMANDS; do COMMANDS; done
+until COMMANDS; do COMMANDS; done
+coproc [NAME] command [redirections]
+function name { COMMANDS ; } or name () { COMMANDS ; }
+variables - Names and meanings of some shell variables
+shopt [-pqsu] [-o] [optname ...]
+printf [-v var] format [arguments]
+complete [-abcdefgjksuv] [-pr] [-DE] [-o option] [-A action] [-G globpat] [-W wordlist]  [-F function] [-C command] [-X filterpat] [-P prefix] [-S suffix] [name ...]
+compgen [-abcdefgjksuv] [-o option] [-A action] [-G globpat] [-W wordlist]  [-F function] [-C command] [-X filterpat] [-P prefix] [-S suffix] [word]
+compopt [-o|+o option] [-DE] [name ...]
+mapfile [-d delim] [-n count] [-O origin] [-s count] [-t] [-u fd] [-C callback] [-c quantum] [array]
+readarray [-n count] [-O origin] [-s count] [-t] [-u fd] [-C callback] [-c quantum] [array]
+unalias
+unalias [-a] name [name ...]
+break
+break [n]
+continue
+continue [n]
+caller
+caller [expr]
+cd [-L|[-P [-e]] [-@]] [dir]
+pwd [-LP]
+true
+false
+declare
+typeset
+local
+echo [-neE] [arg ...]
+enable
+eval [arg ...]
+getopts
+getopts optstring name [arg]
+exit [n]
+logout [n]
+fg [job_spec]
+bg [job_spec ...]
+help [-dms] [pattern ...]
+disown
+let arg [arg ...]
+read
+return [n]
+readonly
+shift
+shift [n]
+source
+source filename [arguments]
+. filename [arguments]
+suspend [-f]
+test
+test [expr]
+[ arg... ]
+times
+type [-afptP] name [name ...]
+ulimit
+umask
+umask [-p] [-S] [mode]
+wait
+wait [-n] [id ...]
+time [-p] pipeline
+{ ... }
+{ COMMANDS ; }
+job_spec [&]
+(( ... ))
+(( expression ))
+[[ ... ]]
+[[ expression ]]
+pushd
+pushd [-n] [+N | -N | dir]
+popd
+popd [-n] [+N | -N]
+dirs [-clpv] [+N] [-N]
+shopt
+printf
+compgen
+compopt
+mapfile
+readarray
+alias %s
+./alias.def
+`%s': invalid alias name
+line editing not enabled
+bind_builtin
+lvpVPsSXf:q:u:m:r:x:
+`%s': invalid keymap name
+%s: cannot read: %s
+./bind.def
+`%s': unknown function name
+%s is not bound to any keys.
+%s can be invoked via 
+"%s"%s
+`%s': cannot unbind
+only meaningful in a `for', `while', or `until' loop
+--help
+loop count
+NULL
+%s %s %s
+./cd.def
+chdir
+OLDPWD=
+HOME not set
+OLDPWD not set
+CDPATH
+command_builtin
+%s: usage: 
+%s: numeric argument required
+%s: not found
+%s: invalid option
+%s: invalid option name
+invalid octal number
+invalid hex number
+%s: %s out of range
+%s: no such job
+%s: no job control
+%s: restricted
+%s: not a shell builtin
+write error: %s
+common.c
+%s: ambiguous job spec
+SIGJUNK
+Unknown
+%2d) %s
+%s: option requires an argument
+%s: invalid signal specification
+`%s': not a pid or valid job spec
+error setting terminal attributes: %s
+error getting terminal attributes: %s
+%s: error retrieving current directory: %s: %s
++acfgilnprtuxAF
+./declare.def
+%s: circular name reference
+%s %d %s
+%s: reference variable cannot be an array
+%s: nameref variable self references not allowed
+`%s': invalid variable name for name reference
+cannot use `-f' to make functions
+%s: quoted compound array assignment deprecated
+%s: cannot destroy array variables in this way
+%s: cannot convert associative to indexed array
+can only be used in a function
+./echo.def
+adnpsf:
+enable %s
+enable -n %s
+BASH_LOADABLES_PATH
+./enable.def
+%s: not dynamically loaded
+%s: cannot delete: %s
+cannot open shared object %s: %s
+cannot find %s in shared object %s: %s
+load function for %s returns failure (%d): not loaded
+BASH_ARGV
+BASH_ARGC
+%s: is a directory
+%s: not a regular file
+%s: file is too large
+evalfile.c
+_evalfile
+%s: cannot execute binary file
+evalstring.c
+parse_and_execute top
+pe_dispose
+parse_and_execute
+parse_string top
+parse_string
+evalstring
+%s: ignoring function definition attempt
+parse_string: longjmp executed: code = %d
+./exec.def
+cla:
+%s: cannot execute: %s
+~/.bash_logout
+There are stopped jobs.
+There are running jobs.
+exit
+logout
+not login shell: use `exit'
+${FCEDIT:-${EDITOR:-ed}}
+${FCEDIT:-${EDITOR:-vi}}
+:e:lnrs
+./fc.def
+no command found
+history specification
+bash-fc
+%s: cannot open temp file: %s
+%s %s
+fc builtin
+current
+job %d started without job control
+%4d	%s
+builtin hash -p %s %s
+./hash.def
+hashing disabled
+dlp:rt
+hits	command
+%s: hash table empty
+%s: cannot open: %s
+%*s%s
+%s: %s
+./help.def
+%c%s
+%*s%s - 
+SYNOPSIS
+%*s%s
+DESCRIPTION
+SEE ALSO
+%*sbash(1)
+IMPLEMENTATION
+These shell commands are defined internally.  Type `help' to see this list.
+Type `help name' to find out more about the function `name'.
+Use `info bash' to find out more about the shell in general.
+Use `man -k' or `info' to find out more about commands not in this list.
+A star (*) next to a name means that the command is disabled.
+Shell commands matching keywords `
+Shell commands matching keyword `
+no help topics match `%s'.  Try `help help' or `man -k %s' or `info %s'.
+acd:npsrw
+./history.def
+%s: history expansion failed
+history position
+HISTTIMEFORMAT
+%s: invalid timestamp
+%5d%c %s%s
+cannot use more than one of -anrw
+no other options allowed with `-x'
+lpnxrs
+jobs_builtin
+./jobs.def
+Unknown error
+(%ld) - %s
+%s: arguments must be process or job IDs
+MAPFILE
+%s: invalid line count
+%s: invalid array origin
+%s: invalid callback quantum
+d:u:n:O:tC:c:s:
+empty array variable name
+%s: not an indexed array
+./mapfile.def
+%s %d %s
+%s: invalid file descriptor specification
+%d: invalid file descriptor: %s
+internal error: getting variable name
+directory stack empty
+directory stack index
+./pushd.def
+<no current directory>
+%2d  %s
+no other directory
+%s: invalid argument
+dirstack
+ersa:d:i:n:p:t:u:N:
+./read.def
+read_builtin
+read error: %d: %s
+%s: invalid timeout specification
+can only `return' from a function or sourced script
+POSIXLY_CORRECT
+ignoreeof
+IGNOREEOF
+%-15s	%s
+set %co %s
+allexport
+./set.def
+SHELLOPTS
+%s: cannot unset
+%s: cannot unset: readonly %s
+%s: not an array variable
+braceexpand
+emacs
+errtrace
+functrace
+hashall
+histexpand
+interactive-comments
+keyword
+monitor
+noclobber
+noexec
+noglob
+nolog
+notify
+nounset
+onecmd
+physical
+pipefail
+posix
+privileged
+xtrace
+cannot simultaneously unset a function and a variable
+declare -%s 
+%s -%s 
+./setattr.def
+aAfnp
+%s: not a function
+%s: cannot export
+shift count
+./shift.def
+filename argument required
+./source.def
+%s: file not found
+cannot suspend
+cannot suspend a login shell
+./test.def
+unknown
+trap -- %s %d
+trap -- %s %s
+./trap.def
+%s is aliased to `%s'
+alias %s=%s
+./type.def
+%s is a shell keyword
+%s is a function
+%s is a shell builtin
+%s is %s
+%s is hashed (%s)
+-type
+-path
+-all
+afptP
+%s is a special shell builtin
+(%s, -%c) 
+(-%c) 
+%-20s %16s
+unlimited
+./ulimit.def
+%s: cannot get limit: %s
+hard
+soft
+%s: cannot modify limit: %s
+`%c': bad command
+core file size
+blocks
+data seg size
+kbytes
+scheduling priority
+pending signals
+max locked memory
+max memory size
+open files
+pipe size
+512 bytes
+POSIX message queues
+real-time priority
+stack size
+cpu time
+seconds
+max user processes
+virtual memory
+file locks
+u=%s,g=%s,o=%s
+agou
+umask%s 
+%04lo
+`%c': invalid symbolic mode operator
+`%c': invalid symbolic mode character
+./getopts.def
+OPTARG
+%s: invalid shell option name
+autocd
+shopt %s %s
+./shopt.def
+BASHOPTS
+psuoq
+cdable_vars
+cdspell
+checkhash
+checkjobs
+checkwinsize
+cmdhist
+compat31
+compat32
+compat40
+compat41
+compat42
+compat43
+complete_fullquote
+direxpand
+dirspell
+dotglob
+execfail
+expand_aliases
+extdebug
+extglob
+extquote
+failglob
+force_fignore
+globasciiranges
+globstar
+gnu_errfmt
+histappend
+histreedit
+histverify
+hostcomplete
+huponexit
+inherit_errexit
+interactive_comments
+lastpipe
+lithist
+login_shell
+mailwarn
+no_empty_cmd_completion
+nocaseglob
+nocasematch
+nullglob
+progcomp
+promptvars
+restricted_shell
+shift_verbose
+sourcepath
+xpg_echo
+cannot set and unset shell options simultaneously
+missing hex digit for \x
+missing unicode digit for \%c
+warning: %s: %s
+./printf.def
+#'-+ 0
+hjlLtz
+printf:vbprintf: vblen (%d) != strlen (vbuf) (%d)
+printf:vbadd: vblen (%d) != strlen (vbuf) (%d)
+`%c': invalid time format specification
+`%c': invalid format character
+`%s': missing format character
+%s: illegal option -- %c
+getopt.c
+%s: option requires an argument -- %c
+bashdefault
+complete 
+-o %s 
+dirnames
+filenames
+nospace
+plusdirs
+arrayvar
+-A %s 
+binding
+helptopic
+running
+setopt
+signal
+stopped
+%s %s 
+./complete.def
+%s: invalid action name
+compopt 
++o %s 
++o:DE
+noquote
+nosort
+group
+service
+user
+%s: no completion specification
+abcdefgjko:prsuvA:G:W:P:S:X:F:C:DE
+warning: -F option may not work as you expect
+warning: -C option may not work as you expect
+not currently executing completion function
+glob.c
+?*+@!
+sm_loop.c
+ascii
+smatch.c
+alnum
+alpha
+blank
+cntrl
+graph
+lower
+punct
+upper
+xdigit
+alert
+backspace
+vertical-tab
+form-feed
+carriage-return
+exclamation-mark
+quotation-mark
+number-sign
+dollar-sign
+percent-sign
+ampersand
+apostrophe
+left-parenthesis
+right-parenthesis
+asterisk
+plus-sign
+comma
+hyphen
+hyphen-minus
+dash
+period
+full-stop
+zero
+three
+four
+five
+seven
+eight
+nine
+semicolon
+less-than-sign
+equals-sign
+greater-than-sign
+question-mark
+commercial-at
+left-square-bracket
+backslash
+reverse-solidus
+right-square-bracket
+circumflex
+circumflex-accent
+underscore
+grave-accent
+left-brace
+left-curly-bracket
+vertical-line
+right-brace
+right-curly-bracket
+getenv.c
+setlinebuf.c
+itos.c
+shmatch.c
+BASH_REMATCH
+/dev/fd/
+eaccess.c
+/dev/std
+netopen.c
+socket
+connect
+%s: bad network path specification
+%ldm%d.%03ds
+sh_makepath
+makepath.c
+pathcanon.c
+pathphys.c
+sh_realpath
+TMPDIR
+/var/tmp
+/usr/tmp
+shtmp
+tmpfile.c
+%s/%s.XXXXXX
+stringlist.c
+stringvec.c
+shquote.c
+strtrans.c
+snprintf.c
+$@-C
+MbP?{
+%s/cur
+%s/tmp
+%s/new
+%s/%s
+invalid base
+0123456789ABCDEF
+0123456789abcdef
+zmapfd.c
+zgetline.c
+casemod.c
+\u%04X
+\u%08X
+UTF-8
+ASCII
+[200~
+ l|h^0bBFT`
+ l|hwW^0bBFT`
+ l|h^0%bBFT`
+_*\AaIiCcDdPpYyRrSsXx~
+ hl^$0ftFT;,%wbeWBE|`
+vidomove_dispatch: unknown operator %d
+abort
+accept-line
+arrow-key-prefix
+backward-byte
+backward-char
+backward-kill-line
+beginning-of-history
+beginning-of-line
+bracketed-paste-begin
+call-last-kbd-macro
+capitalize-word
+character-search
+character-search-backward
+clear-screen
+copy-backward-word
+copy-forward-word
+copy-region-as-kill
+delete-char-or-list
+delete-horizontal-space
+digit-argument
+do-lowercase-version
+downcase-word
+dump-functions
+dump-macros
+dump-variables
+emacs-editing-mode
+end-kbd-macro
+end-of-history
+end-of-line
+exchange-point-and-mark
+forward-backward-delete-char
+forward-byte
+forward-char
+forward-search-history
+history-search-backward
+history-search-forward
+insert-comment
+insert-completions
+kill-whole-line
+kill-region
+menu-complete-backward
+next-history
+old-menu-complete
+overwrite-mode
+possible-completions
+previous-history
+print-last-kbd-macro
+quoted-insert
+re-read-init-file
+redraw-current-line
+reverse-search-history
+revert-line
+self-insert
+skip-csi-sequence
+start-kbd-macro
+tab-insert
+transpose-chars
+transpose-words
+tty-status
+undo
+universal-argument
+unix-filename-rubout
+unix-line-discard
+upcase-word
+yank
+yank-last-arg
+yank-nth-arg
+vi-append-eol
+vi-append-mode
+vi-arg-digit
+vi-back-to-indent
+vi-backward-bigword
+vi-backward-word
+vi-bWord
+vi-bword
+vi-change-case
+vi-change-char
+vi-change-to
+vi-char-search
+vi-column
+vi-complete
+vi-delete
+vi-delete-to
+vi-eWord
+vi-editing-mode
+vi-end-bigword
+vi-end-word
+vi-eof-maybe
+vi-eword
+vi-fWord
+vi-fetch-history
+vi-first-print
+vi-forward-bigword
+vi-forward-word
+vi-fword
+vi-goto-mark
+vi-insert-beg
+vi-insertion-mode
+vi-match
+vi-movement-mode
+vi-next-word
+vi-overstrike
+vi-overstrike-delete
+vi-prev-word
+vi-put
+vi-redo
+vi-replace
+vi-rubout
+vi-search
+vi-search-again
+vi-set-mark
+vi-subst
+vi-tilde-expand
+vi-unix-word-rubout
+vi-yank-arg
+vi-yank-pop
+vi-yank-to
+history-substring-search-backward
+history-substring-search-forward
+non-incremental-forward-search-history
+non-incremental-reverse-search-history
+non-incremental-forward-search-history-again
+non-incremental-reverse-search-history-again
+warning: turning off output flushing
+[?2004l
+[?2004h
+--More--
+"\'`@$><=;|&{(
+Display all %d possibilities? (y or n)
+bad value %d for what_to_do in rl_complete
+bind-tty-special-chars
+bell-style
+readline: 
+$endif without matching $if
+none
+audible
+visible
+term=
+mode=
+C-\M-
+"%s%s": "%s"
+%s%s outputs %s
+(ins)
+(cmd)
+completion-display-width
+completion-query-items
+history-size
+isearch-terminators
+keymap
+keyseq-timeout
+emacs-mode-string
+vi-cmd-mode-string
+vi-ins-mode-string
+blink-matching-paren
+prefer-visible-bell
+show-mode-in-prompt
+%s: unknown variable name
+Control-
+Meta
+%s: unknown parser directive
+%s: unknown key modifier
+prefix-meta
+/etc/inputrc
+INPUTRC
+~/.inputrc
+\C-%c
+# %s (not bound)
+"%s": %s
+%s is not bound to any keys
+%s can be found on 
+set %s %s
+%s is set to `%s'
+emacs-standard
+emacs-meta
+emacs-ctlx
+vi-move
+vi-command
+vi-insert
+Escape
+Newline
+Return
+Rubout
+Space
+byte-oriented
+colored-completion-prefix
+colored-stats
+completion-map-case
+convert-meta
+disable-completion
+echo-control-characters
+enable-bracketed-paste
+enable-keypad
+enable-meta-key
+expand-tilde
+history-preserve-point
+horizontal-scroll-mode
+mark-directories
+mark-modified-lines
+mark-symlinked-directories
+match-hidden-files
+menu-complete-display-prefix
+meta-flag
+output-meta
+page-completions
+revert-all-at-newline
+show-all-if-ambiguous
+show-all-if-unmodified
+skip-completed-text
+visible-stats
+endif
+include
+other
+CTRL-
+$else found without matching $if
+completion-prefix-display-length
+%s: no closing `"' in key binding
+%s: no key sequence terminator
+print-completions-horizontally
+/-_=~.#$
+%s/rltrace.%ld
+[201~
+readline_callback_read_char() called with no handler!
+LINES
+dumb
+utf8
+(arg: %d) 
+X%lu
+<>;&|$
+!@?+*
+unknown expansion error
+^$*%-
+:$*%^
+event not found
+bad word specifier
+substitution failed
+unrecognized history modifier
+no previous substitution
+;&()|<>
+target
+LS_COLORS
+LS_COLORS: syntax error: %s
+01;34
+01;36
+01;35
+01;33
+01;32
+37;41
+30;43
+37;44
+34;42
+30;42
+30;41
+LS_COLORS: unrecognized prefix: %s
+unparsable value for LS_COLORS environment variable
+virtual memory exhausted
+/etc/termcap
+TERMCAP
+       
+         
+p->minfo.mi_magic2 == 0x5555
+nunits < 30
+bcoalesce: CHAIN(mp2) != mp1
+malloc: %s:%d: assertion botched
+free: called with already freed block argument
+free: called with unallocated block argument
+free: underflow detected; mh_nbytes out of range
+free: start and end chunk sizes differ
+malloc: block on free list clobbered
+realloc: called with unallocated block argument
+realloc: underflow detected; mh_nbytes out of range
+realloc: start and end chunk sizes differ
+alloc:%p:%zu:%s:%d
+free:%p:%d:%s:%d
+/var/tmp/maltrace/trace.
+alloc: %s: %p (%zu bytes) from '%s:%d'
+free: %p (%d bytes) from '%s:%d'
+%s%ld
+/var/tmp/maltrace/stats.
+Memory allocation statistics: %s
+    size	free	in use	total	morecore lesscore split	coalesce
+%8lu	%4d	%6d	%5d	%8d	%d %5d %8d
+Total bytes in use: %lu, total bytes free: %lu
+Total bytes requested by application: %lu
+Total mallocs: %d, total frees: %d, total reallocs: %d (%d copies)
+Total sbrks: %d, total bytes via sbrk: %d
+Total blocks split: %d, total block coalesces: %d
+%s:%d	%d
+allocated
+freed
+free
+undetermined?
+/var/tmp/maltrace/locations.
+malloc: %p: %s: last %s from %s:%d
+register_free: %p already in table as free?
+%s[%d] %p:%zu:%s:%s:%s:%d:%d:%d
+register_alloc: alloc table is full with FIND_ALLOC?
+register_alloc: %p already in table as allocated?
+requesting resize
+just resized
+bug: unknown operation
+malloc: watch alert: %p %s 
+(size %lu) 
+from '%s:%d'
+;*3$"
+GCC: (Ubuntu 5.4.0-6ubuntu1~16.04.4) 5.4.0 20160609
+GCC: (Ubuntu 4.8.4-2ubuntu1~14.04.3) 4.8.4
+.shstrtab
+.interp
+.note.ABI-tag
+.note.gnu.build-id
+.gnu.hash
+.dynsym
+.dynstr
+.gnu.version
+.gnu.version_r
+.rela.dyn
+.rela.plt
+.init
+.plt.got
+.text
+.fini
+.rodata
+.eh_frame_hdr
+.eh_frame
+.init_array
+.fini_array
+.jcr
+.dynamic
+.got.plt
+.data
+.bss
+.comment
+== checksec/file headers ==
+ELF Header:
+  Magic:   7f 45 4c 46 02 02 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, big endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              <unknown>: 200
+  Machine:                           <unknown>: 0x3e00
+  Version:                           0x1000000
+  Entry point address:               0x300c420000000000
+  Start of program headers:          4611686018427387904 (bytes into file)
+  Start of section headers:          5210120510611914752 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               16384 (bytes)
+  Size of program headers:           14336 (bytes)
+  Number of program headers:         2304
+  Size of section headers:           16384 (bytes)
+  Number of section headers:         7424
+  Section header string table index: 7168
+== imported funcs ==

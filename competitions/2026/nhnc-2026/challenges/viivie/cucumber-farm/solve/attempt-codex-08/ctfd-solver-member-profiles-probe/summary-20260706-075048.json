@@ -1,0 +1,831 @@
+{
+  "started_at": "2026-07-06T07:50:48+0800",
+  "purpose": "read-only public member profiles for teams that solved challenge 17; looking only for website/writeup links",
+  "member_ids": [
+    259,
+    317,
+    551,
+    848,
+    910,
+    997,
+    1020,
+    1205,
+    1211,
+    1212,
+    1214,
+    1244,
+    1247,
+    1251,
+    1267,
+    1404,
+    1525,
+    1618,
+    1758,
+    2139
+  ],
+  "token_source": "/work/.token <redacted:69>",
+  "entries": [
+    {
+      "path": "/api/v1/users/259",
+      "status": 200,
+      "elapsed_ms": 361.88,
+      "content_type": "application/json",
+      "body_len": 209,
+      "sha256": "972eec46448473cc79c1c698158445619cf7d5f3a71ec43a63ec6266dbb3f2af",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "KR-X",
+          "team_id": 153,
+          "id": 259,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "4th",
+          "score": 8133
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"KR-X\", \"team_id\": 153, \"id\": 259, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/317",
+      "status": 200,
+      "elapsed_ms": 175.9,
+      "content_type": "application/json",
+      "body_len": 210,
+      "sha256": "455f46e4bfb339b5c6775e21f150daf50437f73519eb4d46c13253c4edefd326",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "CR4NE",
+          "team_id": 153,
+          "id": 317,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "4th",
+          "score": 8133
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"CR4NE\", \"team_id\": 153, \"id\": 317, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/551",
+      "status": 200,
+      "elapsed_ms": 166.48,
+      "content_type": "application/json",
+      "body_len": 212,
+      "sha256": "03b9c006e98de488a3fa9b62866b27f56a587fe0b5ac456a1db414c949bbd6ee",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "VinSOC",
+          "team_id": 339,
+          "id": 551,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "16th",
+          "score": 6683
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"VinSOC\", \"team_id\": 339, \"id\": 551, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"16th\", \"score\": 6683}}\n"
+    },
+    {
+      "path": "/api/v1/users/848",
+      "status": 200,
+      "elapsed_ms": 347.84,
+      "content_type": "application/json",
+      "body_len": 210,
+      "sha256": "2d83890a5c067fb3ad5ce553fa178d685267f44068c84f6c1f28e09975a22692",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "W4llz",
+          "team_id": 488,
+          "id": 848,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "1st",
+          "score": 9132
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"W4llz\", \"team_id\": 488, \"id\": 848, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"1st\", \"score\": 9132}}\n"
+    },
+    {
+      "path": "/api/v1/users/910",
+      "status": 200,
+      "elapsed_ms": 184.87,
+      "content_type": "application/json",
+      "body_len": 213,
+      "sha256": "bdd4d8c8b3deaf0d76345125c8a6c0918418bd44c39b7e7014f8486d87e9767a",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "web2-guy",
+          "team_id": 488,
+          "id": 910,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "1st",
+          "score": 9132
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"web2-guy\", \"team_id\": 488, \"id\": 910, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"1st\", \"score\": 9132}}\n"
+    },
+    {
+      "path": "/api/v1/users/997",
+      "status": 200,
+      "elapsed_ms": 404.16,
+      "content_type": "application/json",
+      "body_len": 211,
+      "sha256": "3657281dd35c7cf61e7744c75a7c835fb44db7b5a792ae682af888e7909581ab",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "s13w00",
+          "team_id": 153,
+          "id": 997,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "4th",
+          "score": 8133
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"s13w00\", \"team_id\": 153, \"id\": 997, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1020",
+      "status": 200,
+      "elapsed_ms": 279.04,
+      "content_type": "application/json",
+      "body_len": 211,
+      "sha256": "dd7802165c884aee448f830ac2691617887d478daf28b46bb2e18b18f39be018",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "Jayce",
+          "team_id": 488,
+          "id": 1020,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "1st",
+          "score": 9132
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"Jayce\", \"team_id\": 488, \"id\": 1020, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"1st\", \"score\": 9132}}\n"
+    },
+    {
+      "path": "/api/v1/users/1205",
+      "status": 200,
+      "elapsed_ms": 179.67,
+      "content_type": "application/json",
+      "body_len": 210,
+      "sha256": "2dccebe4a73be61cb41414d33bc4f07a2ddae1f71b779c25c92f7e25fd42c1b2",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "nilp",
+          "team_id": 153,
+          "id": 1205,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "4th",
+          "score": 8133
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"nilp\", \"team_id\": 153, \"id\": 1205, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1211",
+      "status": 200,
+      "elapsed_ms": 181.87,
+      "content_type": "application/json",
+      "body_len": 212,
+      "sha256": "f86338573263569d92c1868e45b2b4162ce6942625718cd706e2095b93288f63",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "ping9u",
+          "team_id": 153,
+          "id": 1211,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "4th",
+          "score": 8133
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"ping9u\", \"team_id\": 153, \"id\": 1211, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1212",
+      "status": 200,
+      "elapsed_ms": 320.32,
+      "content_type": "application/json",
+      "body_len": 210,
+      "sha256": "217e529baf30fadf74869dd43f3bbb60ee33703bb06cbae76419b0b911bf2043",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "Reve",
+          "team_id": 153,
+          "id": 1212,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "4th",
+          "score": 8133
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"Reve\", \"team_id\": 153, \"id\": 1212, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1214",
+      "status": 200,
+      "elapsed_ms": 171.49,
+      "content_type": "application/json",
+      "body_len": 211,
+      "sha256": "a9a281b12e874edca6a472c66fda11dc9fee3a61e1e80923610047e87480ce4c",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "kongr",
+          "team_id": 153,
+          "id": 1214,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "4th",
+          "score": 8133
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"kongr\", \"team_id\": 153, \"id\": 1214, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1244",
+      "status": 200,
+      "elapsed_ms": 197.61,
+      "content_type": "application/json",
+      "body_len": 234,
+      "sha256": "3fa1f2999bdaa64808700ac87e2554c9d5f27275b51dc56b21491674e7f46254",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "Cyberdyne Systems Series 800",
+          "team_id": 488,
+          "id": 1244,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "1st",
+          "score": 9132
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"Cyberdyne Systems Series 800\", \"team_id\": 488, \"id\": 1244, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"1st\", \"score\": 9132}}\n"
+    },
+    {
+      "path": "/api/v1/users/1247",
+      "status": 200,
+      "elapsed_ms": 252.16,
+      "content_type": "application/json",
+      "body_len": 220,
+      "sha256": "a69315dde96def82c299c711a8c1a587211f746c9731c380993a008effad9849",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "leulleuleuleul",
+          "team_id": 153,
+          "id": 1247,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "4th",
+          "score": 8133
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"leulleuleuleul\", \"team_id\": 153, \"id\": 1247, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1251",
+      "status": 200,
+      "elapsed_ms": 268.09,
+      "content_type": "application/json",
+      "body_len": 214,
+      "sha256": "d983e0d4a6363dedb3c2b7601d6a285cc1470f1470a49f58a3dc61f67d491160",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "del_user",
+          "team_id": 153,
+          "id": 1251,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "4th",
+          "score": 8133
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"del_user\", \"team_id\": 153, \"id\": 1251, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1267",
+      "status": 200,
+      "elapsed_ms": 202.55,
+      "content_type": "application/json",
+      "body_len": 210,
+      "sha256": "5e8841f0c6d76ef69d962f30e75cd84dc8749ce69227ab4a1ea275e4d81d656d",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "zero",
+          "team_id": 153,
+          "id": 1267,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "4th",
+          "score": 8133
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"zero\", \"team_id\": 153, \"id\": 1267, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1404",
+      "status": 200,
+      "elapsed_ms": 168.42,
+      "content_type": "application/json",
+      "body_len": 215,
+      "sha256": "6740d5daa04527a632a0fcce54e9298e2ee34a61956fd512f6fced2a2bdf14c6",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "namespace",
+          "team_id": 153,
+          "id": 1404,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "4th",
+          "score": 8133
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"namespace\", \"team_id\": 153, \"id\": 1404, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1525",
+      "status": 200,
+      "elapsed_ms": 329.02,
+      "content_type": "application/json",
+      "body_len": 212,
+      "sha256": "bbde568ca1d3eea9e42402da0f713095abf1ccd760e0b3cf9434d4b0406d8682",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "wr4ith",
+          "team_id": 153,
+          "id": 1525,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "4th",
+          "score": 8133
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"wr4ith\", \"team_id\": 153, \"id\": 1525, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1618",
+      "status": 200,
+      "elapsed_ms": 349.2,
+      "content_type": "application/json",
+      "body_len": 213,
+      "sha256": "b141d6c168418bc280a944e25c7133692d60330e8175b4fbd6095eb9914770ea",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "sungjun",
+          "team_id": 153,
+          "id": 1618,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "4th",
+          "score": 8133
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"sungjun\", \"team_id\": 153, \"id\": 1618, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1758",
+      "status": 200,
+      "elapsed_ms": 184.88,
+      "content_type": "application/json",
+      "body_len": 213,
+      "sha256": "379bdffe4638870efe8cc9ac390478750629064face654ff7d7e6b7606edcb79",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "giriYun",
+          "team_id": 153,
+          "id": 1758,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "4th",
+          "score": 8133
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"giriYun\", \"team_id\": 153, \"id\": 1758, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/2139",
+      "status": 200,
+      "elapsed_ms": 180.36,
+      "content_type": "application/json",
+      "body_len": 214,
+      "sha256": "aacaf95b44df1b9a06fa8d473a10647a455a5d10c780cea294c50fc5dc5faf83",
+      "json": {
+        "success": true,
+        "data": {
+          "name": "Sqweezik",
+          "team_id": 488,
+          "id": 2139,
+          "fields": [],
+          "country": null,
+          "website": null,
+          "bracket_id": null,
+          "oauth_id": null,
+          "affiliation": null,
+          "place": "1st",
+          "score": 9132
+        }
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"Sqweezik\", \"team_id\": 488, \"id\": 2139, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"1st\", \"score\": 9132}}\n"
+    }
+  ],
+  "compact": [
+    {
+      "path": "/api/v1/users/259",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 259,
+        "name": "KR-X",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "4th",
+        "score": 8133
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"KR-X\", \"team_id\": 153, \"id\": 259, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/317",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 317,
+        "name": "CR4NE",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "4th",
+        "score": 8133
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"CR4NE\", \"team_id\": 153, \"id\": 317, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/551",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 551,
+        "name": "VinSOC",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "16th",
+        "score": 6683
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"VinSOC\", \"team_id\": 339, \"id\": 551, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"16th\", \"score\": 6683}}\n"
+    },
+    {
+      "path": "/api/v1/users/848",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 848,
+        "name": "W4llz",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "1st",
+        "score": 9132
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"W4llz\", \"team_id\": 488, \"id\": 848, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"1st\", \"score\": 9132}}\n"
+    },
+    {
+      "path": "/api/v1/users/910",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 910,
+        "name": "web2-guy",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "1st",
+        "score": 9132
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"web2-guy\", \"team_id\": 488, \"id\": 910, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"1st\", \"score\": 9132}}\n"
+    },
+    {
+      "path": "/api/v1/users/997",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 997,
+        "name": "s13w00",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "4th",
+        "score": 8133
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"s13w00\", \"team_id\": 153, \"id\": 997, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1020",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 1020,
+        "name": "Jayce",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "1st",
+        "score": 9132
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"Jayce\", \"team_id\": 488, \"id\": 1020, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"1st\", \"score\": 9132}}\n"
+    },
+    {
+      "path": "/api/v1/users/1205",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 1205,
+        "name": "nilp",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "4th",
+        "score": 8133
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"nilp\", \"team_id\": 153, \"id\": 1205, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1211",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 1211,
+        "name": "ping9u",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "4th",
+        "score": 8133
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"ping9u\", \"team_id\": 153, \"id\": 1211, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1212",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 1212,
+        "name": "Reve",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "4th",
+        "score": 8133
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"Reve\", \"team_id\": 153, \"id\": 1212, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1214",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 1214,
+        "name": "kongr",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "4th",
+        "score": 8133
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"kongr\", \"team_id\": 153, \"id\": 1214, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1244",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 1244,
+        "name": "Cyberdyne Systems Series 800",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "1st",
+        "score": 9132
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"Cyberdyne Systems Series 800\", \"team_id\": 488, \"id\": 1244, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"1st\", \"s"
+    },
+    {
+      "path": "/api/v1/users/1247",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 1247,
+        "name": "leulleuleuleul",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "4th",
+        "score": 8133
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"leulleuleuleul\", \"team_id\": 153, \"id\": 1247, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1251",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 1251,
+        "name": "del_user",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "4th",
+        "score": 8133
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"del_user\", \"team_id\": 153, \"id\": 1251, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1267",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 1267,
+        "name": "zero",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "4th",
+        "score": 8133
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"zero\", \"team_id\": 153, \"id\": 1267, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1404",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 1404,
+        "name": "namespace",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "4th",
+        "score": 8133
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"namespace\", \"team_id\": 153, \"id\": 1404, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1525",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 1525,
+        "name": "wr4ith",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "4th",
+        "score": 8133
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"wr4ith\", \"team_id\": 153, \"id\": 1525, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1618",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 1618,
+        "name": "sungjun",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "4th",
+        "score": 8133
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"sungjun\", \"team_id\": 153, \"id\": 1618, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/1758",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 1758,
+        "name": "giriYun",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "4th",
+        "score": 8133
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"giriYun\", \"team_id\": 153, \"id\": 1758, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"4th\", \"score\": 8133}}\n"
+    },
+    {
+      "path": "/api/v1/users/2139",
+      "status": 200,
+      "error": null,
+      "focus": {
+        "id": 2139,
+        "name": "Sqweezik",
+        "website": null,
+        "affiliation": null,
+        "country": null,
+        "place": "1st",
+        "score": 9132
+      },
+      "preview": "{\"success\": true, \"data\": {\"name\": \"Sqweezik\", \"team_id\": 488, \"id\": 2139, \"fields\": [], \"country\": null, \"website\": null, \"bracket_id\": null, \"oauth_id\": null, \"affiliation\": null, \"place\": \"1st\", \"score\": 9132}}\n"
+    }
+  ]
+}

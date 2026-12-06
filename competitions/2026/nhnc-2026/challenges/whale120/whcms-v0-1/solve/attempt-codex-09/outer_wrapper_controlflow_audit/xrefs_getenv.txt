@@ -1,0 +1,1 @@
+fcn.00001ab0 0x1b80 [CALL:--x] call sym.imp.getenv

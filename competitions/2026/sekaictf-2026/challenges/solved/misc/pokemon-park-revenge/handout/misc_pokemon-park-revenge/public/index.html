@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>pokemon park</title>
+        <link rel="icon" href="/favicon.ico" />
+        <link rel="stylesheet" href="/style.css" />
+        <script type="importmap">
+            {
+                "imports": {
+                    "three": "/vendor/build/three.module.js",
+                    "three/addons/": "/vendor/examples/jsm/"
+                }
+            }
+        </script>
+    </head>
+    <body>
+        <div id="scene"></div>
+
+        <aside id="panel">
+            <button id="spawn">Spawn</button>
+            <button id="clear" class="ghost">Clear</button>
+            <ul id="roster"></ul>
+        </aside>
+
+        <div id="loader" hidden><div class="spinner"></div></div>
+
+        <script type="module" src="/app.js"></script>
+    </body>
+</html>

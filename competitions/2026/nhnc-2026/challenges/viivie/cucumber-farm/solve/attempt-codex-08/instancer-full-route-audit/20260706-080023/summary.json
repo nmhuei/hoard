@@ -1,0 +1,219 @@
+{
+  "started_at": "2026-07-06T08:00:30+0800",
+  "repo": "Jimmy01240397/CTF-Instancer",
+  "branch": "master",
+  "go_paths": [
+    "main.go",
+    "middlewares/proxy/proxy.go",
+    "middlewares/token/token.go",
+    "models/auth/ctfd.go",
+    "models/instance/api.go",
+    "models/instance/init.go",
+    "models/instance/instance.go",
+    "models/instance/tools.go",
+    "router/router.go",
+    "utils/captcha/captcha.go",
+    "utils/config/config.go",
+    "utils/config/ctfd.go",
+    "utils/config/loadenv.go",
+    "utils/config/loadenv_debug.go",
+    "utils/errutil/errutil.go"
+  ],
+  "fetched": {
+    "main.go": {
+      "status": 200,
+      "error": null,
+      "size": 2165,
+      "sha256": "ac14e82b912a3e78bdedf6fe0b209482fb26d4fa869418219d008272546c554e"
+    },
+    "middlewares/proxy/proxy.go": {
+      "status": 200,
+      "error": null,
+      "size": 1180,
+      "sha256": "49ac958b6640c22d3152ccf27a63c2d3516633c98deb5f4c9fa7997d245d957d"
+    },
+    "middlewares/token/token.go": {
+      "status": 200,
+      "error": null,
+      "size": 503,
+      "sha256": "ee2e3b99b95b7ab52c48d395738839275f9208bf903e9e68b75dd78d1e6416fd"
+    },
+    "models/auth/ctfd.go": {
+      "status": 200,
+      "error": null,
+      "size": 1584,
+      "sha256": "d5e7715f26c8bccd18b36fb296e4d9492a9a5c4239a7474178152afe9bdad173"
+    },
+    "models/instance/api.go": {
+      "status": 200,
+      "error": null,
+      "size": 864,
+      "sha256": "5f2222b9595460567ccbad8ee3bf5c322a37984db9ba5b9ac0db4aec78348193"
+    },
+    "models/instance/init.go": {
+      "status": 200,
+      "error": null,
+      "size": 487,
+      "sha256": "758ed3d6bc71677b0014da97e8bd7d36b10cbca1f3a9a2f16d4283f8af6d73af"
+    },
+    "models/instance/instance.go": {
+      "status": 200,
+      "error": null,
+      "size": 4093,
+      "sha256": "3f7bee8903e7608ab8254cbc710942b2e140fcd2c33cbfe4dc8ad4c430b03dd3"
+    },
+    "models/instance/tools.go": {
+      "status": 200,
+      "error": null,
+      "size": 4253,
+      "sha256": "100cf29880c32e585863c11d9ce726fba81a733d026b5e8c56a6909ab04183c6"
+    },
+    "router/router.go": {
+      "status": 200,
+      "error": null,
+      "size": 6200,
+      "sha256": "1da473492f721289f169bc95c77323e4256d311900213239f19d6e7bf67919a6"
+    },
+    "utils/captcha/captcha.go": {
+      "status": 200,
+      "error": null,
+      "size": 877,
+      "sha256": "b47f1b9d9c30a86aebf2b7bcfefe64dfc67b67291e5289ff8b8a0f126c61f7f2"
+    },
+    "utils/config/config.go": {
+      "status": 200,
+      "error": null,
+      "size": 3629,
+      "sha256": "2f03b22cb0e76c5c10fd662715b0333a765ba21d34585293492faf31fd1bd7ef"
+    },
+    "utils/config/ctfd.go": {
+      "status": 200,
+      "error": null,
+      "size": 158,
+      "sha256": "3753c2bb84437b6adb56b287793e5918d821fe4e25cdf7502f2a1832e133c218"
+    },
+    "utils/config/loadenv.go": {
+      "status": 200,
+      "error": null,
+      "size": 267,
+      "sha256": "a24be2e4ba91847c1d6ec9e9c2a2ec43e784e9c68579b0e8acbafdb39d2c70e6"
+    },
+    "utils/config/loadenv_debug.go": {
+      "status": 200,
+      "error": null,
+      "size": 349,
+      "sha256": "f36e9f548051bbd1d0c9c927fdade038228219d5b0741365c0e6046d7a1a54cf"
+    },
+    "utils/errutil/errutil.go": {
+      "status": 200,
+      "error": null,
+      "size": 695,
+      "sha256": "7e90abec1aa7acf3a504577a3378e5dff50e2f9a4f4dde7eb37e1c504570ebdc"
+    }
+  },
+  "audit": {
+    "registered_routes": [
+      {
+        "file": "router/router.go",
+        "method": "GET",
+        "path": "/"
+      },
+      {
+        "file": "router/router.go",
+        "method": "POST",
+        "path": "/create"
+      },
+      {
+        "file": "router/router.go",
+        "method": "POST",
+        "path": "/destroy"
+      },
+      {
+        "file": "router/router.go",
+        "method": "GET",
+        "path": "/"
+      },
+      {
+        "file": "router/router.go",
+        "method": "GET",
+        "path": "/flag"
+      },
+      {
+        "file": "router/router.go",
+        "method": "POST",
+        "path": "/create"
+      },
+      {
+        "file": "router/router.go",
+        "method": "POST",
+        "path": "/destroy"
+      }
+    ],
+    "route_strings": [
+      "/",
+      "/create",
+      "/destroy",
+      "/flag",
+      "/tmp/%s",
+      "/tmp/%s/flag",
+      "/tmp/%s/userid"
+    ],
+    "middleware_calls": [
+      {
+        "file": "main.go",
+        "call": "proxy.Proxy"
+      },
+      {
+        "file": "main.go",
+        "call": "errorHandler"
+      },
+      {
+        "file": "main.go",
+        "call": "gin.CustomRecovery(panicHandler"
+      },
+      {
+        "file": "main.go",
+        "call": "sessions.Sessions(config.Sessionname, store"
+      },
+      {
+        "file": "main.go",
+        "call": "token.AddMeta"
+      }
+    ],
+    "env_vars": [
+      "BASEHOST",
+      "BASESCHEME",
+      "CAPTCHA_BACKEND",
+      "CAPTCHA_CLASS",
+      "CAPTCHA_RESPONSE_NAME",
+      "CAPTCHA_SECRET_KEY",
+      "CAPTCHA_SITE_KEY",
+      "CAPTCHA_SRC",
+      "CHALDIR",
+      "CTFDURL",
+      "DEBUG",
+      "FLAGMSG",
+      "FLAGPREFIX",
+      "MAXPORT",
+      "MINPORT",
+      "PORT",
+      "PREFIX",
+      "SERVICEMODE",
+      "SESSIONNAME",
+      "SUBNETPOOL",
+      "TITLE",
+      "TOKEN",
+      "VALIDITY"
+    ],
+    "files_with_router_init": [
+      "main.go",
+      "router/router.go"
+    ],
+    "files_with_flag": [
+      "models/instance/instance.go",
+      "router/router.go",
+      "utils/config/config.go"
+    ]
+  },
+  "conclusion": "Route audit of public CTF-Instancer source; useful only for the reachable instancer framework layer, not challenge source disclosure."
+}

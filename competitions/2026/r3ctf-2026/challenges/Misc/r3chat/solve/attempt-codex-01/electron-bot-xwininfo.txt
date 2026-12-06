@@ -1,0 +1,1 @@
+/usr/bin/xwininfo: error: unable to parse display name ""

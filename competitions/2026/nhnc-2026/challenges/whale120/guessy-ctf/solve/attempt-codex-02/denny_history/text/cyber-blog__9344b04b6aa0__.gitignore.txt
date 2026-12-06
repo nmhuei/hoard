@@ -1,0 +1,10 @@
+<!-- repo=cyber-blog path=.gitignore sha=9344b04b6aa02feb304fcef915dc715a1c08c110 reason=head_or_interesting_path -->
+*.pyc
+__pycache__
+myblog/__pycache__
+db.sqlite3
+.env
+.DS_Store
+media/
+staticfiles/
+.venv/

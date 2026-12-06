@@ -1,0 +1,43 @@
+base=http://chal3.teagod.tech:34116
+
+Direct paths:
+/api/info                                                                code=200 bytes=186 body={"auth_engine":"wit-component/v2","component":{"default_name":"auth","loader":"enabled"},"preview_handlers":["static"],"server_time":1783125557,"team":"256843b101904abb8fe17a6d52960de5"}
+/assets/manual.css                                                       code=200 bytes=76 body=/* Component Vault */ body{font-family:system-ui,sans-serif;color:#1f2937;} 
+/assets/manual.css;handler=static                                        code=200 bytes=76 body=/* Component Vault */ body{font-family:system-ui,sans-serif;color:#1f2937;} 
+/assets/manual.css;handler=component                                     code=404 bytes=18 body=handler not found 
+/assets/manual.css;handler=auth                                          code=404 bytes=18 body=handler not found 
+/assets/auth                                                             code=404 bytes=16 body=asset not found 
+/assets/auth.wasm                                                        code=404 bytes=16 body=asset not found 
+/assets/auth.component                                                   code=404 bytes=16 body=asset not found 
+/assets/auth.component.wasm                                              code=404 bytes=16 body=asset not found 
+/auth                                                                    code=404 bytes=10 body=not found 
+/auth.wasm                                                               code=404 bytes=10 body=not found 
+/auth.component                                                          code=404 bytes=10 body=not found 
+/auth.component.wasm                                                     code=404 bytes=10 body=not found 
+/component/auth                                                          code=404 bytes=10 body=not found 
+/component/auth.wasm                                                     code=404 bytes=10 body=not found 
+/components/auth                                                         code=404 bytes=10 body=not found 
+/components/auth.wasm                                                    code=404 bytes=10 body=not found 
+
+Preview queries:
+/preview?file=/assets/manual.css;handler=static                          code=200 bytes=102 body={"handler":"static","normalized":"/assets/manual.css","requested":"/assets/manual.css;handler=static"}
+/preview?file=/assets/manual.css;handler=component                       code=200 bytes=142 body={"error":"component name required","handler":"component","normalized":"/assets/manual.css","requested":"/assets/manual.css;handler=component"}
+/preview?file=/assets/manual.css%3Bhandler=component                     code=200 bytes=142 body={"error":"component name required","handler":"component","normalized":"/assets/manual.css","requested":"/assets/manual.css;handler=component"}
+/preview?file=/assets/manual.css%253Bhandler=component                   code=200 bytes=127 body={"handler":"static","normalized":"/assets/manual.css%3Bhandler=component","requested":"/assets/manual.css%3Bhandler=component"}
+/preview?file=/assets/manual.css/..%3Bhandler=component                  code=200 bytes=148 body={"error":"component name required","handler":"component","normalized":"/assets/manual.css/..","requested":"/assets/manual.css/..;handler=component"}
+/preview?file=/assets/manual.css/../auth%3Bhandler=component             code=200 bytes=158 body={"error":"component name required","handler":"component","normalized":"/assets/manual.css/../auth","requested":"/assets/manual.css/../auth;handler=component"}
+/preview?file=/assets/manual.css/../auth.wasm%3Bhandler=component        code=200 bytes=168 body={"error":"component name required","handler":"component","normalized":"/assets/manual.css/../auth.wasm","requested":"/assets/manual.css/../auth.wasm;handler=component"}
+/preview?file=/assets/manual.css/../flag%3Bhandler=component             code=200 bytes=158 body={"error":"component name required","handler":"component","normalized":"/assets/manual.css/../flag","requested":"/assets/manual.css/../flag;handler=component"}
+/preview?file=/assets/manual.css/..%2Fauth%3Bhandler=component           code=200 bytes=158 body={"error":"component name required","handler":"component","normalized":"/assets/manual.css/../auth","requested":"/assets/manual.css/../auth;handler=component"}
+/preview?file=/assets/manual.css%2F..%2Fauth%3Bhandler=component         code=200 bytes=158 body={"error":"component name required","handler":"component","normalized":"/assets/manual.css/../auth","requested":"/assets/manual.css/../auth;handler=component"}
+/preview?file=/assets/manual.css%2F..%2Fflag%3Bhandler=component         code=200 bytes=158 body={"error":"component name required","handler":"component","normalized":"/assets/manual.css/../flag","requested":"/assets/manual.css/../flag;handler=component"}
+/preview?file=/assets/manual.css;handler=static/../auth                  code=200 bytes=118 body={"handler":"static","normalized":"/assets/manual.css/../auth","requested":"/assets/manual.css;handler=static/../auth"}
+/preview?file=/assets/manual.css;handler=static/../flag                  code=200 bytes=118 body={"handler":"static","normalized":"/assets/manual.css/../flag","requested":"/assets/manual.css;handler=static/../flag"}
+/preview?file=/assets/manual.css&handler=static                          code=200 bytes=87 body={"handler":"static","normalized":"/assets/manual.css","requested":"/assets/manual.css"}
+/preview?file=/assets/manual.css&handler=component                       code=200 bytes=87 body={"handler":"static","normalized":"/assets/manual.css","requested":"/assets/manual.css"}
+/preview?file=/auth&handler=component                                    code=200 bytes=61 body={"handler":"static","normalized":"/auth","requested":"/auth"}
+/preview?file=/auth.wasm&handler=component                               code=200 bytes=71 body={"handler":"static","normalized":"/auth.wasm","requested":"/auth.wasm"}
+/preview?file=/flag&handler=component                                    code=200 bytes=61 body={"handler":"static","normalized":"/flag","requested":"/flag"}
+/preview?file=/flag.txt&handler=component                                code=200 bytes=69 body={"handler":"static","normalized":"/flag.txt","requested":"/flag.txt"}
+/preview?file=/proc/self/environ;handler=static                          code=200 bytes=102 body={"handler":"static","normalized":"/proc/self/environ","requested":"/proc/self/environ;handler=static"}
+/preview?file=/etc/passwd;handler=static                                 code=200 bytes=88 body={"handler":"static","normalized":"/etc/passwd","requested":"/etc/passwd;handler=static"}

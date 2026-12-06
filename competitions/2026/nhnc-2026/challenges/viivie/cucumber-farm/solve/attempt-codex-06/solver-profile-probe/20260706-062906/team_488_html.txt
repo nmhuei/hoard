@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>No Hack No CTF 2026</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="/files/e774b3284c6df2ad052f1564972bf93c/b89637b4ccf9130675dfd875fcd92170.png" type="image/x-icon">
+
+  
+
+  
+    <link rel="stylesheet" href="/themes/core/static/assets/main.e9ec7884.css">
+  
+
+  
+
+  <script  src="/themes/core/static/assets/color_mode_switcher.52334129.js"></script>
+
+  <script type="text/javascript">
+      window.init = {
+          'urlRoot': "",
+          'csrfNonce': "8b8ced4b238986e6f628c5855cbdc4e0a82dbea08156ef7eac259a51e2a175df",
+          'userMode': "teams",
+          'userId': 0,
+          'userName': null,
+          'userEmail': null,
+          'userVerified': null,
+          'teamId': null,
+          'teamName': null,
+          'start': 1783123200,
+          'end': 1783296000,
+          'themeSettings': {"challenge_category_order": "", "challenge_order": "", "challenge_window_size": "norm", "use_builtin_code_highlighter": true},
+          'eventSounds': [
+            "/themes/core/static/sounds/notification.webm",
+            "/themes/core/static/sounds/notification.mp3",
+          ],
+      }
+  </script>
+
+  <style id="theme-color">
+:root {--theme-color: #0d0d21;}
+.navbar{background-color: var(--theme-color) !important;}
+.jumbotron{background-color: var(--theme-color) !important;}
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a href="/" class="navbar-brand">
+      
+        <img
+            class="img-responsive ctf_logo"
+            src="/files/18b0c0f1cf3a884da13144b5c01a4c0a/b89637b4ccf9130675dfd875fcd92170.png"
+            alt="No Hack No CTF 2026"
+            height="25"
+        >
+      
+    </a>
+
+    <button
+        class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#base-navbars"
+        aria-controls="base-navbars" aria-expanded="false" aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="base-navbars">
+      <ul class="navbar-nav me-auto">
+        
+
+        
+          <li class="nav-item">
+            <a class="nav-link" href="/users">
+              Users
+            </a>
+          </li>
+
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/teams">
+                Teams
+              </a>
+            </li>
+          
+        
+
+        
+          <li class="nav-item">
+            <a class="nav-link" href="/scoreboard">
+              Scoreboard
+            </a>
+          </li>
+        
+
+        <li class="nav-item">
+          <a class="nav-link" href="/challenges">
+            Challenges
+          </a>
+        </li>
+      </ul>
+
+      <hr class="d-sm-flex d-md-flex d-lg-none">
+
+      <ul class="navbar-nav ms-md-auto d-block d-sm-flex d-md-flex">
+        
+
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/register">
+                <span data-bs-toggle="tooltip" data-bs-placement="bottom" title="Register">
+                  <i class="fas fa-user-plus d-none d-md-inline d-lg-none"></i>
+                </span>
+                <span class="d-sm-inline d-md-none d-lg-inline">
+                  <i class="fas fa-user-plus pe-1"></i>
+                  Register
+                </span>
+              </a>
+            </li>
+          
+
+          <li class="nav-item">
+            <a class="nav-link" href="/login">
+              <span data-bs-toggle="tooltip" data-bs-placement="bottom" title="Login">
+                <i class="fas fa-sign-in-alt d-none d-md-inline d-lg-none"></i>
+              </span>
+              <span class="d-sm-inline d-md-none d-lg-inline">
+                <i class="fas fa-sign-in-alt pe-1"></i>
+                Login
+              </span>
+            </a>
+          </li>
+        
+
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fas fa-language d-none d-md-inline"></i>
+            <span class="d-sm-inline d-md-none">
+              <i class="fas fa-language pe-1"></i>
+              Change language
+            </span>
+          </button>
+          <form x-data="LanguageForm">
+            <ul class="dropdown-menu dropdown-menu-end">
+              
+              <li>
+                  <span class="dropdown-item bg-primary text-white" @click="set" value="en">
+                    English
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="de">
+                    Deutsch
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="pl">
+                    Polski
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="es">
+                    Español
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="ar">
+                    اَلْعَرَبِيَّةُ
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="zh_CN">
+                    简体中文
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="zh_TW">
+                    繁體中文
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="fr">
+                    Français
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="ko">
+                    한국어
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="ru">
+                    русский язык
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="pt_BR">
+                    Português do Brasil
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="sk">
+                    Slovenský jazyk
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="ja">
+                    日本語
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="it">
+                    Italiano
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="vi">
+                    tiếng Việt
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="ca">
+                    Català
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="el">
+                    Ελληνικά
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="fi">
+                    Suomi
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="ro">
+                    Română
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="sl">
+                    Slovenščina
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="sv">
+                    Svenska
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="he">
+                    עברית
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="uz">
+                    oʻzbekcha
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="sr">
+                    Српски језик
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="no">
+                    Norsk
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="hr">
+                    Hrvatski
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="cs">
+                    Čeština
+                  </span>
+              </li>
+              <li>
+                  <span class="dropdown-item " @click="set" value="id">
+                    Bahasa Indonesia
+                  </span>
+              </li>
+            </ul>
+          </form>
+        </li>
+
+        <li class="nav-item">
+          <button class="nav-link theme-switch" type="button">
+            <span data-bs-toggle="tooltip" data-bs-placement="bottom" title="Toggle theme">
+              <i class="fas fa-sun d-none d-md-inline"></i>
+            </span>
+            <span class="d-sm-inline d-md-none">
+              <i class="fas fa-sun pe-1"></i>
+              Toggle theme
+            </span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main role="main">
+  
+  <div class="jumbotron">
+    <div class="container">
+      <h1 id="team-id" data-ctfd-team-id="488">W4llz</h1>
+
+      
+
+      
+
+      
+
+      
+
+      <div class="pt-2">
+        
+          <h3 class="d-block">
+            International: True
+          </h3>
+        
+      </div>
+
+      <div class="pt-2">
+        
+      </div>
+
+      
+        <hr class="w-50 mx-auto">
+      
+
+      <h2 id="team-place" class="text-center">
+        
+
+        
+        
+          
+            1st
+            <small>place</small>
+          
+        
+      </h2>
+
+      <h2 id="team-score" class="text-center">
+        
+          9215
+          <small>points</small>
+        
+      </h2>
+    </div>
+  </div>
+
+  <div class="container">
+    <div>
+  
+
+  
+</div>
+
+    <br>
+
+    <div class="row">
+      <div class="col-md-12">
+        <h3>Members</h3>
+        <table class="table table-striped align-middle">
+          <thead>
+          <tr>
+            <th>User Name</th>
+            <th>Score</th>
+          </tr>
+          </thead>
+          <tbody>
+          
+            <tr>
+              <td>
+                <a href="/users/848">
+                  W4llz
+                </a>
+                
+                
+                  <span class="badge bg-primary ms-2">Captain</span>
+                
+              </td>
+              <td>6898</td>
+            </tr>
+          
+            <tr>
+              <td>
+                <a href="/users/910">
+                  web2-guy
+                </a>
+                
+                
+              </td>
+              <td>894</td>
+            </tr>
+          
+            <tr>
+              <td>
+                <a href="/users/1020">
+                  Jayce
+                </a>
+                
+                
+              </td>
+              <td>100</td>
+            </tr>
+          
+            <tr>
+              <td>
+                <a href="/users/1244">
+                  Cyberdyne Systems Series 800
+                </a>
+                
+                
+              </td>
+              <td>1323</td>
+            </tr>
+          
+            <tr>
+              <td>
+                <a href="/users/2139">
+                  Sqweezik
+                </a>
+                
+                
+              </td>
+              <td>0</td>
+            </tr>
+          
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    
+      
+        <div class="row">
+          <div class="col-md-12">
+            <h3>Awards</h3>
+          </div>
+
+          
+            <div class="col-md-3 col-sm-6">
+              <p class="text-center">
+                <i class="award-icon award- fa-2x"></i> <br>
+                <strong>Hint 16</strong>
+              </p>
+
+              
+                <p class="text-center">hints</p>
+              
+
+              
+                <p class="text-center">Hint for Confused Component - Rev</p>
+              
+
+              <p class="text-center">0</p>
+            </div>
+          
+            <div class="col-md-3 col-sm-6">
+              <p class="text-center">
+                <i class="award-icon award- fa-2x"></i> <br>
+                <strong>Hint 14</strong>
+              </p>
+
+              
+                <p class="text-center">hints</p>
+              
+
+              
+                <p class="text-center">Hint for Guessy CTF</p>
+              
+
+              <p class="text-center">0</p>
+            </div>
+          
+            <div class="col-md-3 col-sm-6">
+              <p class="text-center">
+                <i class="award-icon award- fa-2x"></i> <br>
+                <strong>Hint 15</strong>
+              </p>
+
+              
+                <p class="text-center">hints</p>
+              
+
+              
+                <p class="text-center">Hint for WhCMS v0.1</p>
+              
+
+              <p class="text-center">0</p>
+            </div>
+          
+            <div class="col-md-3 col-sm-6">
+              <p class="text-center">
+                <i class="award-icon award- fa-2x"></i> <br>
+                <strong>Hint 13</strong>
+              </p>
+
+              
+                <p class="text-center">hints</p>
+              
+
+              
+                <p class="text-center">Hint for Confused Component - Rev</p>
+              
+
+              <p class="text-center">0</p>
+            </div>
+          
+            <div class="col-md-3 col-sm-6">
+              <p class="text-center">
+                <i class="award-icon award- fa-2x"></i> <br>
+                <strong>Hint 12</strong>
+              </p>
+
+              
+                <p class="text-center">hints</p>
+              
+
+              
+                <p class="text-center">Hint for Confused Component - Rev</p>
+              
+
+              <p class="text-center">0</p>
+            </div>
+          
+            <div class="col-md-3 col-sm-6">
+              <p class="text-center">
+                <i class="award-icon award- fa-2x"></i> <br>
+                <strong>Hint 11</strong>
+              </p>
+
+              
+                <p class="text-center">hints</p>
+              
+
+              
+                <p class="text-center">Hint for Confused Component - Rev</p>
+              
+
+              <p class="text-center">0</p>
+            </div>
+          
+            <div class="col-md-3 col-sm-6">
+              <p class="text-center">
+                <i class="award-icon award- fa-2x"></i> <br>
+                <strong>Hint 10</strong>
+              </p>
+
+              
+                <p class="text-center">hints</p>
+              
+
+              
+                <p class="text-center">Hint for Confused Component - Rev</p>
+              
+
+              <p class="text-center">0</p>
+            </div>
+          
+            <div class="col-md-3 col-sm-6">
+              <p class="text-center">
+                <i class="award-icon award- fa-2x"></i> <br>
+                <strong>Hint 9</strong>
+              </p>
+
+              
+                <p class="text-center">hints</p>
+              
+
+              
+                <p class="text-center">Hint for Confused Component - Rev</p>
+              
+
+              <p class="text-center">0</p>
+            </div>
+          
+            <div class="col-md-3 col-sm-6">
+              <p class="text-center">
+                <i class="award-icon award- fa-2x"></i> <br>
+                <strong>Hint 8</strong>
+              </p>
+
+              
+                <p class="text-center">hints</p>
+              
+
+              
+                <p class="text-center">Hint for Guessy CTF</p>
+              
+
+              <p class="text-center">0</p>
+            </div>
+          
+            <div class="col-md-3 col-sm-6">
+              <p class="text-center">
+                <i class="award-icon award- fa-2x"></i> <br>
+                <strong>Hint 7</strong>
+              </p>
+
+              
+                <p class="text-center">hints</p>
+              
+
+              
+                <p class="text-center">Hint for Guessy CTF</p>
+              
+
+              <p class="text-center">0</p>
+            </div>
+          
+            <div class="col-md-3 col-sm-6">
+              <p class="text-center">
+                <i class="award-icon award- fa-2x"></i> <br>
+                <strong>Hint 6</strong>
+              </p>
+
+              
+                <p class="text-center">hints</p>
+              
+
+              
+                <p class="text-center">Hint for Guessy CTF</p>
+              
+
+              <p class="text-center">0</p>
+            </div>
+          
+            <div class="col-md-3 col-sm-6">
+              <p class="text-center">
+                <i class="award-icon award- fa-2x"></i> <br>
+                <strong>Hint 5</strong>
+              </p>
+
+              
+                <p class="text-center">hints</p>
+              
+
+              
+                <p class="text-center">Hint for travel again</p>
+              
+
+              <p class="text-center">0</p>
+            </div>
+          
+            <div class="col-md-3 col-sm-6">
+              <p class="text-center">
+                <i class="award-icon award- fa-2x"></i> <br>
+                <strong>Hint 4</strong>
+              </p>
+
+              
+                <p class="text-center">hints</p>
+              
+
+              
+                <p class="text-center">Hint for Confused Component - Rev</p>
+              
+
+              <p class="text-center">0</p>
+            </div>
+          
+            <div class="col-md-3 col-sm-6">
+              <p class="text-center">
+                <i class="award-icon award- fa-2x"></i> <br>
+                <strong>Hint 3</strong>
+              </p>
+
+              
+                <p class="text-center">hints</p>
+              
+
+              
+                <p class="text-center">Hint for Confused Component - Rev</p>
+              
+
+              <p class="text-center">0</p>
+            </div>
+          
+            <div class="col-md-3 col-sm-6">
+              <p class="text-center">
+                <i class="award-icon award- fa-2x"></i> <br>
+                <strong>Hint 2</strong>
+              </p>
+
+              
+                <p class="text-center">hints</p>
+              
+
+              
+                <p class="text-center">Hint for Farewell, #include</p>
+              
+
+              <p class="text-center">0</p>
+            </div>
+          
+            <div class="col-md-3 col-sm-6">
+              <p class="text-center">
+                <i class="award-icon award- fa-2x"></i> <br>
+                <strong>Hint 1</strong>
+              </p>
+
+              
+                <p class="text-center">hints</p>
+              
+
+              
+                <p class="text-center">Hint for Welcome to No Hack No CTF 2026</p>
+              
+
+              <p class="text-center">0</p>
+            </div>
+          
+        </div>
+
+        <br>
+      
+
+      <div class="row">
+        <div class="col-md-12">
+          <h3>Solves</h3>
+          <table class="table table-striped align-middle">
+            <thead>
+            <tr>
+              <th class="text-center">Challenge</th>
+              <th class="d-none d-md-block d-lg-block">Category</th>
+              <th>Value</th>
+              <th>Time</th>
+            </tr>
+            </thead>
+            <tbody>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#Confused Component - Rev-12">
+                    Confused Component - Rev
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">hsuan0223x</td>
+                <td>467</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-05T18:09:48.515591Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#CRYPTO-400-23">
+                    CRYPTO-400
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">jackoha</td>
+                <td>499</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-05T14:00:14.029365Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#Mango-34">
+                    Mango
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">whale120</td>
+                <td>500</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-05T02:49:40.651950Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#Flag Checkers-38">
+                    Flag Checkers
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">Raymond</td>
+                <td>100</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T23:05:32.761199Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#TEAGod Tech Staff WiFi-37">
+                    TEAGod Tech Staff WiFi
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">chilin.h</td>
+                <td>448</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T19:13:02.107467Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#BabyZKP-36">
+                    BabyZKP
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">whale120</td>
+                <td>460</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T18:19:08.932293Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#travel again-29">
+                    travel again
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">yochan06</td>
+                <td>471</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T18:18:47.646119Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#Web3JS-35">
+                    Web3JS
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">whale120</td>
+                <td>421</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T18:03:19.002060Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#Camel rider-33">
+                    Camel rider
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">Frank</td>
+                <td>343</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T17:33:10.399402Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#Wotagei-32">
+                    Wotagei
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">Elliot_404</td>
+                <td>100</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T17:26:02.394726Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#Homework-20">
+                    Homework
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">ConsoleBreak</td>
+                <td>415</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T17:13:16.328809Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#I Love Proxy-6">
+                    I Love Proxy
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">LemonTea</td>
+                <td>397</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T15:42:23.378778Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#cucumber farm-17">
+                    cucumber farm
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">viivie</td>
+                <td>500</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T09:59:14.657362Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#XDD-16">
+                    XDD
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">whale120</td>
+                <td>497</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T09:29:29.161242Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#TEARoam-24">
+                    TEARoam
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">whale120</td>
+                <td>484</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T07:23:31.897312Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#watch tv-10">
+                    watch tv
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">legendyang</td>
+                <td>481</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T06:02:26.878893Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#WhC2 v0.1-31">
+                    WhC2 v0.1
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">whale120</td>
+                <td>484</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T05:45:06.503936Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#Farewell, #include-22">
+                    Farewell, #include
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">solarfish</td>
+                <td>436</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T04:46:05.031745Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#Tea-agent-1">
+                    Tea-agent
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">LemonTea</td>
+                <td>157</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T04:26:03.391351Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges##include-21">
+                    #include
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">solarfish</td>
+                <td>361</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T04:24:24.973862Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#Login_page-7">
+                    Login_page
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">LemonTea</td>
+                <td>369</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T01:36:27.093625Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#Who is Whois？-30">
+                    Who is Whois？
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">夜有夢</td>
+                <td>100</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T01:28:57.983758Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#Kira-Notes-27">
+                    Kira-Notes
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">UmmIt Kin</td>
+                <td>100</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T01:03:16.899198Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#67 login system-9">
+                    67 login system
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">Auron</td>
+                <td>115</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T00:49:17.367202Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#Confused Component - Web-11">
+                    Confused Component - Web
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">hsuan0223x</td>
+                <td>100</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T00:33:04.796369Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#LemonShelf-28">
+                    LemonShelf
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">fishbaby1011</td>
+                <td>100</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T00:31:23.480844Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#Talking to the Sun-14">
+                    Talking to the Sun
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">whale120</td>
+                <td>100</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T00:21:52.381933Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#Final Boarding-26">
+                    Final Boarding
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">fishbaby1011</td>
+                <td>100</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T00:14:27.239029Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#Welcome to No Hack No CTF 2026-3">
+                    Welcome to No Hack No CTF 2026
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">Welcome</td>
+                <td>10</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T00:10:17.099674Z"></span>
+                </td>
+              </tr>
+            
+              <tr>
+                <td class="text-center">
+                  <a href="/challenges#newbie-crypto-4">
+                    newbie-crypto
+                  </a>
+                </td>
+                <td class="d-none d-md-block d-lg-block">hsuan0223x</td>
+                <td>100</td>
+                <td class="solve-time">
+                  <span data-time="2026-07-04T00:03:52.798013Z"></span>
+                </td>
+              </tr>
+            
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="clearfix"></div>
+
+      <div class="row" x-data="TeamGraphs">
+        <div class="col-md-6 d-none d-md-block d-lg-block py-4">
+          <div class="progress">
+            <div
+              class="progress-bar"
+              role="progressbar"
+              :style="{ width: `${getSolvePercentage()}%`, 'background-color': 'rgb(0, 209, 64)' }"
+            >
+            </div>
+            <div
+              class="progress-bar"
+              role="progressbar"
+              :style="{ width: `${getFailPercentage()}%`, 'background-color': 'rgb(207, 38, 0)' }"
+            >
+            </div>
+          </div>
+          <div class="ps-2 float-start">
+            <svg height="16" width="16">
+              <circle cx="8" cy="8" r="5" fill="rgb(0, 209, 64)" />
+            </svg>
+            <small x-text="`Solves (${getSolvePercentage()}%)`"></small>
+          </div>
+          <div class="ps-2 float-start">
+            <svg height="16" width="16">
+              <circle cx="8" cy="8" r="5" fill="rgb(207, 38, 0)" />
+            </svg>
+            <small x-text="`Fails (${getFailPercentage()}%)`"></small>
+          </div>
+        </div>
+        <div class="col-md-6 d-none d-md-block d-lg-block py-4">
+          <div class="progress">
+            <template x-for="category in getCategoryBreakdown()" :key="category.name">
+              <div
+                class="progress-bar"
+                role="progressbar"
+                :style="{ width: `${category.percent}%`, 'background-color': category.color }"
+              >
+              </div>
+            </template>
+          </div>
+          <template x-for="category in getCategoryBreakdown()" :key="category.name">
+            <div class="ps-2 float-start">
+              <svg height="16" width="16">
+                <circle cx="8" cy="8" r="5" :fill="category.color" />
+              </svg>
+              <small x-text="`${category.name} (${category.percent}%)`"></small>
+            </div>
+          </template>
+        </div>
+
+        <br class="clearfix">
+
+        <div class="col-md-12 d-none d-md-block d-lg-block">
+          <div id="score-graph" x-ref="scoregraph" class="w-100 d-flex align-items-center">
+            <div class="text-center w-100">
+              <i class="fas fa-circle-notch fa-spin fa-3x fa-fw spinner"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+  </div>
+
+</main>
+
+
+<div 
+    id="ctfdio-snackbar-email-nudge"
+    x-data 
+    x-show="window.init.userId && !window.init.userVerified && localStorage.getItem('remind_email_verify') != window.init.userId && (!['/team', '/teams/join', '/teams/new'].includes(window.location.pathname) || window.init.teamId != null)"
+    class="alert alert-info alert-dismissible col-md-4 col-10 position-fixed text-center m-0 ctfdio-email-nudge" 
+    style="bottom: 45px; left: 50%; transform: translateX(-50%); z-index: 1040; display: none;" 
+    role="alert"
+>
+  <small>
+    <strong>Email Unconfirmed</strong><br>
+    <span>To confirm your email address please <a href="/confirm?flow=init">click here</a>.</span>
+  </small>
+  <button type="button" class="btn-close" @click="localStorage.setItem('remind_email_verify', window.init.userId); $el.parentElement.style.display = 'none';" aria-label="Close"></button>
+</div>
+
+
+<footer class="footer">
+  <div class="container text-center">
+    <a href="https://ctfd.io" class="text-secondary">
+      <small class="text-muted">
+        Powered by CTFd
+      </small>
+    </a>
+  </div>
+</footer>
+
+<div x-data>
+  <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11">
+    <div x-ref="toast" class="toast hide" role="alert" aria-live="assertive" aria-atomic="true" data-bs-autohide="false">
+      <div class="toast-header">
+        <strong class="me-auto" x-text="$store.toast.title"></strong>
+        <small>just now</small>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+      <div class="toast-body" x-html="$store.toast.html">
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div x-data>
+  <div class="modal fade" x-ref="modal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" x-text="$store.modal.title"></h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p x-html="$store.modal.html"></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Got it!</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <script>
+      window.TEAM =
+      {"account_id": 488, "id": 488, "name": "W4llz", "type": "team"}
+  </script>
+
+  <script type="module"  src="/themes/core/static/assets/index.94b01c79.js"></script><script type="module"  src="/themes/core/static/assets/userscore.8adb2b33.js"></script><script type="module"  src="/themes/core/static/assets/index.1cf73b05.js"></script><script type="module"  src="/themes/core/static/assets/echarts.128204f2.js"></script><script type="module"  src="/themes/core/static/assets/teams_public.1f007619.js"></script>
+
+
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const footerLink = document.querySelector('footer.footer a');
+    if (footerLink) {
+        footerLink.href = 'https://ic3dt3a.org/';
+        footerLink.target = '_blank';
+        footerLink.querySelector('small').textContent = 'Powered by CTFd & ICEDTEA';
+    }
+});
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"2c8a9933b14f4180a3149b9330fa5648","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

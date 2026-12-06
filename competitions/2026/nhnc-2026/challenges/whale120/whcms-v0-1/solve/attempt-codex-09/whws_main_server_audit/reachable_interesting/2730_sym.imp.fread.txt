@@ -1,0 +1,4 @@
+            ; CALL XREF from fcn.00003280 @ 0x3300(x)
+┌ 10: size_t sym.imp.fread (void *ptr, size_t size, size_t nmemb, FILE *stream);
+│           0x00002730      endbr64
+└           0x00002734      jmp qword [reloc.fread]                    ; [0x11f48:8]=0x2320 ; " #"

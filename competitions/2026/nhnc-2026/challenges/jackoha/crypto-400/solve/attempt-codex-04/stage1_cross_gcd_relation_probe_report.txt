@@ -1,0 +1,13 @@
+rows=896
+direct_factor_hits=3
+pair_gcd_hits=0
+direct_by_transform=[('c_plus_diff', 2), ('c', 1)]
+direct_by_shift=[(-160, 1), (15, 1), (-50, 1)]
+pair_by_transform=[]
+
+DIRECT_HITS:
+{"cofactor_bits": 30, "factor": 2468615197, "owner": [217, "p"], "row": 110, "shift": -160, "transform": "c_plus_diff"}
+{"cofactor_bits": 31, "factor": 3703588633, "owner": [813, "q"], "row": 702, "shift": 15, "transform": "c"}
+{"cofactor_bits": 31, "factor": 3664902331, "owner": [352, "q"], "row": 752, "shift": -50, "transform": "c_plus_diff"}
+
+PAIR_HITS:

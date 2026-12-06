@@ -1,0 +1,644 @@
+{
+  "flag_files": [],
+  "flags": [],
+  "image": "/work/handout/captured-live/Mutsumi.ico",
+  "interesting_strings": [
+    "PPhotoshop 3.0",
+    "itsneversun"
+  ],
+  "passwords": [
+    "",
+    "itsneversun",
+    "ItsNeverSun",
+    "ITSNEVERSUN",
+    "mutsumi",
+    "Mutsumi",
+    "wakaba",
+    "Wakaba",
+    "cucumber",
+    "Mutsumi.ico"
+  ],
+  "records": [
+    {
+      "cmd": [
+        "file",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico"
+      ],
+      "flags": [],
+      "label": "file",
+      "returncode": 0,
+      "stderr_file": "file.stderr.txt",
+      "stdout_file": "file.stdout.txt",
+      "tool_present": true
+    },
+    {
+      "cmd": [
+        "exiftool",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico"
+      ],
+      "flags": [],
+      "label": "exiftool",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "exiv2",
+        "-pa",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico"
+      ],
+      "flags": [],
+      "label": "exiv2",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "identify",
+        "-verbose",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico"
+      ],
+      "flags": [],
+      "label": "identify",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "binwalk",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico"
+      ],
+      "flags": [],
+      "label": "binwalk",
+      "returncode": 0,
+      "stderr_file": "binwalk.stderr.txt",
+      "stdout_file": "binwalk.stdout.txt",
+      "tool_present": true
+    },
+    {
+      "cmd": [
+        "steghide",
+        "info",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        ""
+      ],
+      "flags": [],
+      "label": "steghide-info-empty",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "extract",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "",
+        "-xf",
+        "extracted-empty.bin",
+        "-f"
+      ],
+      "flags": [],
+      "label": "steghide-extract-empty",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "info",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "itsneversun"
+      ],
+      "flags": [],
+      "label": "steghide-info-itsneversun",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "extract",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "itsneversun",
+        "-xf",
+        "extracted-itsneversun.bin",
+        "-f"
+      ],
+      "flags": [],
+      "label": "steghide-extract-itsneversun",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "info",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "ItsNeverSun"
+      ],
+      "flags": [],
+      "label": "steghide-info-ItsNeverSun",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "extract",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "ItsNeverSun",
+        "-xf",
+        "extracted-ItsNeverSun.bin",
+        "-f"
+      ],
+      "flags": [],
+      "label": "steghide-extract-ItsNeverSun",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "info",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "ITSNEVERSUN"
+      ],
+      "flags": [],
+      "label": "steghide-info-ITSNEVERSUN",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "extract",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "ITSNEVERSUN",
+        "-xf",
+        "extracted-ITSNEVERSUN.bin",
+        "-f"
+      ],
+      "flags": [],
+      "label": "steghide-extract-ITSNEVERSUN",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "info",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "mutsumi"
+      ],
+      "flags": [],
+      "label": "steghide-info-mutsumi",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "extract",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "mutsumi",
+        "-xf",
+        "extracted-mutsumi.bin",
+        "-f"
+      ],
+      "flags": [],
+      "label": "steghide-extract-mutsumi",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "info",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "Mutsumi"
+      ],
+      "flags": [],
+      "label": "steghide-info-Mutsumi",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "extract",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "Mutsumi",
+        "-xf",
+        "extracted-Mutsumi.bin",
+        "-f"
+      ],
+      "flags": [],
+      "label": "steghide-extract-Mutsumi",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "info",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "wakaba"
+      ],
+      "flags": [],
+      "label": "steghide-info-wakaba",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "extract",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "wakaba",
+        "-xf",
+        "extracted-wakaba.bin",
+        "-f"
+      ],
+      "flags": [],
+      "label": "steghide-extract-wakaba",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "info",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "Wakaba"
+      ],
+      "flags": [],
+      "label": "steghide-info-Wakaba",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "extract",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "Wakaba",
+        "-xf",
+        "extracted-Wakaba.bin",
+        "-f"
+      ],
+      "flags": [],
+      "label": "steghide-extract-Wakaba",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "info",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "cucumber"
+      ],
+      "flags": [],
+      "label": "steghide-info-cucumber",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "extract",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "cucumber",
+        "-xf",
+        "extracted-cucumber.bin",
+        "-f"
+      ],
+      "flags": [],
+      "label": "steghide-extract-cucumber",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "info",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "Mutsumi.ico"
+      ],
+      "flags": [],
+      "label": "steghide-info-Mutsumi.ico",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "steghide",
+        "extract",
+        "-sf",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "-p",
+        "Mutsumi.ico",
+        "-xf",
+        "extracted-Mutsumi.ico.bin",
+        "-f"
+      ],
+      "flags": [],
+      "label": "steghide-extract-Mutsumi.ico",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "outguess",
+        "-k",
+        "",
+        "-r",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "outguess-empty.bin"
+      ],
+      "flags": [],
+      "label": "outguess-empty",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "outguess",
+        "-k",
+        "itsneversun",
+        "-r",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "outguess-itsneversun.bin"
+      ],
+      "flags": [],
+      "label": "outguess-itsneversun",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "outguess",
+        "-k",
+        "ItsNeverSun",
+        "-r",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "outguess-ItsNeverSun.bin"
+      ],
+      "flags": [],
+      "label": "outguess-ItsNeverSun",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "outguess",
+        "-k",
+        "ITSNEVERSUN",
+        "-r",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "outguess-ITSNEVERSUN.bin"
+      ],
+      "flags": [],
+      "label": "outguess-ITSNEVERSUN",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "outguess",
+        "-k",
+        "mutsumi",
+        "-r",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "outguess-mutsumi.bin"
+      ],
+      "flags": [],
+      "label": "outguess-mutsumi",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "outguess",
+        "-k",
+        "Mutsumi",
+        "-r",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "outguess-Mutsumi.bin"
+      ],
+      "flags": [],
+      "label": "outguess-Mutsumi",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "outguess",
+        "-k",
+        "wakaba",
+        "-r",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "outguess-wakaba.bin"
+      ],
+      "flags": [],
+      "label": "outguess-wakaba",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "outguess",
+        "-k",
+        "Wakaba",
+        "-r",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "outguess-Wakaba.bin"
+      ],
+      "flags": [],
+      "label": "outguess-Wakaba",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "outguess",
+        "-k",
+        "cucumber",
+        "-r",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "outguess-cucumber.bin"
+      ],
+      "flags": [],
+      "label": "outguess-cucumber",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    },
+    {
+      "cmd": [
+        "outguess",
+        "-k",
+        "Mutsumi.ico",
+        "-r",
+        "/work/solve/attempt-codex-06/jpeg-stego-probe/20260705-221129/Mutsumi.ico",
+        "outguess-Mutsumi.ico.bin"
+      ],
+      "flags": [],
+      "label": "outguess-Mutsumi.ico",
+      "returncode": null,
+      "stderr_file": "",
+      "stdout_file": "",
+      "tool_present": false
+    }
+  ],
+  "segments": [
+    {
+      "ascii_preview": "JFIF.....H.H..",
+      "declared_len": 16,
+      "marker": "APP0",
+      "offset": 2,
+      "payload_len": 14
+    },
+    {
+      "ascii_preview": "Photoshop 3.0.8BIM.......4.........7..20230817..<..125290+0000..P..itsneversun",
+      "declared_len": 80,
+      "marker": "APP13",
+      "offset": 20,
+      "payload_len": 78
+    },
+    {
+      "ascii_preview": "................................................................................",
+      "declared_len": 197,
+      "marker": "FFDB",
+      "offset": 102,
+      "payload_len": 195
+    },
+    {
+      "ascii_preview": ".......\".......",
+      "declared_len": 17,
+      "marker": "FFC2",
+      "offset": 301,
+      "payload_len": 15
+    },
+    {
+      "ascii_preview": ".............................................................................. .",
+      "declared_len": 213,
+      "marker": "FFC4",
+      "offset": 320,
+      "payload_len": 211
+    },
+    {
+      "marker": "SOS",
+      "offset": 535,
+      "scan_len": 43024
+    },
+    {
+      "marker": "EOI",
+      "offset": 43557,
+      "trailing_len": 0
+    }
+  ],
+  "sha256": [],
+  "size": 43559
+}

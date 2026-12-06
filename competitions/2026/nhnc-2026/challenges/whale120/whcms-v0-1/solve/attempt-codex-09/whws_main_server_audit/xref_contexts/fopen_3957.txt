@@ -1,0 +1,41 @@
+            0x0000390f  ~   add byte [rcx + 0x55], al
+            ; CALL XREFS from fcn.00005e10 @ 0x5e63(x), 0x6137(x)
+┌ 603: fcn.00003910 ();
+│ afv: vars(2:sp[0x30..0x22e])
+│           0x00003910      push r13
+│           0x00003912      push r12
+│           0x00003914      push rbp
+│           0x00003915      push rbx
+│           0x00003916      sub rsp, 0x218
+│           0x0000391d      mov rax, qword fs:[0x28]
+│           0x00003926      mov qword [var_208h], rax
+│           0x0000392e      mov rax, qword [0x00012020]                ; [0x12020:8]=0x9e3779b97f4a7c15
+│           0x00003935      and eax, 0x3e0
+│           0x0000393a      cmp rax, 0x220
+│       ┌─< 0x00003940      je 0x3ad8
+│       │   ; CODE XREF from fcn.00003910 @ 0x3b4f(x)
+│       │   0x00003946      lea rbp, [0x0000d317]                      ; "r"
+│       │   0x0000394d      lea rdi, str._proc_self_status             ; 0xd319 ; "/proc/self/status" ; const char *filename
+│       │   0x00003954      mov rsi, rbp                               ; const char *mode
+│       │   0x00003957      call sym.imp.fopen                         ; file*fopen(const char *filename, const char *mode)
+│       │   0x0000395c      mov r12, rax
+│       │   0x0000395f      test rax, rax
+│      ┌──< 0x00003962      je 0x3a0f
+│      ││   0x00003968      movabs r13, 0x6950726563617254             ; 'TracerPi'
+│      ││   0x00003972      mov rbx, rsp
+│      ││   0x00003975      nop word cs:[rax + rax]
+│      ││   ; CODE XREFS from fcn.00003910 @ 0x3998(x), 0x39a0(x)
+│    ┌┌───> 0x00003980      mov rdx, r12                               ; FILE *stream
+│    ╎╎││   0x00003983      mov esi, 0x100                             ; int size
+│    ╎╎││   0x00003988      mov rdi, rbx                               ; char *s
+│    ╎╎││   0x0000398b      call sym.imp.fgets                         ; char *fgets(char *s, int size, FILE *stream)
+│    ╎╎││   0x00003990      test rax, rax
+│   ┌─────< 0x00003993      je 0x3a07
+│   │╎╎││   0x00003995      cmp qword [rbx], r13
+│   │└────< 0x00003998      jne 0x3980
+│   │ ╎││   0x0000399a      cmp word [rbx + 8], 0x3a64                 ; 'd:'
+│   │ └───< 0x000039a0      jne 0x3980
+│   │  ││   0x000039a2      movzx ebx, byte [var_ah]
+│   │  ││   0x000039a7      test bl, bl
+│   │ ┌───< 0x000039a9      je 0x3b63
+│   │ │││   0x000039af      call sym.imp.__ctype_b_loc

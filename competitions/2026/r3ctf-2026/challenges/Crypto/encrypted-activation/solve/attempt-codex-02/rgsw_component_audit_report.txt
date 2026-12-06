@@ -1,0 +1,3 @@
+SUMMARY mode=current ok=50/50
+SUMMARY mode=floor ok=50/50
+SUMMARY mode=ceil ok=50/50

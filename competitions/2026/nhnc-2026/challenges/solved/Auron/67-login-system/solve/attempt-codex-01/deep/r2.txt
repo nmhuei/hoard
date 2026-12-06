@@ -1,0 +1,158 @@
+arch     x86
+baddr    0x0
+binsz    12480
+bintype  elf
+bits     64
+canary   true
+injprot  false
+class    ELF64
+crypto   false
+endian   little
+havecode true
+intrp    /lib64/ld-linux-x86-64.so.2
+laddr    0x0
+lang     c
+linenum  false
+lsyms    false
+machine  AMD x86-64 architecture
+nx       true
+os       linux
+pic      true
+relocs   false
+relro    full
+rpath    NONE
+sanitize false
+static   false
+stripped true
+uncaps   false
+subsys   linux
+va       true
+0x00001030    1      6 sym.imp.free
+0x00001040    1      6 sym.imp.puts
+0x00001050    1      6 sym.imp.write
+0x00001060    1      6 sym.imp.fclose
+0x00001070    1      6 sym.imp.__stack_chk_fail
+0x00001080    1      6 sym.imp.printf
+0x00001090    1      6 sym.imp.read
+0x000010a0    1      6 sym.imp.__isoc23_scanf
+0x000010b0    1      6 sym.imp.putc
+0x000010c0    1      6 sym.imp.malloc
+0x000010d0    1      6 sym.imp.fflush
+0x000010e0    1      6 sym.imp.setvbuf
+0x000010f0    1      6 sym.imp.fopen
+0x00001100    1      6 sym.imp.exit
+0x00001110    1      6 sym.imp.fwrite
+0x00001120    1      6 sym.imp.getc
+0x00001130    1     37 entry0
+0x00001641    8     74 main
+0x00001220    5     60 entry.init0
+0x000011d0    5     55 entry.fini0
+0x00001160    4     34 fcn.00001160
+0x000012e5    5     94 fcn.000012e5
+0x00001229    1     90 fcn.00001229
+0x00001343    6    220 fcn.00001343
+0x0000141f    6    178 fcn.0000141f
+0x000014d1    5    125 fcn.000014d1
+0x0000154e    5    108 fcn.0000154e
+0x000015ba    6    135 fcn.000015ba
+0x00001283    1     98 fcn.00001283
+            ;-- rip:
+┌ 37: entry0 (int64_t arg1);
+│ `- args(rdx)
+│           0x00001130      f30f1efa       endbr64
+│           0x00001134      31ed           xor ebp, ebp
+│           0x00001136      4989d1         mov r9, rdx                 ; arg3
+│           0x00001139      5e             pop rsi
+│           0x0000113a      4889e2         mov rdx, rsp
+│           0x0000113d      4883e4f0       and rsp, 0xfffffffffffffff0
+│           0x00001141      50             push rax
+│           0x00001142      54             push rsp
+│           0x00001143      4531c0         xor r8d, r8d
+│           0x00001146      31c9           xor ecx, ecx
+│           0x00001148      488d3df204..   lea rdi, [main]             ; 0x1641 ; "S\xe8\xe2\xfb\xff\xffH\x8d\x1dN\n"
+└           0x0000114f      ff15832e0000   call qword [reloc.__libc_start_main] ; [0x3fd8:8]=0
+nth paddr      vaddr      len size section  type  string
+――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+0   0x000003ac 0x000003ac 27  28            ascii /lib64/ld-linux-x86-64.so.2
+1   0x00000651 0x00000651 7   8             ascii setvbuf
+2   0x00000659 0x00000659 5   6             ascii stdin
+3   0x0000065f 0x0000065f 4   5             ascii putc
+4   0x00000664 0x00000664 4   5             ascii puts
+5   0x00000669 0x00000669 16  17            ascii __stack_chk_fail
+6   0x0000067a 0x0000067a 4   5             ascii free
+7   0x0000067f 0x0000067f 4   5             ascii exit
+8   0x00000684 0x00000684 14  15            ascii __isoc23_scanf
+9   0x00000693 0x00000693 4   5             ascii getc
+10  0x00000698 0x00000698 6   7             ascii fflush
+11  0x0000069f 0x0000069f 5   6             ascii fopen
+12  0x000006a5 0x000006a5 4   5             ascii read
+13  0x000006aa 0x000006aa 6   7             ascii stdout
+14  0x000006b1 0x000006b1 6   7             ascii malloc
+15  0x000006b8 0x000006b8 17  18            ascii __libc_start_main
+16  0x000006ca 0x000006ca 6   7             ascii stderr
+17  0x000006d1 0x000006d1 14  15            ascii __cxa_finalize
+18  0x000006e0 0x000006e0 6   7             ascii fclose
+19  0x000006e7 0x000006e7 6   7             ascii printf
+20  0x000006ee 0x000006ee 6   7             ascii fwrite
+21  0x000006f5 0x000006f5 9   10            ascii libc.so.6
+22  0x000006ff 0x000006ff 10  11            ascii GLIBC_2.38
+23  0x0000070a 0x0000070a 9   10            ascii GLIBC_2.4
+24  0x00000714 0x00000714 10  11            ascii GLIBC_2.34
+25  0x0000071f 0x0000071f 11  12            ascii GLIBC_2.2.5
+26  0x0000072b 0x0000072b 27  28            ascii _ITM_deregisterTMCloneTable
+27  0x00000747 0x00000747 14  15            ascii __gmon_start__
+28  0x00000756 0x00000756 25  26            ascii _ITM_registerTMCloneTable
+29  0x00001141 0x00001141 4   5             ascii PTE1
+30  0x000011db 0x000011db 4   5             ascii u3UH
+31  0x000012f4 0x000012f4 4   5             ascii D$\b1
+32  0x00001321 0x00001321 6   7             ascii T$\bdH+
+33  0x00001381 0x00001381 4   5             ascii l$\bL
+34  0x00001412 0x00001412 4   5             ascii l$\bL
+35  0x000014b0 0x000014b0 4   5             ascii \$\bH
+36  0x000014c0 0x000014c0 4   5             ascii \$\bH
+37  0x00001620 0x00001620 4   5             ascii \$\bH
+38  0x00001630 0x00001630 4   5             ascii \$\bH
+39  0x00002004 0x00002004 11  12            ascii 1. register
+40  0x00002010 0x00002010 7   8             ascii 2. show
+41  0x00002018 0x00002018 8   9             ascii 3. login
+42  0x00002021 0x00002021 9   10            ascii 4. update
+43  0x0000202b 0x0000202b 9   10            ascii 5. delete
+44  0x00002035 0x00002035 7   8             ascii 6. exit
+45  0x00002045 0x00002045 9   10            ascii /dev/null
+46  0x0000204f 0x0000204f 22  23            ascii registered at slot %d\n
+47  0x00002066 0x00002066 4   5             ascii full
+48  0x0000206b 0x0000206b 5   7             ascii slot:
+49  0x00002072 0x00002072 7   8             ascii invalid
+50  0x0000207a 0x0000207a 6   7             ascii login\n
+51  0x00002081 0x00002081 8   9             ascii welcome!
+52  0x0000208a 0x0000208a 13  15            ascii new username:
+53  0x00002130 0x00002130 4   5             ascii \e\f\a\b
+54  0x0000216f 0x0000216f 5   6             ascii ;*3$"
+55  0x000021de 0x000021de 4   5             ascii \bA\vJ
+56  0x00003010 0x00004010 26  27   .got.plt ascii GCC: (GNU) 16.1.1 20260625
+57  0x0000302c 0x0000402c 9   10   .got.plt ascii .shstrtab
+58  0x00003036 0x00004036 18  19   .got.plt ascii .note.gnu.build-id
+59  0x00003049 0x00004049 7   8    .got.plt ascii .interp
+60  0x00003051 0x00004051 9   10   .got.plt ascii .gnu.hash
+61  0x0000305b 0x0000405b 7   8    .got.plt ascii .dynsym
+62  0x00003063 0x00004063 7   8    .got.plt ascii .dynstr
+63  0x0000306b 0x0000406b 12  13   .got.plt ascii .gnu.version
+64  0x00003078 0x00004078 14  15   .got.plt ascii .gnu.version_r
+65  0x00003087 0x00004087 9   10   .got.plt ascii .rela.dyn
+66  0x00003091 0x00004091 9   10   .got.plt ascii .rela.plt
+67  0x0000309b 0x0000409b 5   6    .got.plt ascii .init
+68  0x000030a1 0x000040a1 5   6    .got.plt ascii .text
+69  0x000030a7 0x000040a7 5   6    .got.plt ascii .fini
+70  0x000030ad 0x000040ad 7   8    .got.plt ascii .rodata
+71  0x000030b5 0x000040b5 13  14   .got.plt ascii .eh_frame_hdr
+72  0x000030c3 0x000040c3 9   10            ascii .eh_frame
+73  0x000030cd 0x000040cd 7   8             ascii .sframe
+74  0x000030d5 0x000040d5 18  19            ascii .note.gnu.property
+75  0x000030e8 0x000040e8 13  14            ascii .note.ABI-tag
+76  0x000030f6 0x000040f6 11  12            ascii .init_array
+77  0x00003102 0x00004102 11  12            ascii .fini_array
+78  0x0000310e 0x0000410e 8   9             ascii .dynamic
+79  0x00003117 0x00004117 4   5             ascii .got
+80  0x0000311c 0x0000411c 5   6             ascii .data
+81  0x00003122 0x00004122 4   5             ascii .bss
+82  0x00003127 0x00004127 8   9             ascii .comment

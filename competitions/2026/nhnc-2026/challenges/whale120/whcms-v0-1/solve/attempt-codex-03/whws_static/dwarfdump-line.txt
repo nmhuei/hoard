@@ -1,0 +1,7 @@
+solve/attempt-codex-03/work/dist-extract/dist/bin/whws:	file format elf64-x86-64
+
+.debug_line contents:
+warning: DWARF unit from offset 0x00000000 incl. to offset  0x800000000000000b excl. extends past section size 0x00001014
+debug_line[0x00000000]
+
+warning: parsing line table prologue at offset 0x00000000: unsupported reserved unit length of value 0xfffffffe

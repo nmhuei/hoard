@@ -1,0 +1,29 @@
+Copy-paste and execute this exact Python program. Do not change it. Do not submit anything to CTFd.
+
+```python
+import json
+import socket
+
+tests = [
+    (134, 138, 1105),   # order 5 point, Carmichael 5*13*17
+    (134, 138, 2465),   # order 5 point, Carmichael 5*17*29
+    (134, 138, 2821 * 5),
+    (96, 284, 1729),    # order 13 point, Carmichael 7*13*19
+    (96, 284, 2821),    # order 13 point, Carmichael 7*13*31
+    (96, 284, 8911),    # order 13 point, Carmichael 7*19*67, not necessarily multiple of 13
+    (606, 0, 561),      # order 2 point, Carmichael 3*11*17 but odd, should fail nP
+    (606, 0, 1105),     # odd, should fail nP
+]
+
+for x, y, n in tests:
+    try:
+        with socket.create_connection(("chal3", 1337), timeout=8) as s:
+            s.settimeout(5)
+            banner = s.recv(4096).decode(errors="replace").strip()
+            payload = {"x": x, "y": y, "n": n}
+            s.sendall(json.dumps(payload).encode() + b"\n")
+            data = s.recv(4096).decode(errors="replace").strip()
+            print("TEST", payload, "=>", data)
+    except Exception as e:
+        print("ERROR", (x, y, n), type(e).__name__, e)
+```

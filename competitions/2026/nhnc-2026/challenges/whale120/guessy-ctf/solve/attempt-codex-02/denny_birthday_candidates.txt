@@ -1,0 +1,11 @@
+evidence: cyber-blog middleware/admin path contains /denny970922/
+birthday_roc=970922
+birthday_gregorian=20080922
+candidate_ranked:
+NHNC{970922}
+NHNC{20080922}
+NHNC{2008-09-22}
+NHNC{0922}
+NHNC{denny970922}
+top_candidate=NHNC{970922}
+VERIFY-LOCAL-1783286587

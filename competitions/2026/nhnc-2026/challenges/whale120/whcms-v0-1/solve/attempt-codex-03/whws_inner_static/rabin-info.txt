@@ -1,0 +1,30 @@
+arch     x86
+baddr    0x0
+binsz    78459
+bintype  elf
+bits     64
+canary   true
+injprot  false
+class    ELF64
+compiler GCC: (Ubuntu 14.2.0-19ubuntu2) 14.2.0
+crypto   false
+endian   little
+havecode true
+intrp    /lib64/ld-linux-x86-64.so.2
+laddr    0x0
+lang     c
+linenum  false
+lsyms    false
+machine  AMD x86-64 architecture
+nx       true
+os       linux
+pic      true
+relocs   false
+relro    full
+rpath    NONE
+sanitize false
+static   false
+stripped true
+uncaps   false
+subsys   linux
+va       true

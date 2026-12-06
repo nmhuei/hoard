@@ -1,0 +1,31 @@
+filename=/snapshot/chal/src/config.js
+typeof=object
+keys=APP_ROOT,DATA_DIR,CONFIG_DIR,LOG_DIR,UPLOAD_DIR,DB_PATH,META_PATH,PUBLIC_KEY_PATH,PRIVATE_KEY_PATH,SIGNER_SECRET_PATH,SIGNER_URL,HTTP_PORT,SIGNER_PORT,WS_SOCKET_PATH
+## export APP_ROOT type=string
+"/app"
+## export DATA_DIR type=string
+"/app/data"
+## export CONFIG_DIR type=string
+"/app/config"
+## export LOG_DIR type=string
+"/app/logs"
+## export UPLOAD_DIR type=string
+"/app/uploads"
+## export DB_PATH type=string
+"/app/data/whcms.sqlite"
+## export META_PATH type=string
+"/app/config/uov_meta.json"
+## export PUBLIC_KEY_PATH type=string
+"/app/config/uov_public.bin"
+## export PRIVATE_KEY_PATH type=string
+"/run/whcms/uov_private.json"
+## export SIGNER_SECRET_PATH type=string
+"/run/whcms/signer_secret"
+## export SIGNER_URL type=string
+"http://127.0.0.1:9100"
+## export HTTP_PORT type=number
+3000
+## export SIGNER_PORT type=number
+9100
+## export WS_SOCKET_PATH type=string
+"/run/whcms/whws.sock"

@@ -1,0 +1,102 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-elf-note-payloads/20260706-033008/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP109_ELFNOTE"
+  ],
+  "first": [
+    {
+      "body_len": 2992,
+      "body_sha256": "a9ae8a500029519217e2bbc12d51798f37ad067e1b7a6385078cb20ac3f75ba0",
+      "container_kind": "elf64le_pt_note",
+      "fieldset": "inner",
+      "inner_elf_note_rank": 1,
+      "inner_elf_note_score": 667,
+      "inner_len": 1496,
+      "label": "37331_elf_note_elf_full_inner_valid_then_rce_notes_inner_elf64le_pt_note_lines_field_owner_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_elf_note",
+      "note": "valid signed sample and RCE material are embedded in ELF note descriptors to target SHT_NOTE/PT_NOTE parser selection bugs",
+      "owner_mode": "field_owner",
+      "pattern": "elf_full_inner_valid_then_rce_notes",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-elf-note-payloads/20260706-033008/payloads/37331_elf_note_elf_full_inner_valid_then_rce_notes_inner_elf64le_pt_note_lines_field_owner_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2992,
+      "body_sha256": "5ae35eb047a9bf21f720d353237110cb6a67454072b95c8a3a4fbefd9d92378e",
+      "container_kind": "elf64le_pt_note",
+      "fieldset": "inner",
+      "inner_elf_note_rank": 2,
+      "inner_elf_note_score": 667,
+      "inner_len": 1496,
+      "label": "37350_elf_note_elf_full_inner_valid_then_rce_notes_inner_elf64le_pt_note_lines_fixed_owner_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_elf_note",
+      "note": "valid signed sample and RCE material are embedded in ELF note descriptors to target SHT_NOTE/PT_NOTE parser selection bugs",
+      "owner_mode": "fixed_owner",
+      "pattern": "elf_full_inner_valid_then_rce_notes",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-elf-note-payloads/20260706-033008/payloads/37350_elf_note_elf_full_inner_valid_then_rce_notes_inner_elf64le_pt_note_lines_fixed_owner_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2992,
+      "body_sha256": "9a00dc6fcc9d54a97295ca7cb8a46f72a185bad4bebb87619234e245f1ebd926",
+      "container_kind": "elf64le_pt_note",
+      "fieldset": "inner",
+      "inner_elf_note_rank": 3,
+      "inner_elf_note_score": 667,
+      "inner_len": 1496,
+      "label": "37369_elf_note_elf_full_inner_valid_then_rce_notes_inner_elf64le_pt_note_nullsep_field_owner_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_elf_note",
+      "note": "valid signed sample and RCE material are embedded in ELF note descriptors to target SHT_NOTE/PT_NOTE parser selection bugs",
+      "owner_mode": "field_owner",
+      "pattern": "elf_full_inner_valid_then_rce_notes",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-elf-note-payloads/20260706-033008/payloads/37369_elf_note_elf_full_inner_valid_then_rce_notes_inner_elf64le_pt_note_nullsep_field_owner_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2992,
+      "body_sha256": "eda50a01f778bb36bc0fe2e748dcf4e4306d9fa355b662fe85fad570d45c58e6",
+      "container_kind": "elf64le_pt_note",
+      "fieldset": "inner",
+      "inner_elf_note_rank": 4,
+      "inner_elf_note_score": 667,
+      "inner_len": 1496,
+      "label": "37388_elf_note_elf_full_inner_valid_then_rce_notes_inner_elf64le_pt_note_nullsep_fixed_owner_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_elf_note",
+      "note": "valid signed sample and RCE material are embedded in ELF note descriptors to target SHT_NOTE/PT_NOTE parser selection bugs",
+      "owner_mode": "fixed_owner",
+      "pattern": "elf_full_inner_valid_then_rce_notes",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-elf-note-payloads/20260706-033008/payloads/37388_elf_note_elf_full_inner_valid_then_rce_notes_inner_elf64le_pt_note_nullsep_fixed_owner_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2992,
+      "body_sha256": "9184748f3b0805ce410a52bf8ae95ae21e18a7c481ced58d9155f3750632e3f2",
+      "container_kind": "elf64le_exec_pt_note",
+      "fieldset": "inner",
+      "inner_elf_note_rank": 5,
+      "inner_elf_note_score": 667,
+      "inner_len": 1496,
+      "label": "37559_elf_note_elf_full_inner_valid_then_rce_notes_inner_elf64le_exec_pt_note_lines_field_owner_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_elf_note",
+      "note": "valid signed sample and RCE material are embedded in ELF note descriptors to target SHT_NOTE/PT_NOTE parser selection bugs",
+      "owner_mode": "field_owner",
+      "pattern": "elf_full_inner_valid_then_rce_notes",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-elf-note-payloads/20260706-033008/payloads/37559_elf_note_elf_full_inner_valid_then_rce_notes_inner_elf64le_exec_pt_note_lines_field_owner_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    }
+  ]
+}

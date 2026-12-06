@@ -1,0 +1,178 @@
+
+folio.so.copy:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+00000000000014b0 <zif_folio_frame@@Base>:
+    14b0:	41 57                	push   r15
+    14b2:	41 56                	push   r14
+    14b4:	41 55                	push   r13
+    14b6:	41 54                	push   r12
+    14b8:	55                   	push   rbp
+    14b9:	53                   	push   rbx
+    14ba:	48 83 ec 38          	sub    rsp,0x38
+    14be:	8b 6f 2c             	mov    ebp,DWORD PTR [rdi+0x2c]
+    14c1:	83 fd 03             	cmp    ebp,0x3
+    14c4:	0f 85 56 fc ff ff    	jne    1120 <__cxa_finalize@plt+0x10>
+    14ca:	80 7f 58 06          	cmp    BYTE PTR [rdi+0x58],0x6
+    14ce:	49 89 fe             	mov    r14,rdi
+    14d1:	48 89 f3             	mov    rbx,rsi
+    14d4:	0f 85 b6 01 00 00    	jne    1690 <zif_folio_frame@@Base+0x1e0>
+    14da:	48 8b 47 50          	mov    rax,QWORD PTR [rdi+0x50]
+    14de:	48 8d 48 18          	lea    rcx,[rax+0x18]
+    14e2:	41 80 7e 68 06       	cmp    BYTE PTR [r14+0x68],0x6
+    14e7:	4c 8b 60 10          	mov    r12,QWORD PTR [rax+0x10]
+    14eb:	48 89 4c 24 18       	mov    QWORD PTR [rsp+0x18],rcx
+    14f0:	0f 85 ea 01 00 00    	jne    16e0 <zif_folio_frame@@Base+0x230>
+    14f6:	49 8b 46 60          	mov    rax,QWORD PTR [r14+0x60]
+    14fa:	4c 8d 68 18          	lea    r13,[rax+0x18]
+    14fe:	48 8b 40 10          	mov    rax,QWORD PTR [rax+0x10]
+    1502:	41 80 7e 78 06       	cmp    BYTE PTR [r14+0x78],0x6
+    1507:	48 89 04 24          	mov    QWORD PTR [rsp],rax
+    150b:	0f 85 f7 01 00 00    	jne    1708 <zif_folio_frame@@Base+0x258>
+    1511:	4d 8b 4e 70          	mov    r9,QWORD PTR [r14+0x70]
+    1515:	49 8d 7c 24 20       	lea    rdi,[r12+0x20]
+    151a:	49 8b 69 10          	mov    rbp,QWORD PTR [r9+0x10]
+    151e:	4c 89 4c 24 10       	mov    QWORD PTR [rsp+0x10],r9
+    1523:	48 83 e7 f8          	and    rdi,0xfffffffffffffff8
+    1527:	e8 c4 fb ff ff       	call   10f0 <_emalloc@plt>
+    152c:	48 8b 14 24          	mov    rdx,QWORD PTR [rsp]
+    1530:	4c 89 ee             	mov    rsi,r13
+    1533:	31 ff                	xor    edi,edi
+    1535:	4c 8b 15 5c 0b 00 00 	mov    r10,QWORD PTR [rip+0xb5c]        # 2098 <get_module@@Base+0x888>
+    153c:	48 c7 40 08 00 00 00 	mov    QWORD PTR [rax+0x8],0x0
+    1543:	00 
+    1544:	49 89 c6             	mov    r14,rax
+    1547:	4c 89 60 10          	mov    QWORD PTR [rax+0x10],r12
+    154b:	4c 89 10             	mov    QWORD PTR [rax],r10
+    154e:	e8 ed fd ff ff       	call   1340 <__cxa_finalize@plt+0x230>
+    1553:	48 8d 78 20          	lea    rdi,[rax+0x20]
+    1557:	48 89 44 24 08       	mov    QWORD PTR [rsp+0x8],rax
+    155c:	48 83 e7 f8          	and    rdi,0xfffffffffffffff8
+    1560:	e8 8b fb ff ff       	call   10f0 <_emalloc@plt>
+    1565:	4c 8b 15 2c 0b 00 00 	mov    r10,QWORD PTR [rip+0xb2c]        # 2098 <get_module@@Base+0x888>
+    156c:	48 8b 54 24 08       	mov    rdx,QWORD PTR [rsp+0x8]
+    1571:	4c 89 ee             	mov    rsi,r13
+    1574:	48 c7 40 08 00 00 00 	mov    QWORD PTR [rax+0x8],0x0
+    157b:	00 
+    157c:	48 8d 78 18          	lea    rdi,[rax+0x18]
+    1580:	49 89 c7             	mov    r15,rax
+    1583:	4c 89 10             	mov    QWORD PTR [rax],r10
+    1586:	48 89 50 10          	mov    QWORD PTR [rax+0x10],rdx
+    158a:	48 8b 14 24          	mov    rdx,QWORD PTR [rsp]
+    158e:	e8 ad fd ff ff       	call   1340 <__cxa_finalize@plt+0x230>
+    1593:	48 8d 7d 20          	lea    rdi,[rbp+0x20]
+    1597:	41 c6 44 07 18 00    	mov    BYTE PTR [r15+rax*1+0x18],0x0
+    159d:	48 83 e7 f8          	and    rdi,0xfffffffffffffff8
+    15a1:	49 89 47 10          	mov    QWORD PTR [r15+0x10],rax
+    15a5:	e8 46 fb ff ff       	call   10f0 <_emalloc@plt>
+    15aa:	4c 8b 15 e7 0a 00 00 	mov    r10,QWORD PTR [rip+0xae7]        # 2098 <get_module@@Base+0x888>
+    15b1:	4c 8b 4c 24 10       	mov    r9,QWORD PTR [rsp+0x10]
+    15b6:	48 89 ea             	mov    rdx,rbp
+    15b9:	48 c7 40 08 00 00 00 	mov    QWORD PTR [rax+0x8],0x0
+    15c0:	00 
+    15c1:	48 8d 78 18          	lea    rdi,[rax+0x18]
+    15c5:	49 89 c5             	mov    r13,rax
+    15c8:	4c 89 10             	mov    QWORD PTR [rax],r10
+    15cb:	49 8d 71 18          	lea    rsi,[r9+0x18]
+    15cf:	48 89 68 10          	mov    QWORD PTR [rax+0x10],rbp
+    15d3:	e8 b8 fa ff ff       	call   1090 <memcpy@plt>
+    15d8:	8b 05 ea 2b 00 00    	mov    eax,DWORD PTR [rip+0x2bea]        # 41c8 <folio_module_entry@@Base+0x128>
+    15de:	41 c6 44 2d 18 00    	mov    BYTE PTR [r13+rbp*1+0x18],0x0
+    15e4:	a8 01                	test   al,0x1
+    15e6:	0f 85 8c 00 00 00    	jne    1678 <zif_folio_frame@@Base+0x1c8>
+    15ec:	49 8d 7e 18          	lea    rdi,[r14+0x18]
+    15f0:	49 8d 54 24 01       	lea    rdx,[r12+0x1]
+    15f5:	31 f6                	xor    esi,esi
+    15f7:	e8 74 fa ff ff       	call   1070 <memset@plt>
+    15fc:	48 8b 74 24 18       	mov    rsi,QWORD PTR [rsp+0x18]
+    1601:	4c 89 e2             	mov    rdx,r12
+    1604:	48 89 c7             	mov    rdi,rax
+    1607:	e8 34 fd ff ff       	call   1340 <__cxa_finalize@plt+0x230>
+    160c:	41 c6 44 06 18 00    	mov    BYTE PTR [r14+rax*1+0x18],0x0
+    1612:	e8 a9 fa ff ff       	call   10c0 <_zend_new_array_0@plt>
+    1617:	4c 89 f1             	mov    rcx,r14
+    161a:	48 89 df             	mov    rdi,rbx
+    161d:	ba 04 00 00 00       	mov    edx,0x4
+    1622:	48 89 03             	mov    QWORD PTR [rbx],rax
+    1625:	48 8d 35 d4 09 00 00 	lea    rsi,[rip+0x9d4]        # 2000 <get_module@@Base+0x7f0>
+    162c:	c7 43 08 07 03 00 00 	mov    DWORD PTR [rbx+0x8],0x307
+    1633:	e8 68 fa ff ff       	call   10a0 <add_assoc_str_ex@plt>
+    1638:	4c 89 f9             	mov    rcx,r15
+    163b:	48 89 df             	mov    rdi,rbx
+    163e:	ba 04 00 00 00       	mov    edx,0x4
+    1643:	48 8d 35 bb 09 00 00 	lea    rsi,[rip+0x9bb]        # 2005 <get_module@@Base+0x7f5>
+    164a:	e8 51 fa ff ff       	call   10a0 <add_assoc_str_ex@plt>
+    164f:	48 83 c4 38          	add    rsp,0x38
+    1653:	4c 89 e9             	mov    rcx,r13
+    1656:	48 89 df             	mov    rdi,rbx
+    1659:	ba 07 00 00 00       	mov    edx,0x7
+    165e:	5b                   	pop    rbx
+    165f:	48 8d 35 a4 09 00 00 	lea    rsi,[rip+0x9a4]        # 200a <get_module@@Base+0x7fa>
+    1666:	5d                   	pop    rbp
+    1667:	41 5c                	pop    r12
+    1669:	41 5d                	pop    r13
+    166b:	41 5e                	pop    r14
+    166d:	41 5f                	pop    r15
+    166f:	e9 2c fa ff ff       	jmp    10a0 <add_assoc_str_ex@plt>
+    1674:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+    1678:	bf 90 d0 03 00       	mov    edi,0x3d090
+    167d:	e8 7e fa ff ff       	call   1100 <usleep@plt>
+    1682:	e9 65 ff ff ff       	jmp    15ec <zif_folio_frame@@Base+0x13c>
+    1687:	66 0f 1f 84 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+    168e:	00 00 
+    1690:	4c 8d 7f 50          	lea    r15,[rdi+0x50]
+    1694:	ba 01 00 00 00       	mov    edx,0x1
+    1699:	48 8d 74 24 28       	lea    rsi,[rsp+0x28]
+    169e:	4c 89 ff             	mov    rdi,r15
+    16a1:	e8 aa f9 ff ff       	call   1050 <zend_parse_arg_str_slow@plt>
+    16a6:	89 c2                	mov    edx,eax
+    16a8:	48 8b 44 24 28       	mov    rax,QWORD PTR [rsp+0x28]
+    16ad:	84 d2                	test   dl,dl
+    16af:	0f 85 29 fe ff ff    	jne    14de <zif_folio_frame@@Base+0x2e>
+    16b5:	bf 09 00 00 00       	mov    edi,0x9
+    16ba:	b9 04 00 00 00       	mov    ecx,0x4
+    16bf:	bd 01 00 00 00       	mov    ebp,0x1
+    16c4:	48 83 c4 38          	add    rsp,0x38
+    16c8:	4d 89 f8             	mov    r8,r15
+    16cb:	89 ee                	mov    esi,ebp
+    16cd:	31 d2                	xor    edx,edx
+    16cf:	5b                   	pop    rbx
+    16d0:	5d                   	pop    rbp
+    16d1:	41 5c                	pop    r12
+    16d3:	41 5d                	pop    r13
+    16d5:	41 5e                	pop    r14
+    16d7:	41 5f                	pop    r15
+    16d9:	e9 d2 f9 ff ff       	jmp    10b0 <zend_wrong_parameter_error@plt>
+    16de:	66 90                	xchg   ax,ax
+    16e0:	4d 8d 7e 60          	lea    r15,[r14+0x60]
+    16e4:	48 8d 74 24 28       	lea    rsi,[rsp+0x28]
+    16e9:	ba 02 00 00 00       	mov    edx,0x2
+    16ee:	4c 89 ff             	mov    rdi,r15
+    16f1:	e8 5a f9 ff ff       	call   1050 <zend_parse_arg_str_slow@plt>
+    16f6:	84 c0                	test   al,al
+    16f8:	74 36                	je     1730 <zif_folio_frame@@Base+0x280>
+    16fa:	48 8b 44 24 28       	mov    rax,QWORD PTR [rsp+0x28]
+    16ff:	e9 f6 fd ff ff       	jmp    14fa <zif_folio_frame@@Base+0x4a>
+    1704:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+    1708:	4d 8d 7e 70          	lea    r15,[r14+0x70]
+    170c:	48 8d 74 24 28       	lea    rsi,[rsp+0x28]
+    1711:	ba 03 00 00 00       	mov    edx,0x3
+    1716:	4c 89 ff             	mov    rdi,r15
+    1719:	e8 32 f9 ff ff       	call   1050 <zend_parse_arg_str_slow@plt>
+    171e:	84 c0                	test   al,al
+    1720:	74 26                	je     1748 <zif_folio_frame@@Base+0x298>
+    1722:	4c 8b 4c 24 28       	mov    r9,QWORD PTR [rsp+0x28]
+    1727:	e9 e9 fd ff ff       	jmp    1515 <zif_folio_frame@@Base+0x65>
+    172c:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+    1730:	bf 09 00 00 00       	mov    edi,0x9
+    1735:	b9 04 00 00 00       	mov    ecx,0x4
+    173a:	bd 02 00 00 00       	mov    ebp,0x2
+    173f:	eb 83                	jmp    16c4 <zif_folio_frame@@Base+0x214>
+    1741:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+    1748:	bf 09 00 00 00       	mov    edi,0x9
+    174d:	b9 04 00 00 00       	mov    ecx,0x4
+    1752:	e9 6d ff ff ff       	jmp    16c4 <zif_folio_frame@@Base+0x214>
+    1757:	66 0f 1f 84 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+    175e:	00 00 

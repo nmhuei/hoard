@@ -1,0 +1,39 @@
+WARN: Relocs has not been applied. Please use `-e bin.relocs.apply=true` or `-e bin.cache=true` next time
+INFO: Analyze all flags starting with sym. and entry0 (aa)
+INFO: Analyze imports (af@@@i)
+INFO: Analyze entrypoint (af@ entry0)
+INFO: Analyze symbols (af@@@s)
+INFO: Running plugin pre-analysis hooks
+INFO: Analyze all functions arguments/locals (afva@@F)
+INFO: Analyze function calls (aac)
+INFO: Analyze len bytes of instructions for references (aar)
+INFO: Finding and parsing C++ vtables (avrr)
+INFO: Analyzing methods (af @@ method.*)
+INFO: Recovering local variables (afva@@@F)
+INFO: Type matching analysis for all functions (aaft)
+INFO: Propagate noreturn information (aanr)
+INFO: Use -AA or aaaa to perform additional experimental analysis
+INFO: Analyze all flags starting with sym. and entry0 (aa)
+INFO: Analyze imports (af@@@i)
+INFO: Analyze entrypoint (af@ entry0)
+INFO: Analyze symbols (af@@@s)
+INFO: Running plugin pre-analysis hooks
+INFO: Analyze all functions arguments/locals (afva@@F)
+INFO: Analyze function calls (aac)
+INFO: Analyze len bytes of instructions for references (aar)
+INFO: Finding and parsing C++ vtables (avrr)
+INFO: Analyzing methods (af @@ method.*)
+INFO: Recovering local variables (afva@@@F)
+INFO: Type matching analysis for all functions (aaft)
+INFO: Propagate noreturn information (aanr)
+INFO: Use -AA or aaaa to perform additional experimental analysis
+fcn.00001ab0 0x1b72 [STRN:r--] lea[38;2;204;204;204m rdi[0m,[38;2;193;156;0m[38;2;193;156;0m str.LD_PRELOAD[0m
+(nofunc); [41] -rw- section size 576 named .data.rel.ro 0x9ac0 [DATA:r--] add[38;2;204;204;204m al[0m,[38;2;193;156;0m[38;2;193;156;0m [38;2;19;161;14m0x20[0m
+fcn.00001ab0 0x1ab2 [STRN:r--] lea[38;2;204;204;204m rdi[0m,[38;2;193;156;0m[38;2;193;156;0m str._proc_self_status[0m
+main 0x18a6 [STRN:r--] lea[38;2;204;204;204m rsi[0m,[38;2;193;156;0m[38;2;193;156;0m str.whws[0m
+(nofunc) 0x9ac8 [DATA:r--] xor[38;2;204;204;204m esp[0m,[38;2;193;156;0m dword [0m[[38;2;204;204;204mrax[0m][38;2;204;204;204m[0m
+(nofunc) 0x9ad0 [DATA:r--] cmp[38;2;204;204;204m al[0m,[38;2;193;156;0m[38;2;193;156;0m [38;2;19;161;14m0x20[0m
+(nofunc) 0x9ad8 [DATA:r--] and byte[38;2;204;204;204m [0m[[38;2;204;204;204mrax[0m][38;2;204;204;204m[0m,[38;2;204;204;204m al[0m
+(nofunc) 0x9ae0 [DATA:r--] push[38;2;204;204;204m rbp[0m
+(nofunc) 0x9ae8 [DATA:r--] movsxd[38;2;204;204;204m esp[0m,[38;2;193;156;0m dword [0m[[38;2;204;204;204mrax[0m][38;2;204;204;204m[0m
+main 0x18c4 [STRN:r--] movdqa[38;2;193;156;0m xmm0[0m,[38;2;193;156;0m xmmword[38;2;193;156;0m [0m[[38;2;193;156;0mstr._tmp_.whws.XXXXX[0m][38;2;204;204;204m[0m

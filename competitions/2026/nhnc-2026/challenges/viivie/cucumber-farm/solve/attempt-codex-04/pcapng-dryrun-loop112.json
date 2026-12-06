@@ -1,0 +1,102 @@
+{
+  "manifest": "/work/solve/attempt-codex-04/inner-pcapng-payloads/20260706-034237/manifest.json",
+  "rce_payload_count": 96,
+  "webroot_paths": [
+    "/codex04_rce_probe.txt",
+    "/./codex04_rce_probe.txt",
+    "/static/codex04_rce_probe.txt"
+  ],
+  "markers": [
+    "CDX04_RCE_NONCE_20260705",
+    "CDX04_GADGET_NONCE_20260705",
+    "NHNC{",
+    "CDX04_VERIFY_20260706_LOOP112_PCAPNG"
+  ],
+  "first": [
+    {
+      "body_len": 2392,
+      "body_sha256": "a2f05135c6f126b80786ccf981930e31e8e2ee443d8b9b0d1cd5e929a1bd177d",
+      "container_kind": "packet_payloads",
+      "fieldset": "inner",
+      "inner_len": 1196,
+      "inner_pcapng_rank": 1,
+      "inner_pcapng_score": 668,
+      "label": "62526_pcapng_pcapng_full_inner_duplicate_valid_then_rce_inner_packet_payloads_lines_comments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pcapng",
+      "note": "valid signed sample and RCE material are embedded in pcapng comments/options/packet payloads to target pcapng parser selection bugs",
+      "option_mode": "comments",
+      "pattern": "pcapng_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pcapng-payloads/20260706-034237/payloads/62526_pcapng_pcapng_full_inner_duplicate_valid_then_rce_inner_packet_payloads_lines_comments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2392,
+      "body_sha256": "9abfdac2e94d6fd26d20190e709e5145a03d964b6b78e59209661d0b3e9bd222",
+      "container_kind": "packet_payloads",
+      "fieldset": "inner",
+      "inner_len": 1196,
+      "inner_pcapng_rank": 2,
+      "inner_pcapng_score": 668,
+      "label": "62564_pcapng_pcapng_full_inner_duplicate_valid_then_rce_inner_packet_payloads_nullsep_comments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pcapng",
+      "note": "valid signed sample and RCE material are embedded in pcapng comments/options/packet payloads to target pcapng parser selection bugs",
+      "option_mode": "comments",
+      "pattern": "pcapng_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pcapng-payloads/20260706-034237/payloads/62564_pcapng_pcapng_full_inner_duplicate_valid_then_rce_inner_packet_payloads_nullsep_comments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2408,
+      "body_sha256": "810d17b3c37bec141012e9c15c57c8ed932b3db90afd6abeb969eb877359349c",
+      "container_kind": "packet_payloads",
+      "fieldset": "data_hash",
+      "inner_len": 1204,
+      "inner_pcapng_rank": 3,
+      "inner_pcapng_score": 668,
+      "label": "62522_pcapng_pcapng_duplicate_fields_valid_then_rce_data_hash_packet_payloads_lines_comments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pcapng",
+      "note": "valid signed sample and RCE material are embedded in pcapng comments/options/packet payloads to target pcapng parser selection bugs",
+      "option_mode": "comments",
+      "pattern": "pcapng_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pcapng-payloads/20260706-034237/payloads/62522_pcapng_pcapng_duplicate_fields_valid_then_rce_data_hash_packet_payloads_lines_comments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    },
+    {
+      "body_len": 2408,
+      "body_sha256": "4671d883858f02cc8f21706b2d0875668aca29210091655cdf1e33c9365989d8",
+      "container_kind": "packet_payloads",
+      "fieldset": "data_hash",
+      "inner_len": 1204,
+      "inner_pcapng_rank": 4,
+      "inner_pcapng_score": 668,
+      "label": "62560_pcapng_pcapng_duplicate_fields_valid_then_rce_data_hash_packet_payloads_nullsep_comments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pcapng",
+      "note": "valid signed sample and RCE material are embedded in pcapng comments/options/packet payloads to target pcapng parser selection bugs",
+      "option_mode": "comments",
+      "pattern": "pcapng_duplicate_fields_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pcapng-payloads/20260706-034237/payloads/62560_pcapng_pcapng_duplicate_fields_valid_then_rce_data_hash_packet_payloads_nullsep_comments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "nullsep"
+    },
+    {
+      "body_len": 2416,
+      "body_sha256": "edeeb3fc274b62721010eefd3126586528de2c359fee863ce7ac5f913418d8ec",
+      "container_kind": "epb_comments",
+      "fieldset": "inner",
+      "inner_len": 1208,
+      "inner_pcapng_rank": 5,
+      "inner_pcapng_score": 668,
+      "label": "62412_pcapng_pcapng_full_inner_duplicate_valid_then_rce_inner_epb_comments_lines_comments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "loader_target": "rce_inner_pcapng",
+      "note": "valid signed sample and RCE material are embedded in pcapng comments/options/packet payloads to target pcapng parser selection bugs",
+      "option_mode": "comments",
+      "pattern": "pcapng_full_inner_duplicate_valid_then_rce",
+      "rce_variant": "p0_manual_noeval_flagonly_subprocess_getoutput",
+      "selected_file": "inner-pcapng-payloads/20260706-034237/payloads/62412_pcapng_pcapng_full_inner_duplicate_valid_then_rce_inner_epb_comments_lines_comments_p0_manual_noeval_flagonly_subprocess_getoutput.bak",
+      "value_mode": "lines"
+    }
+  ]
+}

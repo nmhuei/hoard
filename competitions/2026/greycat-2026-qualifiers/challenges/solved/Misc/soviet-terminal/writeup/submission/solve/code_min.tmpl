@@ -1,0 +1,4 @@
+let val c="__CHARSET__" val n=__CSLEN__
+fun f i k=if k<n then let val h=substring(c,k,k+1) val _=send(analysisService,("compare",self(),i,h)) val s=receive[hn("comparison",r)=>r] val _=send(logService,("log",self(),s)) val p=receive[hn("logged",b)=>b] in if p then h else f i(k+1) end else "?"
+fun g i=if i<__END__ then (f i 0)^(g(i+1)) else ""
+in g __START__ end

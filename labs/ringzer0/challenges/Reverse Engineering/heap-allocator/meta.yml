@@ -1,0 +1,6 @@
+name: Heap allocator
+category: Reverse Engineering
+status: solving
+tier: T1
+flag: "FLAG-Allocating"
+solved_by: ""

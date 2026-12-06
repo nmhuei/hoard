@@ -1,0 +1,30 @@
+<!-- repo=cyber-blog path=myblog/urls.py sha=2f0857dd2b20291d3c51b406fe35a2920fca5396 reason=head_or_interesting_path -->
+# myblog/urls.py
+from django.contrib import admin
+from django.urls import path, include
+from django.conf import settings
+from django.conf.urls.static import static
+
+# ★★★ 這裡是引用 blog/views.py，不是 . import views ★★★
+from blog.views import Custom2FALoginView 
+from two_factor.urls import urlpatterns as tf_urls
+from two_factor.admin import AdminSiteOTPRequired
+
+# 強制開啟 2FA
+admin.site.__class__ = AdminSiteOTPRequired 
+
+urlpatterns = [
+    # 1. 客製化登入
+    path('account/login/', Custom2FALoginView.as_view(), name='login'),
+    
+    # 2. 2FA 功能
+    path('', include(tf_urls)),
+    
+    # 3. 後台與 App
+    path('denny970922/', admin.site.urls),
+    path('captcha/', include('captcha.urls')),
+    path('', include('blog.urls')), # 這裡會把請求轉給 blog/urls.py
+]
+
+if settings.DEBUG:
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

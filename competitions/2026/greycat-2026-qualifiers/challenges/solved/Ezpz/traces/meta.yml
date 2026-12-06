@@ -1,0 +1,6 @@
+name: "Codex Computer Use"
+category: "Ezpz"
+status: solved
+tier: T1
+flag: "grey{be_careful_when_sh4ring_agent_traces!1!}"
+solved_by: user

@@ -1,0 +1,5 @@
+/Users/jeromequeck/CTF/competitions/r3ctf-2026/challenges/Crypto/encrypted-activation/solve/attempt-codex-02/inputs/fhe_core.py
+/Users/jeromequeck/CTF/competitions/r3ctf-2026/challenges/Crypto/encrypted-activation/solve/attempt-codex-02/inputs/lut
+/Users/jeromequeck/CTF/competitions/r3ctf-2026/challenges/Crypto/encrypted-activation/solve/attempt-codex-02/inputs/setup/bsk.bin.original
+/Users/jeromequeck/CTF/competitions/r3ctf-2026/challenges/Crypto/encrypted-activation/solve/attempt-codex-02/inputs/setup/ksk.bin.original
+/Users/jeromequeck/CTF/competitions/r3ctf-2026/challenges/Crypto/encrypted-activation/solve/attempt-codex-02/inputs/task.py

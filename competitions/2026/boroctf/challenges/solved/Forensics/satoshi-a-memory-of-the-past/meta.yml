@@ -1,0 +1,6 @@
+name: "Satoshi: A Memory of The Past"
+category: "Forensics"
+status: solved
+tier: T1
+flag: "boroCTF{s4t0sh1_1n_th3_c4ch3}"
+solved_by: user

@@ -1,0 +1,44 @@
+│     ╎╎╎   0x00005239  ~   sal byte [rbp + rdi + 0x3c], 0x2f
+│     ╎╎╎   0x0000523c      cmp al, 0x2f                               ; '/'
+│     └───< 0x0000523e      jne 0x5230
+│      ╎╎   0x00005240      mov byte [rbp], 0
+│      ╎╎   0x00005244      mov esi, 0x1f8
+│      ╎╎   0x00005249      mov rdi, r13
+│      ╎╎   0x0000524c      call sym.imp.mkdir
+│      ╎╎   0x00005251      test eax, eax
+│     ┌───< 0x00005253      je 0x525f
+│     │╎╎   0x00005255      call sym.imp.__errno_location
+│     │╎╎   0x0000525a      cmp dword [rax], 0x11
+│    ┌────< 0x0000525d      jne 0x5265
+│    ││╎╎   ; CODE XREF from fcn.00004150 @ 0x5253(x)
+│    │└───> 0x0000525f      mov byte [rbp], 0x2f                       ; '/'
+│    │ └──< 0x00005263      jmp 0x5230
+│    │  ╎   ; XREFS: CODE 0x00004a29  CODE 0x00004a3d  CODE 0x00004fa3  
+│    │  ╎   ; XREFS: CODE 0x0000505d  CODE 0x0000506e  CODE 0x0000507c  
+│    │  ╎   ; XREFS: CODE 0x00005186  CODE 0x000051a6  CODE 0x000051dc  
+│    │  ╎   ; XREFS: CODE 0x0000525d  CODE 0x00005292  
+│    └─┌──> 0x00005265      lea rsi, str._type_:_process___ok_:false   ; 0xd402 ; "{"type":"process","ok":false}" ; int64_t arg2
+│      ╎╎   0x0000526c      mov edi, r15d                              ; int64_t arg1
+│      ╎╎   0x0000526f      call fcn.00003ff0
+│      ╎└─< 0x00005274      jmp 0x4520
+│      ╎    ; CODE XREF from fcn.00004150 @ 0x523a(x)
+│      ╎    0x00005279      mov esi, 0x1f8
+│      ╎    0x0000527e      mov rdi, r13
+│      ╎    0x00005281      call sym.imp.mkdir
+│      ╎    0x00005286      test eax, eax
+│      ╎┌─< 0x00005288      je 0x5294
+│      ╎│   0x0000528a      call sym.imp.__errno_location
+│      ╎│   0x0000528f      cmp dword [rax], 0x11
+│      └──< 0x00005292      jne 0x5265
+│       │   ; CODE XREF from fcn.00004150 @ 0x5288(x)
+│       └─> 0x00005294      mov rax, qword [0x00012020]                ; [0x12020:8]=0x9e3779b97f4a7c15
+│           0x0000529b      and eax, 0x3e0
+│           0x000052a0      cmp rax, 0x220
+│       ┌─< 0x000052a6      je 0x5cda
+│       │   ; CODE XREF from fcn.00004150 @ 0x5d51(x)
+│       │   0x000052ac      mov rsi, qword [rsp]                       ; int64_t arg2
+│       │   0x000052b0      lea rdi, str.whale                         ; 0xd420 ; "whale" ; int64_t arg1
+│       │   0x000052b7      call fcn.00003ee0
+│       │   0x000052bc      test eax, eax
+│      ┌──< 0x000052be      jne 0x5cd2
+│      ││   0x000052c4      mov rdi, qword [s1]

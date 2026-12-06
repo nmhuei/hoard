@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About - Whois Gallery</title>
+  <link rel="stylesheet" href="/render?tpl=style">
+</head>
+<body>
+  <div class="shell compact">
+    <header class="nav single">
+      <a class="brand" href="/index" aria-label="Whois Gallery home">
+        <span class="brand-mark">WG</span>
+        <span>Whois Gallery</span>
+      </a>
+    </header>
+
+    <main class="panel article">
+      <p class="eyebrow">About</p>
+      <h1>About this service</h1>
+
+      <section class="about-block">
+        <h2>中文說明</h2>
+        <p>Whois Gallery 是一個用來查詢公開網域 whois 註冊資訊的網站，查詢結果可能會由 Redis 快取提供。</p>
+        <p>本題目標：請在伺服器環境中執行根目錄的 <code>/flag</code>，以取得 flag。</p>
+      </section>
+
+      <section class="about-block">
+        <h2>English</h2>
+        <p>Whois Gallery is a website for querying public domain whois registration records. Lookup results may be served from a Redis cache.</p>
+        <p>Challenge objective: execute <code>/flag</code> at the filesystem root to obtain the flag.</p>
+      </section>
+
+      <p><a class="button-link" href="/index">Back to lookup</a></p>
+    </main>
+  </div>
+</body>
+</html>

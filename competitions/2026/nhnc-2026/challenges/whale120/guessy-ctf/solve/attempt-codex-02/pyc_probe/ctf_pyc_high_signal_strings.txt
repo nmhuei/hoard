@@ -1,0 +1,34 @@
+ctf_data.jsonc
+CTFc
+ctftime_daily_check
+ctf_hourly_reminder)
+&/Users/user/Documents/RCEs/cogs/ctf.py
+CTF.__init__
+	sent_ctfs
+CTF.load_data
+CTF.save_data
+daysz2https://ctftime.org/api/v1/events/?limit=10&start=z
+fetch_upcoming_ctfsz
+CTF.fetch_upcoming_ctfs 
+format_ctf_timez
+CTF.format_ctf_time2
+	join_ctf:T)
+============SPECIAL============)
+CTF CompetitionF)
+discord
+roles
+create_role
+	add_roles
+default_role
+ctf_namerz
+role
+special_role
+CTF.on_interactionM
+Unknown CTF
+ctftime_urlrb
+ctf-competitionrg
+ctf_idr
+ctf_url
+CTF.ctftime_daily_check~
+CTF.ctf_hourly_reminder
+discord.extr

@@ -1,0 +1,176 @@
+{
+  "approach": "CTFd API with normal cookie jar and CSRF nonce from rendered challenge page",
+  "base": "https://nhnc.ic3dt3a.org",
+  "token_present": true,
+  "token": "<redacted:69 chars>",
+  "csrf_nonce_present": true,
+  "challenge_page": {
+    "path": "/challenges",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "error": "",
+    "body_preview": "<!DOCTYPE html>\\n<html>\\n<head>\\n  <title>No Hack No CTF 2026</title>\\n  <meta charset=\"utf-8\">\\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32 chars>/<redacted:32 chars>.png\" type=\"image/x-icon\">\\n\\n  \\n\\n  \\n    <link rel=\"stylesheet\" href=\"/themes/core/static/assets/main.e9ec7884.css\">\\n  \\n\\n  \\n\\n  <script  src=\"/themes/core/static/assets/color_mode_switcher.52334129.js\"></script>\\n\\n  <script type=\"text/javascript\">\\n      window.init = {\\n          'urlRoot': \"\",\\n          'csrfNonce': \"<redacted:64 chars>\",\\n          'userMode': \"teams\",\\n          'userId': 0,\\n          'userName': null,\\n          'userEmail': null,\\n          'userVerified': null,\\n          'teamId': null,\\n          'teamName': null,\\n          'start': 1783123200,\\n          'end': 1783296000,\\n          'themeSettings': {\"challenge_category_order\": \"\", \"challenge_order\": \"\", \"challenge_window_size\": \"norm\", \"use_builtin_code_highlighter\": true},\\n          'eventSounds': [\\n            \"/themes/core/static/sounds/notification.webm\",\\n            \"/themes/core/static/sounds/notification.mp3\",\\n          ],\\n      }\\n  </script>\\n\\n  <style id=\"theme-color\">\\r\\n:root {--theme-color: #0d0d21;}\\r\\n.navbar{background-color: var(--theme-color) !important;}\\r\\n.jumbotron{background-color: var(--theme-color) !important;}\\r\\n</style>\\n</head>\\n<body>\\n<nav class=\"navbar n",
+    "user_id_zero": true
+  },
+  "records": [
+    {
+      "path": "/api/v1/challenges",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "error": "",
+      "variant": "cookie-only",
+      "headers": {},
+      "body_preview": "<!DOCTYPE html>\\n<html>\\n<head>\\n  <title>No Hack No CTF 2026</title>\\n  <meta charset=\"utf-8\">\\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32 chars>/<redacted:32 chars>.png\" type=\"image/x-icon\">\\n\\n  \\n\\n  \\n    <link rel=\"stylesheet\" href=\"/themes/core/static/assets/main.e9ec7884.css\">\\n  \\n\\n  \\n\\n  <script  src=\"/themes/core/static/assets/color_mode_switcher.52334129.js\"></script>\\n\\n  <script type=\"text/javascript\">\\n      window.init = {\\n          'urlRoot': \"\",\\n          'csrfNonce': \"<redacted:64 chars>\",\\n          'userMode': \"teams\",\\n          'userId': 0,\\n          'userName': null,\\n          'userEmail': null,\\n          'userVerified': null,\\n          'teamId': null,\\n          'teamName': null,\\n          'start': 1783123200,\\n          'end': 1783296000,\\n          'themeSettings': {\"challenge_category_order\": \"\", \"challenge_order\": \"\", \"challenge_window_size\": \"norm\", \"use_builtin_code_highlighter\": true},\\n          'eventSounds': [\\n            \"/themes/core/static/sounds/notification.webm\",\\n            \"/themes/core/static/sounds/notification.mp3\",\\n          ],\\n      }\\n  </script>\\n\\n  <style id=\"theme-color\">\\r\\n:root {--theme-color: #0d0d21;}\\r\\n.navbar{background-color: var(--theme-color) !important;}\\r\\n.jumbotron{background-color: var(--theme-color) !important;}\\r\\n</style>\\n</head>\\n<body>\\n<nav class=\"navbar n",
+      "chal3_urls": [],
+      "mentions_cucumber": false,
+      "mentions_viivie": false,
+      "json_success": null,
+      "matches": []
+    },
+    {
+      "path": "/api/v1/challenges?view=all",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "error": "",
+      "variant": "cookie-only",
+      "headers": {},
+      "body_preview": "<!DOCTYPE html>\\n<html>\\n<head>\\n  <title>No Hack No CTF 2026</title>\\n  <meta charset=\"utf-8\">\\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32 chars>/<redacted:32 chars>.png\" type=\"image/x-icon\">\\n\\n  \\n\\n  \\n    <link rel=\"stylesheet\" href=\"/themes/core/static/assets/main.e9ec7884.css\">\\n  \\n\\n  \\n\\n  <script  src=\"/themes/core/static/assets/color_mode_switcher.52334129.js\"></script>\\n\\n  <script type=\"text/javascript\">\\n      window.init = {\\n          'urlRoot': \"\",\\n          'csrfNonce': \"<redacted:64 chars>\",\\n          'userMode': \"teams\",\\n          'userId': 0,\\n          'userName': null,\\n          'userEmail': null,\\n          'userVerified': null,\\n          'teamId': null,\\n          'teamName': null,\\n          'start': 1783123200,\\n          'end': 1783296000,\\n          'themeSettings': {\"challenge_category_order\": \"\", \"challenge_order\": \"\", \"challenge_window_size\": \"norm\", \"use_builtin_code_highlighter\": true},\\n          'eventSounds': [\\n            \"/themes/core/static/sounds/notification.webm\",\\n            \"/themes/core/static/sounds/notification.mp3\",\\n          ],\\n      }\\n  </script>\\n\\n  <style id=\"theme-color\">\\r\\n:root {--theme-color: #0d0d21;}\\r\\n.navbar{background-color: var(--theme-color) !important;}\\r\\n.jumbotron{background-color: var(--theme-color) !important;}\\r\\n</style>\\n</head>\\n<body>\\n<nav class=\"navbar n",
+      "chal3_urls": [],
+      "mentions_cucumber": false,
+      "mentions_viivie": false,
+      "json_success": null,
+      "matches": []
+    },
+    {
+      "path": "/api/v1/challenges",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "error": "",
+      "variant": "csrf-token",
+      "headers": {
+        "CSRF-Token": "2f4ca061ae71f5a38b4476420ba3a40a62724e7734d340c9324ff5b6b74cde93"
+      },
+      "body_preview": "<!DOCTYPE html>\\n<html>\\n<head>\\n  <title>No Hack No CTF 2026</title>\\n  <meta charset=\"utf-8\">\\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32 chars>/<redacted:32 chars>.png\" type=\"image/x-icon\">\\n\\n  \\n\\n  \\n    <link rel=\"stylesheet\" href=\"/themes/core/static/assets/main.e9ec7884.css\">\\n  \\n\\n  \\n\\n  <script  src=\"/themes/core/static/assets/color_mode_switcher.52334129.js\"></script>\\n\\n  <script type=\"text/javascript\">\\n      window.init = {\\n          'urlRoot': \"\",\\n          'csrfNonce': \"<redacted:64 chars>\",\\n          'userMode': \"teams\",\\n          'userId': 0,\\n          'userName': null,\\n          'userEmail': null,\\n          'userVerified': null,\\n          'teamId': null,\\n          'teamName': null,\\n          'start': 1783123200,\\n          'end': 1783296000,\\n          'themeSettings': {\"challenge_category_order\": \"\", \"challenge_order\": \"\", \"challenge_window_size\": \"norm\", \"use_builtin_code_highlighter\": true},\\n          'eventSounds': [\\n            \"/themes/core/static/sounds/notification.webm\",\\n            \"/themes/core/static/sounds/notification.mp3\",\\n          ],\\n      }\\n  </script>\\n\\n  <style id=\"theme-color\">\\r\\n:root {--theme-color: #0d0d21;}\\r\\n.navbar{background-color: var(--theme-color) !important;}\\r\\n.jumbotron{background-color: var(--theme-color) !important;}\\r\\n</style>\\n</head>\\n<body>\\n<nav class=\"navbar n",
+      "chal3_urls": [],
+      "mentions_cucumber": false,
+      "mentions_viivie": false,
+      "json_success": null,
+      "matches": []
+    },
+    {
+      "path": "/api/v1/challenges?view=all",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "error": "",
+      "variant": "csrf-token",
+      "headers": {
+        "CSRF-Token": "2f4ca061ae71f5a38b4476420ba3a40a62724e7734d340c9324ff5b6b74cde93"
+      },
+      "body_preview": "<!DOCTYPE html>\\n<html>\\n<head>\\n  <title>No Hack No CTF 2026</title>\\n  <meta charset=\"utf-8\">\\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32 chars>/<redacted:32 chars>.png\" type=\"image/x-icon\">\\n\\n  \\n\\n  \\n    <link rel=\"stylesheet\" href=\"/themes/core/static/assets/main.e9ec7884.css\">\\n  \\n\\n  \\n\\n  <script  src=\"/themes/core/static/assets/color_mode_switcher.52334129.js\"></script>\\n\\n  <script type=\"text/javascript\">\\n      window.init = {\\n          'urlRoot': \"\",\\n          'csrfNonce': \"<redacted:64 chars>\",\\n          'userMode': \"teams\",\\n          'userId': 0,\\n          'userName': null,\\n          'userEmail': null,\\n          'userVerified': null,\\n          'teamId': null,\\n          'teamName': null,\\n          'start': 1783123200,\\n          'end': 1783296000,\\n          'themeSettings': {\"challenge_category_order\": \"\", \"challenge_order\": \"\", \"challenge_window_size\": \"norm\", \"use_builtin_code_highlighter\": true},\\n          'eventSounds': [\\n            \"/themes/core/static/sounds/notification.webm\",\\n            \"/themes/core/static/sounds/notification.mp3\",\\n          ],\\n      }\\n  </script>\\n\\n  <style id=\"theme-color\">\\r\\n:root {--theme-color: #0d0d21;}\\r\\n.navbar{background-color: var(--theme-color) !important;}\\r\\n.jumbotron{background-color: var(--theme-color) !important;}\\r\\n</style>\\n</head>\\n<body>\\n<nav class=\"navbar n",
+      "chal3_urls": [],
+      "mentions_cucumber": false,
+      "mentions_viivie": false,
+      "json_success": null,
+      "matches": []
+    },
+    {
+      "path": "/api/v1/challenges",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "error": "",
+      "variant": "x-csrftoken",
+      "headers": {
+        "X-CSRFToken": "2f4ca061ae71f5a38b4476420ba3a40a62724e7734d340c9324ff5b6b74cde93"
+      },
+      "body_preview": "<!DOCTYPE html>\\n<html>\\n<head>\\n  <title>No Hack No CTF 2026</title>\\n  <meta charset=\"utf-8\">\\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32 chars>/<redacted:32 chars>.png\" type=\"image/x-icon\">\\n\\n  \\n\\n  \\n    <link rel=\"stylesheet\" href=\"/themes/core/static/assets/main.e9ec7884.css\">\\n  \\n\\n  \\n\\n  <script  src=\"/themes/core/static/assets/color_mode_switcher.52334129.js\"></script>\\n\\n  <script type=\"text/javascript\">\\n      window.init = {\\n          'urlRoot': \"\",\\n          'csrfNonce': \"<redacted:64 chars>\",\\n          'userMode': \"teams\",\\n          'userId': 0,\\n          'userName': null,\\n          'userEmail': null,\\n          'userVerified': null,\\n          'teamId': null,\\n          'teamName': null,\\n          'start': 1783123200,\\n          'end': 1783296000,\\n          'themeSettings': {\"challenge_category_order\": \"\", \"challenge_order\": \"\", \"challenge_window_size\": \"norm\", \"use_builtin_code_highlighter\": true},\\n          'eventSounds': [\\n            \"/themes/core/static/sounds/notification.webm\",\\n            \"/themes/core/static/sounds/notification.mp3\",\\n          ],\\n      }\\n  </script>\\n\\n  <style id=\"theme-color\">\\r\\n:root {--theme-color: #0d0d21;}\\r\\n.navbar{background-color: var(--theme-color) !important;}\\r\\n.jumbotron{background-color: var(--theme-color) !important;}\\r\\n</style>\\n</head>\\n<body>\\n<nav class=\"navbar n",
+      "chal3_urls": [],
+      "mentions_cucumber": false,
+      "mentions_viivie": false,
+      "json_success": null,
+      "matches": []
+    },
+    {
+      "path": "/api/v1/challenges?view=all",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "error": "",
+      "variant": "x-csrftoken",
+      "headers": {
+        "X-CSRFToken": "2f4ca061ae71f5a38b4476420ba3a40a62724e7734d340c9324ff5b6b74cde93"
+      },
+      "body_preview": "<!DOCTYPE html>\\n<html>\\n<head>\\n  <title>No Hack No CTF 2026</title>\\n  <meta charset=\"utf-8\">\\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32 chars>/<redacted:32 chars>.png\" type=\"image/x-icon\">\\n\\n  \\n\\n  \\n    <link rel=\"stylesheet\" href=\"/themes/core/static/assets/main.e9ec7884.css\">\\n  \\n\\n  \\n\\n  <script  src=\"/themes/core/static/assets/color_mode_switcher.52334129.js\"></script>\\n\\n  <script type=\"text/javascript\">\\n      window.init = {\\n          'urlRoot': \"\",\\n          'csrfNonce': \"<redacted:64 chars>\",\\n          'userMode': \"teams\",\\n          'userId': 0,\\n          'userName': null,\\n          'userEmail': null,\\n          'userVerified': null,\\n          'teamId': null,\\n          'teamName': null,\\n          'start': 1783123200,\\n          'end': 1783296000,\\n          'themeSettings': {\"challenge_category_order\": \"\", \"challenge_order\": \"\", \"challenge_window_size\": \"norm\", \"use_builtin_code_highlighter\": true},\\n          'eventSounds': [\\n            \"/themes/core/static/sounds/notification.webm\",\\n            \"/themes/core/static/sounds/notification.mp3\",\\n          ],\\n      }\\n  </script>\\n\\n  <style id=\"theme-color\">\\r\\n:root {--theme-color: #0d0d21;}\\r\\n.navbar{background-color: var(--theme-color) !important;}\\r\\n.jumbotron{background-color: var(--theme-color) !important;}\\r\\n</style>\\n</head>\\n<body>\\n<nav class=\"navbar n",
+      "chal3_urls": [],
+      "mentions_cucumber": false,
+      "mentions_viivie": false,
+      "json_success": null,
+      "matches": []
+    },
+    {
+      "path": "/api/v1/challenges",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "error": "",
+      "variant": "x-csrf-token",
+      "headers": {
+        "X-CSRF-Token": "2f4ca061ae71f5a38b4476420ba3a40a62724e7734d340c9324ff5b6b74cde93"
+      },
+      "body_preview": "<!DOCTYPE html>\\n<html>\\n<head>\\n  <title>No Hack No CTF 2026</title>\\n  <meta charset=\"utf-8\">\\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32 chars>/<redacted:32 chars>.png\" type=\"image/x-icon\">\\n\\n  \\n\\n  \\n    <link rel=\"stylesheet\" href=\"/themes/core/static/assets/main.e9ec7884.css\">\\n  \\n\\n  \\n\\n  <script  src=\"/themes/core/static/assets/color_mode_switcher.52334129.js\"></script>\\n\\n  <script type=\"text/javascript\">\\n      window.init = {\\n          'urlRoot': \"\",\\n          'csrfNonce': \"<redacted:64 chars>\",\\n          'userMode': \"teams\",\\n          'userId': 0,\\n          'userName': null,\\n          'userEmail': null,\\n          'userVerified': null,\\n          'teamId': null,\\n          'teamName': null,\\n          'start': 1783123200,\\n          'end': 1783296000,\\n          'themeSettings': {\"challenge_category_order\": \"\", \"challenge_order\": \"\", \"challenge_window_size\": \"norm\", \"use_builtin_code_highlighter\": true},\\n          'eventSounds': [\\n            \"/themes/core/static/sounds/notification.webm\",\\n            \"/themes/core/static/sounds/notification.mp3\",\\n          ],\\n      }\\n  </script>\\n\\n  <style id=\"theme-color\">\\r\\n:root {--theme-color: #0d0d21;}\\r\\n.navbar{background-color: var(--theme-color) !important;}\\r\\n.jumbotron{background-color: var(--theme-color) !important;}\\r\\n</style>\\n</head>\\n<body>\\n<nav class=\"navbar n",
+      "chal3_urls": [],
+      "mentions_cucumber": false,
+      "mentions_viivie": false,
+      "json_success": null,
+      "matches": []
+    },
+    {
+      "path": "/api/v1/challenges?view=all",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "error": "",
+      "variant": "x-csrf-token",
+      "headers": {
+        "X-CSRF-Token": "2f4ca061ae71f5a38b4476420ba3a40a62724e7734d340c9324ff5b6b74cde93"
+      },
+      "body_preview": "<!DOCTYPE html>\\n<html>\\n<head>\\n  <title>No Hack No CTF 2026</title>\\n  <meta charset=\"utf-8\">\\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32 chars>/<redacted:32 chars>.png\" type=\"image/x-icon\">\\n\\n  \\n\\n  \\n    <link rel=\"stylesheet\" href=\"/themes/core/static/assets/main.e9ec7884.css\">\\n  \\n\\n  \\n\\n  <script  src=\"/themes/core/static/assets/color_mode_switcher.52334129.js\"></script>\\n\\n  <script type=\"text/javascript\">\\n      window.init = {\\n          'urlRoot': \"\",\\n          'csrfNonce': \"<redacted:64 chars>\",\\n          'userMode': \"teams\",\\n          'userId': 0,\\n          'userName': null,\\n          'userEmail': null,\\n          'userVerified': null,\\n          'teamId': null,\\n          'teamName': null,\\n          'start': 1783123200,\\n          'end': 1783296000,\\n          'themeSettings': {\"challenge_category_order\": \"\", \"challenge_order\": \"\", \"challenge_window_size\": \"norm\", \"use_builtin_code_highlighter\": true},\\n          'eventSounds': [\\n            \"/themes/core/static/sounds/notification.webm\",\\n            \"/themes/core/static/sounds/notification.mp3\",\\n          ],\\n      }\\n  </script>\\n\\n  <style id=\"theme-color\">\\r\\n:root {--theme-color: #0d0d21;}\\r\\n.navbar{background-color: var(--theme-color) !important;}\\r\\n.jumbotron{background-color: var(--theme-color) !important;}\\r\\n</style>\\n</head>\\n<body>\\n<nav class=\"navbar n",
+      "chal3_urls": [],
+      "mentions_cucumber": false,
+      "mentions_viivie": false,
+      "json_success": null,
+      "matches": []
+    },
+    {
+      "path": "/api/v1/challenges",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "error": "",
+      "variant": "token-plus-csrf",
+      "headers": {
+        "Authorization": "<redacted>",
+        "CSRF-Token": "2f4ca061ae71f5a38b4476420ba3a40a62724e7734d340c9324ff5b6b74cde93"
+      },
+      "body_preview": "<!DOCTYPE html>\\n<html>\\n<head>\\n  <title>No Hack No CTF 2026</title>\\n  <meta charset=\"utf-8\">\\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32 chars>/<redacted:32 chars>.png\" type=\"image/x-icon\">\\n\\n  \\n\\n  \\n    <link rel=\"stylesheet\" href=\"/themes/core/static/assets/main.e9ec7884.css\">\\n  \\n\\n  \\n\\n  <script  src=\"/themes/core/static/assets/color_mode_switcher.52334129.js\"></script>\\n\\n  <script type=\"text/javascript\">\\n      window.init = {\\n          'urlRoot': \"\",\\n          'csrfNonce': \"<redacted:64 chars>\",\\n          'userMode': \"teams\",\\n          'userId': 0,\\n          'userName': null,\\n          'userEmail': null,\\n          'userVerified': null,\\n          'teamId': null,\\n          'teamName': null,\\n          'start': 1783123200,\\n          'end': 1783296000,\\n          'themeSettings': {\"challenge_category_order\": \"\", \"challenge_order\": \"\", \"challenge_window_size\": \"norm\", \"use_builtin_code_highlighter\": true},\\n          'eventSounds': [\\n            \"/themes/core/static/sounds/notification.webm\",\\n            \"/themes/core/static/sounds/notification.mp3\",\\n          ],\\n      }\\n  </script>\\n\\n  <style id=\"theme-color\">\\r\\n:root {--theme-color: #0d0d21;}\\r\\n.navbar{background-color: var(--theme-color) !important;}\\r\\n.jumbotron{background-color: var(--theme-color) !important;}\\r\\n</style>\\n</head>\\n<body>\\n<nav class=\"navbar n",
+      "chal3_urls": [],
+      "mentions_cucumber": false,
+      "mentions_viivie": false,
+      "json_success": null,
+      "matches": []
+    },
+    {
+      "path": "/api/v1/challenges?view=all",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "error": "",
+      "variant": "token-plus-csrf",
+      "headers": {
+        "Authorization": "<redacted>",
+        "CSRF-Token": "2f4ca061ae71f5a38b4476420ba3a40a62724e7734d340c9324ff5b6b74cde93"
+      },
+      "body_preview": "<!DOCTYPE html>\\n<html>\\n<head>\\n  <title>No Hack No CTF 2026</title>\\n  <meta charset=\"utf-8\">\\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\\n  <link rel=\"shortcut icon\" href=\"/files/<redacted:32 chars>/<redacted:32 chars>.png\" type=\"image/x-icon\">\\n\\n  \\n\\n  \\n    <link rel=\"stylesheet\" href=\"/themes/core/static/assets/main.e9ec7884.css\">\\n  \\n\\n  \\n\\n  <script  src=\"/themes/core/static/assets/color_mode_switcher.52334129.js\"></script>\\n\\n  <script type=\"text/javascript\">\\n      window.init = {\\n          'urlRoot': \"\",\\n          'csrfNonce': \"<redacted:64 chars>\",\\n          'userMode': \"teams\",\\n          'userId': 0,\\n          'userName': null,\\n          'userEmail': null,\\n          'userVerified': null,\\n          'teamId': null,\\n          'teamName': null,\\n          'start': 1783123200,\\n          'end': 1783296000,\\n          'themeSettings': {\"challenge_category_order\": \"\", \"challenge_order\": \"\", \"challenge_window_size\": \"norm\", \"use_builtin_code_highlighter\": true},\\n          'eventSounds': [\\n            \"/themes/core/static/sounds/notification.webm\",\\n            \"/themes/core/static/sounds/notification.mp3\",\\n          ],\\n      }\\n  </script>\\n\\n  <style id=\"theme-color\">\\r\\n:root {--theme-color: #0d0d21;}\\r\\n.navbar{background-color: var(--theme-color) !important;}\\r\\n.jumbotron{background-color: var(--theme-color) !important;}\\r\\n</style>\\n</head>\\n<body>\\n<nav class=\"navbar n",
+      "chal3_urls": [],
+      "mentions_cucumber": false,
+      "mentions_viivie": false,
+      "json_success": null,
+      "matches": []
+    }
+  ],
+  "chal3_urls": []
+}

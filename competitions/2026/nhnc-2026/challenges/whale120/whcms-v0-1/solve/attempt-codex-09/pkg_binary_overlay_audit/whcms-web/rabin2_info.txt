@@ -1,0 +1,30 @@
+arch     x86
+baddr    0x400000
+binsz    70785747
+bintype  elf
+bits     64
+canary   true
+injprot  false
+class    ELF64
+compiler GCC: (GNU) 8.5.0 20210514 (Red Hat 8.5.0-28.0.1) GCC: (GNU) 13.3.1 20240611 (Red Hat 13.3.1-2.2.0.1)
+crypto   false
+endian   little
+havecode true
+intrp    /lib64/ld-linux-x86-64.so.2
+laddr    0x0
+lang     c++
+linenum  false
+lsyms    false
+machine  AMD x86-64 architecture
+nx       true
+os       linux
+pic      false
+relocs   false
+relro    full
+rpath    NONE
+sanitize false
+static   false
+stripped true
+uncaps   true
+subsys   linux
+va       true
